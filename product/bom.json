@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "c1721c86b62a133b310a406c438880f310c1f24de4eb24ab297b827875b0aea9",
+  "requirements_digest": "8100d00477ca4e2e4579d86daf296eba114c283f5841e7c9a8904f183884f40e",
   "items": [
     {
       "id": "fan",
@@ -98,7 +98,7 @@
       "id": "grip_pads",
       "role": "cup_grip",
       "name": "双爪柔性防滑垫",
-      "description": "两个短爪防滑接触衬层；前臂前伸且与头部留隙，5.5 mm短爪及杯沿接触位置保留；柔性层尚未建模",
+      "description": "双短爪防滑层后续结构输入：爪截面直径10.4 mm，直臂根径7.8 mm，杯沿承托接触线保留；柔性层未建模",
       "designators": [],
       "quantity": 2,
       "supplier": "Custom molded/printed part",

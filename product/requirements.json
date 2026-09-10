@@ -140,6 +140,18 @@
     "forearm_extension": {
       "value": "前臂根部上移但不与头部融合；改变前伸方向而非新增臂长，保持爪子勾住杯沿",
       "source": "user"
+    },
+    "limb_thickening_factor": {
+      "value": 1.3,
+      "source": "user"
+    },
+    "ear_arm_refinement": {
+      "value": "手臂伸直，短爪勾沿位置不变；手臂根部与耳朵在竖直方向齐平；耳根更小靠内，耳末端向外且不贴头部",
+      "source": "user"
+    },
+    "ear_arm_alignment_interpretation": {
+      "value": "正视图中手臂根部和耳根同一竖直线，不按同高度解释；耳根连接头，耳片下段和末端离头",
+      "source": "default"
     }
   },
   "open_questions": []

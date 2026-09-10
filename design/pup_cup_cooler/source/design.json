@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 21,
-  "sourceHash": "c2d7ed559a97994eb35a5db5acd20bed42f40696c45a78b0aebfa335d7aa50b8",
+  "buildNumber": 22,
+  "sourceHash": "4f8eddab2afff77928fe4e022092bfeef3ee6f3b162c9b8d1bc42606a9f14e06",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "a3282b872428bfd188772302464efb149306ddd3f19bf037e89a5dca4950e354"
+          "sha256": "9561bc77bdf4c775c2f94d514479b913372ac451e6b9ae2106a265162a149f7d"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Forward-reaching seated puppy",
+      "label": "Thick arms flared ears",
       "kind": "generated",
-      "shapeHash": "f443f333d202816d0b2ff667b6ff8401aa7e9249472b71120fa696ad412f92c1",
+      "shapeHash": "66f2cb0d453ae7e7821aa703c07a4b0557e9ac9536ab4d6b67fa14c4f3252b7a",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-10T09:14:01.090Z",
+  "updatedAt": "2026-09-10T11:28:49.519Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -158,7 +158,16 @@
       "rigid_shell_root_dx": 3,
       "rigid_shell_root_dy": 9,
       "rigid_shell_root_dz": -12,
-      "rigid_shell_root_radius_reduction": 4
+      "rigid_shell_root_radius_reduction": 4,
+      "rigid_shell_limb_thickness_factor": 1.3,
+      "rigid_shell_ear_root_inset": 4,
+      "rigid_shell_ear_tip_outset": 9,
+      "rigid_shell_ear_root_z": 43,
+      "rigid_shell_ear_span": 23,
+      "rigid_shell_ear_root_width": 5,
+      "rigid_shell_ear_root_depth": 7,
+      "rigid_shell_ear_tip_fillet": 1.5,
+      "rigid_shell_arm_head_setdown": 3
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

@@ -41,16 +41,33 @@ rigid_shell_shoulder_x=param('rigid_shell_shoulder_x',14.0)
 rigid_shell_shoulder_y=param('rigid_shell_shoulder_y',14.0)
 rigid_shell_shoulder_z=param('rigid_shell_shoulder_z',20.0)
 rigid_shell_shoulder_radius=param('rigid_shell_shoulder_radius',7.0)
-# Preserve former parameter names; correction offsets replace the erroneous head-attached root.
 rigid_shell_root_dx=param('rigid_shell_root_dx',3.0)
 rigid_shell_root_dy=param('rigid_shell_root_dy',9.0)
 rigid_shell_root_dz=param('rigid_shell_root_dz',-12.0)
 rigid_shell_root_radius_reduction=param('rigid_shell_root_radius_reduction',4.0)
-r=rigid_shell_hook_radius; br=rigid_shell_hook_bend_radius; bs=rigid_shell_hook_bend_start
-drop=(rigid_shell_hook_tip_drop+r)*rigid_shell_hook_drop_ratio-r
-feet=[]; uppers=[]; arms=[]
+rigid_shell_limb_thickness_factor=param('rigid_shell_limb_thickness_factor',1.3)
+rigid_shell_ear_root_inset=param('rigid_shell_ear_root_inset',4.0)
+rigid_shell_ear_tip_outset=param('rigid_shell_ear_tip_outset',9.0)
+rigid_shell_ear_root_z=param('rigid_shell_ear_root_z',43.0)
+rigid_shell_ear_span=param('rigid_shell_ear_span',23.0)
+rigid_shell_ear_root_width=param('rigid_shell_ear_root_width',5.0)
+rigid_shell_ear_root_depth=param('rigid_shell_ear_root_depth',7.0)
+rigid_shell_ear_tip_fillet=param('rigid_shell_ear_tip_fillet',1.5)
+rigid_shell_arm_head_setdown=param('rigid_shell_arm_head_setdown',3.0)
+erx=shell_ear_x-rigid_shell_ear_root_inset
+etx=shell_ear_x+rigid_shell_ear_tip_outset
+erz=rigid_shell_ear_root_z; etz=erz-rigid_shell_ear_span
+r=rigid_shell_hook_radius*rigid_shell_limb_thickness_factor; br=rigid_shell_hook_bend_radius; bs=rigid_shell_hook_bend_start
+# Keep cup-rim support line and lowest toe height fixed while increasing section.
+drop=(rigid_shell_hook_tip_drop+rigid_shell_hook_radius)*rigid_shell_hook_drop_ratio-r
+feet=[]; uppers=[]; arms=[]; ears=[]
 for s in (-1,1):
- ear=Pos(s*shell_ear_x,shell_head_y+1,27)*Rot(Y=s*10)*rounded(shell_ear_width,shell_ear_depth,shell_ear_height,4.8)
+ ear_sections=[]
+ for x,z,rx,ry in [(etx,etz,shell_ear_width*.35,shell_ear_depth/3),(etx-2,etz+8,shell_ear_width*.4,shell_ear_depth*.4),(erx+7,erz-7,shell_ear_width*.3,shell_ear_depth/3),(erx,erz,rigid_shell_ear_root_width/2,rigid_shell_ear_root_depth/2)]:
+  ear_sections.append(Plane(origin=(s*x,shell_head_y+1,z))*Ellipse(rx,ry))
+ ear=loft(ear_sections)
+ ear=fillet([e for e in ear.edges() if e.bounding_box().max.Z<etz+0.01],rigid_shell_ear_tip_fillet)
+ ears.append(ear)
  theta=asin(s*paw_spacing/2/41.75)
  hp=Plane(origin=(0,-40,0),x_dir=(sin(theta),cos(theta),0),z_dir=(cos(theta),-sin(theta),0))
  if drop<br-r:
@@ -63,10 +80,11 @@ for s in (-1,1):
  start=path.position_at(0)
  hook=sweep(Plane(origin=start,z_dir=path.tangent_at(0))*Circle(r),path=path)
  hook=hook+Pos(path.position_at(1))*Sphere(r)+Pos(start)*Sphere(r)
- assert abs(hook.bounding_box().min.Z+(rigid_shell_hook_tip_drop+r)*rigid_shell_hook_drop_ratio)<0.0001
+ assert abs(hook.bounding_box().min.Z+(rigid_shell_hook_tip_drop+rigid_shell_hook_radius)*rigid_shell_hook_drop_ratio)<0.0001
  wrist=(mount.inverse()*Vertex(*start)).center()
- shoulder=Vector(s*(rigid_shell_shoulder_x+rigid_shell_root_dx),rigid_shell_shoulder_y+rigid_shell_root_dy,rigid_shell_shoulder_z+rigid_shell_root_dz)
- sr=rigid_shell_shoulder_radius-rigid_shell_root_radius_reduction
+ # Ear root and arm root share X: frontal vertical alignment, not equal height.
+ shoulder=Vector(s*erx,rigid_shell_shoulder_y+rigid_shell_root_dy,rigid_shell_shoulder_z+rigid_shell_root_dz-rigid_shell_arm_head_setdown)
+ sr=(rigid_shell_shoulder_radius-rigid_shell_root_radius_reduction)*rigid_shell_limb_thickness_factor
  spine=Line(wrist,shoulder)
  sections=[]
  for t in [0,0.33,0.7,1]:
@@ -110,5 +128,5 @@ wall=Pos(0,-40,-35)*Cylinder(43.5,70)
 for foot in feet:
  assert (mount*foot).distance_to(wall)<0.0001
  assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
-print('mount placement',my,mz,shell_mount_angle,'hook depth',drop+r)
-publish('rigid_shell',shell,'Forward-reaching seated puppy')
+print('mount placement',my,mz,shell_mount_angle,'hook depth',drop+r,'thickness multiplier',rigid_shell_limb_thickness_factor)
+publish('rigid_shell',shell,'Thick arms flared ears')
