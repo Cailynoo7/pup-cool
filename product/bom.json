@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "1ffe37b264be1f7f4a1393be50204523776f8c68a6db13cc42c1b5d07d53bcb1",
+  "requirements_digest": "0544d850cf0603eea97720519816e726c3f7537311673bb3f02358657d0d39fb",
   "items": [
     {
       "id": "fan",
@@ -98,7 +98,7 @@
       "id": "grip_pads",
       "role": "cup_grip",
       "name": "双爪柔性防滑垫",
-      "description": "两个前爪防滑接触衬层的后续结构输入，配合圆润下弯爪而非旧挖槽；当前刚性外观未实现柔性层",
+      "description": "两个前爪防滑接触衬层的后续输入；肩部曲面前肢连接原5.5 mm短弯爪，接触位置不变；当前外观未实现柔性层",
       "designators": [],
       "quantity": 2,
       "supplier": "Custom molded/printed part",

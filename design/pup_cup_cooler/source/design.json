@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 19,
-  "sourceHash": "5466ac497a28260c5efa8784889de7e2191cc3bdcfa846ea955e639279ab5803",
+  "buildNumber": 20,
+  "sourceHash": "68198d1fd12344f6f81c42d731d68d992fa796c2b85eced0405752e62bca2a9d",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "c7bf70eacb846e4455acb6c45311a009f4b1e09756b6d2e9f35883d5f38a88fb"
+          "sha256": "6691a002e2ceb294f6f7e2096667838e2c9364578bfdcff0a6889242bf434178"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Upright seated puppy",
+      "label": "Shoulder-rooted seated puppy",
       "kind": "generated",
-      "shapeHash": "eb3a37290a43d8b7fdc5807a418df3d85c1b29fd531f04ec54534d854822a343",
+      "shapeHash": "a66ff89a33976b641f951490a72d504c6a2c3d448313c152d5e4e72401a97a8f",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-10T08:29:41.895Z",
+  "updatedAt": "2026-09-10T09:00:42.074Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -148,7 +148,13 @@
       "rigid_shell_hook_bend_start": 39,
       "rigid_shell_hook_drop_ratio": 0.5,
       "rigid_shell_hip_blend": 1.5,
-      "rigid_shell_ankle_blend": 1.5
+      "rigid_shell_ankle_blend": 1.5,
+      "rigid_shell_shoulder_x": 14,
+      "rigid_shell_shoulder_y": 14,
+      "rigid_shell_shoulder_z": 20,
+      "rigid_shell_shoulder_radius": 7,
+      "rigid_shell_arm_bow": 7,
+      "rigid_shell_neck_blend": 1
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

@@ -128,6 +128,14 @@
     "front_paw_form": {
       "value": "保留已确认整体姿势；取消两个前爪的装饰槽，不挖爪底槽挂杯，改用前爪向下弯曲形成勾住杯沿的姿势，考虑挂杯稳定性",
       "source": "user"
+    },
+    "body_connection_refinement": {
+      "value": "保留短前爪和坐姿，删除头部下方两侧圆角矩形模块，前爪根部上移到肩膀处，优化全身肢体衔接，减少僵硬感",
+      "source": "user"
+    },
+    "model_face_multiplier": {
+      "value": 4,
+      "source": "user"
     }
   },
   "open_questions": []
