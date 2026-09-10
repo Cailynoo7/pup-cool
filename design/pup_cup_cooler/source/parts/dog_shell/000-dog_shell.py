@@ -1,4 +1,4 @@
-from math import sin,cos,radians,sqrt,asin,acos
+from math import sin,cos,radians,sqrt,asin,acos,degrees
 head_width=param('head_width',46.0); head_depth=param('head_depth',36.0); head_height=param('head_height',40.0)
 torso_width=param('torso_width',36.0); torso_depth=param('torso_depth',50.0); torso_height=param('torso_height',41.0)
 shell_wall=param('shell_wall',2.2); shell_head_y=param('shell_head_y',16.0); shell_head_z=param('shell_head_z',29.0)
@@ -22,11 +22,12 @@ rigid_shell_head_narrowing=param('rigid_shell_head_narrowing',6.0); rigid_shell_
 head=Pos(0,shell_head_y,shell_head_z)*rounded(head_width-rigid_shell_head_narrowing,head_depth,head_height,rigid_shell_head_round)
 muzzle=Pos(0,-1,23)*rounded(muzzle_width,muzzle_depth,muzzle_height,8)
 shell=head+body+rump+muzzle
-# Nominal reference mug ID80 wall3.5 center Y=-40.
+# Scene mug from project: ID80 wall3.5, center Y=-40.
+MUG_R=40.0; MUG_OUTER=43.5
 rr=min(shell_hind_width,shell_hind_height)/2; ss=shell_hind_reach+shell_hind_toe_extension-2*rr
 foot_y=shell_hind_y-shell_hind_toe_extension/2
 fz=shell_seat_z+rr; ay=radians(shell_mount_angle)
-my=-40+sqrt((43.5+rr)**2-(shell_hind_spacing/2)**2)-((foot_y-ss/2)*cos(ay)-fz*sin(ay)); mz=3.0
+my=-40+sqrt((MUG_OUTER+rr)**2-(shell_hind_spacing/2)**2)-((foot_y-ss/2)*cos(ay)-fz*sin(ay)); mz=3.0
 mount=Pos(0,my,mz)*Rot(X=shell_mount_angle)
 rigid_shell_hook_radius=param('rigid_shell_hook_radius',4.0); rigid_shell_hook_bend_radius=param('rigid_shell_hook_bend_radius',6.0)
 rigid_shell_hook_tip_drop=param('rigid_shell_hook_tip_drop',7.0); rigid_shell_hook_outer_reach=param('rigid_shell_hook_outer_reach',50.0)
@@ -44,46 +45,65 @@ rigid_shell_ear_full_width=param('rigid_shell_ear_full_width',12.0); rigid_shell
 rigid_shell_ear_close_x=param('rigid_shell_ear_close_x',19.0); rigid_shell_ear_center_z=param('rigid_shell_ear_center_z',30.0)
 rigid_shell_ear_inward_angle=param('rigid_shell_ear_inward_angle',8.0); rigid_shell_straight_root_reach=param('rigid_shell_straight_root_reach',8.0)
 rigid_shell_ear_cushion_round=param('rigid_shell_ear_cushion_round',5.8)
-r=rigid_shell_hook_radius*rigid_shell_limb_thickness_factor; br=rigid_shell_hook_bend_radius; bs=rigid_shell_hook_bend_start
-drop=(rigid_shell_hook_tip_drop+rigid_shell_hook_radius)*rigid_shell_hook_drop_ratio-r
-feet=[]; uppers=[]; arms=[]; ears=[]
+rigid_shell_arm_raise_angle=param('rigid_shell_arm_raise_angle',15.0)
+rigid_shell_hook_curl_reduction=param('rigid_shell_hook_curl_reduction',0.4)
+rigid_shell_ear_root_blend=param('rigid_shell_ear_root_blend',0.6)
+rigid_shell_ear_end_round=param('rigid_shell_ear_end_round',0.8)
+rigid_shell_ear_top_x=param('rigid_shell_ear_top_x',16.0)
+r=rigid_shell_hook_radius*rigid_shell_limb_thickness_factor; br=rigid_shell_hook_bend_radius-rigid_shell_hook_curl_reduction; bs=rigid_shell_hook_bend_start
+phi=radians(rigid_shell_arm_raise_angle)
+target_drop=(rigid_shell_hook_tip_drop+rigid_shell_hook_radius)*rigid_shell_hook_drop_ratio
+assert br>r
+lo=-r+0.01; hi=br-r-0.01
+for _ in range(50):
+ mid=(lo+hi)/2; ba=acos(1-(r+mid)/br)
+ depth=r-(bs-br*sin(ba)-MUG_R)*sin(phi)+mid*cos(phi)
+ if depth>target_drop: hi=mid
+ else: lo=mid
+drop=(lo+hi)/2
+feet=[]; uppers=[]; arms=[]; ears=[]; roots=[]
 for s in (-1,1):
- ear=Pos(s*rigid_shell_ear_close_x,shell_head_y+1,rigid_shell_ear_center_z)*Rot(Y=-s*rigid_shell_ear_inward_angle)*rounded(rigid_shell_ear_full_width,rigid_shell_ear_full_depth,shell_ear_height,rigid_shell_ear_cushion_round)
+ ep=[]; erz=rigid_shell_ear_root_z; etz=erz-rigid_shell_ear_span
+ # Small attached root gradually expands toward a full lower lobe.
+ for x,z,rx,ry in [(rigid_shell_ear_close_x,etz,rigid_shell_ear_full_width/3,rigid_shell_ear_full_depth/3),(rigid_shell_ear_close_x+1,etz+7,rigid_shell_ear_full_width/2,rigid_shell_ear_full_depth/2),(rigid_shell_ear_close_x,erz-7,rigid_shell_ear_full_width/3,rigid_shell_ear_full_depth/3),(rigid_shell_ear_top_x,erz,(rigid_shell_ear_root_width+1)/2,(rigid_shell_ear_root_depth+1)/2)]:
+  ep.append(Plane(origin=(s*x,shell_head_y+1,z))*Ellipse(rx,ry))
+ ear=loft(ep)
+ ear=fillet([e for e in ear.edges() if e.bounding_box().max.Z<etz+0.01],rigid_shell_ear_end_round)
  ears.append(ear)
  theta=asin(s*paw_spacing/2/41.75)
  hp=Plane(origin=(0,-40,0),x_dir=(sin(theta),cos(theta),0),z_dir=(cos(theta),-sin(theta),0))
- if drop<br-r:
-  bend=acos(1-(r+drop)/br); curve=RadiusArc((bs,r),(bs-br*sin(bend),-drop),-br)
- else:
-  curve=RadiusArc((bs,r),(bs-br,r-br),-br)
-  if drop>br-r: curve=curve+Line((bs-br,r-br),(bs-br,-drop))
+ bend=acos(1-(r+drop)/br)
+ curve=RadiusArc((bs,r),(bs-br*sin(bend),-drop),-br)
  path=hp*(Line((rigid_shell_hook_outer_reach,r),(bs,r))+curve)
  start=path.position_at(0)
  hook=sweep(Plane(origin=start,z_dir=path.tangent_at(0))*Circle(r),path=path)
  hook=hook+Pos(path.position_at(1))*Sphere(r)+Pos(start)*Sphere(r)
- assert abs(hook.bounding_box().min.Z+(rigid_shell_hook_tip_drop+rigid_shell_hook_radius)*rigid_shell_hook_drop_ratio)<0.0001
  wrist=(mount.inverse()*Vertex(*start)).center()
- # Straight arm axis continues the straight paw section, without an elbow.
  root_world=start-path.tangent_at(0)*rigid_shell_straight_root_reach
  shoulder=(mount.inverse()*Vertex(*root_world)).center()
  sr=(rigid_shell_shoulder_radius-rigid_shell_root_radius_reduction)*rigid_shell_limb_thickness_factor
- spine=Line(wrist,shoulder)
- sections=[]
+ spine=Line(wrist,shoulder); sections=[]
  for t in [0,0.33,0.7,1]: sections.append(Plane(origin=spine.position_at(t),z_dir=spine.tangent_at(t))*Circle(r+(sr-r)*t))
  arm=loft(sections)+Pos(shoulder)*Sphere(sr)
- assert arm.distance_to(head)>0.5,'Forearm must not merge into head'
- print('head gap',arm.distance_to(head),'root',shoulder,'axis length',spine.length)
- arms.append(arm); upper=arm+mount.inverse()*hook; uppers.append(upper)
+ pivot=Vector(MUG_R*sin(theta),-40+MUG_R*cos(theta),0)
+ tilt=Pos(pivot)*Rot(Z=-degrees(theta))*Rot(X=rigid_shell_arm_raise_angle)*Rot(Z=degrees(theta))*Pos(-pivot)
+ final_arm=mount.inverse()*tilt*mount*arm
+ upper=mount.inverse()*tilt*(mount*arm+hook)
+ final_root=(mount.inverse()*tilt*mount*Vertex(*shoulder)).center(); roots.append(final_root)
+ assert final_arm.distance_to(head)>0.5
+ assert abs((mount*upper).bounding_box().min.Z+target_drop)<0.0001
+ print('raised root',final_root,'head clearance',final_arm.distance_to(head))
+ arms.append(final_arm); uppers.append(upper)
  thigh=Pos(s*shell_hind_spacing/2,shell_head_y+1,shell_seat_z+14)*rounded(18,23,25,8)
  foot=Rot(X=90)*Cylinder(rr,ss)
  foot=foot+Pos(0,-ss/2,0)*Sphere(rr)+Pos(0,ss/2,0)*Sphere(rr)
  foot=Pos(s*shell_hind_spacing/2,foot_y,fz)*foot; feet.append(foot)
- shell=shell+ear+upper+thigh+foot
+ shell=shell+upper+thigh+foot
 ty=shell_head_y+18; tz=shell_seat_z+17
 tail=Pos(0,ty,tz)*Rot(X=20)*Cylinder(shell_tail_radius,13)
 tail=tail+Pos(0,ty-2.22,tz+6.11)*Sphere(shell_tail_radius)+Pos(0,ty+2.22,tz-6.11)*Sphere(shell_tail_radius)
 shell=shell+tail
-for x in (-eye_spacing/2,eye_spacing/2): shell=shell-Pos(x,-2,shell_eye_z)*Sphere(eye_width/2)
+# No eye recesses: user removed the subtractive eye features.
 shell=shell+Pos(0,-8.8,27.3)*rounded(nose_width,5,nose_height,2.3)
 a=radians(outlet_angle-shell_mount_angle)
 p=Plane(origin=(0,-12,shell_mouth_z),x_dir=(1,0,0),z_dir=(0,cos(a),sin(a)))
@@ -98,10 +118,14 @@ shell=fillet(hip_edges,rigid_shell_hip_blend)
 ankle_edges=[e for e in shell.edges() if e.geom_type==GeomType.BSPLINE and shell_seat_z+12<e.center().Z<shell_seat_z+15 and e.center().Y<shell_head_y-6 and abs(e.center().X)>shell_hind_spacing/2+3.5]
 assert len(ankle_edges)==2
 shell=fillet(ankle_edges,rigid_shell_ankle_blend)
-assert len(shell.solids())==1,'Dog must stay connected'
-wall=Pos(0,-40,-35)*Cylinder(43.5,70)
+for ear in ears: shell=shell+ear
+root_edges=[e for e in shell.edges() if e.geom_type==GeomType.BSPLINE and 34<e.center().Z<40 and 10<abs(e.center().X)<22]
+assert len(root_edges)==4
+shell=fillet(root_edges,rigid_shell_ear_root_blend)
+assert len(shell.solids())==1 and shell.is_valid,'Dog must be one valid solid'
+wall=Pos(0,-40,-35)*Cylinder(MUG_OUTER,70)
 for foot in feet:
  assert (mount*foot).distance_to(wall)<0.0001
  assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
-print('mount placement',my,mz,shell_mount_angle,'hook depth',drop+r)
-publish('rigid_shell',shell,'Straight limbs cushion ears')
+print('mount',my,mz,shell_mount_angle,'toe depth',target_drop,'inner hook radius',br-r)
+publish('rigid_shell',shell,'Tapered ears raised arms')

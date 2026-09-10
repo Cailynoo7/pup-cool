@@ -138,7 +138,7 @@
       "source": "user"
     },
     "forearm_extension": {
-      "value": "手臂根部往前移，两节手臂衔接成直线而非仅单段直；保持短爪勾沿且不与头部融合",
+      "value": "手臂根部上移，整条手臂两段衔接保持直线；前爪更内凹一点以帮助稳定",
       "source": "user"
     },
     "limb_thickening_factor": {
@@ -146,11 +146,11 @@
       "source": "user"
     },
     "ear_arm_refinement": {
-      "value": "手臂两节衔接伸直，短爪勾沿位置不变；头部收窄修圆；耳朵更加饱满并贴靠头部",
+      "value": "贴头耳根缩小，向末尾逐渐饱满过渡，耳根与头衔接更自然；删除眼睛凹槽；保持窄圆头",
       "source": "user"
     },
     "ear_arm_alignment_interpretation": {
-      "value": "臂根由短爪直段轴线反向延伸确定；保留下勾爪尖，不把末端勾沿弯曲误作肘弯",
+      "value": "两段前肢一起绕杯沿接触基准抬转15度，爪勾内弯半径收紧0.4 mm；保留加粗30%和爪尖沿下5.5 mm，稳定性待实物验证",
       "source": "default"
     }
   },
