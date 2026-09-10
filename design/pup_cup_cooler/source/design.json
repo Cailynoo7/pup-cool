@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 17,
-  "sourceHash": "cc14a0c4cd2f3f8b8a36d5a8eec5f05c0060651016d921b3a1edf4aa7e4f0656",
+  "buildNumber": 18,
+  "sourceHash": "61facd32e15f88ffec94284f01f83bd6d18d34041e4929b0063a04e0628d9e03",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "fadc68f2ab64ffcce661ac939e124f75c0ce89af04b8268f0d242edd93a919f1"
+          "sha256": "5629aca67acf90bf32f9832867735fe5dde1bc0448cd24a88d89bed0c95ffed8"
         }
       ],
       "dependencies": []
@@ -40,7 +40,7 @@
       "target": "dog_shell",
       "label": "Upright seated puppy",
       "kind": "generated",
-      "shapeHash": "4795f22c81c40a8bbf108c5bdd6a64a55e1450b47c22388e4d8952c7283533f1",
+      "shapeHash": "0d6235212aaf72d12dc8684178e3a865a7ef2be21e66d74eabda423a87dcc93e",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-10T06:49:02.989Z",
+  "updatedAt": "2026-09-10T08:18:13.602Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -140,7 +140,12 @@
       "shell_hind_y": 14,
       "shell_mount_angle": 25,
       "shell_hind_toe_extension": 12,
-      "shell_torso_setback": 1.5
+      "shell_torso_setback": 1.5,
+      "rigid_shell_hook_radius": 4,
+      "rigid_shell_hook_bend_radius": 6,
+      "rigid_shell_hook_tip_drop": 7,
+      "rigid_shell_hook_outer_reach": 50,
+      "rigid_shell_hook_bend_start": 39
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

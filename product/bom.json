@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "2fd27511270e88da5a9efdd12c36caa1112385cc503315693af6c1f90df7d25c",
+  "requirements_digest": "1ffe37b264be1f7f4a1393be50204523776f8c68a6db13cc42c1b5d07d53bcb1",
   "items": [
     {
       "id": "fan",
@@ -98,7 +98,7 @@
       "id": "grip_pads",
       "role": "cup_grip",
       "name": "双爪柔性防滑垫",
-      "description": "仅两个前爪柔性垫；后脚为完整光滑凸曲面，不做杯壁减料，不冒充独立后脚垫",
+      "description": "两个前爪防滑接触衬层的后续结构输入，配合圆润下弯爪而非旧挖槽；当前刚性外观未实现柔性层",
       "designators": [],
       "quantity": 2,
       "supplier": "Custom molded/printed part",
@@ -113,7 +113,7 @@
       },
       "required_user_evidence": [],
       "supply_risk": "食品接触与耐清洁材料需量产认证",
-      "selection_reason": "前爪承担杯沿挂靠，前伸后腿提供下方杯壁支撑；摩擦和载荷需后续实测",
+      "selection_reason": "下弯爪形成内侧脱出限位，柔性层仍用于减小侧滑和振动；不把刚性接触视为稳定性验证",
       "cad_relevance": {
         "travel_mm": 2.0,
         "paw_center_spacing_mm": 27

@@ -1,5 +1,4 @@
-# Upright local seated puppy; use whole-object placement for installation.
-from math import sin,cos,radians,sqrt
+from math import sin,cos,radians,sqrt,asin
 head_width=param('head_width',46.0); head_depth=param('head_depth',36.0); head_height=param('head_height',40.0)
 torso_width=param('torso_width',36.0); torso_depth=param('torso_depth',50.0); torso_height=param('torso_height',41.0)
 shell_wall=param('shell_wall',2.2); shell_head_y=param('shell_head_y',16.0); shell_head_z=param('shell_head_z',29.0)
@@ -11,8 +10,7 @@ shell_ear_height=param('shell_ear_height',27.0); shell_ear_width=param('shell_ea
 outlet_width=param('outlet_width',18.0); outlet_height=param('outlet_height',5.0); outlet_angle=param('outlet_angle',25.0)
 eye_spacing=param('eye_spacing',17.0); eye_width=param('eye_width',5.5); nose_width=param('nose_width',8.0); nose_height=param('nose_height',5.5)
 button_hole_diameter=param('button_hole_diameter',8.4); usb_cutout_width=param('usb_cutout_width',9.2); usb_cutout_height=param('usb_cutout_height',3.6)
-shell_tail_radius=param('shell_tail_radius',3.5); shell_eye_z=param('shell_eye_z',36.5); shell_mouth_z=param('shell_mouth_z',19.0); shell_toe_groove=param('shell_toe_groove',0.7)
-# The obsolete local lean is removed: body axis must be vertical.
+shell_tail_radius=param('shell_tail_radius',3.5); shell_eye_z=param('shell_eye_z',36.5); shell_mouth_z=param('shell_mouth_z',19.0)
 shell_seated_body_z=param('shell_seated_body_z',-10.0); shell_seated_height=param('shell_seated_height',55.0); shell_seat_z=param('shell_seat_z',-40.0)
 shell_hind_spacing=param('shell_hind_spacing',27.0); shell_hind_reach=param('shell_hind_reach',32.0); shell_hind_width=param('shell_hind_width',15.0); shell_hind_height=param('shell_hind_height',16.0); shell_hind_y=param('shell_hind_y',14.0)
 shell_hind_toe_extension=param('shell_hind_toe_extension',12.0)
@@ -25,20 +23,30 @@ rump=Pos(0,shell_head_y+5,shell_seat_z+12)*rounded(torso_width+1,30,24,10)
 head=Pos(0,shell_head_y,shell_head_z)*rounded(head_width,head_depth,head_height,15)
 muzzle=Pos(0,-1,23)*rounded(muzzle_width,muzzle_depth,muzzle_height,8)
 shell=head+body+rump+muzzle
-# Nominal reference mug ID80 wall3.5, Y=-40; not a purchased part.
+# Nominal reference mug ID80 wall3.5, Y=-40; reference only.
 rr=min(shell_hind_width,shell_hind_height)/2; ss=shell_hind_reach+shell_hind_toe_extension-2*rr
 foot_y=shell_hind_y-shell_hind_toe_extension/2
 fz=shell_seat_z+rr; ay=radians(shell_mount_angle)
 my=-40+sqrt((43.5+rr)**2-(shell_hind_spacing/2)**2)-((foot_y-ss/2)*cos(ay)-fz*sin(ay)); mz=3.0
 mount=Pos(0,my,mz)*Rot(X=shell_mount_angle)
-# Annular subtraction is strictly limited to UPPER arm/paw; feet remain intact.
-local_ring=mount.inverse()*(Pos(0,-40,-30)*(Cylinder(43.85,60)-Cylinder(39.65,62)))
+# Freeform additive bent paws, no annular or toe subtraction.
+rigid_shell_hook_radius=param('rigid_shell_hook_radius',4.0)
+rigid_shell_hook_bend_radius=param('rigid_shell_hook_bend_radius',6.0)
+rigid_shell_hook_tip_drop=param('rigid_shell_hook_tip_drop',7.0)
+rigid_shell_hook_outer_reach=param('rigid_shell_hook_outer_reach',50.0)
+rigid_shell_hook_bend_start=param('rigid_shell_hook_bend_start',39.0)
+r=rigid_shell_hook_radius; br=rigid_shell_hook_bend_radius; bs=rigid_shell_hook_bend_start
 feet=[]; uppers=[]
 for s in (-1,1):
  ear=Pos(s*shell_ear_x,shell_head_y+1,27)*Rot(Y=s*10)*rounded(shell_ear_width,shell_ear_depth,shell_ear_height,4.8)
  arm=Pos(s*paw_spacing/2,10,10)*Rot(X=-30)*rounded(paw_width,20,14,5.5)
- paw=Pos(s*paw_spacing/2,0,3)*rounded(paw_width+1,shell_paw_reach,shell_paw_height,5)
- upper=(arm+paw)-local_ring
+ theta=asin(s*paw_spacing/2/41.75)
+ hp=Plane(origin=(0,-40,0),x_dir=(sin(theta),cos(theta),0),z_dir=(cos(theta),-sin(theta),0))
+ path=hp*(Line((rigid_shell_hook_outer_reach,r),(bs,r))+RadiusArc((bs,r),(bs-br,r-br),-br)+Line((bs-br,r-br),(bs-br,-rigid_shell_hook_tip_drop)))
+ start=path.position_at(0)
+ hook=sweep(Plane(origin=start,z_dir=path.tangent_at(0))*Circle(r),path=path)
+ hook=hook+Pos(path.position_at(1))*Sphere(r)+Pos(start)*Sphere(r)
+ upper=arm+mount.inverse()*hook
  uppers.append(upper)
  thigh=Pos(s*shell_hind_spacing/2,shell_head_y+1,shell_seat_z+14)*rounded(18,23,25,8)
  foot=Rot(X=90)*Cylinder(rr,ss)
@@ -55,8 +63,6 @@ shell=shell+Pos(0,-8.8,27.3)*rounded(nose_width,5,nose_height,2.3)
 a=radians(outlet_angle-shell_mount_angle)
 p=Plane(origin=(0,-12,shell_mouth_z),x_dir=(1,0,0),z_dir=(0,cos(a),sin(a)))
 shell=shell-extrude(p*SlotOverall(outlet_width,outlet_height),amount=23)
-for s in (-1,1):
- for dx in (-2,2): shell=shell-Pos(s*paw_spacing/2+dx,-8,8.3)*Box(shell_toe_groove,7,2)
 for x in (-7,0,7):
  p=Plane(origin=(x,shell_head_y+head_depth/2+1,34),x_dir=(1,0,0),z_dir=(0,-1,0))
  shell=shell-extrude(p*SlotOverall(9,2,rotation=90),amount=7)
@@ -64,10 +70,10 @@ p=Plane(origin=(0,shell_head_y+17,-4),x_dir=(1,0,0),z_dir=(0,-1,0))
 shell=shell-extrude(p*Circle(button_hole_diameter/2),amount=8)
 p=Plane(origin=(0,shell_head_y+5,shell_seat_z-1))
 shell=shell-extrude(p*SlotOverall(usb_cutout_width,usb_cutout_height),amount=7)
-assert len(shell.solids())==1,'Upright dog must stay connected'
+assert len(shell.solids())==1,'Dog must stay connected'
 wall=Pos(0,-40,-35)*Cylinder(43.5,70)
 for foot in feet:
- assert (mount*foot).distance_to(wall)<0.0001,'Round toe must touch nominal cup'
- assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001,'Feet tangent to seat plane'
+ assert (mount*foot).distance_to(wall)<0.0001
+ assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
 print('mount placement',my,mz,shell_mount_angle)
 publish('rigid_shell',shell,'Upright seated puppy')
