@@ -24,8 +24,12 @@ rigid_shell_head_narrowing=param('rigid_shell_head_narrowing',6.0); rigid_shell_
 head=Pos(0,shell_head_y,shell_head_z)*rounded(head_width-rigid_shell_head_narrowing,head_depth,head_height,rigid_shell_head_round)
 rigid_shell_muzzle_depth_factor=param('rigid_shell_muzzle_depth_factor',0.8); rigid_shell_muzzle_width_factor=param('rigid_shell_muzzle_width_factor',0.9)
 md=muzzle_depth*rigid_shell_muzzle_depth_factor; muzzle_shift=muzzle_depth-md
-# Rear face fixed at Y8, front recedes 3.6 mm; nose follows.
-muzzle=Pos(0,-1+muzzle_shift/2,23)*rounded(muzzle_width*rigid_shell_muzzle_width_factor,md,muzzle_height,min(8,md/2-0.1))
+rigid_shell_muzzle_edge_round=param('rigid_shell_muzzle_edge_round',4.0)
+rigid_shell_outlet_width_factor=param('rigid_shell_outlet_width_factor',0.85)
+# Same envelope as B29, elliptical rather than rectangular perimeter.
+mp=Plane(origin=(0,8-md,23),x_dir=(1,0,0),z_dir=(0,1,0))
+muzzle=extrude(mp*Ellipse(muzzle_width*rigid_shell_muzzle_width_factor/2,muzzle_height/2),amount=md)
+muzzle=fillet(muzzle.edges().filter_by(GeomType.ELLIPSE),rigid_shell_muzzle_edge_round)
 shell=head+body+rump+muzzle
 MUG_R=40.0; MUG_OUTER=43.5 # project reference mug
 rr=min(shell_hind_width,shell_hind_height)/2; ss=shell_hind_reach+shell_hind_toe_extension-2*rr
@@ -100,7 +104,7 @@ tail=loft(tsections)+Pos(tstart)*Sphere(shell_tail_radius)+Pos(tend)*Sphere(rigi
 shell=shell+tail
 shell=shell+Pos(0,-8.8+muzzle_shift,27.3)*rounded(nose_width,5,nose_height,2.3)
 a=radians(outlet_angle-shell_mount_angle)
-p=Plane(origin=(0,-12,shell_mouth_z),x_dir=(1,0,0),z_dir=(0,cos(a),sin(a))); shell=shell-extrude(p*SlotOverall(outlet_width,outlet_height),amount=23)
+p=Plane(origin=(0,-12,shell_mouth_z),x_dir=(1,0,0),z_dir=(0,cos(a),sin(a))); shell=shell-extrude(p*SlotOverall(outlet_width*rigid_shell_outlet_width_factor,outlet_height),amount=23)
 for x in (-7,0,7):
  p=Plane(origin=(x,shell_head_y+head_depth/2+1,34),x_dir=(1,0,0),z_dir=(0,-1,0)); shell=shell-extrude(p*SlotOverall(9,2,rotation=90),amount=7)
 p=Plane(origin=(0,shell_head_y+17,-4),x_dir=(1,0,0),z_dir=(0,-1,0)); shell=shell-extrude(p*Circle(button_hole_diameter/2),amount=8)
@@ -115,5 +119,5 @@ wall=Pos(0,-40,-35)*Cylinder(MUG_OUTER,70)
 for foot in feet:
  assert (mount*foot).distance_to(wall)<0.0001
  assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
-print('muzzle dimensions',muzzle_width*rigid_shell_muzzle_width_factor,md,'front Y',8-md,'tail tip radius',rigid_shell_tail_tip_radius)
-publish('rigid_shell',shell,'Soft ears curved tail')
+print('muzzle dimensions',muzzle_width*rigid_shell_muzzle_width_factor,md,'outlet width',outlet_width*rigid_shell_outlet_width_factor)
+publish('rigid_shell',shell,'Rounded muzzle pup')

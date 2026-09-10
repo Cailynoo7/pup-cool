@@ -171,6 +171,22 @@
     "sculpture_interpretation": {
       "value": "嘴部后端固定，深18→14.4、宽28→25.2 mm，鼻随前端内移3.6 mm。下躯干40×32×24 mm、圆角11及连接圆角2。尾末圆尖半径0.45 mm，避免数学零厚度尖点。耳采用六截面光顺放样，根部内嵌，头耳交界未保证G2。",
       "source": "default"
+    },
+    "mouth_only_refinement": {
+      "value": "保留Build29其他部分，只把嘴部改圆润，出风口宽度缩小15%",
+      "source": "user"
+    },
+    "outlet_width_refinement": {
+      "value": {
+        "baseline_mm": 18,
+        "reduction_percent": 15,
+        "target_mm": 15.3
+      },
+      "source": "user"
+    },
+    "mouth_rounding_implementation": {
+      "value": "保持25.2×14.4×18 mm嘴部包络，改椭圆截面实体，端部圆角4 mm。鼻子位置、耳身四肢尾部不改。",
+      "source": "default"
     }
   },
   "open_questions": []
