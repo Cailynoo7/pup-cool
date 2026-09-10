@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "5493cbf62e22f6d92f8232af7c598dac5eba6c6f650977dffd707b132bf69456",
+  "requirements_digest": "fdd469592be7feeab4668013d2c45a864a1b99eb8ca42beb75b057ac48a9ba4f",
   "items": [
     {
       "id": "fan",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "Build30只改椭圆圆嘴和出风口宽15.3 mm；电子包络、前爪与其余外形保持B29。内部风道与电子装配未实现。"
+  "cad_revision_note": "Build31恢复B29嘴型，保留15.3 mm出风口；耳下段延长3 mm；电子包络与其他外形不改。内部功能结构仍未实现。"
 }

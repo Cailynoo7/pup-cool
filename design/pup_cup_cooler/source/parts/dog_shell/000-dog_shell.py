@@ -24,12 +24,9 @@ rigid_shell_head_narrowing=param('rigid_shell_head_narrowing',6.0); rigid_shell_
 head=Pos(0,shell_head_y,shell_head_z)*rounded(head_width-rigid_shell_head_narrowing,head_depth,head_height,rigid_shell_head_round)
 rigid_shell_muzzle_depth_factor=param('rigid_shell_muzzle_depth_factor',0.8); rigid_shell_muzzle_width_factor=param('rigid_shell_muzzle_width_factor',0.9)
 md=muzzle_depth*rigid_shell_muzzle_depth_factor; muzzle_shift=muzzle_depth-md
-rigid_shell_muzzle_edge_round=param('rigid_shell_muzzle_edge_round',4.0)
 rigid_shell_outlet_width_factor=param('rigid_shell_outlet_width_factor',0.85)
-# Same envelope as B29, elliptical rather than rectangular perimeter.
-mp=Plane(origin=(0,8-md,23),x_dir=(1,0,0),z_dir=(0,1,0))
-muzzle=extrude(mp*Ellipse(muzzle_width*rigid_shell_muzzle_width_factor/2,muzzle_height/2),amount=md)
-muzzle=fillet(muzzle.edges().filter_by(GeomType.ELLIPSE),rigid_shell_muzzle_edge_round)
+# Restore exact Build29 muzzle construction, preserving the narrowed outlet.
+muzzle=Pos(0,-1+muzzle_shift/2,23)*rounded(muzzle_width*rigid_shell_muzzle_width_factor,md,muzzle_height,min(8,md/2-0.1))
 shell=head+body+rump+muzzle
 MUG_R=40.0; MUG_OUTER=43.5 # project reference mug
 rr=min(shell_hind_width,shell_hind_height)/2; ss=shell_hind_reach+shell_hind_toe_extension-2*rr
@@ -56,6 +53,7 @@ rigid_shell_arm_raise_angle=param('rigid_shell_arm_raise_angle',15.0); rigid_she
 rigid_shell_ear_root_blend=param('rigid_shell_ear_root_blend',0.6); rigid_shell_ear_end_round=param('rigid_shell_ear_end_round',0.8); rigid_shell_ear_top_x=param('rigid_shell_ear_top_x',16.0)
 rigid_shell_arm_extra_raise=param('rigid_shell_arm_extra_raise',6.0); rigid_shell_ear_lower_scale=param('rigid_shell_ear_lower_scale',0.9); rigid_shell_ear_blend_extra=param('rigid_shell_ear_blend_extra',0.3)
 rigid_shell_ear_embed=param('rigid_shell_ear_embed',4.0)
+rigid_shell_ear_lower_extension=param('rigid_shell_ear_lower_extension',3.0)
 r=rigid_shell_hook_radius*rigid_shell_limb_thickness_factor; br=rigid_shell_hook_bend_radius-rigid_shell_hook_curl_reduction; bs=rigid_shell_hook_bend_start
 phi=radians(rigid_shell_arm_raise_angle+rigid_shell_arm_extra_raise)
 target_drop=(rigid_shell_hook_tip_drop+rigid_shell_hook_radius)*rigid_shell_hook_drop_ratio
@@ -71,6 +69,8 @@ for s in (-1,):
  erz=rigid_shell_ear_root_z; etz=erz-rigid_shell_ear_span
  ep=[]; ex=rigid_shell_ear_close_x; rx=rigid_shell_ear_full_width/2*rigid_shell_ear_lower_scale; ry=rigid_shell_ear_full_depth/2*rigid_shell_ear_lower_scale
  for x,z,a,b in [(ex,etz,.5,.7),(ex+.8,etz+2,rx*3.5/5.4,ry*5/8.1),(ex+1,etz+7,rx,ry),(ex-1,erz-8,4,6),(rigid_shell_ear_top_x-2,erz-2,rigid_shell_ear_root_width/2,rigid_shell_ear_root_depth/2),(rigid_shell_ear_top_x-rigid_shell_ear_embed,erz,1,1.4)]:
+  # Extend lower three profiles progressively; root profiles stay fixed.
+  z=z-rigid_shell_ear_lower_extension*max(0,(erz-8-z)/(rigid_shell_ear_span-8))
   ep.append(Plane(origin=(s*x,shell_head_y+1,z))*Ellipse(a,b))
  ear=loft(ep); ears.extend([ear,ear.mirror(Plane.YZ)])
  theta=asin(s*paw_spacing/2/41.75)
@@ -119,5 +119,5 @@ wall=Pos(0,-40,-35)*Cylinder(MUG_OUTER,70)
 for foot in feet:
  assert (mount*foot).distance_to(wall)<0.0001
  assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
-print('muzzle dimensions',muzzle_width*rigid_shell_muzzle_width_factor,md,'outlet width',outlet_width*rigid_shell_outlet_width_factor)
-publish('rigid_shell',shell,'Rounded muzzle pup')
+print('ear lower extension',rigid_shell_ear_lower_extension,'outlet width',outlet_width*rigid_shell_outlet_width_factor)
+publish('rigid_shell',shell,'Long soft ears pup')

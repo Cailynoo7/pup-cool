@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 30,
-  "sourceHash": "1c38b0861d0bf112bd458b420b5228c68d7102f8aafc11d08c564a0350e4998a",
+  "buildNumber": 31,
+  "sourceHash": "8bbeb7eec9a55f7ecb9fb314f8c2dc6e6605f2ed1440a45b396252132bf4818b",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "3b6eb933e16f9a7057c4ee7e42515448693404d524bb4efd1bb2aadea7cacbe4"
+          "sha256": "b41d29ef60b142e2b908763e905472145f5052cc27b1a51a96159f5130dee44d"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Rounded muzzle pup",
+      "label": "Long soft ears pup",
       "kind": "generated",
-      "shapeHash": "feba77abd49d125e11e315073f6c9ed404ac3a6fe7eb956ee1e2ed260bf0d5d8",
+      "shapeHash": "dbf131dd95ba032f5a35adad196e6d4221a74526fe80f6ba5e126cd7ce771410",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-10T13:31:33.792Z",
+  "updatedAt": "2026-09-10T13:41:29.656Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -200,7 +200,8 @@
       "rigid_shell_tail_curve": 5,
       "rigid_shell_tail_tip_radius": 0.45,
       "rigid_shell_muzzle_edge_round": 4,
-      "rigid_shell_outlet_width_factor": 0.85
+      "rigid_shell_outlet_width_factor": 0.85,
+      "rigid_shell_ear_lower_extension": 3
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,
