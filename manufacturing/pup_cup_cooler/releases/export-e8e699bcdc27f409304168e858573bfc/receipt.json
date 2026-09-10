@@ -1,23 +1,23 @@
 {
   "designId": "pup_cup_cooler",
-  "buildNumber": 12,
-  "sourceHash": "e61968ce900aca24f5195afc795e4ae38646c9dd3b111651fbca8bb893d4d60a",
+  "buildNumber": 13,
+  "sourceHash": "0f59b139ef787e29628a7827d70780c111fee416f5fcbc345a5ac5dfbb43ae13",
   "schemaVersion": 2,
-  "exportId": "export-3d96bd5499e316848bb8f192ed442e2e",
-  "generatedAt": "2026-09-10T04:10:45.343Z",
-  "designSha256": "f1725b53368272268dc33da90065cc14bb0d55492bf7823ee32f9de2d2393667",
+  "exportId": "export-e8e699bcdc27f409304168e858573bfc",
+  "generatedAt": "2026-09-10T06:28:00.307Z",
+  "designSha256": "e369a1436b2d1828b61df567187b2563690cb2dbf01ebe741ef6b0bebcb69647",
   "role": "product_assembly",
-  "stateHash": "494f19ec34ae28f952456115724731456fb44c83f63e8bf4043f4aff0180f619",
+  "stateHash": "9b2ef7c12ff10ff0edcf0b95c5253c44bb5fc5f981a3187b75e364574fefd7f9",
   "stateManifest": {
     "schemaVersion": 2,
     "designId": "pup_cup_cooler",
     "role": "product_assembly",
     "design": {
-      "buildNumber": 12,
-      "sourceHash": "e61968ce900aca24f5195afc795e4ae38646c9dd3b111651fbca8bb893d4d60a",
-      "designSha256": "6c9ddd990e03c8ce792998a6806408992e04beee42803231ada51966cb8ee4e9",
-      "manifestSha256": "26377d3cb793bf1627cd65df8410e4bfcb94d5fdf1a6f540592335245c5e2df4",
-      "stepSha256": "80e40d0b445b33744b6c5517a516f2dd40bf717acdc57a5f9aa37f52af817f59",
+      "buildNumber": 13,
+      "sourceHash": "0f59b139ef787e29628a7827d70780c111fee416f5fcbc345a5ac5dfbb43ae13",
+      "designSha256": "8f4cd849384c8b50f403a854152101699595ce3cf3427be6d8dca5fc6538638c",
+      "manifestSha256": "5beba79afe714cf1c98ac40e745a89f63579da4dd13543391c157bc2ff7e824a",
+      "stepSha256": "573232bccde92cd1429bdde05585cb9bd56fee283d0f7aeadbbc56db86deb48f",
       "pcbReleases": []
     },
     "brief": {
@@ -36,11 +36,11 @@
         "step"
       ]
     },
-    "stateHash": "494f19ec34ae28f952456115724731456fb44c83f63e8bf4043f4aff0180f619"
+    "stateHash": "9b2ef7c12ff10ff0edcf0b95c5253c44bb5fc5f981a3187b75e364574fefd7f9"
   },
   "buildArtifacts": {
-    "manifestSha256": "26377d3cb793bf1627cd65df8410e4bfcb94d5fdf1a6f540592335245c5e2df4",
-    "stepSha256": "80e40d0b445b33744b6c5517a516f2dd40bf717acdc57a5f9aa37f52af817f59"
+    "manifestSha256": "5beba79afe714cf1c98ac40e745a89f63579da4dd13543391c157bc2ff7e824a",
+    "stepSha256": "573232bccde92cd1429bdde05585cb9bd56fee283d0f7aeadbbc56db86deb48f"
   },
   "exportAlgorithm": {
     "version": 1,
@@ -64,9 +64,9 @@
   },
   "artifacts": [
     {
-      "path": "manufacturing/pup_cup_cooler/releases/export-3d96bd5499e316848bb8f192ed442e2e/model.step",
+      "path": "manufacturing/pup_cup_cooler/releases/export-e8e699bcdc27f409304168e858573bfc/model.step",
       "role": "model/step",
-      "sha256": "80e40d0b445b33744b6c5517a516f2dd40bf717acdc57a5f9aa37f52af817f59",
+      "sha256": "573232bccde92cd1429bdde05585cb9bd56fee283d0f7aeadbbc56db86deb48f",
       "sizeBytes": 2399033
     }
   ],
@@ -89,14 +89,18 @@
     "algorithm": "hmac-sha256",
     "keyId": "e3feb410afb165b7f160f3031c5c9e97",
     "projectId": "3e199da3-6b19-4679-9f0d-b040fc192d39",
-    "receiptPath": "manufacturing/pup_cup_cooler/releases/export-3d96bd5499e316848bb8f192ed442e2e/receipt.json",
-    "payloadSha256": "32516cf8c9370690a65bca52c660867ae1e4b4c51a6c1833f3ac26dd1ee848d1",
-    "mac": "79e4a23850bde972750e346cb3b3ccebbbf9dea6092bb48286c23328ca4874a0"
+    "receiptPath": "manufacturing/pup_cup_cooler/releases/export-e8e699bcdc27f409304168e858573bfc/receipt.json",
+    "payloadSha256": "64a4ad17b8ac302768e4500dceac4fe1c88a82e3656d3d334557609aa44d87a6",
+    "mac": "a010efb64e893a6086034c946cb97f8d31ed4e29e3e1bdceda0f29dd7e54440d"
   },
-  "status": "reviewed",
-  "review": {
-    "reviewId": "review-12-b3fe56bb-f3f9-4371-ba9b-7925c567481c",
-    "path": ".work/builds/cad/pup_cup_cooler/reviews/review-12-b3fe56bb-f3f9-4371-ba9b-7925c567481c/receipt.json",
-    "sha256": "da62dd3c6327ce5532e2d80880dce2892a5f960f6e4aa703ffbccf2569b2ffe6"
+  "status": "exported_unreviewed",
+  "reviewSkip": {
+    "reason": "agent_skip",
+    "declaredChangeClass": "cosmetic",
+    "divergingFields": [],
+    "since": {
+      "reviewId": "review-12-b3fe56bb-f3f9-4371-ba9b-7925c567481c",
+      "reviewedBuild": 12
+    }
   }
 }
