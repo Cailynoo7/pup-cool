@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "0114fa0e155ae8242514d0b53d3e81dd25b5ea79dc83bd145156c95fe0b2814b",
+  "requirements_digest": "e35733ea86c7e10e7c630d732497d380f8e41cae379a9650d59ad6b85b72c189",
   "items": [
     {
       "id": "fan",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "Build26：前肢按单侧镜像并抬转总角21度；耳末缩小10%，短尾外翘。电子包络不变，内部结构与稳定性未验证。"
+  "cad_revision_note": "Build29外观：耳面重放样，嘴部14.4×25.2 mm，下躯干40×32×24，短弯尾圆尖R0.45。前爪与电子包络不变；内部风道和电子装配仍未实现。"
 }

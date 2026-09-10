@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 26,
-  "sourceHash": "986772ca47d1c6f65450180374d720a0536ecc25094ce0d12d26c16d9bd53fb3",
+  "buildNumber": 29,
+  "sourceHash": "10a8ad10c6d9e5c7a001f2c12e05a2227f66cc38358eb00d26760031b1e8d05f",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "f60c8b1e0a31bb094f288ac3bc6dd8385704e27c2c7a9ab0a7d955247de6175c"
+          "sha256": "5e6bb4e774ae1d3048f641e682490d0e53fe7e2e3ff9219f99c4e57cef1e7d69"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Symmetric paws short tail",
+      "label": "Soft ears curved tail",
       "kind": "generated",
-      "shapeHash": "f80605c10951c00747dc7c756326f9baecc0435d6b43fee546f0cb066f61b9b0",
+      "shapeHash": "75e3584e3ddd49b67ca333781a14ace6788ee3a3d098f674a0acd4ffe9112db8",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-10T12:29:06.874Z",
+  "updatedAt": "2026-09-10T12:53:54.157Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -188,7 +188,17 @@
       "rigid_shell_tail_axis_length": 8,
       "rigid_shell_tail_out_angle": 25,
       "rigid_shell_tail_root_y": 34,
-      "rigid_shell_tail_root_z": -27
+      "rigid_shell_tail_root_z": -27,
+      "rigid_shell_lower_width": 40,
+      "rigid_shell_lower_depth": 32,
+      "rigid_shell_lower_height": 24,
+      "rigid_shell_lower_round": 11,
+      "rigid_shell_lower_join": 2,
+      "rigid_shell_muzzle_depth_factor": 0.8,
+      "rigid_shell_muzzle_width_factor": 0.9,
+      "rigid_shell_ear_embed": 4,
+      "rigid_shell_tail_curve": 5,
+      "rigid_shell_tail_tip_radius": 0.45
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

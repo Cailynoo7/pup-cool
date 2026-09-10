@@ -146,7 +146,7 @@
       "source": "user"
     },
     "ear_arm_refinement": {
-      "value": "继续柔化贴头耳根，耳朵末端稍缩小；保留窄圆头与删除眼槽",
+      "value": "耳根与末端曲面更平滑柔和，保留左右对称前肢及窄圆头、无眼槽",
       "source": "user"
     },
     "ear_arm_alignment_interpretation": {
@@ -154,8 +154,23 @@
       "source": "default"
     },
     "tail_refinement": {
-      "value": "尾巴缩短，向身体外侧微微翘出",
+      "value": "短尾略向外弯曲，末端为小尖端",
       "source": "user"
+    },
+    "muzzle_refinement": {
+      "value": {
+        "depth_reduction_percent": 20,
+        "width_reduction_percent": 10
+      },
+      "source": "user"
+    },
+    "lower_torso_refinement": {
+      "value": "下躯干增加饱满度，与腿部肌肉和屁股更好衔接",
+      "source": "user"
+    },
+    "sculpture_interpretation": {
+      "value": "嘴部后端固定，深18→14.4、宽28→25.2 mm，鼻随前端内移3.6 mm。下躯干40×32×24 mm、圆角11及连接圆角2。尾末圆尖半径0.45 mm，避免数学零厚度尖点。耳采用六截面光顺放样，根部内嵌，头耳交界未保证G2。",
+      "source": "default"
     }
   },
   "open_questions": []
