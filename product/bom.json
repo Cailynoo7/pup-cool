@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "8100d00477ca4e2e4579d86daf296eba114c283f5841e7c9a8904f183884f40e",
+  "requirements_digest": "1952c4698499a3bb62d46b67c53173a76d47afbdeb971185e098e11ba3870997",
   "items": [
     {
       "id": "fan",
@@ -150,5 +150,6 @@
   "unresolved_items": [],
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
-  ]
+  ],
+  "cad_revision_note": "头体有效宽40 mm，饱满贴头耳；前臂与爪背共线。电子器件包络与采购身份未变，内部安装未实现。"
 }
