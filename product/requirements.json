@@ -146,7 +146,7 @@
       "source": "user"
     },
     "ear_arm_refinement": {
-      "value": "耳朵下段延长，保留当前柔和渐变曲面；前肢保持",
+      "value": "耳根上移并与头平滑衔接，厚度略增，耳末略隔开但大部分仍贴头；前肢不改",
       "source": "user"
     },
     "ear_arm_alignment_interpretation": {
@@ -173,27 +173,29 @@
       "source": "default"
     },
     "mouth_only_refinement": {
-      "value": "嘴部恢复Build29外形，保留缩窄15%的出风口；耳朵下段延长并保留柔和渐变曲面，其余不改",
+      "value": "保留当前嘴部基本造型，加大圆角使整体更圆润，出风口再缩小15%",
       "source": "user"
     },
     "outlet_width_refinement": {
       "value": {
-        "baseline_mm": 18,
+        "baseline_mm": 15.3,
         "reduction_percent": 15,
-        "target_mm": 15.3
+        "target_mm": 13.005
       },
       "source": "user"
     },
     "mouth_rounding_implementation": {
-      "value": "采用Build29原圆角方块嘴部，25.2×14.4×18 mm；鼻子位置不改，出风口15.3 mm。",
+      "value": "嘴部包络不变；正面轮廓圆角8.4 mm，前后端缘圆角3.5 mm，非椭圆嘴",
       "source": "default"
     },
     "ear_lower_extension": {
       "value": {
         "extension_mm": 3,
-        "root_local_z_mm": 43,
+        "root_raise_mm": 2,
+        "root_local_z_mm": 45,
         "tip_local_z_mm": 17,
-        "method": "下方三截面渐进下移，上方三截面固定，保持截面宽厚与镜像"
+        "thickness_factor": 1.08,
+        "tip_outward_shift_mm": 1
       },
       "source": "default"
     }
