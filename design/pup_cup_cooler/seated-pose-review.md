@@ -1,27 +1,30 @@
-# 坐姿挂杯修改 — Build 10
+# 两种坐姿验证 — Build 17
 
-用户要求：屁股坐地、两条后腿自然前伸；挂杯时两后脚抵外壁，身体朝杯内倾斜。替代旧的趴姿说明，以本记录及当前README为准。
+本记录替代旧Build10坐姿评述；历史通过Git保留。本轮不改用户要求，只实现已明确的竖直本体、完整圆润后脚、整体倾转挂杯。
 
-## 本轮实现与检查
-- 下沉坐姿臀部、前伸双后腿、前爪保持杯沿挂靠。躯干前倾15°是代理默认造型值，不是用户指定数字。
-- 屁股与后脚公共底平面Z=-40 mm；参考杯沿Z=0。原默认杯沿以下13 mm目标未满足，未改写原需求为通过。
-- 几何内核有效，小狗和杯共2实体，无共享体积；最小间距0 mm，接触而非穿透。
-- 主件源对左右后脚分别执行foot.distance_to(cup_tool)<0.0001 mm断言，构建成功；cup_tool与当前参考杯外壁一致（半径43.5 mm、Y=-40）。这是逐脚接触证据，不等于力学稳定性。
-- 侧视、隔离小狗的侧视/底视检查：后腿向前、屁股下沉，底面共面。辅助杯不是产品BOM零件。
-- 小狗包络约59.02×60.22×89 mm，前端Y=-11.5；原默认宽54 mm仍未满足。不能仅用切平面坐标声称整个弧形杯口侵入验证通过。
-- Type-C位置随臀部下移；本模型仍只是端口盲槽，不是已安装连接器。
+## 几何与视觉
+- 本体竖直：Build16同一本体零旋转，位置(110,0,40)，臀部底面Z=0。躯干无预制倾角。CAD分析底面f276，面积139.799052 mm²，法向-Z；双脚最低切点也在Z=0。没有额外平台实体或另一只变形小狗。
+- 后脚：总长44 mm，球端直径15 mm，脚中心间距27 mm。球端与圆柱相切构成完整凸曲面；没有用杯壁、地面或趾槽减去脚部。布尔并集只用于与腿和身体连接。
+- 挂杯：Build17只有刚性摆放改变，X旋转25°，位置(0,1.3366960414304963,3) mm。25°是代理选择，非用户指定或重力求解结果。
+- 当前参考杯内径80 mm、壁厚3.5 mm。CAD正式碰撞检查无共享体积、最小间距0。
+- 以最终源码和持久参数只读重算、同一安装矩阵核对：左右脚到实际参考杯间距2.36e-11和4.92e-11 mm，重叠体积均0；左右前爪间距均0，重叠体积均0。源内逐脚接触断言也通过。
+- 平台侧视和等轴视显示直立坐姿、前伸圆足；挂杯等轴视显示头和前爪探向杯中，后脚抵外壁。图像描述对“熊/狗”及隐藏趾纹存在不确定，精确后脚曲面结论以源码与内核共同核对，不声称造型已获用户审美认可。
 
-## 独立评审
-导出已完成评审，但不是整机通过。保留P0：后脑进风/嘴部槽尚未贯通、无风机空腔；身体无14500电池/控制板空腔及装配入口。此次评审明确这些是保留的整机接口问题，不是坐姿本身问题。本轮只交付用户要求的姿态修改。
+## 风口方向
+本体局部嘴部轴线水平，安装后向下25°。参考起点(0,-17.5687,15.1484)，示意液面Z=-10时轴线交点(0,-71.4997,-10)，位于参考杯口内，不是杯中心；不代表真实气流覆盖或适应所有水位。
 
-## 后续工程限制
-两个后脚的几何支撑位置已建立，但未验证摩擦、夹紧、重心、按键力、振动或60–100 mm全范围杯型。原前爪4.20 mm径向刚性槽也未变更，5 mm厚杯沿仍不能直接容纳。柔性垫、夹持结构、内风道和分壳尚待完成，不能按制造就绪件下单。
+## 保留的未完成项
+独立评审Build17指出3个P0：后进风和嘴部为不连通的盲槽，缺风机腔；无电池/控制板装配空间；前爪4.20 mm固定径向槽无法容纳5 mm厚杯沿。姿态修改不解决这些整机工程要求。重心、摩擦、按键力、振动、60–100 mm杯型全范围尚未验证。旧包络及侵入12 mm目标不作为通过。
+
+## 工具情况
+两次set_parameter调用仍返回interference.skipped格式错误，未提交；采用可用的edit_part和place完成修改。CAD inspect design也曾报schema错误，改用持久参数读回及可用analysis检查，未篡改运行时或生成物。
 
 ## 交付
-manufacturing/pup_cup_cooler/releases/export-8015d21b2114759a5d032a756c378e4f/model.step
-sha256: 05c3769c623f3ec59547840d9ecf2edcca64307d39bac30f6b6eb5c221698695
+manufacturing/pup_cup_cooler/releases/export-2b340afb783539f8904881975a1d1217/model.step
+SHA256 d6e58a334a6ef3ffbc4fa57f7c35168b07afec8acc8748162fa0f568380a14db
 
-## 视觉证据
-装杯侧视：.work/cache/cad-workbench/designs/pup_cup_cooler/builds/1680747666159283a3f87b5115f5549505d565b2f3c51454ae3656f60723f435/validated/previews/workbench_right.png
-隔离侧视：.work/cache/cad-workbench/designs/pup_cup_cooler/observations/1680747666159283a3f87b5115f5549505d565b2f3c51454ae3656f60723f435/look-47234368789328f126b0b572/workbench_right.png
-隔离底视：.work/cache/cad-workbench/designs/pup_cup_cooler/observations/1680747666159283a3f87b5115f5549505d565b2f3c51454ae3656f60723f435/look-47234368789328f126b0b572/workbench_bottom.png
+## CAD Look证据路径
+平台姿态侧视：.work/cache/cad-workbench/designs/pup_cup_cooler/observations/b6e5495fedec53dd0122db42200bd014274943cdfc7fccc7aedded048044ed6e/look-7910ba01c3790a8c1c370337/workbench_right.png
+平台姿态底视：.work/cache/cad-workbench/designs/pup_cup_cooler/observations/b6e5495fedec53dd0122db42200bd014274943cdfc7fccc7aedded048044ed6e/look-7910ba01c3790a8c1c370337/workbench_bottom.png
+挂杯等轴视：.work/cache/cad-workbench/designs/pup_cup_cooler/observations/cc14a0c4cd2f3f8b8a36d5a8eec5f05c0060651016d921b3a1edf4aa7e4f0656/look-bc6f94e15f1fdc293d6d7e42/workbench_iso.png
+挂杯正视：.work/cache/cad-workbench/designs/pup_cup_cooler/observations/cc14a0c4cd2f3f8b8a36d5a8eec5f05c0060651016d921b3a1edf4aa7e4f0656/look-bc6f94e15f1fdc293d6d7e42/workbench_front.png
