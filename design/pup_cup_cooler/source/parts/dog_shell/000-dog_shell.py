@@ -41,14 +41,16 @@ rigid_shell_shoulder_x=param('rigid_shell_shoulder_x',14.0)
 rigid_shell_shoulder_y=param('rigid_shell_shoulder_y',14.0)
 rigid_shell_shoulder_z=param('rigid_shell_shoulder_z',20.0)
 rigid_shell_shoulder_radius=param('rigid_shell_shoulder_radius',7.0)
-rigid_shell_arm_bow=param('rigid_shell_arm_bow',7.0)
-rigid_shell_neck_blend=param('rigid_shell_neck_blend',1.0)
+# Preserve former parameter names; correction offsets replace the erroneous head-attached root.
+rigid_shell_root_dx=param('rigid_shell_root_dx',3.0)
+rigid_shell_root_dy=param('rigid_shell_root_dy',9.0)
+rigid_shell_root_dz=param('rigid_shell_root_dz',-12.0)
+rigid_shell_root_radius_reduction=param('rigid_shell_root_radius_reduction',4.0)
 r=rigid_shell_hook_radius; br=rigid_shell_hook_bend_radius; bs=rigid_shell_hook_bend_start
 drop=(rigid_shell_hook_tip_drop+r)*rigid_shell_hook_drop_ratio-r
-feet=[]; uppers=[]
+feet=[]; uppers=[]; arms=[]
 for s in (-1,1):
  ear=Pos(s*shell_ear_x,shell_head_y+1,27)*Rot(Y=s*10)*rounded(shell_ear_width,shell_ear_depth,shell_ear_height,4.8)
- # Old rounded-rectangular upper-arm blocks removed; ears retained.
  theta=asin(s*paw_spacing/2/41.75)
  hp=Plane(origin=(0,-40,0),x_dir=(sin(theta),cos(theta),0),z_dir=(cos(theta),-sin(theta),0))
  if drop<br-r:
@@ -63,14 +65,16 @@ for s in (-1,1):
  hook=hook+Pos(path.position_at(1))*Sphere(r)+Pos(start)*Sphere(r)
  assert abs(hook.bounding_box().min.Z+(rigid_shell_hook_tip_drop+r)*rigid_shell_hook_drop_ratio)<0.0001
  wrist=(mount.inverse()*Vertex(*start)).center()
- shoulder=Vector(s*rigid_shell_shoulder_x,rigid_shell_shoulder_y,rigid_shell_shoulder_z)
- tangent=Vector(s*sin(abs(theta))*cos(ay),cos(theta)*cos(ay),-cos(theta)*sin(ay))
- spine=Bezier(wrist,wrist+tangent*rigid_shell_arm_bow,shoulder+Vector(0,-rigid_shell_arm_bow*2/7,-rigid_shell_arm_bow*8/7),shoulder)
+ shoulder=Vector(s*(rigid_shell_shoulder_x+rigid_shell_root_dx),rigid_shell_shoulder_y+rigid_shell_root_dy,rigid_shell_shoulder_z+rigid_shell_root_dz)
+ sr=rigid_shell_shoulder_radius-rigid_shell_root_radius_reduction
+ spine=Line(wrist,shoulder)
  sections=[]
- for t,weight in [(0,0),(0.33,0.2),(0.7,0.6),(1,1)]:
-  rad=r+(rigid_shell_shoulder_radius-r)*weight
-  sections.append(Plane(origin=spine.position_at(t),z_dir=spine.tangent_at(t))*Circle(rad))
- arm=loft(sections)+Pos(shoulder)*Sphere(rigid_shell_shoulder_radius)
+ for t in [0,0.33,0.7,1]:
+  sections.append(Plane(origin=spine.position_at(t),z_dir=spine.tangent_at(t))*Circle(r+(sr-r)*t))
+ arm=loft(sections)+Pos(shoulder)*Sphere(sr)
+ assert arm.distance_to(head)>0.5,'Forearm must not merge into head'
+ print('head gap',arm.distance_to(head),'forearm axis length',spine.length)
+ arms.append(arm)
  upper=arm+mount.inverse()*hook
  uppers.append(upper)
  thigh=Pos(s*shell_hind_spacing/2,shell_head_y+1,shell_seat_z+14)*rounded(18,23,25,8)
@@ -101,13 +105,10 @@ shell=fillet(hip_edges,rigid_shell_hip_blend)
 ankle_edges=[e for e in shell.edges() if e.geom_type==GeomType.BSPLINE and shell_seat_z+12<e.center().Z<shell_seat_z+15 and e.center().Y<shell_head_y-6 and abs(e.center().X)>shell_hind_spacing/2+3.5]
 assert len(ankle_edges)==2
 shell=fillet(ankle_edges,rigid_shell_ankle_blend)
-neck_edges=[e for e in shell.edges() if e.geom_type==GeomType.BSPLINE and 5<abs(e.center().X)<7 and 10<e.center().Z<14]
-assert len(neck_edges)==4
-shell=fillet(neck_edges,rigid_shell_neck_blend)
 assert len(shell.solids())==1,'Dog must stay connected'
 wall=Pos(0,-40,-35)*Cylinder(43.5,70)
 for foot in feet:
  assert (mount*foot).distance_to(wall)<0.0001
  assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
 print('mount placement',my,mz,shell_mount_angle,'hook depth',drop+r)
-publish('rigid_shell',shell,'Shoulder-rooted seated puppy')
+publish('rigid_shell',shell,'Forward-reaching seated puppy')

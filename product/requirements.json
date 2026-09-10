@@ -136,6 +136,10 @@
     "model_face_multiplier": {
       "value": 4,
       "source": "user"
+    },
+    "forearm_extension": {
+      "value": "前臂根部上移但不与头部融合；改变前伸方向而非新增臂长，保持爪子勾住杯沿",
+      "source": "user"
     }
   },
   "open_questions": []

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 20,
-  "sourceHash": "68198d1fd12344f6f81c42d731d68d992fa796c2b85eced0405752e62bca2a9d",
+  "buildNumber": 21,
+  "sourceHash": "c2d7ed559a97994eb35a5db5acd20bed42f40696c45a78b0aebfa335d7aa50b8",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "6691a002e2ceb294f6f7e2096667838e2c9364578bfdcff0a6889242bf434178"
+          "sha256": "a3282b872428bfd188772302464efb149306ddd3f19bf037e89a5dca4950e354"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Shoulder-rooted seated puppy",
+      "label": "Forward-reaching seated puppy",
       "kind": "generated",
-      "shapeHash": "a66ff89a33976b641f951490a72d504c6a2c3d448313c152d5e4e72401a97a8f",
+      "shapeHash": "f443f333d202816d0b2ff667b6ff8401aa7e9249472b71120fa696ad412f92c1",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-10T09:00:42.074Z",
+  "updatedAt": "2026-09-10T09:14:01.090Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -154,7 +154,11 @@
       "rigid_shell_shoulder_z": 20,
       "rigid_shell_shoulder_radius": 7,
       "rigid_shell_arm_bow": 7,
-      "rigid_shell_neck_blend": 1
+      "rigid_shell_neck_blend": 1,
+      "rigid_shell_root_dx": 3,
+      "rigid_shell_root_dy": 9,
+      "rigid_shell_root_dz": -12,
+      "rigid_shell_root_radius_reduction": 4
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,
