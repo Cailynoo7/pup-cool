@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "note": "工作区不允许创建顶层cad目录，本文件作为CAD输入计划保存在product下。",
+  "entries": [
+    {
+      "id": "fan",
+      "requirement": "25×25×10 mm 3.7 V centrifugal blower",
+      "catalog_status": "unsupported",
+      "implementation": "deliberately modeled engineering envelope; replace with exact vendor STEP after MPN freeze"
+    },
+    {
+      "id": "battery",
+      "requirement": "14500 cell Ø14.6×51.5 mm maximum envelope",
+      "catalog_status": "unsupported",
+      "implementation": "deliberately modeled cylindrical keepout; replace with exact pack STEP after terminal style is selected"
+    },
+    {
+      "id": "control_board",
+      "requirement": "custom board <=36×16×5 mm",
+      "catalog_status": "project_future",
+      "implementation": "reserved cavity and external interface locations; exact board comes from later PCB release"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "buildNumber": 4,
+  "sourceHash": "853aedba7f4ae456780a679825552ab5cb76d5030874eaa60699129500e3bb26",
+  "units": "mm",
+  "coordinateFrame": "replicator-world-z-up",
+  "targets": [
+    {
+      "id": "dog_shell",
+      "label": "dog_shell",
+      "cells": [
+        {
+          "id": "dog_shell",
+          "target": "dog_shell",
+          "order": 0,
+          "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
+          "sha256": "a1a76447bb9399d4f2af93504e7222846d98d46345fd2cdd120e5edb11db4f33"
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "rigid_shell",
+      "target": "dog_shell",
+      "label": "Dog shell",
+      "kind": "generated",
+      "shapeHash": "1f6207fe3fdb029a3199f30053b52d36b86870a0700713b47dd2224b41935c64",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [],
+  "fits": [],
+  "updatedAt": "2026-09-10T01:08:36.364Z",
+  "parameters": {
+    "dog_shell": {
+      "shell_width": 54,
+      "shell_depth": 67,
+      "shell_top_height": 52,
+      "shell_bottom_drop": 13,
+      "shell_wall": 2.2,
+      "head_width": 46,
+      "head_depth": 36,
+      "head_height": 40,
+      "torso_width": 36,
+      "torso_depth": 50,
+      "torso_height": 41,
+      "muzzle_width": 28,
+      "muzzle_depth": 18,
+      "muzzle_height": 18,
+      "paw_spacing": 27,
+      "paw_width": 9,
+      "rim_slot_depth": 5.5,
+      "rim_slot_height": 16,
+      "outlet_width": 18,
+      "outlet_height": 5,
+      "outlet_angle": 25,
+      "button_hole_diameter": 8.4,
+      "usb_cutout_width": 9.2,
+      "usb_cutout_height": 3.6,
+      "eye_spacing": 16,
+      "eye_width": 5.5,
+      "eye_height": 7,
+      "nose_width": 8,
+      "nose_height": 5.5,
+      "grip_pad_depth": 1.5,
+      "button_cap_diameter": 8
+    }
+  }
+}

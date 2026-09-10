@@ -1,0 +1,122 @@
+{
+  "requirements": {
+    "product_name": {
+      "value": "Q版小狗杯缘吹风机",
+      "source": "user"
+    },
+    "product_class": {
+      "value": "便携式杯缘热饮冷却风扇",
+      "source": "user"
+    },
+    "character_form": {
+      "value": "曲面连贯的Q版小狗，两只前爪扒住杯沿，主体趴在杯壁外侧上方",
+      "source": "user"
+    },
+    "reference_concept": {
+      "value": "参考猫舌ふーふー类杯缘拟人化吹风产品的尺度感与使用场景，不复制其造型",
+      "source": "user"
+    },
+    "cup_mouth_range_mm": {
+      "value": {
+        "min_diameter": 60,
+        "max_diameter": 100,
+        "nominal_diameter": 80
+      },
+      "source": "user"
+    },
+    "cup_rim_thickness_range_mm": {
+      "value": {
+        "min": 2.5,
+        "max": 5.0
+      },
+      "source": "default"
+    },
+    "max_intrusion_inside_cup_mm": {
+      "value": 12,
+      "source": "default"
+    },
+    "air_outlet": {
+      "value": "嘴部出风，中心气流相对水平向下25度，指向液面",
+      "source": "user"
+    },
+    "air_inlet": {
+      "value": "头部后方多缝隙进风区，手持和杯壁均不应遮挡",
+      "source": "user"
+    },
+    "charging_port": {
+      "value": "屁股最底部USB Type-C，5V输入，电源适配器能力至少1A",
+      "source": "user"
+    },
+    "controls": {
+      "value": "背部单个多功能按键；短按低/中/高循环，长按开关机",
+      "source": "user"
+    },
+    "battery_system": {
+      "value": "单节可充电锂离子电池，采用14500尺寸并由电路提供过充、过放、过流和短路保护",
+      "source": "default"
+    },
+    "fan_system": {
+      "value": "头部内置25×25×10 mm级微型离心风机，风道由后脑进风到嘴部出风",
+      "source": "default"
+    },
+    "stability": {
+      "value": "双爪独立支撑并带柔性防滑垫，运行振动下不得滑落；产品重心位于杯壁外侧",
+      "source": "user"
+    },
+    "surface_temperature": {
+      "value": "正常运行时用户可触外壳目标不高于45°C",
+      "source": "default"
+    },
+    "splash_resistance": {
+      "value": "日常饮用飞溅防护目标IPX2级设计原则，非浸水产品",
+      "source": "default"
+    },
+    "manufacturing_method": {
+      "value": [
+        "注塑",
+        "3D打印原型"
+      ],
+      "source": "user"
+    },
+    "prototype_materials": {
+      "value": {
+        "rigid_shell": "PETG或ABS/ASA",
+        "grip_pads": "TPU 85A-95A"
+      },
+      "source": "default"
+    },
+    "production_materials": {
+      "value": {
+        "rigid_shell": "阻燃PC+ABS",
+        "grip_pads": "食品接触区域可清洁的硅胶"
+      },
+      "source": "default"
+    },
+    "serviceability": {
+      "value": "上下壳隐藏卡扣与后部维护盖组合；电池、风机和控制板可在不破坏外壳的情况下更换",
+      "source": "default"
+    },
+    "prototype_envelope_mm": {
+      "value": {
+        "width": 54,
+        "depth": 67,
+        "height_above_rim": 52,
+        "height_below_rim": 13
+      },
+      "source": "default"
+    },
+    "acceptance_fit": {
+      "value": "在60、80、100 mm杯口直径且杯沿厚2.5-5.0 mm的刚性马克杯上可安装；双爪均接触，主体不进入杯内超过12 mm",
+      "source": "default"
+    },
+    "acceptance_airflow": {
+      "value": "标称80 mm杯口上，嘴部射流轴线落点位于杯中心附近液面区域，三档可明显区分",
+      "source": "default"
+    },
+    "acceptance_controls": {
+      "value": "长按1.5秒开关机；开机后短按依次低/中/高/低循环",
+      "source": "default"
+    }
+  },
+  "open_questions": []
+}

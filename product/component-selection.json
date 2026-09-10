@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "selected_components": [
+    {
+      "id": "fan",
+      "role": "air_mover",
+      "name": "25×25×10 mm 3.7 V微型离心风机",
+      "description": "头部离心风机，侧向出口接嘴部风道；CAD按25×25×10 mm包络预留",
+      "designators": [],
+      "quantity": 1,
+      "supplier": "Multiple qualified suppliers",
+      "manufacturer": "Multiple qualified suppliers",
+      "part_number": "BLOWER-2510-3V7-SPEC",
+      "procurement_status": "external_procurement_required",
+      "stock": "unknown",
+      "source": "default",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted"
+      },
+      "required_user_evidence": [],
+      "supply_risk": "量产前需锁定出口方向、风量、噪声和安装孔位完全一致的型号",
+      "selection_reason": "同尺寸离心风机比轴流风机更适合弯曲且扁平的嘴部风道",
+      "cad_relevance": {
+        "envelope_mm": {
+          "w": 25,
+          "d": 25,
+          "h": 10
+        },
+        "location": "head"
+      },
+      "part_identity": "148ab77486f6fd79"
+    },
+    {
+      "id": "battery",
+      "role": "energy_storage",
+      "name": "14500单节锂离子电芯",
+      "description": "3.7 V标称电压，CAD最大包络Ø14.6×51.5 mm；保护由控制板实现",
+      "designators": [],
+      "quantity": 1,
+      "supplier": "Qualified battery pack vendor",
+      "manufacturer": "Multiple qualified suppliers",
+      "part_number": "14500-LIION-51P5-SPEC",
+      "procurement_status": "external_procurement_required",
+      "stock": "unknown",
+      "source": "default",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted"
+      },
+      "required_user_evidence": [],
+      "supply_risk": "容量、放电倍率和端子形式需与最终风机电流及装配方式匹配",
+      "selection_reason": "相较18650可显著降低Q版身体宽度和重量，同时满足便携原型空间",
+      "cad_relevance": {
+        "envelope_mm": {
+          "diameter": 14.6,
+          "length": 51.5
+        },
+        "location": "torso"
+      },
+      "part_identity": "d02e2683fde4b88d"
+    },
+    {
+      "id": "control_board",
+      "role": "control_and_power",
+      "name": "定制控制板包络",
+      "description": "含MCU、风机MOSFET驱动、USB-C 5 V输入、单节锂电充电与保护；最大36×16×5 mm",
+      "designators": [],
+      "quantity": 1,
+      "supplier": "Custom PCB / PCBA",
+      "manufacturer": "Custom design",
+      "part_number": "PUP-CTRL-REV-A-ENVELOPE",
+      "procurement_status": "external_procurement_required",
+      "stock": "n/a",
+      "source": "default",
+      "assembly": {
+        "method": "module_mount",
+        "population": "mounted"
+      },
+      "required_user_evidence": [],
+      "supply_risk": "本轮未进入PCB设计，电路与EMC需在后续PCB阶段验证",
+      "selection_reason": "单板集成功能可减少线束和体积，并让背部按钮与底部USB-C位置受控",
+      "cad_relevance": {
+        "envelope_mm": {
+          "w": 36,
+          "d": 16,
+          "h": 5
+        },
+        "location": "upper_back"
+      },
+      "part_identity": "6f97fd7b02ad3186"
+    },
+    {
+      "id": "grip_pads",
+      "role": "cup_grip",
+      "name": "双爪柔性防滑垫",
+      "description": "TPU原型或硅胶量产件，每爪独立补偿约2 mm，接触杯沿与杯壁",
+      "designators": [],
+      "quantity": 2,
+      "supplier": "Custom molded/printed part",
+      "manufacturer": "Custom design",
+      "part_number": "PUP-PAW-PAD-2MM",
+      "procurement_status": "external_procurement_required",
+      "stock": "n/a",
+      "source": "default",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted"
+      },
+      "required_user_evidence": [],
+      "supply_risk": "食品接触与耐清洁材料需量产认证",
+      "selection_reason": "提高摩擦并吸收杯口曲率、厚度和风机振动差异",
+      "cad_relevance": {
+        "travel_mm": 2.0,
+        "paw_center_spacing_mm": 27
+      },
+      "part_identity": "cef296e7e72ee944"
+    },
+    {
+      "id": "button_cap",
+      "role": "user_control",
+      "name": "背部按键帽",
+      "description": "约Ø8 mm外露按键帽，壳体径向间隙0.2 mm/侧",
+      "designators": [],
+      "quantity": 1,
+      "supplier": "Custom molded/printed part",
+      "manufacturer": "Custom design",
+      "part_number": "PUP-BUTTON-D8",
+      "procurement_status": "external_procurement_required",
+      "stock": "n/a",
+      "source": "default",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted"
+      },
+      "required_user_evidence": [],
+      "supply_risk": "无",
+      "selection_reason": "单键支持长按电源和短按三档，保持造型简洁",
+      "cad_relevance": {
+        "cap_diameter_mm": 8,
+        "clearance_mm": 0.4
+      },
+      "part_identity": "ae9c90ec8983faae"
+    }
+  ],
+  "alternatives": [
+    {
+      "role": "air_mover",
+      "candidate": "25×25×7 mm离心风机",
+      "tradeoff": "可降低头部厚度但静压和噪声裕量更小"
+    },
+    {
+      "role": "energy_storage",
+      "candidate": "定制软包锂电池约45×25×8 mm",
+      "tradeoff": "更贴合曲面身体，但供应、认证和防刺穿结构更复杂"
+    }
+  ]
+}

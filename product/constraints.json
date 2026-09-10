@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "units": "mm",
+  "enclosure_outer_mm": {
+    "width": 54,
+    "depth": 67,
+    "height_above_rim": 52,
+    "height_below_rim": 13
+  },
+  "cup_interface": {
+    "diameter_range_mm": [
+      60,
+      100
+    ],
+    "nominal_diameter_mm": 80,
+    "rim_thickness_range_mm": [
+      2.5,
+      5.0
+    ],
+    "max_intrusion_mm": 12,
+    "paw_center_spacing_mm": 27,
+    "compliant_pad_travel_mm": 2.0
+  },
+  "air_system": {
+    "fan_envelope_mm": {
+      "w": 25,
+      "d": 25,
+      "h": 10
+    },
+    "fan_type": "centrifugal_blower",
+    "rated_voltage_v": 3.7,
+    "inlet_location": "rear_of_head",
+    "outlet_location": "mouth",
+    "outlet_slot_mm": {
+      "w": 18,
+      "h": 5
+    },
+    "jet_down_angle_deg": 25,
+    "minimum_air_gap_around_inlet_mm": 3
+  },
+  "battery": {
+    "format": "14500",
+    "max_envelope_mm": {
+      "diameter": 14.6,
+      "length": 51.5
+    },
+    "orientation": "longitudinal_in_torso",
+    "nominal_voltage_v": 3.7,
+    "protection": "control-board overcharge/overdischarge/overcurrent/short-circuit"
+  },
+  "control_board": {
+    "max_envelope_mm": {
+      "w": 36,
+      "d": 16,
+      "h": 5
+    },
+    "location": "upper_back",
+    "button": {
+      "cap_diameter_mm": 8,
+      "travel_clearance_mm": 0.4
+    },
+    "usb_c": {
+      "cutout_mm": {
+        "w": 9.2,
+        "h": 3.6
+      },
+      "location": "lowest_butt_surface",
+      "input": "5V, source capability >=1A",
+      "default_charge_current_a": 0.5
+    }
+  },
+  "materials": {
+    "prototype_shell": "PETG or ABS/ASA, 2.0-2.4 mm walls",
+    "prototype_pads": "TPU 85A-95A",
+    "production_shell": "flame-retardant PC+ABS",
+    "production_pads": "cleanable silicone"
+  },
+  "manufacturing": {
+    "prototype": "FDM with shell split near sagittal/underside seam; functional surfaces oriented upward where possible",
+    "production": "injection molded two-part rigid shell with separate soft pads and maintenance cover",
+    "minimum_rigid_wall_mm": 2.0,
+    "shell_fit_clearance_per_side_mm": 0.25
+  },
+  "risks": [
+    {
+      "id": "cup_geometry_variation",
+      "mitigation": "two independent paws plus 2 mm compliant pads; validate on straight and flared mugs"
+    },
+    {
+      "id": "condensation_splash",
+      "mitigation": "downward port, labyrinth seams, conformal coating option, charging prohibited on cup"
+    },
+    {
+      "id": "fan_acoustics",
+      "mitigation": "elastomer fan cradle and PWM frequencies above audible band where motor supports it"
+    },
+    {
+      "id": "battery_thermal",
+      "mitigation": "0.5 A default charge current and temperature validation inside closed shell"
+    }
+  ]
+}

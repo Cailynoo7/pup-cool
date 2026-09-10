@@ -1,0 +1,68 @@
+{
+  "version": 2,
+  "artifact_level": "assembly",
+  "deliverable_intent": "manufacturing_package",
+  "summary": "Q版小狗造型的杯缘热饮冷却风扇结构方案，包含双爪夹持、嘴部斜向风道、后脑进风、背部按钮和底部USB-C接口。",
+  "required_interfaces": [
+    {
+      "id": "cup_rim_fit",
+      "kind": "internal_fit",
+      "description": "适配60-100 mm杯口及2.5-5.0 mm杯沿，双爪稳定支撑且杯内侵入不超过12 mm",
+      "source": "user_requested",
+      "required": true
+    },
+    {
+      "id": "air_path",
+      "kind": "airflow",
+      "description": "25×25×10 mm风机包络由后脑进风并经嘴部向下25度出风",
+      "source": "contract_interface",
+      "required": true
+    },
+    {
+      "id": "electronics_pack",
+      "kind": "internal_fit",
+      "description": "容纳14500电芯、控制板、背部按钮与底部USB-C连接器",
+      "source": "contract_interface",
+      "required": true
+    }
+  ],
+  "external_references": [
+    {
+      "id": "nekojita_fufu",
+      "source": "user_requested",
+      "description": "情感化杯缘吹风产品场景与尺度参考；外部网页地址记录在product/README.md中"
+    }
+  ],
+  "assembly_story": {
+    "installation": "两只前爪从上方跨过杯沿，柔性垫贴住杯沿与杯壁；身体悬于杯外。",
+    "maintenance": "拆下后部维护盖并分离上下壳，可更换风机、电池和控制板；爪垫可单独拆洗。",
+    "user_access": [
+      "背部多功能按钮",
+      "屁股底部USB-C接口",
+      "可拆洗爪垫"
+    ]
+  },
+  "cad": {
+    "requirement": "required",
+    "designs": [
+      {
+        "role": "product_assembly",
+        "design_id": "pup_cup_cooler",
+        "description": "Q版小狗杯缘吹风机外观与结构包络装配",
+        "delivery_target": "manufacturing_handoff",
+        "required_formats": [
+          "step"
+        ],
+        "interface_ids": [
+          "cup_rim_fit",
+          "air_path",
+          "electronics_pack"
+        ],
+        "reference_ids": [
+          "nekojita_fufu"
+        ]
+      }
+    ]
+  },
+  "open_questions": []
+}
