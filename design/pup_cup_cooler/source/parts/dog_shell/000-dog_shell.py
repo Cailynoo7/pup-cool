@@ -25,12 +25,8 @@ head=Pos(0,shell_head_y,shell_head_z)*rounded(head_width-rigid_shell_head_narrow
 rigid_shell_muzzle_depth_factor=param('rigid_shell_muzzle_depth_factor',0.8); rigid_shell_muzzle_width_factor=param('rigid_shell_muzzle_width_factor',0.9)
 md=muzzle_depth*rigid_shell_muzzle_depth_factor; muzzle_shift=muzzle_depth-md
 rigid_shell_outlet_width_factor=param('rigid_shell_outlet_width_factor',0.85)
-rigid_shell_muzzle_front_round=param('rigid_shell_muzzle_front_round',8.4)
-rigid_shell_muzzle_rim_round=param('rigid_shell_muzzle_rim_round',3.5)
-mb=Box(muzzle_width*rigid_shell_muzzle_width_factor,md,muzzle_height)
-mb=fillet(mb.edges().filter_by(Axis.Y),rigid_shell_muzzle_front_round)
-mb=fillet([e for e in mb.edges() if abs(abs(e.center().Y)-md/2)<0.001],rigid_shell_muzzle_rim_round)
-muzzle=Pos(0,-1+muzzle_shift/2,23)*mb
+# Exact Build31 muzzle and outlet construction.
+muzzle=Pos(0,-1+muzzle_shift/2,23)*rounded(muzzle_width*rigid_shell_muzzle_width_factor,md,muzzle_height,min(8,md/2-0.1))
 shell=head+body+rump+muzzle
 MUG_R=40.0; MUG_OUTER=43.5 # project reference mug
 rr=min(shell_hind_width,shell_hind_height)/2; ss=shell_hind_reach+shell_hind_toe_extension-2*rr
@@ -61,7 +57,9 @@ rigid_shell_ear_lower_extension=param('rigid_shell_ear_lower_extension',3.0)
 rigid_shell_ear_root_raise=param('rigid_shell_ear_root_raise',2.0)
 rigid_shell_ear_thickening=param('rigid_shell_ear_thickening',1.08)
 rigid_shell_ear_tip_out=param('rigid_shell_ear_tip_out',1.0)
-rigid_shell_outlet_second_factor=param('rigid_shell_outlet_second_factor',0.85)
+rigid_shell_ear_root_extra=param('rigid_shell_ear_root_extra',1.2)
+rigid_shell_shoulder_soft=param('rigid_shell_shoulder_soft',1.5)
+rigid_shell_hip_soft_extra=param('rigid_shell_hip_soft_extra',1.0)
 r=rigid_shell_hook_radius*rigid_shell_limb_thickness_factor; br=rigid_shell_hook_bend_radius-rigid_shell_hook_curl_reduction; bs=rigid_shell_hook_bend_start
 phi=radians(rigid_shell_arm_raise_angle+rigid_shell_arm_extra_raise)
 target_drop=(rigid_shell_hook_tip_drop+rigid_shell_hook_radius)*rigid_shell_hook_drop_ratio
@@ -80,7 +78,7 @@ for s in (-1,):
   z=z-rigid_shell_ear_lower_extension*max(0,(erz-8-z)/(rigid_shell_ear_span-8))
   x=x+rigid_shell_ear_tip_out*max(0,(25.4-z)/(25.4-17))
   z=z+rigid_shell_ear_root_raise*max(0,(z-25.4)/(43-25.4))
-  ep.append(Plane(origin=(s*x,shell_head_y+1,z))*Ellipse(a*rigid_shell_ear_thickening,b))
+  ep.append(Plane(origin=(s*x,shell_head_y+1,z))*Ellipse(a*rigid_shell_ear_thickening+rigid_shell_ear_root_extra*max(0,(z-30)/15),b+rigid_shell_ear_root_extra*max(0,(z-30)/15)))
  ear=loft(ep); ears.extend([ear,ear.mirror(Plane.YZ)])
  theta=asin(s*paw_spacing/2/41.75)
  hp=Plane(origin=(0,-40,0),x_dir=(sin(theta),cos(theta),0),z_dir=(cos(theta),-sin(theta),0))
@@ -113,14 +111,17 @@ tail=loft(tsections)+Pos(tstart)*Sphere(shell_tail_radius)+Pos(tend)*Sphere(rigi
 shell=shell+tail
 shell=shell+Pos(0,-8.8+muzzle_shift,27.3)*rounded(nose_width,5,nose_height,2.3)
 a=radians(outlet_angle-shell_mount_angle)
-p=Plane(origin=(0,-12,shell_mouth_z),x_dir=(1,0,0),z_dir=(0,cos(a),sin(a))); shell=shell-extrude(p*SlotOverall(outlet_width*rigid_shell_outlet_width_factor*rigid_shell_outlet_second_factor,outlet_height),amount=23)
+p=Plane(origin=(0,-12,shell_mouth_z),x_dir=(1,0,0),z_dir=(0,cos(a),sin(a))); shell=shell-extrude(p*SlotOverall(outlet_width*rigid_shell_outlet_width_factor,outlet_height),amount=23)
 for x in (-7,0,7):
  p=Plane(origin=(x,shell_head_y+head_depth/2+1,34),x_dir=(1,0,0),z_dir=(0,-1,0)); shell=shell-extrude(p*SlotOverall(9,2,rotation=90),amount=7)
 p=Plane(origin=(0,shell_head_y+17,-4),x_dir=(1,0,0),z_dir=(0,-1,0)); shell=shell-extrude(p*Circle(button_hole_diameter/2),amount=8)
 p=Plane(origin=(0,shell_head_y+5,shell_seat_z-1)); shell=shell-extrude(p*SlotOverall(usb_cutout_width,usb_cutout_height),amount=7)
 lower_edges=[e for e in shell.edges() if e.geom_type==GeomType.BSPLINE and -23<e.center().Z<-9 and abs(e.center().X)>5]
-shell=fillet(lower_edges,rigid_shell_lower_join)
+shell=fillet(lower_edges,rigid_shell_lower_join+rigid_shell_hip_soft_extra)
 for upper in uppers: shell=shell+upper
+shoulder_edges=[e for e in shell.edges() if e.geom_type==GeomType.BSPLINE and abs(e.center().X)>10 and 3<e.center().Z<6 and 15<e.center().Y<18 and e.distance_to(body)<1e-5 and any(e.distance_to(u)<1e-5 for u in uppers)]
+assert len(shoulder_edges)==2
+shell=fillet(shoulder_edges,rigid_shell_shoulder_soft)
 for ear in ears: shell=shell+ear
 assert len(shell.solids())==1 and shell.is_valid
 assert abs(uppers[0].volume-uppers[1].volume)<1e-6
@@ -128,5 +129,5 @@ wall=Pos(0,-40,-35)*Cylinder(MUG_OUTER,70)
 for foot in feet:
  assert (mount*foot).distance_to(wall)<0.0001
  assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
-print('root raise',rigid_shell_ear_root_raise,'ear thickness factor',rigid_shell_ear_thickening,'outlet',outlet_width*rigid_shell_outlet_width_factor*rigid_shell_outlet_second_factor)
-publish('rigid_shell',shell,'Raised soft ears pup')
+print('shoulder seam count',len(shoulder_edges),'hip seam count',len(lower_edges),'outlet',outlet_width*rigid_shell_outlet_width_factor)
+publish('rigid_shell',shell,'Soft limb joins pup')

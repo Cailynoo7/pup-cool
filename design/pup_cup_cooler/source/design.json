@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 32,
-  "sourceHash": "173c134603804592887c7eb2798e845e2d82198c132809f8f78ad752699adb1d",
+  "buildNumber": 33,
+  "sourceHash": "566d7b15f026c33b57103c6677c8653ddf8776ae0c3fbd1dfccb2da9d9a59bdf",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "6f1cf9d7cf2be0544dbc8f2e2ee0077ed19fa27b2dcfc794b3e8773daab089f3"
+          "sha256": "120ab1d653442535d777675d5dc2f02b4e3b6d3d02af51f281e2e3cbba6f47f8"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Raised soft ears pup",
+      "label": "Soft limb joins pup",
       "kind": "generated",
-      "shapeHash": "9a629064c36edabea270f21425a0d2421f2f19cbc87385fac6a05cae0a337498",
+      "shapeHash": "d42c828e40712aa729c17a840b5959798421e806b6f7043e7a160cc07bc11772",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-10T13:54:46.938Z",
+  "updatedAt": "2026-09-10T14:14:49.831Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -207,7 +207,10 @@
       "rigid_shell_ear_root_raise": 2,
       "rigid_shell_ear_thickening": 1.08,
       "rigid_shell_ear_tip_out": 1,
-      "rigid_shell_outlet_second_factor": 0.85
+      "rigid_shell_outlet_second_factor": 0.85,
+      "rigid_shell_ear_root_extra": 1.2,
+      "rigid_shell_shoulder_soft": 1.5,
+      "rigid_shell_hip_soft_extra": 1
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

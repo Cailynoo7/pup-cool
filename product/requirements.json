@@ -146,7 +146,7 @@
       "source": "user"
     },
     "ear_arm_refinement": {
-      "value": "耳根上移并与头平滑衔接，厚度略增，耳末略隔开但大部分仍贴头；前肢不改",
+      "value": "保留抬高耳根和略离头耳末；耳根再稍加厚，正前方可见一点耳根厚度；躯干与四肢、下肢与屁股衔接处柔化",
       "source": "user"
     },
     "ear_arm_alignment_interpretation": {
@@ -169,23 +169,22 @@
       "source": "user"
     },
     "sculpture_interpretation": {
-      "value": "嘴部后端固定，深18→14.4、宽28→25.2 mm，鼻随前端内移3.6 mm。下躯干40×32×24 mm、圆角11及连接圆角2。尾末圆尖半径0.45 mm，避免数学零厚度尖点。耳采用六截面光顺放样，根部内嵌，头耳交界未保证G2。",
+      "value": "嘴部为B31圆角构造；下躯干40×32×24 mm、圆角11，原14处下身连接边圆角3 mm；左右肩根后侧各一边R1.5。耳根上段半轴渐增，最高处各+1.2 mm。仍非完全无痕曲面。",
       "source": "default"
     },
     "mouth_only_refinement": {
-      "value": "保留当前嘴部基本造型，加大圆角使整体更圆润，出风口再缩小15%",
+      "value": "嘴巴恢复B31版本，不采用B32加大圆角造型",
       "source": "user"
     },
     "outlet_width_refinement": {
       "value": {
-        "baseline_mm": 15.3,
-        "reduction_percent": 15,
-        "target_mm": 13.005
+        "target_mm": 15.3,
+        "interpretation": "随嘴部恢复B31；含其15.3 mm出口"
       },
-      "source": "user"
+      "source": "default"
     },
     "mouth_rounding_implementation": {
-      "value": "嘴部包络不变；正面轮廓圆角8.4 mm，前后端缘圆角3.5 mm，非椭圆嘴",
+      "value": "B31圆角方块25.2×14.4×18 mm，圆角7.1 mm，中心(0,0.8,23)，鼻子不变",
       "source": "default"
     },
     "ear_lower_extension": {
@@ -198,6 +197,10 @@
         "tip_outward_shift_mm": 1
       },
       "source": "default"
+    },
+    "limb_join_softening": {
+      "value": "躯干与四肢、下肢与屁股的衔接处均做柔化，保留坐姿和挂杯位置",
+      "source": "user"
     }
   },
   "open_questions": []

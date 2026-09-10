@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "95294e2e0621fa181893f6e27b1a00a19df4d55a7918048c7742be5dc3d25317",
+  "requirements_digest": "a744d7dc5bb00a81c83b023b850ff9ce63357a4b84a79e011d6dc65835dac9c7",
   "items": [
     {
       "id": "fan",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "Build32耳根上移2 mm、横向厚度+8%、耳末外移1 mm；嘴部正面圆角8.4、端缘3.5 mm；出风口13.005 mm。电子包络不变，功能内部未实现。"
+  "cad_revision_note": "Build33恢复B31嘴部及15.3 mm出口；耳根半轴渐增至+1.2 mm；肩根局部R1.5，下身原14处连接边R3。更下方腿臀接缝倒圆失败，保持原状，不声明全交界已柔化。电子件包络不变。"
 }
