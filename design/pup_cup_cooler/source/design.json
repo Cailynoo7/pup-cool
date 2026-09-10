@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 9,
-  "sourceHash": "6f23f3a60b54f327212a22339568445c32c871be6f5a7da12932ce9889729424",
+  "buildNumber": 10,
+  "sourceHash": "1680747666159283a3f87b5115f5549505d565b2f3c51454ae3656f60723f435",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "fb8d364a097fa43e8697ca27ce0f1e6b3bf993e104429c3f64b0542fdc32451c"
+          "sha256": "4a3fc145a5125bd33a415ad4d21c18a29429dfcd0b2b2b4c106a2c120276ac88"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Puppy rim perch",
+      "label": "Seated puppy bracing cup",
       "kind": "generated",
-      "shapeHash": "1a02b3f93b66e94ef39c9e0e7a48650fd54c9f0671e0ef894ac5a3df8a2833f9",
+      "shapeHash": "68d63e85b5e25e3179def38bcf89fcc2f31bd8a540d7f2b3358f56b6367aab0b",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-10T02:09:33.454Z",
+  "updatedAt": "2026-09-10T03:54:32.820Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -128,7 +128,16 @@
       "shell_tail_radius": 3.5,
       "shell_eye_z": 36.5,
       "shell_mouth_z": 19,
-      "shell_toe_groove": 0.7
+      "shell_toe_groove": 0.7,
+      "shell_seated_lean_deg": 15,
+      "shell_seated_body_z": -10,
+      "shell_seated_height": 55,
+      "shell_seat_z": -40,
+      "shell_hind_spacing": 27,
+      "shell_hind_reach": 32,
+      "shell_hind_width": 15,
+      "shell_hind_height": 16,
+      "shell_hind_y": 14
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

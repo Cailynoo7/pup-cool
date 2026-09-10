@@ -9,7 +9,7 @@
       "source": "user"
     },
     "character_form": {
-      "value": "曲面连贯的Q版小狗，两只前爪扒住杯沿，主体趴在杯壁外侧上方",
+      "value": "曲面连贯的Q版小狗，屁股坐地的坐姿，两条后腿自然向前伸；挂杯时两前爪扒杯沿，两后脚抵住外杯壁，身体向杯内倾斜",
       "source": "user"
     },
     "reference_concept": {
@@ -116,6 +116,10 @@
     "acceptance_controls": {
       "value": "长按1.5秒开关机；开机后短按依次低/中/高/低循环",
       "source": "default"
+    },
+    "hind_leg_support": {
+      "value": "两条前伸后腿在挂杯时分别抵住杯外壁，与前爪杯沿挂点共同确定向杯内倾斜的坐姿",
+      "source": "user"
     }
   },
   "open_questions": []

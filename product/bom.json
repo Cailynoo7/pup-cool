@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "a7f0d55121f5e1c0f7bf061a0fffae72d5751f9d5ca2ea758a39d7f9f1e55529",
+  "requirements_digest": "be6ae0f8bb2a77ef3af46212b290c6d0d303d7b61c20f5ad09e5d0253dc8bb1f",
   "items": [
     {
       "id": "fan",
@@ -59,7 +59,8 @@
           "diameter": 14.6,
           "length": 51.5
         },
-        "location": "torso"
+        "location": "torso",
+        "orientation": "沿前倾坐姿躯干轴线布置；待内部装配验证"
       },
       "part_identity": "d02e2683fde4b88d"
     },
@@ -89,7 +90,7 @@
           "d": 16,
           "h": 5
         },
-        "location": "upper_back"
+        "location": "前倾坐姿躯干背部；端口随屁股底面下移，板卡连接需后续布置"
       },
       "part_identity": "6f97fd7b02ad3186"
     },
@@ -97,7 +98,7 @@
       "id": "grip_pads",
       "role": "cup_grip",
       "name": "双爪柔性防滑垫",
-      "description": "TPU原型或硅胶量产件，每爪独立补偿约2 mm，接触杯沿与杯壁",
+      "description": "两个前爪柔性垫保留；新增后脚杯壁接触面由外壳坐姿几何定义，不在本行冒充已选独立后脚垫",
       "designators": [],
       "quantity": 2,
       "supplier": "Custom molded/printed part",
@@ -112,7 +113,7 @@
       },
       "required_user_evidence": [],
       "supply_risk": "食品接触与耐清洁材料需量产认证",
-      "selection_reason": "提高摩擦并吸收杯口曲率、厚度和风机振动差异",
+      "selection_reason": "前爪承担杯沿挂靠，前伸后腿提供下方杯壁支撑；摩擦和载荷需后续实测",
       "cad_relevance": {
         "travel_mm": 2.0,
         "paw_center_spacing_mm": 27

@@ -20,7 +20,11 @@
     ],
     "max_intrusion_mm": 12,
     "paw_center_spacing_mm": 27,
-    "compliant_pad_travel_mm": 2.0
+    "compliant_pad_travel_mm": 2.0,
+    "hind_support": {
+      "source": "user",
+      "description": "两后脚向前伸抵住杯外壁，形成低于前爪挂点的支撑"
+    }
   },
   "air_system": {
     "fan_envelope_mm": {
@@ -45,7 +49,7 @@
       "diameter": 14.6,
       "length": 51.5
     },
-    "orientation": "longitudinal_in_torso",
+    "orientation": "along_forward_leaning_seated_torso",
     "nominal_voltage_v": 3.7,
     "protection": "control-board overcharge/overdischarge/overcurrent/short-circuit"
   },
