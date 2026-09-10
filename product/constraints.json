@@ -23,7 +23,7 @@
     "compliant_pad_travel_mm": 2.0,
     "hind_support": {
       "source": "user",
-      "description": "两后脚向前伸抵住杯外壁，形成低于前爪挂点的支撑"
+      "description": "圆润完整的两个后脚与杯壁相切支撑，通过前爪搭沿和后脚抵壁共同确定整体前倾的挂杯姿态，本体不预制前倾"
     }
   },
   "air_system": {
@@ -49,7 +49,7 @@
       "diameter": 14.6,
       "length": 51.5
     },
-    "orientation": "along_forward_leaning_seated_torso",
+    "orientation": "along_upright_body_axis_rotates_with_whole_product",
     "nominal_voltage_v": 3.7,
     "protection": "control-board overcharge/overdischarge/overcurrent/short-circuit"
   },

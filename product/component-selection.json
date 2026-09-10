@@ -58,7 +58,7 @@
           "length": 51.5
         },
         "location": "torso",
-        "orientation": "沿前倾坐姿躯干轴线布置；待内部装配验证"
+        "orientation": "沿本体直立躯干轴线，挂杯时随整个外壳倾转；内部安装尚待验证"
       },
       "part_identity": "d02e2683fde4b88d"
     },
@@ -88,7 +88,7 @@
           "d": 16,
           "h": 5
         },
-        "location": "前倾坐姿躯干背部；端口随屁股底面下移，板卡连接需后续布置"
+        "location": "直立本体背部；整体挂杯旋转，底部端口与板卡安装仍待验证"
       },
       "part_identity": "6f97fd7b02ad3186"
     },
@@ -96,7 +96,7 @@
       "id": "grip_pads",
       "role": "cup_grip",
       "name": "双爪柔性防滑垫",
-      "description": "两个前爪柔性垫保留；新增后脚杯壁接触面由外壳坐姿几何定义，不在本行冒充已选独立后脚垫",
+      "description": "仅两个前爪柔性垫；后脚为完整光滑凸曲面，不做杯壁减料，不冒充独立后脚垫",
       "designators": [],
       "quantity": 2,
       "supplier": "Custom molded/printed part",
