@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 25,
-  "sourceHash": "a577eda445655f4db864674c51619edb46a527052bd49ef857cbd04b8ac0b69a",
+  "buildNumber": 26,
+  "sourceHash": "986772ca47d1c6f65450180374d720a0536ecc25094ce0d12d26c16d9bd53fb3",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "20174fa743a738f2bb63e6c3afa31a49519c4a50fa381e9cc0c071ec2710d080"
+          "sha256": "f60c8b1e0a31bb094f288ac3bc6dd8385704e27c2c7a9ab0a7d955247de6175c"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Tapered ears raised arms",
+      "label": "Symmetric paws short tail",
       "kind": "generated",
-      "shapeHash": "6a1fe4d588aeefcf69117b74383fc932c435663a536386266f0798513833e69f",
+      "shapeHash": "f80605c10951c00747dc7c756326f9baecc0435d6b43fee546f0cb066f61b9b0",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-10T12:13:58.470Z",
+  "updatedAt": "2026-09-10T12:29:06.874Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -181,7 +181,14 @@
       "rigid_shell_hook_curl_reduction": 0.4,
       "rigid_shell_ear_root_blend": 0.6,
       "rigid_shell_ear_end_round": 0.8,
-      "rigid_shell_ear_top_x": 16
+      "rigid_shell_ear_top_x": 16,
+      "rigid_shell_arm_extra_raise": 6,
+      "rigid_shell_ear_lower_scale": 0.9,
+      "rigid_shell_ear_blend_extra": 0.3,
+      "rigid_shell_tail_axis_length": 8,
+      "rigid_shell_tail_out_angle": 25,
+      "rigid_shell_tail_root_y": 34,
+      "rigid_shell_tail_root_z": -27
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

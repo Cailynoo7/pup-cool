@@ -138,7 +138,7 @@
       "source": "user"
     },
     "forearm_extension": {
-      "value": "手臂根部上移，整条手臂两段衔接保持直线；前爪更内凹一点以帮助稳定",
+      "value": "右臂根部再提高且不能碰头；左臂及左爪完整并与右侧严格镜像对称；两段手臂保持直线、前爪内凹",
       "source": "user"
     },
     "limb_thickening_factor": {
@@ -146,12 +146,16 @@
       "source": "user"
     },
     "ear_arm_refinement": {
-      "value": "贴头耳根缩小，向末尾逐渐饱满过渡，耳根与头衔接更自然；删除眼睛凹槽；保持窄圆头",
+      "value": "继续柔化贴头耳根，耳朵末端稍缩小；保留窄圆头与删除眼槽",
       "source": "user"
     },
     "ear_arm_alignment_interpretation": {
-      "value": "两段前肢一起绕杯沿接触基准抬转15度，爪勾内弯半径收紧0.4 mm；保留加粗30%和爪尖沿下5.5 mm，稳定性待实物验证",
+      "value": "单侧前肢建模后镜像；抬转总角21度，爪尖沿下5.5 mm保持。耳下段截面缩至90%，耳根局部圆角0.9 mm。尾轴长8 mm、含圆端总长15 mm，向后外侧倾25度。",
       "source": "default"
+    },
+    "tail_refinement": {
+      "value": "尾巴缩短，向身体外侧微微翘出",
+      "source": "user"
     }
   },
   "open_questions": []

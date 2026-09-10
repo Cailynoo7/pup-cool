@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "f69cb91e1155391dd7af95781dc2c8984c3740c971ba1bf81a4c5d51fadf3192",
+  "requirements_digest": "0114fa0e155ae8242514d0b53d3e81dd25b5ea79dc83bd145156c95fe0b2814b",
   "items": [
     {
       "id": "fan",
@@ -98,7 +98,7 @@
       "id": "grip_pads",
       "role": "cup_grip",
       "name": "双爪柔性防滑垫",
-      "description": "双前爪未来防滑层：直径10.4 mm，整体抬转15度，勾弯中心半径5.6 mm，内弯半径0.4 mm，爪尖杯沿下5.5 mm。柔性层未建模，接触面需匹配新版爪形，不沿用平直垫面。",
+      "description": "双前爪未来防滑层：左右镜像，直径10.4 mm，整体抬转21度，勾弯中心半径5.6 mm、内弯半径0.4 mm、爪尖沿下5.5 mm。柔性层未建模，需匹配当前爪面。",
       "designators": [],
       "quantity": 2,
       "supplier": "Custom molded/printed part",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "Build25：贴头渐变耳根、删除眼槽、两段前肢整体抬转15度并收紧内弯0.4 mm；电子包络不变。稳定性与内部安装未验证。"
+  "cad_revision_note": "Build26：前肢按单侧镜像并抬转总角21度；耳末缩小10%，短尾外翘。电子包络不变，内部结构与稳定性未验证。"
 }
