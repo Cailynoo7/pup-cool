@@ -1,4 +1,4 @@
-from math import sin,cos,radians,sqrt,asin
+from math import sin,cos,radians,sqrt,asin,acos
 head_width=param('head_width',46.0); head_depth=param('head_depth',36.0); head_height=param('head_height',40.0)
 torso_width=param('torso_width',36.0); torso_depth=param('torso_depth',50.0); torso_height=param('torso_height',41.0)
 shell_wall=param('shell_wall',2.2); shell_head_y=param('shell_head_y',16.0); shell_head_z=param('shell_head_z',29.0)
@@ -23,29 +23,40 @@ rump=Pos(0,shell_head_y+5,shell_seat_z+12)*rounded(torso_width+1,30,24,10)
 head=Pos(0,shell_head_y,shell_head_z)*rounded(head_width,head_depth,head_height,15)
 muzzle=Pos(0,-1,23)*rounded(muzzle_width,muzzle_depth,muzzle_height,8)
 shell=head+body+rump+muzzle
-# Nominal reference mug ID80 wall3.5, Y=-40; reference only.
+# Nominal scene reference mug ID80, wall3.5, center Y=-40.
 rr=min(shell_hind_width,shell_hind_height)/2; ss=shell_hind_reach+shell_hind_toe_extension-2*rr
 foot_y=shell_hind_y-shell_hind_toe_extension/2
 fz=shell_seat_z+rr; ay=radians(shell_mount_angle)
 my=-40+sqrt((43.5+rr)**2-(shell_hind_spacing/2)**2)-((foot_y-ss/2)*cos(ay)-fz*sin(ay)); mz=3.0
 mount=Pos(0,my,mz)*Rot(X=shell_mount_angle)
-# Freeform additive bent paws, no annular or toe subtraction.
 rigid_shell_hook_radius=param('rigid_shell_hook_radius',4.0)
 rigid_shell_hook_bend_radius=param('rigid_shell_hook_bend_radius',6.0)
 rigid_shell_hook_tip_drop=param('rigid_shell_hook_tip_drop',7.0)
 rigid_shell_hook_outer_reach=param('rigid_shell_hook_outer_reach',50.0)
 rigid_shell_hook_bend_start=param('rigid_shell_hook_bend_start',39.0)
+rigid_shell_hook_drop_ratio=param('rigid_shell_hook_drop_ratio',0.5)
+rigid_shell_hip_blend=param('rigid_shell_hip_blend',1.5)
+rigid_shell_ankle_blend=param('rigid_shell_ankle_blend',1.5)
 r=rigid_shell_hook_radius; br=rigid_shell_hook_bend_radius; bs=rigid_shell_hook_bend_start
+# Ratio applies to actual depth below cup rim, including rounded toe.
+drop=(rigid_shell_hook_tip_drop+r)*rigid_shell_hook_drop_ratio-r
 feet=[]; uppers=[]
 for s in (-1,1):
  ear=Pos(s*shell_ear_x,shell_head_y+1,27)*Rot(Y=s*10)*rounded(shell_ear_width,shell_ear_depth,shell_ear_height,4.8)
  arm=Pos(s*paw_spacing/2,10,10)*Rot(X=-30)*rounded(paw_width,20,14,5.5)
  theta=asin(s*paw_spacing/2/41.75)
  hp=Plane(origin=(0,-40,0),x_dir=(sin(theta),cos(theta),0),z_dir=(cos(theta),-sin(theta),0))
- path=hp*(Line((rigid_shell_hook_outer_reach,r),(bs,r))+RadiusArc((bs,r),(bs-br,r-br),-br)+Line((bs-br,r-br),(bs-br,-rigid_shell_hook_tip_drop)))
+ if drop<br-r:
+  bend=acos(1-(r+drop)/br)
+  curve=RadiusArc((bs,r),(bs-br*sin(bend),-drop),-br)
+ else:
+  curve=RadiusArc((bs,r),(bs-br,r-br),-br)
+  if drop>br-r: curve=curve+Line((bs-br,r-br),(bs-br,-drop))
+ path=hp*(Line((rigid_shell_hook_outer_reach,r),(bs,r))+curve)
  start=path.position_at(0)
  hook=sweep(Plane(origin=start,z_dir=path.tangent_at(0))*Circle(r),path=path)
  hook=hook+Pos(path.position_at(1))*Sphere(r)+Pos(start)*Sphere(r)
+ assert abs(hook.bounding_box().min.Z+(rigid_shell_hook_tip_drop+r)*rigid_shell_hook_drop_ratio)<0.0001
  upper=arm+mount.inverse()*hook
  uppers.append(upper)
  thigh=Pos(s*shell_hind_spacing/2,shell_head_y+1,shell_seat_z+14)*rounded(18,23,25,8)
@@ -70,10 +81,17 @@ p=Plane(origin=(0,shell_head_y+17,-4),x_dir=(1,0,0),z_dir=(0,-1,0))
 shell=shell-extrude(p*Circle(button_hole_diameter/2),amount=8)
 p=Plane(origin=(0,shell_head_y+5,shell_seat_z-1))
 shell=shell-extrude(p*SlotOverall(usb_cutout_width,usb_cutout_height),amount=7)
+# Blend only paired lower-body seam edges, preserving toe and seat contact surfaces.
+hip_edges=[e for e in shell.edges() if e.geom_type==GeomType.BSPLINE and shell_seat_z+20<e.center().Z<shell_seat_z+26 and e.center().Y>shell_head_y+8 and abs(e.center().X)>5]
+assert len(hip_edges)==6
+shell=fillet(hip_edges,rigid_shell_hip_blend)
+ankle_edges=[e for e in shell.edges() if e.geom_type==GeomType.BSPLINE and shell_seat_z+12<e.center().Z<shell_seat_z+15 and e.center().Y<shell_head_y-6 and abs(e.center().X)>shell_hind_spacing/2+3.5]
+assert len(ankle_edges)==2
+shell=fillet(ankle_edges,rigid_shell_ankle_blend)
 assert len(shell.solids())==1,'Dog must stay connected'
 wall=Pos(0,-40,-35)*Cylinder(43.5,70)
 for foot in feet:
  assert (mount*foot).distance_to(wall)<0.0001
  assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
-print('mount placement',my,mz,shell_mount_angle)
+print('mount placement',my,mz,shell_mount_angle,'hook depth',drop+r)
 publish('rigid_shell',shell,'Upright seated puppy')
