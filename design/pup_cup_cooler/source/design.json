@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 4,
-  "sourceHash": "853aedba7f4ae456780a679825552ab5cb76d5030874eaa60699129500e3bb26",
+  "buildNumber": 9,
+  "sourceHash": "6f23f3a60b54f327212a22339568445c32c871be6f5a7da12932ce9889729424",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,21 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "a1a76447bb9399d4f2af93504e7222846d98d46345fd2cdd120e5edb11db4f33"
+          "sha256": "fb8d364a097fa43e8697ca27ce0f1e6b3bf993e104429c3f64b0542fdc32451c"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "reference_mug",
+      "label": "reference_mug",
+      "cells": [
+        {
+          "id": "reference_mug",
+          "target": "reference_mug",
+          "order": 0,
+          "path": "design/pup_cup_cooler/source/parts/reference_mug/000-reference_mug.py",
+          "sha256": "84d0837849307e2f99b8bd4ecb84a813798b762f89e779b25c262fb63957cf14"
         }
       ],
       "dependencies": []
@@ -24,9 +38,35 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Dog shell",
+      "label": "Puppy rim perch",
       "kind": "generated",
-      "shapeHash": "1f6207fe3fdb029a3199f30053b52d36b86870a0700713b47dd2224b41935c64",
+      "shapeHash": "1a02b3f93b66e94ef39c9e0e7a48650fd54c9f0671e0ef894ac5a3df8a2833f9",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "reference_mug",
+      "target": "reference_mug",
+      "label": "80mm reference mug",
+      "kind": "generated",
+      "shapeHash": "f41ff8c252638ce655c9adc08ad75862133b317c893a3c6dc643ae7f767f5970",
       "transform": {
         "positionMm": [
           0,
@@ -50,12 +90,9 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-10T01:08:36.364Z",
+  "updatedAt": "2026-09-10T02:09:33.454Z",
   "parameters": {
     "dog_shell": {
-      "shell_width": 54,
-      "shell_depth": 67,
-      "shell_top_height": 52,
       "shell_bottom_drop": 13,
       "shell_wall": 2.2,
       "head_width": 46,
@@ -64,26 +101,45 @@
       "torso_width": 36,
       "torso_depth": 50,
       "torso_height": 41,
+      "shell_head_y": 16,
+      "shell_head_z": 29,
+      "shell_body_y": 30,
       "muzzle_width": 28,
       "muzzle_depth": 18,
       "muzzle_height": 18,
       "paw_spacing": 27,
-      "paw_width": 9,
-      "rim_slot_depth": 5.5,
-      "rim_slot_height": 16,
+      "paw_width": 12,
+      "shell_paw_reach": 23,
+      "shell_paw_height": 11,
+      "shell_ear_height": 27,
+      "shell_ear_width": 10,
+      "shell_ear_depth": 15,
+      "shell_ear_x": 23,
       "outlet_width": 18,
       "outlet_height": 5,
       "outlet_angle": 25,
+      "eye_spacing": 17,
+      "eye_width": 5.5,
+      "nose_width": 8,
+      "nose_height": 5.5,
       "button_hole_diameter": 8.4,
       "usb_cutout_width": 9.2,
       "usb_cutout_height": 3.6,
-      "eye_spacing": 16,
-      "eye_width": 5.5,
-      "eye_height": 7,
-      "nose_width": 8,
-      "nose_height": 5.5,
-      "grip_pad_depth": 1.5,
-      "button_cap_diameter": 8
+      "shell_tail_radius": 3.5,
+      "shell_eye_z": 36.5,
+      "shell_mouth_z": 19,
+      "shell_toe_groove": 0.7
+    },
+    "reference_mug": {
+      "reference_mug_inner_diameter": 80,
+      "reference_mug_wall": 3.5,
+      "reference_mug_height": 65,
+      "reference_mug_base": 4,
+      "reference_mug_center_y": -40,
+      "reference_mug_handle_width": 24,
+      "reference_mug_handle_height": 36,
+      "reference_mug_handle_thickness": 5,
+      "reference_mug_handle_depth": 8
     }
   }
 }
