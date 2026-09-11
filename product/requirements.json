@@ -154,7 +154,7 @@
       "source": "default"
     },
     "tail_refinement": {
-      "value": "短尾略向外弯曲，末端为小尖端",
+      "value": "短尾略向外弯曲，末端为小尖端；尾巴位置往下移一点",
       "source": "user"
     },
     "muzzle_refinement": {
@@ -169,7 +169,7 @@
       "source": "user"
     },
     "sculpture_interpretation": {
-      "value": "B51在B44上增加臂根与腿根局部径向截面B样条过渡，左右镜像；未新增接缝整圈倒圆。臂根Y/Z1.56、X不缩放，头身R2及腕段R1保留。局部过渡面已建成，但肩部环状过渡带和腿根新旧曲面边界仍可见，不声明无缝或G1/G2连续。",
+      "value": "B66尾根本体Z由-27至-29 mm，原尾巴大小和弯曲保持。臂根/腿根沿原周期B样条局部过渡；腿根平滑尺度1.2 mm，内收0.1 mm，臂根尺度0.65 mm。未新增整圈倒圆；局部替换修剪造成可见切口的试验已撤销，根部仍有可见边界，不称无缝完成。",
       "source": "default"
     },
     "mouth_only_refinement": {
@@ -209,6 +209,10 @@
     "arm_root_yz_thickening": {
       "value": "以B40为基础手臂根部沿Y、Z方向再各加厚20%，X方向宽度不放大；继续柔化臂根与躯干及头部与躯干的过渡",
       "source": "user"
+    },
+    "tail_lowering_mm": {
+      "value": 2,
+      "source": "default"
     }
   },
   "open_questions": []

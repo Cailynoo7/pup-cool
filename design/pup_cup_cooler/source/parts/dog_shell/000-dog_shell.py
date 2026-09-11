@@ -128,21 +128,20 @@ for s in (-1,):
  foot=Pos(s*shell_hind_spacing/2,foot_y,fz)*foot; feet.extend([foot,foot.mirror(Plane.YZ)])
  shell=shell+foot+foot.mirror(Plane.YZ)
 for upper in uppers: shell=shell+upper
-# Locally reconstructed sleeves: first-exit radial sections keep every interior
-# interval connected to the actual limb axis. Periodic splines avoid side-patch lips.
+# B-spline root fairings; keep the original continuous solid, with no window cuts.
 import numpy as np
 from scipy.ndimage import gaussian_filter
 from OCP.IntCurvesFace import IntCurvesFace_ShapeIntersector
 from OCP.gp import gp_Lin,gp_Pnt,gp_Dir
-rigid_shell_arm_fair_span=param('rigid_shell_arm_fair_span',1.2)
-rigid_shell_leg_fair_span=param('rigid_shell_leg_fair_span',1.5)
-rigid_shell_fair_inset=param('rigid_shell_fair_inset',0.03)
+rigid_shell_arm_fair_span=param('rigid_shell_arm_fair_span',0.65)
+rigid_shell_leg_fair_span=param('rigid_shell_leg_fair_span',1.2)
+rigid_shell_fair_inset=param('rigid_shell_fair_inset',0.1)
 rigid_shell_arm_fair_inner_x=param('rigid_shell_arm_fair_inner_x',14.0)
 rigid_shell_arm_fair_outer_x=param('rigid_shell_arm_fair_outer_x',21.2)
 rigid_shell_arm_fair_radius=param('rigid_shell_arm_fair_radius',11.0)
 rigid_shell_leg_fair_start_y=param('rigid_shell_leg_fair_start_y',0.0)
 rigid_shell_leg_fair_end_y=param('rigid_shell_leg_fair_end_y',28.0)
-rigid_shell_leg_fair_radius=param('rigid_shell_leg_fair_radius',13.0)
+rigid_shell_leg_fair_radius=param('rigid_shell_leg_fair_radius',11.0)
 fairings=[];anatomy=shell
 for axis,c,a0,a1,cap_limit,span in [('x',(0,roots[1].Y,roots[1].Z),rigid_shell_arm_fair_inner_x,rigid_shell_arm_fair_outer_x,rigid_shell_arm_fair_radius,rigid_shell_arm_fair_span),('y',(shell_hind_spacing/2,0,fz),rigid_shell_leg_fair_start_y,rigid_shell_leg_fair_end_y,rigid_shell_leg_fair_radius,rigid_shell_leg_fair_span)]:
  it=IntCurvesFace_ShapeIntersector();it.Load(anatomy.wrapped,1e-7)
@@ -168,7 +167,7 @@ for axis,c,a0,a1,cap_limit,span in [('x',(0,roots[1].Y,roots[1].Z),rigid_shell_a
  fairings.extend([patch,patch.mirror(Plane.YZ)])
  shell=shell+patch+patch.mirror(Plane.YZ)
 rigid_shell_tail_axis_length=param('rigid_shell_tail_axis_length',8.0); rigid_shell_tail_out_angle=param('rigid_shell_tail_out_angle',25.0)
-rigid_shell_tail_root_y=param('rigid_shell_tail_root_y',34.0); rigid_shell_tail_root_z=param('rigid_shell_tail_root_z',-27.0)
+rigid_shell_tail_root_y=param('rigid_shell_tail_root_y',34.0); rigid_shell_tail_root_z=param('rigid_shell_tail_root_z',-29.0)
 rigid_shell_tail_curve=param('rigid_shell_tail_curve',5.0); rigid_shell_tail_tip_radius=param('rigid_shell_tail_tip_radius',0.45)
 tstart=Vector(0,rigid_shell_tail_root_y,rigid_shell_tail_root_z); tend=tstart+Vector(0,rigid_shell_tail_curve,rigid_shell_tail_axis_length)
 tpath=Bezier(tstart,tstart+Vector(0,0,rigid_shell_tail_axis_length*.65),tend); tsections=[]
@@ -190,4 +189,4 @@ wall=Pos(0,-40,-35)*Cylinder(MUG_OUTER,70)
 for foot in feet:
  assert (mount*foot).distance_to(wall)<0.0001
  assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
-publish('rigid_shell',shell,'Locally faired limb roots')
+publish('rigid_shell',shell,'Lower tail local fairings')
