@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 77,
-  "sourceHash": "57d9263aeb1ad32619ff51489b22dbf31e9e06c6945f94992a25c294e6d6edf5",
+  "buildNumber": 79,
+  "sourceHash": "f86bee98cd316be29eaab8ca6405d419b18eceb415c18e8ab581e765e85ae645",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "f8fa1b6de99cc5aa72f79954db106c2279669565ee790b58ec9c4c31668ad62f"
+          "sha256": "41e70fc74b2fe92c7fdaa940012a1d6728e1d5e8fba3764319c094ed1c2e09bf"
         }
       ],
       "dependencies": []
@@ -38,17 +38,17 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Refined arm and seat",
+      "label": "Short arms revised hooks",
       "kind": "generated",
-      "shapeHash": "fd3fc6b03a06bc631eea97a23ad481145f7d54c40179b002bc07e6ae39e7bec1",
+      "shapeHash": "3958bf8664c062c3c2d714803ce10b7f7a3f5badeb9a3283d1be3549605b8849",
       "transform": {
         "positionMm": [
           0,
-          1.3366960414304963,
-          3
+          1.4168190507046061,
+          8.369667920589393
         ],
         "rotationDeg": [
-          25,
+          24.857483337642385,
           0,
           0
         ],
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-11T13:04:42.480Z",
+  "updatedAt": "2026-09-11T13:51:39.265Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -233,7 +233,10 @@
       "rigid_shell_fair_trim_radial_margin": 0.3,
       "rigid_shell_fair_trim_end_margin": 0.5,
       "rigid_shell_bottom_edge_soft": 0.8,
-      "rigid_shell_tail_outward": 2
+      "rigid_shell_tail_outward": 2,
+      "rigid_shell_forearm_length_ratio": 0.85,
+      "rigid_shell_hook_end_extension": 6,
+      "rigid_shell_contact_tip_depth": 5.5
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,
