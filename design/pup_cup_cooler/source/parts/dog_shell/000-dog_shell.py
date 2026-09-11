@@ -18,7 +18,6 @@ def rounded(w,d,h,r):
  b=Box(w,d,h); return fillet(b.edges(),r)
 def on_surface(edge,shape):
  return min(f.distance_to(Vertex(*edge.position_at(.5))) for f in shape.faces())<1e-5
-# Cubic interpolation of the accepted arm sections; no additional root fillet.
 from OCP.BRepOffsetAPI import BRepOffsetAPI_ThruSections
 def fair_loft(profiles):
  builder=BRepOffsetAPI_ThruSections(True,False,1e-6)
@@ -38,7 +37,6 @@ for dz,w,d,dy in [(1,18,14,3),(3,32,25,3),(8,rigid_shell_lower_width+rigid_shell
  cy=shell_head_y+shell_torso_setback+dy*rigid_shell_hip_rear_offset/2+rigid_shell_hip_setback*min(1,max(0,(-z-8)/12))
  hsections.append(Plane(origin=(0,cy,z))*RectangleRounded(w,d,min(w,d)*0.43))
 body=loft(hsections)
-# Soften only the bottom-cap edge, not the limb-to-body junctions or feet.
 rigid_shell_bottom_edge_soft=param('rigid_shell_bottom_edge_soft',0.8)
 bottom_edges=[e for e in body.edges() if abs(e.bounding_box().min.Z-shell_seat_z)<1e-5 and abs(e.bounding_box().max.Z-shell_seat_z)<1e-5]
 body=fillet(bottom_edges,rigid_shell_bottom_edge_soft)
@@ -50,8 +48,6 @@ rigid_shell_outlet_width_factor=param('rigid_shell_outlet_width_factor',0.85)
 rigid_shell_muzzle_front_round=param('rigid_shell_muzzle_front_round',8.5)
 rigid_shell_muzzle_y=param('rigid_shell_muzzle_y',0.8)
 rigid_shell_muzzle_z=param('rigid_shell_muzzle_z',23.0)
-# Keep the rounded-box face connectivity and envelope; enlarge XZ rounding
-# while retaining the original Y rounding span via an invertible affine map.
 muzzle_depth_round=min(8,md/2-0.1)
 muzzle_depth_scale=muzzle_depth_round/rigid_shell_muzzle_front_round
 muzzle_blank=rounded(muzzle_width*rigid_shell_muzzle_width_factor,md/muzzle_depth_scale,muzzle_height,rigid_shell_muzzle_front_round)
@@ -68,7 +64,6 @@ MUG_R=40.0; MUG_OUTER=43.5 # project reference mug
 rr=min(shell_hind_width,shell_hind_height)/2; ss=shell_hind_reach+shell_hind_toe_extension-2*rr
 foot_y=shell_hind_y-shell_hind_toe_extension/2; fz=shell_seat_z+rr; ay=radians(shell_mount_angle)
 my=-40+sqrt((MUG_OUTER+rr)**2-(shell_hind_spacing/2)**2)-((foot_y-ss/2)*cos(ay)-fz*sin(ay)); mz=3.0
-# Original anatomy frame stays fixed; final rigid placement is solved below.
 mount=Pos(0,my,mz)*Rot(X=shell_mount_angle)
 rigid_shell_hook_radius=param('rigid_shell_hook_radius',4.0); rigid_shell_hook_bend_radius=param('rigid_shell_hook_bend_radius',6.0)
 rigid_shell_hook_tip_drop=param('rigid_shell_hook_tip_drop',7.0); rigid_shell_hook_outer_reach=param('rigid_shell_hook_outer_reach',50.0)
@@ -143,7 +138,6 @@ for s in (-1,):
  final_arm=fair_loft(sections)+cap
  cap_edges=[e for e in final_arm.edges() if e.geom_type==GeomType.BSPLINE and on_surface(e,cap)]
  final_arm=fillet(cap_edges,rigid_shell_cap_blend)
- # Shorten only the lower-arm straight segment, retaining the wrist and upper arm.
  reduction=(rigid_shell_hook_outer_reach-bs)*(1-rigid_shell_forearm_length_ratio)
  newcurve=RadiusArc((bs+reduction,r),(bs+reduction-br*sin(bend),-drop),-br)
  hook_end=Line(newcurve.position_at(1),newcurve.position_at(1)+newcurve.tangent_at(1)*rigid_shell_hook_end_extension)
@@ -162,7 +156,6 @@ for s in (-1,):
  foot=Pos(s*shell_hind_spacing/2,foot_y,fz)*foot; feet.extend([foot,foot.mirror(Plane.YZ)])
  shell=shell+foot+foot.mirror(Plane.YZ)
 for upper in uppers: shell=shell+upper
-# B-spline root fairings; keep the original continuous solid, with no window cuts.
 import numpy as np
 from scipy.ndimage import gaussian_filter
 from OCP.IntCurvesFace import IntCurvesFace_ShapeIntersector
@@ -176,6 +169,9 @@ rigid_shell_arm_fair_radius=param('rigid_shell_arm_fair_radius',11.0)
 rigid_shell_leg_fair_start_y=param('rigid_shell_leg_fair_start_y',0.0)
 rigid_shell_leg_fair_end_y=param('rigid_shell_leg_fair_end_y',28.0)
 rigid_shell_leg_fair_radius=param('rigid_shell_leg_fair_radius',11.0)
+rigid_shell_leg_blend_span=param('rigid_shell_leg_blend_span',3.0)
+rigid_shell_leg_blend_endfade=param('rigid_shell_leg_blend_endfade',4.0)
+rigid_shell_leg_blend_softness=param('rigid_shell_leg_blend_softness',0.6)
 fairings=[];anatomy=shell
 for axis,c,a0,a1,cap_limit,span in [('x',(0,roots[1].Y,roots[1].Z),rigid_shell_arm_fair_inner_x,rigid_shell_arm_fair_outer_x,rigid_shell_arm_fair_radius,rigid_shell_arm_fair_span),('y',(shell_hind_spacing/2,0,fz),rigid_shell_leg_fair_start_y,rigid_shell_leg_fair_end_y,rigid_shell_leg_fair_radius,rigid_shell_leg_fair_span)]:
  it=IntCurvesFace_ShapeIntersector();it.Load(anatomy.wrapped,1e-7)
@@ -189,11 +185,18 @@ for axis,c,a0,a1,cap_limit,span in [('x',(0,roots[1].Y,roots[1].Z),rigid_shell_a
    ds=[it.WParameter(i) for i in range(1,it.NbPnt()+1) if it.WParameter(i)>1e-6]
    rs.append(min(ds+[cap_limit]))
   raw.append(rs)
- smooth=gaussian_filter(np.array(raw),(span/(ts[1]-ts[0]),2),mode=('nearest','wrap'))
+ smooth=gaussian_filter(np.array(raw),((rigid_shell_leg_blend_span if axis=='y' else span)/(ts[1]-ts[0]),3 if axis=='y' else 2),mode=('nearest','wrap'))
  profiles=[]
  for i,t in enumerate(ts):
   border=max(0,1-min(t-a0,a1-t)/span)
   rs=smooth[i]-rigid_shell_fair_inset-border*span
+  if axis=='y':
+   fade=min(1,max(0,min(t-a0,a1-t)/rigid_shell_leg_blend_endfade))
+   fade=fade*fade*fade*(10-15*fade+6*fade*fade)
+   delta=smooth[i]-np.array(raw)[i]
+   uplift=(delta+np.sqrt(delta*delta+rigid_shell_leg_blend_softness**2))/2
+   sole=np.clip((np.sin(angs)+1)/.5,0,1)
+   rs=np.array(raw)[i]+fade*sole*uplift-rigid_shell_fair_inset
   pts=[(float(t),c[1]+float(r)*cos(float(th)),c[2]+float(r)*sin(float(th))) if axis=='x' else (c[0]+float(r)*cos(float(th)),float(t),c[2]+float(r)*sin(float(th))) for r,th in zip(rs,angs)]
   profiles.append(Face(Wire([Edge.make_spline(pts,periodic=True)])))
  patch=loft(profiles)
@@ -209,7 +212,15 @@ tpath=Bezier(tstart,tstart+Vector(0,0,rigid_shell_tail_axis_length*.65),tend); t
 for t,scale in [(0,1),(.35,.9),(.7,.5),(1,rigid_shell_tail_tip_radius/shell_tail_radius)]: tsections.append(Plane(origin=tpath.position_at(t),z_dir=tpath.tangent_at(t))*Circle(shell_tail_radius*scale))
 tail=loft(tsections)+Pos(tstart)*Sphere(shell_tail_radius)+Pos(tend)*Sphere(rigid_shell_tail_tip_radius)
 shell=shell+tail
-shell=shell+Pos(0,-8.8+muzzle_shift,27.3)*rounded(nose_width,5,nose_height,2.3)
+rigid_shell_nose_depth=param('rigid_shell_nose_depth',5.0)
+rigid_shell_nose_y=param('rigid_shell_nose_y',-5.2)
+rigid_shell_nose_z=param('rigid_shell_nose_z',27.3)
+rigid_shell_nose_lower_ratio=param('rigid_shell_nose_lower_ratio',0.55)
+npf=[]
+for t,wx,dy in [(0,.15,.18),(.13,rigid_shell_nose_lower_ratio,.68),(.40,.86,.96),(.70,1,1),(.90,.87,.80),(1,.55,.30)]:
+ npf.append(Plane(origin=(0,rigid_shell_nose_y,rigid_shell_nose_z+(t-.5)*nose_height))*Ellipse(nose_width*wx/2,rigid_shell_nose_depth*dy/2))
+nose=loft(npf)
+shell=shell+nose
 a=radians(outlet_angle-shell_mount_angle)
 p=Plane(origin=(0,-12,shell_mouth_z),x_dir=(1,0,0),z_dir=(0,cos(a),sin(a))); shell=shell-extrude(p*SlotOverall(outlet_width*rigid_shell_outlet_width_factor,outlet_height),amount=23)
 for x in (-7,0,7):
@@ -220,8 +231,6 @@ for ear in ears: shell=shell+ear
 assert len(shell.solids())==1 and shell.is_valid
 assert abs(uppers[0].volume-uppers[1].volume)<1e-6
 assert abs(body.bounding_box().min.Z-shell_seat_z)<0.0001
-# Derive the final rigid pose from sphere-wall and hook-rim tangencies.
-# Call cad.place with these printed values after any geometry parameter change.
 from scipy.optimize import brentq,minimize_scalar
 from math import hypot
 hook_tip=local_hook_path.position_at(1)
@@ -239,7 +248,6 @@ def rim_residual(angle):
 solved_angle=brentq(rim_residual,15,30,xtol=1e-10)
 contact_mount,solved_y,solved_z=contact_pose(solved_angle)
 assert solved_angle<shell_mount_angle
-# Solid-wall checks: true mug height and floor; the separate scene includes its handle.
 contact_mug=Pos(0,-40,-32.5)*Cylinder(MUG_OUTER,65)-Pos(0,-40,-29.5)*Cylinder(MUG_R,63)
 for name,obj in [('left_paw',uppers[0]),('right_paw',uppers[1]),('left_foot',feet[0]),('right_foot',feet[1]),('body',shell)]:
  placed=contact_mount*obj; common=placed.intersect(contact_mug)
@@ -250,4 +258,4 @@ for name,obj in [('left_paw',uppers[0]),('right_paw',uppers[1]),('left_foot',fee
 for upper in uppers: assert abs((contact_mount*upper).bounding_box().min.Z+rigid_shell_contact_tip_depth)<1e-4
 for foot in feet: assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
 print('SOLVED_POSE',solved_angle,solved_y,solved_z,'FOREARM_LENGTH',(rigid_shell_hook_outer_reach-bs)*rigid_shell_forearm_length_ratio)
-publish('rigid_shell',shell,'Rounded muzzle')
+publish('rigid_shell',shell,'Tapered nose and hip blend')

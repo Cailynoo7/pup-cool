@@ -281,6 +281,18 @@
         "height_change_percent": 20
       },
       "source": "user"
+    },
+    "nose_taper": {
+      "value": "优化鼻子，下部略窄，呈圆润倒三角。",
+      "source": "user"
+    },
+    "hip_thigh_transition_rebuild": {
+      "value": "优化屁股底部与大腿根部接缝，重建局部过渡面，柔化平滑接缝；保持圆脚和挂杯姿势。",
+      "source": "user"
+    },
+    "nose_implementation": {
+      "value": "B90六截面放样，名义宽8、深5、高5.5 mm，中心(0,-5.2,27.3)，下部截面宽比例0.55，底端圆收。",
+      "source": "default"
     }
   },
   "open_questions": []

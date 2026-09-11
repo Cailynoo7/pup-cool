@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 86,
-  "sourceHash": "431a5e16538f392b52c5e7cfec63b7704f3c7b871075d6a3113676e51a5ee7bd",
+  "buildNumber": 90,
+  "sourceHash": "1a5f19d4ce385f42c5bdfbf1b6ec2ab745c8d37328b9fc7755dcf7581bedee7b",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "ff0873766077037a0746b9324b88bbdb272de36e3a7d3f799d335e17d45f0803"
+          "sha256": "921022f6208b99dcae5312e68f6a9e33d59193bc5df36dc89eb1899a8f665ea6"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Rounded muzzle",
+      "label": "Tapered nose and hip blend",
       "kind": "generated",
-      "shapeHash": "6613a150cbedc990d04bc6661b0969d3def20a6c297b35cf9966beb8d8247852",
+      "shapeHash": "868e04ff17b1343d9e5bc54cb784c2fb99c41501227ba072dad314e104da8bc3",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-11T14:31:05.396Z",
+  "updatedAt": "2026-09-11T14:55:13.340Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -229,7 +229,7 @@
       "rigid_shell_arm_fair_radius": 11,
       "rigid_shell_leg_fair_start_y": 0,
       "rigid_shell_leg_fair_end_y": 28,
-      "rigid_shell_leg_fair_radius": 11,
+      "rigid_shell_leg_fair_radius": 1,
       "rigid_shell_fair_trim_radial_margin": 0.3,
       "rigid_shell_fair_trim_end_margin": 0.5,
       "rigid_shell_bottom_edge_soft": 0.8,
@@ -239,7 +239,14 @@
       "rigid_shell_contact_tip_depth": 5.5,
       "rigid_shell_muzzle_front_round": 8.5,
       "rigid_shell_muzzle_y": 0.8,
-      "rigid_shell_muzzle_z": 23
+      "rigid_shell_muzzle_z": 23,
+      "rigid_shell_leg_blend_span": 0.1,
+      "rigid_shell_leg_blend_endfade": 4,
+      "rigid_shell_leg_blend_softness": 0.01,
+      "rigid_shell_nose_depth": 5,
+      "rigid_shell_nose_y": -5.2,
+      "rigid_shell_nose_z": 27.3,
+      "rigid_shell_nose_lower_ratio": 0.55
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

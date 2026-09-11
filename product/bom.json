@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "c414f0da5cf7dc0ca15bd13b98e43ca489ebf9f1a428af625d997c9a5d0f565c",
+  "requirements_digest": "a61a10a02b40d11a70a4468bbf05c40a8711f5cfff3d49cc6a3c1797f4144a75",
   "items": [
     {
       "id": "fan",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "B86嘴部正面R7.1→R8.5，外尺寸及位置不变；出口15.3×5→12.24×6 mm。用户允许布尔交界分片变化，保留基础分片方式。电子物料及包络未变，风道性能未验证；B83挂杯姿态保持。"
+  "cad_revision_note": "B90倒三角圆鼻完成。臀腿径向补面重建产生尖片，最终半径限制1 mm使补面埋于实体，不宣称接缝平滑完成；原腿根补面也不再露出。电子物料不变，挂杯姿势和5.5 mm爪深保持。"
 }
