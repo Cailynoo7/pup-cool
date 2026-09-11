@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 33,
-  "sourceHash": "566d7b15f026c33b57103c6677c8653ddf8776ae0c3fbd1dfccb2da9d9a59bdf",
+  "buildNumber": 36,
+  "sourceHash": "887b13fc89fc56a9d1a52196837fc73ca17f5a9ac1953158b2afd13ad3a277d1",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "120ab1d653442535d777675d5dc2f02b4e3b6d3d02af51f281e2e3cbba6f47f8"
+          "sha256": "3f7ed942c1421a52744803847a0a68d6cde357e249a8b23225cd54fe1e8ecd8b"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Soft limb joins pup",
+      "label": "Continuous torso hips",
       "kind": "generated",
-      "shapeHash": "d42c828e40712aa729c17a840b5959798421e806b6f7043e7a160cc07bc11772",
+      "shapeHash": "9c40c62b171341b0ef1356dbbdb35e89c1d103b345b6225db7fb3722b02103d4",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-10T14:14:49.831Z",
+  "updatedAt": "2026-09-11T06:52:14.264Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -210,7 +210,11 @@
       "rigid_shell_outlet_second_factor": 0.85,
       "rigid_shell_ear_root_extra": 1.2,
       "rigid_shell_shoulder_soft": 1.5,
-      "rigid_shell_hip_soft_extra": 1
+      "rigid_shell_hip_soft_extra": 1,
+      "rigid_shell_hip_bulge": 4,
+      "rigid_shell_hip_rear_offset": 2,
+      "rigid_shell_hip_setback": 1.5,
+      "rigid_shell_hip_bottom_lift": 1
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

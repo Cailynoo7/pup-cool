@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "a744d7dc5bb00a81c83b023b850ff9ce63357a4b84a79e011d6dc65835dac9c7",
+  "requirements_digest": "d30e306ce4ab73c278ed7fdc4b0c86d174ed61eb61facb223100b075a8f6d04e",
   "items": [
     {
       "id": "fan",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "Build33恢复B31嘴部及15.3 mm出口；耳根半轴渐增至+1.2 mm；肩根局部R1.5，下身原14处连接边R3。更下方腿臀接缝倒圆失败，保持原状，不声明全交界已柔化。电子件包络不变。"
+  "cad_revision_note": "Build36单一连续躯干臀部放样替代分块，大腿/屁股旧交界移除；保留原脚及挂杯接触。脚根新交界倒圆失败，仍可见。电子包络不变，内部功能未实现。"
 }
