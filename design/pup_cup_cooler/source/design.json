@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 36,
-  "sourceHash": "887b13fc89fc56a9d1a52196837fc73ca17f5a9ac1953158b2afd13ad3a277d1",
+  "buildNumber": 38,
+  "sourceHash": "256086c1ca70495a5a79e3be611391acac533fba89b13fea9280fbeb839d75fa",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "3f7ed942c1421a52744803847a0a68d6cde357e249a8b23225cd54fe1e8ecd8b"
+          "sha256": "0b64929d125f8509ee235a82bd87fca574f55bea1d792979c9a333269b8b788c"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Continuous torso hips",
+      "label": "Soft flat sole toes",
       "kind": "generated",
-      "shapeHash": "9c40c62b171341b0ef1356dbbdb35e89c1d103b345b6225db7fb3722b02103d4",
+      "shapeHash": "769e809be0a03308887796e3bb2e2882417ae1bdc31c1f5e93773f9fd4986df5",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-11T06:52:14.264Z",
+  "updatedAt": "2026-09-11T07:17:51.681Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -214,7 +214,13 @@
       "rigid_shell_hip_bulge": 4,
       "rigid_shell_hip_rear_offset": 2,
       "rigid_shell_hip_setback": 1.5,
-      "rigid_shell_hip_bottom_lift": 1
+      "rigid_shell_hip_bottom_lift": 1,
+      "rigid_shell_toe_scale": 0.8,
+      "rigid_shell_sole_trim": 1,
+      "rigid_shell_foot_root_y": 25,
+      "rigid_shell_foot_root_rise": 4,
+      "rigid_shell_toe_join_round": 0.8,
+      "rigid_shell_foot_root_blend": 1
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

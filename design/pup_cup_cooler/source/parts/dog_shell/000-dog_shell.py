@@ -22,7 +22,6 @@ rigid_shell_hip_bulge=param('rigid_shell_hip_bulge',4.0)
 rigid_shell_hip_rear_offset=param('rigid_shell_hip_rear_offset',2.0)
 rigid_shell_hip_setback=param('rigid_shell_hip_setback',1.5)
 rigid_shell_hip_bottom_lift=param('rigid_shell_hip_bottom_lift',1.0)
-# One skin from seat to upper torso; no separate thigh or rump blocks.
 hsections=[]
 for dz,w,d,dy in [(1,18,14,3),(3,32,25,3),(8,rigid_shell_lower_width+rigid_shell_hip_bulge,rigid_shell_lower_depth+1,2),(14,rigid_shell_lower_width+rigid_shell_hip_bulge,rigid_shell_lower_depth+2,1),(20,rigid_shell_lower_width+2,rigid_shell_lower_depth+1,0),(26,torso_width+2,torso_depth*.64,0),(32,torso_width,torso_depth*.64,0),(40,torso_width,torso_depth*.64,0),(44,torso_width,torso_depth*.64,0),(50,torso_width-4,torso_depth*.56,0),(56,torso_width-16,torso_depth*.32,0)]:
  z=shell_seat_z+dz-rigid_shell_hip_bottom_lift*max(0,(8-dz)/7)
@@ -68,6 +67,12 @@ rigid_shell_ear_tip_out=param('rigid_shell_ear_tip_out',1.0)
 rigid_shell_ear_root_extra=param('rigid_shell_ear_root_extra',1.2)
 rigid_shell_shoulder_soft=param('rigid_shell_shoulder_soft',1.5)
 rigid_shell_hip_soft_extra=param('rigid_shell_hip_soft_extra',1.0)
+rigid_shell_toe_scale=param('rigid_shell_toe_scale',0.8)
+rigid_shell_sole_trim=param('rigid_shell_sole_trim',1.0)
+rigid_shell_foot_root_y=param('rigid_shell_foot_root_y',25.0)
+rigid_shell_foot_root_rise=param('rigid_shell_foot_root_rise',4.0)
+rigid_shell_toe_join_round=param('rigid_shell_toe_join_round',0.8)
+rigid_shell_foot_root_blend=param('rigid_shell_foot_root_blend',1.0)
 r=rigid_shell_hook_radius*rigid_shell_limb_thickness_factor; br=rigid_shell_hook_bend_radius-rigid_shell_hook_curl_reduction; bs=rigid_shell_hook_bend_start
 phi=radians(rigid_shell_arm_raise_angle+rigid_shell_arm_extra_raise)
 target_drop=(rigid_shell_hook_tip_drop+rigid_shell_hook_radius)*rigid_shell_hook_drop_ratio
@@ -78,7 +83,7 @@ for _ in range(50):
  if depth>target_drop: hi=mid
  else: lo=mid
 drop=(lo+hi)/2
-feet=[]; uppers=[]; arms=[]; ears=[]; roots=[]
+feet=[]; uppers=[]; arms=[]; ears=[]; roots=[]; contacts=[]
 for s in (-1,):
  erz=rigid_shell_ear_root_z; etz=erz-rigid_shell_ear_span
  ep=[]; ex=rigid_shell_ear_close_x; rx=rigid_shell_ear_full_width/2*rigid_shell_ear_lower_scale; ry=rigid_shell_ear_full_depth/2*rigid_shell_ear_lower_scale
@@ -105,9 +110,24 @@ for s in (-1,):
  assert final_arm.distance_to(head)>0.5
  assert abs((mount*upper).bounding_box().min.Z+target_drop)<0.0001
  arms.extend([final_arm,final_arm.mirror(Plane.YZ)]); uppers.extend([upper,upper.mirror(Plane.YZ)])
- foot=Rot(X=90)*Cylinder(rr,ss); foot=foot+Pos(0,-ss/2,0)*Sphere(rr)+Pos(0,ss/2,0)*Sphere(rr)
- foot=Pos(s*shell_hind_spacing/2,foot_y,fz)*foot; feet.extend([foot,foot.mirror(Plane.YZ)])
- shell=shell+foot+foot.mirror(Plane.YZ)
+ # Preserve the exact old cup tangent point, not the old toe centre.
+ old_c=Vector(s*shell_hind_spacing/2,foot_y-ss/2,fz)
+ old_world=(mount*Vertex(*old_c)).center()
+ normal_world=Vector(old_world.X,old_world.Y+40,0).normalized()
+ normal_local=Vector(normal_world.X,normal_world.Y*cos(ay),-normal_world.Y*sin(ay))
+ contact=old_c-normal_local*rr
+ contacts.extend([contact,Vector(-contact.X,contact.Y,contact.Z)])
+ tr=rr*rigid_shell_toe_scale; tc=contact+normal_local*tr
+ toe=Pos(tc)*Sphere(tr)
+ sec=[]
+ for y,x,cz,rx,rz in [(tc.Y+1,tc.X,tc.Z,tr*.97,tr*.97),(tc.Y+3,tc.X,tc.Z,tr,tr),(1,s*shell_hind_spacing/2,fz,rr*.9,rr+rigid_shell_sole_trim),(9,s*shell_hind_spacing/2,fz,rr,rr+rigid_shell_sole_trim),(17,s*shell_hind_spacing/2,fz+1,rr,rr),(rigid_shell_foot_root_y,s*(shell_hind_spacing/2-2),fz+rigid_shell_foot_root_rise,rr*.7,rr*.8)]:
+  sec.append(Plane(origin=(x,y,cz),x_dir=(1,0,0),z_dir=(0,-1,0))*Ellipse(rx,rz))
+ foot=loft(sec)+toe
+ foot=foot.intersect(Pos(0,0,shell_seat_z+50)*Box(150,150,100))
+ toe_edges=[e for e in foot.edges() if e.geom_type==GeomType.BSPLINE and e.center().Y<0]
+ foot=fillet(toe_edges,rigid_shell_toe_join_round)
+ assert foot.is_valid
+ feet.extend([foot,foot.mirror(Plane.YZ)])
 rigid_shell_tail_axis_length=param('rigid_shell_tail_axis_length',8.0); rigid_shell_tail_out_angle=param('rigid_shell_tail_out_angle',25.0)
 rigid_shell_tail_root_y=param('rigid_shell_tail_root_y',34.0); rigid_shell_tail_root_z=param('rigid_shell_tail_root_z',-27.0)
 rigid_shell_tail_curve=param('rigid_shell_tail_curve',5.0); rigid_shell_tail_tip_radius=param('rigid_shell_tail_tip_radius',0.45)
@@ -127,12 +147,19 @@ for upper in uppers: shell=shell+upper
 shoulder_edges=[e for e in shell.edges() if e.geom_type==GeomType.BSPLINE and abs(e.center().X)>10 and 3<e.center().Z<6 and 15<e.center().Y<18 and any(e.distance_to(u)<1e-5 for u in uppers)]
 assert len(shoulder_edges)==2
 shell=fillet(shoulder_edges,rigid_shell_shoulder_soft)
+for foot in feet: shell=shell+foot
 for ear in ears: shell=shell+ear
+root_edges=[e for e in shell.edges() if e.geom_type==GeomType.BSPLINE and -39<e.center().Z<-24 and abs(e.center().X)>4 and e.center().Y>0 and min(f.distance_to(Vertex(*e.position_at(.5))) for f in body.faces())<1e-5 and min(f.distance_to(Vertex(*e.position_at(.5))) for foot in feet for f in foot.faces())<1e-5]
+assert len(root_edges)==12
+shell=fillet(root_edges,rigid_shell_foot_root_blend)
 assert len(shell.solids())==1 and shell.is_valid
 assert abs(uppers[0].volume-uppers[1].volume)<1e-6
 assert abs(body.bounding_box().min.Z-shell_seat_z)<0.0001
 wall=Pos(0,-40,-35)*Cylinder(MUG_OUTER,70)
-for foot in feet:
+for foot,contact in zip(feet,contacts):
  assert (mount*foot).distance_to(wall)<0.0001
+ assert min(f.distance_to(Vertex(*contact)) for f in shell.faces())<0.0001
  assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
-publish('rigid_shell',shell,'Continuous torso hips')
+ assert sum(f.area for f in foot.faces() if f.geom_type==GeomType.PLANE and abs(f.center().Z-shell_seat_z)<0.0001)>50
+print('toe diameter',2*tr,'toe centre lift',tc.Z-fz,'toe bottom clearance',tc.Z-tr-shell_seat_z,'root blends',len(root_edges))
+publish('rigid_shell',shell,'Soft flat sole toes')

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "d30e306ce4ab73c278ed7fdc4b0c86d174ed61eb61facb223100b075a8f6d04e",
+  "requirements_digest": "c964597dafc67006a78b704bb5bbd3d06f9125e609dd4d8a41377512fad1e716",
   "items": [
     {
       "id": "fan",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "Build36单一连续躯干臀部放样替代分块，大腿/屁股旧交界移除；保留原脚及挂杯接触。脚根新交界倒圆失败，仍可见。电子包络不变，内部功能未实现。"
+  "cad_revision_note": "Build38保留腰臀及大腿尺寸，脚尖直径缩20%，原抵杯点不变，脚掌平底、脚尖略翘、脚根R1过渡。电子包络与零件选择不变；外观模型尚无内部功能结构。"
 }
