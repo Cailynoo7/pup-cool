@@ -1,28 +1,28 @@
 {
   "designId": "pup_cup_cooler",
-  "buildNumber": 79,
-  "sourceHash": "f86bee98cd316be29eaab8ca6405d419b18eceb415c18e8ab581e765e85ae645",
+  "buildNumber": 83,
+  "sourceHash": "8b1c24c5164763e425e36614eaffa6557546d4dea71f86fc2eda2c10680e03d6",
   "schemaVersion": 2,
-  "exportId": "export-bdf8a31d82b87a110c4f5a23812f196d",
-  "generatedAt": "2026-09-11T13:51:39.265Z",
-  "designSha256": "018a012436856d4e4c36be911d4692ab7f6a749d56d30e0efbc6bd7186dfc450",
+  "exportId": "export-5fb50fd53537f13608164eef5c481497",
+  "generatedAt": "2026-09-11T14:09:08.172Z",
+  "designSha256": "9232f20715e4a461a592c497a0e3e4877609f05973194e13f4dc93368eb8dca2",
   "role": "product_assembly",
-  "stateHash": "5d3e1289c4851d074ffc0060293bcee54d27d4d541a80dd88dac73be94d88929",
+  "stateHash": "6d29095b87feba3fe0d9b6eaa923f9946cde87d03a007146cbddfe0c0097de2e",
   "stateManifest": {
     "schemaVersion": 2,
     "designId": "pup_cup_cooler",
     "role": "product_assembly",
     "design": {
-      "buildNumber": 79,
-      "sourceHash": "f86bee98cd316be29eaab8ca6405d419b18eceb415c18e8ab581e765e85ae645",
-      "designSha256": "11be325fca79e92aa3b7166fd34fa531da7b761f142adcb5c8b72a9701206041",
-      "manifestSha256": "e06b98dd47e5fdee1f7974c9f4b5c245b173679ec2d5ed825f8b099dce3f77e9",
-      "stepSha256": "567ceda325b27bd9f979b916e26c04f7fab957757df98da3ea3a9e9993e31cf8",
+      "buildNumber": 83,
+      "sourceHash": "8b1c24c5164763e425e36614eaffa6557546d4dea71f86fc2eda2c10680e03d6",
+      "designSha256": "c8863a1342372f552db100e7b710401c7afdbaae385815cde863ca2f186a997f",
+      "manifestSha256": "11a4b475b2704cf9d3995455f4af435222c956f51c7dd27a3acda8a6042d625a",
+      "stepSha256": "3a4296658d6aa4b7760b8f3794ca3fede553a3d920c55226675b795bf0178bf4",
       "pcbReleases": []
     },
     "brief": {
       "path": "design/pup_cup_cooler/README.md",
-      "sha256": "5601542d1edd14a99102d6d35dcd78b6fc4c103bbe398f19182f77a0a7e0c6a8"
+      "sha256": "ee41513d38d6ec910c1aece901b5e1c1aca4b9e6fbafed7c80f8cccd770ceb58"
     },
     "requirement": {
       "artifactContractPath": "product/contract.json",
@@ -36,11 +36,11 @@
         "step"
       ]
     },
-    "stateHash": "5d3e1289c4851d074ffc0060293bcee54d27d4d541a80dd88dac73be94d88929"
+    "stateHash": "6d29095b87feba3fe0d9b6eaa923f9946cde87d03a007146cbddfe0c0097de2e"
   },
   "buildArtifacts": {
-    "manifestSha256": "e06b98dd47e5fdee1f7974c9f4b5c245b173679ec2d5ed825f8b099dce3f77e9",
-    "stepSha256": "567ceda325b27bd9f979b916e26c04f7fab957757df98da3ea3a9e9993e31cf8"
+    "manifestSha256": "11a4b475b2704cf9d3995455f4af435222c956f51c7dd27a3acda8a6042d625a",
+    "stepSha256": "3a4296658d6aa4b7760b8f3794ca3fede553a3d920c55226675b795bf0178bf4"
   },
   "exportAlgorithm": {
     "version": 1,
@@ -53,7 +53,7 @@
   "assetHashes": {},
   "shapeHashes": {
     "reference_mug": "f41ff8c252638ce655c9adc08ad75862133b317c893a3c6dc643ae7f767f5970",
-    "rigid_shell": "3958bf8664c062c3c2d714803ce10b7f7a3f5badeb9a3283d1be3549605b8849"
+    "rigid_shell": "bd6100f094d396aa066a5bc668d8c80bb66001575589d121afef161716f337f0"
   },
   "runtime": {
     "manifestHash": "f9c58100b4c663a62714d22560b6653bdd33f8b154e4d3a9827f111185b6a0e0",
@@ -64,10 +64,10 @@
   },
   "artifacts": [
     {
-      "path": "manufacturing/pup_cup_cooler/releases/export-bdf8a31d82b87a110c4f5a23812f196d/model.step",
+      "path": "manufacturing/pup_cup_cooler/releases/export-5fb50fd53537f13608164eef5c481497/model.step",
       "role": "model/step",
-      "sha256": "567ceda325b27bd9f979b916e26c04f7fab957757df98da3ea3a9e9993e31cf8",
-      "sizeBytes": 59187143
+      "sha256": "3a4296658d6aa4b7760b8f3794ca3fede553a3d920c55226675b795bf0178bf4",
+      "sizeBytes": 59188114
     }
   ],
   "interference": {
@@ -89,14 +89,14 @@
     "algorithm": "hmac-sha256",
     "keyId": "e3feb410afb165b7f160f3031c5c9e97",
     "projectId": "3e199da3-6b19-4679-9f0d-b040fc192d39",
-    "receiptPath": "manufacturing/pup_cup_cooler/releases/export-bdf8a31d82b87a110c4f5a23812f196d/receipt.json",
-    "payloadSha256": "200436f80cfc198a8239238cd845cb6dd5de3e8891233e7cbcef5d53c74f453f",
-    "mac": "70dd80ad0e823582f3144729a7611e1211fe5f34ce50adea63a8932633b5d554"
+    "receiptPath": "manufacturing/pup_cup_cooler/releases/export-5fb50fd53537f13608164eef5c481497/receipt.json",
+    "payloadSha256": "56dc39253d88323a64a540cbc02eb5858f9b90b3c704e62aabcc61c1878e3cf7",
+    "mac": "207960589c40634a79fb6541146ab8c9a6c473f145f2c9d0a3e3a37485e8c239"
   },
   "status": "reviewed",
   "review": {
-    "reviewId": "review-79-f0772ec0-8d4a-4d10-81fe-49b2b3ec9192",
-    "path": ".work/builds/cad/pup_cup_cooler/reviews/review-79-f0772ec0-8d4a-4d10-81fe-49b2b3ec9192/receipt.json",
-    "sha256": "0fe4bee9e69b8e5af615d4a8d082b7eae40aa45733a2b8bf09aa9b12f66a2677"
+    "reviewId": "review-83-95d5a7fe-abaa-4fbc-8ef8-2a4e7c3ae96c",
+    "path": ".work/builds/cad/pup_cup_cooler/reviews/review-83-95d5a7fe-abaa-4fbc-8ef8-2a4e7c3ae96c/receipt.json",
+    "sha256": "3cd1fff7d300181b50cf8a7d737c5bb6dbc33bb9dd6e186d43681c6490f55282"
   }
 }

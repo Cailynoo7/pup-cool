@@ -150,7 +150,7 @@
       "source": "user"
     },
     "ear_arm_alignment_interpretation": {
-      "value": "两前肢完整镜像；上臂保持原形。下臂直线段11→9.35 mm，钩端沿切线增加6 mm。接触解X=24.857483337642385°，爪尖沿下5.5 mm。尾巴本体坐标起点(0,35,-33)、轴长10.4、外弯6.5、根半径4.55、尖半径0.585 mm保持。",
+      "value": "两前肢完整镜像，上臂保持。下臂直线段9.35 mm，钩端切线段0.5 mm，弯曲有效半径8 mm，顶沿接触与爪尖沿下5.5 mm。整体X=24.857483337642385°。尾巴本体起点(0,35,-33)、轴长10.4、外弯6.5、根半径4.55、尖半径0.585 mm保持。",
       "source": "default"
     },
     "tail_refinement": {
@@ -237,7 +237,7 @@
       "source": "user"
     },
     "lower_arm_length_definition": {
-      "value": "下臂爪钩前的直线中心线段11 mm缩至9.35 mm（0.85倍），上臂及腕端位置保留；爪钩依用户允许另行改型，末端沿弧线切线延长6 mm。",
+      "value": "下臂直线中心线11→9.35 mm，缩短15%保持；上臂与腕端位置保留。弯钩中心线有效半径8 mm，弧长7.193 mm，末端切线段0.5 mm，弯钩总中心线长度7.693 mm（不含圆头半径）。",
       "source": "default"
     },
     "mount_rotation_revision": {
@@ -250,19 +250,25 @@
     },
     "short_arm_contact_solution": {
       "value": {
-        "build": 79,
+        "build": 83,
         "rotation_x_deg": 24.857483337642385,
         "rotation_delta_deg": -0.14251666235761462,
         "position_mm": [
           0,
           1.4168190507046061,
-          8.369667920589393
+          3.131276117980878
         ],
         "hook_tip_depth_mm": 5.5,
-        "hook_end_extension_mm": 6,
-        "scope": "80 mm内径、3.5 mm壁厚参考杯几何接触；未验证动态稳定性"
+        "hook_end_extension_mm": 0.5,
+        "hook_centerline_radius_mm": 8,
+        "hook_bent_centerline_length_mm": 7.693000298709361,
+        "scope": "80 mm内径、3.5 mm壁厚参考杯；双前肢接触Z=0顶沿，双脚贴壁，无穿插；未验证动态稳定性"
       },
       "source": "default"
+    },
+    "arm_top_rim_support": {
+      "value": "小狗整体下移，让手臂正好抵在杯子最上沿；重新调整爪钩长度，保持爪钩伸入深度5.5 mm。",
+      "source": "user"
     }
   },
   "open_questions": []
