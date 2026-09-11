@@ -1,0 +1,107 @@
+{
+  "designId": "pup_cup_cooler",
+  "buildNumber": 53,
+  "sourceHash": "4a6e4e7c630d95bd16e82c255f09b2734b9b386cd699d1307ce2e5c661810e3c",
+  "exportId": "export-9bf19f429b5de37c4a100151287d5c0d",
+  "generatedAt": "2026-09-11T08:57:58.283Z",
+  "designSha256": "44cb07fdeb311f7e45305a7e6d9b94f6e95d9af44806b54d5121cb388ad5b002",
+  "role": "product_assembly",
+  "stateHash": "a515c907304833c812d508848c445e0e0fc74dec2c84f3da9784ef812ebb5c46",
+  "stateManifest": {
+    "schemaVersion": 2,
+    "designId": "pup_cup_cooler",
+    "role": "product_assembly",
+    "design": {
+      "buildNumber": 53,
+      "sourceHash": "4a6e4e7c630d95bd16e82c255f09b2734b9b386cd699d1307ce2e5c661810e3c",
+      "designSha256": "b95887db841322cf3ccef4e778311e7b25477d6bd0ea85fd3a5536f9000e553c",
+      "manifestSha256": "8712459952827cd3ea1f23e44706793a43644f76baaa2cba6940fcf3448da967",
+      "stepSha256": "97ed3510117b0217077bcd5a976d91c042fa5e4d3396e43a3f6da07500695fcd",
+      "pcbReleases": []
+    },
+    "brief": {
+      "path": "design/pup_cup_cooler/README.md",
+      "sha256": "e025d0e8cdfea9f84e218af34f27c3a3ef140b043f353623cef6ab5ce9c00bfb"
+    },
+    "requirement": {
+      "artifactContractPath": "product/contract.json",
+      "artifactContractSha256": "acc25452c36f90feb92c6b888fa43b46a2ec8c3159af486347225ae6779a63fd",
+      "designRequirementSha256": "d64933cd22aec576d61750abadfcca760df2d6201d4d42f29f0a5bdd90522fc3",
+      "inputs": []
+    },
+    "delivery": {
+      "target": "manufacturing_handoff",
+      "formats": [
+        "step"
+      ]
+    },
+    "stateHash": "a515c907304833c812d508848c445e0e0fc74dec2c84f3da9784ef812ebb5c46"
+  },
+  "buildArtifacts": {
+    "manifestSha256": "8712459952827cd3ea1f23e44706793a43644f76baaa2cba6940fcf3448da967",
+    "stepSha256": "97ed3510117b0217077bcd5a976d91c042fa5e4d3396e43a3f6da07500695fcd"
+  },
+  "exportAlgorithm": {
+    "version": 1,
+    "bootstrapSha256": "2bf557334c52ec5d092ce927635d10591a87b85e6c441c3f4aa3411ff2379a39"
+  },
+  "sourceHashes": {
+    "dog_shell/dog_shell": "e79140884c83865fe781534c85aba13010cf540f14668a31b3535b2bd30ba6f6",
+    "reference_mug/reference_mug": "84d0837849307e2f99b8bd4ecb84a813798b762f89e779b25c262fb63957cf14"
+  },
+  "assetHashes": {},
+  "shapeHashes": {
+    "reference_mug": "f41ff8c252638ce655c9adc08ad75862133b317c893a3c6dc643ae7f767f5970",
+    "rigid_shell": "c8ef8cf8b2535ee7f8c26f09a796e90c0cbbdd4e73f6ce306327d89b8f170078"
+  },
+  "runtime": {
+    "manifestHash": "f9c58100b4c663a62714d22560b6653bdd33f8b154e4d3a9827f111185b6a0e0",
+    "pythonVersion": "3.12.13",
+    "build123dVersion": "0.10.0",
+    "ocpVersion": "7.8.1.1.post1",
+    "cadpyHash": "74f250de9b3dff3b5e0b94523625dd13c3710d3f81c487102225650971b064a6"
+  },
+  "artifacts": [
+    {
+      "path": "manufacturing/pup_cup_cooler/releases/export-9bf19f429b5de37c4a100151287d5c0d/model.step",
+      "role": "model/step",
+      "sha256": "97ed3510117b0217077bcd5a976d91c042fa5e4d3396e43a3f6da07500695fcd",
+      "sizeBytes": 86747340
+    }
+  ],
+  "interference": {
+    "summary": "No interference across 1 object pairs.",
+    "counts": {
+      "objects": 2,
+      "pairs": 1,
+      "exact": 0,
+      "cached": 1,
+      "interference": 0,
+      "undeclared": 0,
+      "over_budget": 0,
+      "undetermined": 0
+    },
+    "overlaps": []
+  },
+  "authority": {
+    "version": 1,
+    "algorithm": "hmac-sha256",
+    "keyId": "e3feb410afb165b7f160f3031c5c9e97",
+    "projectId": "3e199da3-6b19-4679-9f0d-b040fc192d39",
+    "receiptPath": "manufacturing/pup_cup_cooler/releases/export-9bf19f429b5de37c4a100151287d5c0d/receipt.json",
+    "payloadSha256": "3a8eb272da305d5a4cf49d3182056adfaf4cc79f021b299d9122e22ff1e00b22",
+    "mac": "9cff4af596f5d04e587cf5fe3d97608527ed2320fcca6cdad5a77fd90298e7ba"
+  },
+  "schemaVersion": 3,
+  "status": "repaired_after_review",
+  "review": {
+    "reviewId": "review-51-8c686c13-4851-4956-a919-8aa8fa879261",
+    "path": ".work/builds/cad/pup_cup_cooler/reviews/review-51-8c686c13-4851-4956-a919-8aa8fa879261/receipt.json",
+    "sha256": "f7c283c713e7be1d3da717d5f5d2dccd4e89d44a1f47b5f13a0bc21d38f8903e",
+    "basis": {
+      "kind": "post-review-repair",
+      "reviewedBuild": 51,
+      "reviewedSourceHash": "4f47a6436cdacec0750006c6e72ece854e0eb14a65fe6c04ea3cccbd9f4fe784"
+    }
+  }
+}

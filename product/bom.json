@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "ca12fe0a955296c7912c06e58a1b2cecd4d0842a938b9002b0718d8af467d7ad",
+  "requirements_digest": "6d146feaf44bb023f2e1f845e32fc08ea880e77839a16717b6cfa95e04ee62c0",
   "items": [
     {
       "id": "fan",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "B44臂根Y/Z累计1.56、X不放大，帽-臂与腕-臂R1，头身R2；臂根躯干交界仍待柔化。电子包络/零件不变，内部功能未实现。"
+  "cad_revision_note": "B51仅重构臂根/腿根局部外观曲面；电子件包络与采购行不变。Y/Z1.56保留。过渡带边界仍可见，内部风道和安装空间未实现。"
 }

@@ -127,6 +127,46 @@ for s in (-1,):
  foot=Rot(X=90)*Cylinder(rr,ss); foot=foot+Pos(0,-ss/2,0)*Sphere(rr)+Pos(0,ss/2,0)*Sphere(rr)
  foot=Pos(s*shell_hind_spacing/2,foot_y,fz)*foot; feet.extend([foot,foot.mirror(Plane.YZ)])
  shell=shell+foot+foot.mirror(Plane.YZ)
+for upper in uppers: shell=shell+upper
+# Locally reconstructed sleeves: first-exit radial sections keep every interior
+# interval connected to the actual limb axis. Periodic splines avoid side-patch lips.
+import numpy as np
+from scipy.ndimage import gaussian_filter
+from OCP.IntCurvesFace import IntCurvesFace_ShapeIntersector
+from OCP.gp import gp_Lin,gp_Pnt,gp_Dir
+rigid_shell_arm_fair_span=param('rigid_shell_arm_fair_span',1.2)
+rigid_shell_leg_fair_span=param('rigid_shell_leg_fair_span',1.5)
+rigid_shell_fair_inset=param('rigid_shell_fair_inset',0.03)
+rigid_shell_arm_fair_inner_x=param('rigid_shell_arm_fair_inner_x',14.0)
+rigid_shell_arm_fair_outer_x=param('rigid_shell_arm_fair_outer_x',21.2)
+rigid_shell_arm_fair_radius=param('rigid_shell_arm_fair_radius',11.0)
+rigid_shell_leg_fair_start_y=param('rigid_shell_leg_fair_start_y',0.0)
+rigid_shell_leg_fair_end_y=param('rigid_shell_leg_fair_end_y',28.0)
+rigid_shell_leg_fair_radius=param('rigid_shell_leg_fair_radius',13.0)
+fairings=[];anatomy=shell
+for axis,c,a0,a1,cap_limit,span in [('x',(0,roots[1].Y,roots[1].Z),rigid_shell_arm_fair_inner_x,rigid_shell_arm_fair_outer_x,rigid_shell_arm_fair_radius,rigid_shell_arm_fair_span),('y',(shell_hind_spacing/2,0,fz),rigid_shell_leg_fair_start_y,rigid_shell_leg_fair_end_y,rigid_shell_leg_fair_radius,rigid_shell_leg_fair_span)]:
+ it=IntCurvesFace_ShapeIntersector();it.Load(anatomy.wrapped,1e-7)
+ ts=np.linspace(a0,a1,29);angs=np.arange(72)*2*np.pi/72;raw=[]
+ for t in ts:
+  origin=(t,c[1],c[2]) if axis=='x' else (c[0],t,c[2]);rs=[]
+  assert anatomy.is_inside(Vector(*origin))
+  for th in angs:
+   direction=(0,np.cos(th),np.sin(th)) if axis=='x' else (np.cos(th),0,np.sin(th))
+   it.Perform(gp_Lin(gp_Pnt(*origin),gp_Dir(*direction)),0,cap_limit)
+   ds=[it.WParameter(i) for i in range(1,it.NbPnt()+1) if it.WParameter(i)>1e-6]
+   rs.append(min(ds+[cap_limit]))
+  raw.append(rs)
+ smooth=gaussian_filter(np.array(raw),(span/(ts[1]-ts[0]),2),mode=('nearest','wrap'))
+ profiles=[]
+ for i,t in enumerate(ts):
+  border=max(0,1-min(t-a0,a1-t)/span)
+  rs=smooth[i]-rigid_shell_fair_inset-border*span
+  pts=[(float(t),c[1]+float(r)*cos(float(th)),c[2]+float(r)*sin(float(th))) if axis=='x' else (c[0]+float(r)*cos(float(th)),float(t),c[2]+float(r)*sin(float(th))) for r,th in zip(rs,angs)]
+  profiles.append(Face(Wire([Edge.make_spline(pts,periodic=True)])))
+ patch=loft(profiles)
+ assert patch.is_valid
+ fairings.extend([patch,patch.mirror(Plane.YZ)])
+ shell=shell+patch+patch.mirror(Plane.YZ)
 rigid_shell_tail_axis_length=param('rigid_shell_tail_axis_length',8.0); rigid_shell_tail_out_angle=param('rigid_shell_tail_out_angle',25.0)
 rigid_shell_tail_root_y=param('rigid_shell_tail_root_y',34.0); rigid_shell_tail_root_z=param('rigid_shell_tail_root_z',-27.0)
 rigid_shell_tail_curve=param('rigid_shell_tail_curve',5.0); rigid_shell_tail_tip_radius=param('rigid_shell_tail_tip_radius',0.45)
@@ -142,7 +182,6 @@ for x in (-7,0,7):
  p=Plane(origin=(x,shell_head_y+head_depth/2+1,34),x_dir=(1,0,0),z_dir=(0,-1,0)); shell=shell-extrude(p*SlotOverall(9,2,rotation=90),amount=7)
 p=Plane(origin=(0,shell_head_y+17,-4),x_dir=(1,0,0),z_dir=(0,-1,0)); shell=shell-extrude(p*Circle(button_hole_diameter/2),amount=8)
 p=Plane(origin=(0,shell_head_y+5,shell_seat_z-1)); shell=shell-extrude(p*SlotOverall(usb_cutout_width,usb_cutout_height),amount=7)
-for upper in uppers: shell=shell+upper
 for ear in ears: shell=shell+ear
 assert len(shell.solids())==1 and shell.is_valid
 assert abs(uppers[0].volume-uppers[1].volume)<1e-6
@@ -151,4 +190,4 @@ wall=Pos(0,-40,-35)*Cylinder(MUG_OUTER,70)
 for foot in feet:
  assert (mount*foot).distance_to(wall)<0.0001
  assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
-publish('rigid_shell',shell,'Fuller roots soft neck')
+publish('rigid_shell',shell,'Locally faired limb roots')

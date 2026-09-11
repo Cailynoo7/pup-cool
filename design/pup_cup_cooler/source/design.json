@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 44,
-  "sourceHash": "7d68f38e8f2dec5534ad0ad290f2439a183755e365b278d0bbbc26db630b36b1",
+  "buildNumber": 53,
+  "sourceHash": "4a6e4e7c630d95bd16e82c255f09b2734b9b386cd699d1307ce2e5c661810e3c",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "489ad61647a9526e53509fd4d1afbe28704035a44f7414b5b9ce09488f0583f6"
+          "sha256": "e79140884c83865fe781534c85aba13010cf540f14668a31b3535b2bd30ba6f6"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Fuller roots soft neck",
+      "label": "Locally faired limb roots",
       "kind": "generated",
-      "shapeHash": "a0c40eb901e1cb7ec68f93f98761ef0fa272f1b833257c22953884d8575ce443",
+      "shapeHash": "c8ef8cf8b2535ee7f8c26f09a796e90c0cbbdd4e73f6ce306327d89b8f170078",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-11T08:17:39.458Z",
+  "updatedAt": "2026-09-11T08:57:58.283Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -211,7 +211,25 @@
       "rigid_shell_arm_root_z_factor": 1.56,
       "rigid_shell_neck_blend": 2,
       "rigid_shell_cap_blend": 1,
-      "rigid_shell_wrist_blend": 1
+      "rigid_shell_wrist_blend": 1,
+      "rigid_shell_arm_fair_y": 15.5,
+      "rigid_shell_arm_fair_z": 3,
+      "rigid_shell_arm_fair_depth": 17,
+      "rigid_shell_arm_fair_height": 20,
+      "rigid_shell_arm_fair_span": 0.65,
+      "rigid_shell_leg_fair_y": 16,
+      "rigid_shell_leg_fair_z": -30.5,
+      "rigid_shell_leg_fair_depth": 24,
+      "rigid_shell_leg_fair_height": 13,
+      "rigid_shell_leg_fair_span": 0.8,
+      "rigid_shell_fair_inset": 0.03,
+      "rigid_shell_fair_embed": 1.2,
+      "rigid_shell_arm_fair_inner_x": 14,
+      "rigid_shell_arm_fair_outer_x": 21.2,
+      "rigid_shell_arm_fair_radius": 11,
+      "rigid_shell_leg_fair_start_y": 0,
+      "rigid_shell_leg_fair_end_y": 28,
+      "rigid_shell_leg_fair_radius": 13
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,
