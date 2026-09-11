@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "5a5ce7e12c56b972055471d023bb9d8f30edee54f40045ac37d2c75689cf3712",
+  "requirements_digest": "c414f0da5cf7dc0ca15bd13b98e43ca489ebf9f1a428af625d997c9a5d0f565c",
   "items": [
     {
       "id": "fan",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "B83整体较B79下移5.238391802608515 mm，X角不变。下臂直线段9.35 mm保持，钩端切线段6→0.5 mm，有效曲率半径5.6→8 mm，弯曲中心线总长7.693 mm。双前肢与杯口Z=0顶沿接触，爪尖Z=-5.5 mm；双脚贴壁、整模型无穿插。物料身份及电子包络不变，未验证实物稳定性。"
+  "cad_revision_note": "B86嘴部正面R7.1→R8.5，外尺寸及位置不变；出口15.3×5→12.24×6 mm。用户允许布尔交界分片变化，保留基础分片方式。电子物料及包络未变，风道性能未验证；B83挂杯姿态保持。"
 }

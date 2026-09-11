@@ -47,7 +47,17 @@ head=Pos(0,shell_head_y,shell_head_z)*rounded(head_width-rigid_shell_head_narrow
 rigid_shell_muzzle_depth_factor=param('rigid_shell_muzzle_depth_factor',0.8); rigid_shell_muzzle_width_factor=param('rigid_shell_muzzle_width_factor',0.9)
 md=muzzle_depth*rigid_shell_muzzle_depth_factor; muzzle_shift=muzzle_depth-md
 rigid_shell_outlet_width_factor=param('rigid_shell_outlet_width_factor',0.85)
-muzzle=Pos(0,-1+muzzle_shift/2,23)*rounded(muzzle_width*rigid_shell_muzzle_width_factor,md,muzzle_height,min(8,md/2-0.1))
+rigid_shell_muzzle_front_round=param('rigid_shell_muzzle_front_round',8.5)
+rigid_shell_muzzle_y=param('rigid_shell_muzzle_y',0.8)
+rigid_shell_muzzle_z=param('rigid_shell_muzzle_z',23.0)
+# Keep the rounded-box face connectivity and envelope; enlarge XZ rounding
+# while retaining the original Y rounding span via an invertible affine map.
+muzzle_depth_round=min(8,md/2-0.1)
+muzzle_depth_scale=muzzle_depth_round/rigid_shell_muzzle_front_round
+muzzle_blank=rounded(muzzle_width*rigid_shell_muzzle_width_factor,md/muzzle_depth_scale,muzzle_height,rigid_shell_muzzle_front_round)
+muzzle_blank=muzzle_blank.transform_geometry(Matrix([[1,0,0,0],[0,muzzle_depth_scale,0,0],[0,0,1,0],[0,0,0,1]]))
+assert len(muzzle_blank.faces())==26 and len(muzzle_blank.edges())==48
+muzzle=Pos(0,rigid_shell_muzzle_y,rigid_shell_muzzle_z)*muzzle_blank
 rigid_shell_neck_blend=param('rigid_shell_neck_blend',2.0)
 neck=head+body
 neck_edges=[e for e in neck.edges() if on_surface(e,head) and on_surface(e,body)]
@@ -240,4 +250,4 @@ for name,obj in [('left_paw',uppers[0]),('right_paw',uppers[1]),('left_foot',fee
 for upper in uppers: assert abs((contact_mount*upper).bounding_box().min.Z+rigid_shell_contact_tip_depth)<1e-4
 for foot in feet: assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
 print('SOLVED_POSE',solved_angle,solved_y,solved_z,'FOREARM_LENGTH',(rigid_shell_hook_outer_reach-bs)*rigid_shell_forearm_length_ratio)
-publish('rigid_shell',shell,'Short arms revised hooks')
+publish('rigid_shell',shell,'Rounded muzzle')

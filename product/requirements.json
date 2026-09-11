@@ -173,18 +173,19 @@
       "source": "default"
     },
     "mouth_only_refinement": {
-      "value": "嘴巴恢复B31版本，不采用B32加大圆角造型",
+      "value": "在原嘴部外尺寸及位置基础上增大正面圆角，保留B86外观；允许布尔交界分片变化。",
       "source": "user"
     },
     "outlet_width_refinement": {
       "value": {
-        "target_mm": 15.3,
-        "interpretation": "随嘴部恢复B31；含其15.3 mm出口"
+        "target_mm": 12.24,
+        "height_mm": 6,
+        "interpretation": "B83的15.3×5 mm按横向0.8、纵向1.2调整；中心、方向及切深不变。"
       },
       "source": "default"
     },
     "mouth_rounding_implementation": {
-      "value": "B31圆角方块25.2×14.4×18 mm，圆角7.1 mm，中心(0,0.8,23)，鼻子不变",
+      "value": "B86嘴部25.2×14.4×18 mm，中心(0,0.8,23)，正面XZ轮廓圆角R8.5 mm，深度向保持7.1 mm过渡跨度。基础26面48边保持；布尔交界分片允许改变。鼻子不变。",
       "source": "default"
     },
     "ear_lower_extension": {
@@ -268,6 +269,17 @@
     },
     "arm_top_rim_support": {
       "value": "小狗整体下移，让手臂正好抵在杯子最上沿；重新调整爪钩长度，保持爪钩伸入深度5.5 mm。",
+      "source": "user"
+    },
+    "mouth_topology_preservation": {
+      "value": "增大嘴部圆角使正面更圆润，保留嘴部基础分片方式，允许与头部、鼻子和切口布尔相交后的边界分片变化。保留B86外观。",
+      "source": "user"
+    },
+    "outlet_resize_percent": {
+      "value": {
+        "width_change_percent": -20,
+        "height_change_percent": 20
+      },
       "source": "user"
     }
   },

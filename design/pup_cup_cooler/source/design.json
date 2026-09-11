@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 83,
-  "sourceHash": "8b1c24c5164763e425e36614eaffa6557546d4dea71f86fc2eda2c10680e03d6",
+  "buildNumber": 86,
+  "sourceHash": "431a5e16538f392b52c5e7cfec63b7704f3c7b871075d6a3113676e51a5ee7bd",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "41e70fc74b2fe92c7fdaa940012a1d6728e1d5e8fba3764319c094ed1c2e09bf"
+          "sha256": "ff0873766077037a0746b9324b88bbdb272de36e3a7d3f799d335e17d45f0803"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Short arms revised hooks",
+      "label": "Rounded muzzle",
       "kind": "generated",
-      "shapeHash": "bd6100f094d396aa066a5bc668d8c80bb66001575589d121afef161716f337f0",
+      "shapeHash": "6613a150cbedc990d04bc6661b0969d3def20a6c297b35cf9966beb8d8247852",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-11T14:09:08.172Z",
+  "updatedAt": "2026-09-11T14:31:05.396Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -116,7 +116,7 @@
       "shell_ear_depth": 15,
       "shell_ear_x": 23,
       "outlet_width": 18,
-      "outlet_height": 5,
+      "outlet_height": 6,
       "outlet_angle": 25,
       "eye_spacing": 17,
       "eye_width": 5.5,
@@ -195,7 +195,7 @@
       "rigid_shell_ear_embed": 4,
       "rigid_shell_tail_curve": 6.5,
       "rigid_shell_tail_tip_radius": 0.585,
-      "rigid_shell_outlet_width_factor": 0.85,
+      "rigid_shell_outlet_width_factor": 0.68,
       "rigid_shell_ear_lower_extension": 3,
       "rigid_shell_ear_root_raise": 2,
       "rigid_shell_ear_thickening": 1.08,
@@ -236,7 +236,10 @@
       "rigid_shell_tail_outward": 2,
       "rigid_shell_forearm_length_ratio": 0.85,
       "rigid_shell_hook_end_extension": 0.5,
-      "rigid_shell_contact_tip_depth": 5.5
+      "rigid_shell_contact_tip_depth": 5.5,
+      "rigid_shell_muzzle_front_round": 8.5,
+      "rigid_shell_muzzle_y": 0.8,
+      "rigid_shell_muzzle_z": 23
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,
