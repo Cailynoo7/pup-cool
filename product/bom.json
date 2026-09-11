@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "059fb4da027543fcb2a87422ffbf76ff75c4f83c6f095d66b32bae6cd5706782",
+  "requirements_digest": "d450de7a3ece49764a476af7415d94802143b34b6ffeb425569d407bb5764bd4",
   "items": [
     {
       "id": "fan",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "B66尾巴下移2 mm，腿根局部柔化参数调整；物料/电子包络未变。臂根和腿根仍有可见接缝，内部功能未实现。"
+  "cad_revision_note": "B72尾根本体坐标(0,33,-33)，尾巴各线性尺寸放大30%；电子及采购物料未变。根部接缝重建失败未采用，现有接缝未消除。"
 }

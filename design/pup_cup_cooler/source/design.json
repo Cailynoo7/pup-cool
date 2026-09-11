@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 66,
-  "sourceHash": "b63bd37b87c5be2048725a3c4612a41d993cdc6fb01d0bc73ca84da67d724685",
+  "buildNumber": 72,
+  "sourceHash": "04045eb046c4c71c0ffe3b5e5d85f47742993f1a1eca8127d18008396ecd3052",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -40,7 +40,7 @@
       "target": "dog_shell",
       "label": "Lower tail local fairings",
       "kind": "generated",
-      "shapeHash": "01b86eb399b5902c4e76d0375f0cfadf7956fea0db3a6be7c10e73e434dd0027",
+      "shapeHash": "31e5a4d19f5a2fa18924893bb69f34a7638f546b25acf9e7adbf38a50d4bb920",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-11T09:55:06.850Z",
+  "updatedAt": "2026-09-11T11:35:31.269Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -125,7 +125,7 @@
       "button_hole_diameter": 8.4,
       "usb_cutout_width": 9.2,
       "usb_cutout_height": 3.6,
-      "shell_tail_radius": 3.5,
+      "shell_tail_radius": 4.55,
       "shell_eye_z": 36.5,
       "shell_mouth_z": 19,
       "shell_seated_body_z": -10,
@@ -181,10 +181,10 @@
       "rigid_shell_arm_extra_raise": 6,
       "rigid_shell_ear_lower_scale": 0.9,
       "rigid_shell_ear_blend_extra": 0.3,
-      "rigid_shell_tail_axis_length": 8,
+      "rigid_shell_tail_axis_length": 10.4,
       "rigid_shell_tail_out_angle": 25,
-      "rigid_shell_tail_root_y": 34,
-      "rigid_shell_tail_root_z": -29,
+      "rigid_shell_tail_root_y": 33,
+      "rigid_shell_tail_root_z": -33,
       "rigid_shell_lower_width": 40,
       "rigid_shell_lower_depth": 32,
       "rigid_shell_lower_height": 24,
@@ -193,8 +193,8 @@
       "rigid_shell_muzzle_depth_factor": 0.8,
       "rigid_shell_muzzle_width_factor": 0.9,
       "rigid_shell_ear_embed": 4,
-      "rigid_shell_tail_curve": 5,
-      "rigid_shell_tail_tip_radius": 0.45,
+      "rigid_shell_tail_curve": 6.5,
+      "rigid_shell_tail_tip_radius": 0.585,
       "rigid_shell_outlet_width_factor": 0.85,
       "rigid_shell_ear_lower_extension": 3,
       "rigid_shell_ear_root_raise": 2,
