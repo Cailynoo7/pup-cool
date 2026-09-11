@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 38,
-  "sourceHash": "256086c1ca70495a5a79e3be611391acac533fba89b13fea9280fbeb839d75fa",
+  "buildNumber": 39,
+  "sourceHash": "630a708d7507dbd5e77d7aa17e3fffe15c4b1487d6fe0c75af183405e224ee33",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "0b64929d125f8509ee235a82bd87fca574f55bea1d792979c9a333269b8b788c"
+          "sha256": "3f7ed942c1421a52744803847a0a68d6cde357e249a8b23225cd54fe1e8ecd8b"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Soft flat sole toes",
+      "label": "Continuous torso hips",
       "kind": "generated",
-      "shapeHash": "769e809be0a03308887796e3bb2e2882417ae1bdc31c1f5e93773f9fd4986df5",
+      "shapeHash": "9c40c62b171341b0ef1356dbbdb35e89c1d103b345b6225db7fb3722b02103d4",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-11T07:17:51.681Z",
+  "updatedAt": "2026-09-11T07:37:51.159Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -128,8 +128,6 @@
       "shell_tail_radius": 3.5,
       "shell_eye_z": 36.5,
       "shell_mouth_z": 19,
-      "shell_toe_groove": 0.7,
-      "shell_seated_lean_deg": 15,
       "shell_seated_body_z": -10,
       "shell_seated_height": 55,
       "shell_seat_z": -40,
@@ -153,8 +151,6 @@
       "rigid_shell_shoulder_y": 14,
       "rigid_shell_shoulder_z": 20,
       "rigid_shell_shoulder_radius": 7,
-      "rigid_shell_arm_bow": 7,
-      "rigid_shell_neck_blend": 1,
       "rigid_shell_root_dx": 3,
       "rigid_shell_root_dy": 9,
       "rigid_shell_root_dz": -12,
@@ -199,28 +195,18 @@
       "rigid_shell_ear_embed": 4,
       "rigid_shell_tail_curve": 5,
       "rigid_shell_tail_tip_radius": 0.45,
-      "rigid_shell_muzzle_edge_round": 4,
       "rigid_shell_outlet_width_factor": 0.85,
       "rigid_shell_ear_lower_extension": 3,
-      "rigid_shell_muzzle_front_round": 8.4,
-      "rigid_shell_muzzle_rim_round": 3.5,
       "rigid_shell_ear_root_raise": 2,
       "rigid_shell_ear_thickening": 1.08,
       "rigid_shell_ear_tip_out": 1,
-      "rigid_shell_outlet_second_factor": 0.85,
       "rigid_shell_ear_root_extra": 1.2,
       "rigid_shell_shoulder_soft": 1.5,
       "rigid_shell_hip_soft_extra": 1,
       "rigid_shell_hip_bulge": 4,
       "rigid_shell_hip_rear_offset": 2,
       "rigid_shell_hip_setback": 1.5,
-      "rigid_shell_hip_bottom_lift": 1,
-      "rigid_shell_toe_scale": 0.8,
-      "rigid_shell_sole_trim": 1,
-      "rigid_shell_foot_root_y": 25,
-      "rigid_shell_foot_root_rise": 4,
-      "rigid_shell_toe_join_round": 0.8,
-      "rigid_shell_foot_root_blend": 1
+      "rigid_shell_hip_bottom_lift": 1
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

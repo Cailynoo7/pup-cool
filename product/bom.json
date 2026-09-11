@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "c964597dafc67006a78b704bb5bbd3d06f9125e609dd4d8a41377512fad1e716",
+  "requirements_digest": "c56583cf9db587bb8cee0a029bddff612349629dcbf7de1764c7a1edf984a9e0",
   "items": [
     {
       "id": "fan",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "Build38保留腰臀及大腿尺寸，脚尖直径缩20%，原抵杯点不变，脚掌平底、脚尖略翘、脚根R1过渡。电子包络与零件选择不变；外观模型尚无内部功能结构。"
+  "cad_revision_note": "按用户要求整个模型恢复B36（当前构建39）；圆润完整后脚、原脚根交界、连续腰臀及原挂杯姿态。电子包络和零件选择不变。内部功能结构未实现。"
 }
