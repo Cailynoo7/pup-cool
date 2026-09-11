@@ -1,0 +1,102 @@
+{
+  "designId": "pup_cup_cooler",
+  "buildNumber": 44,
+  "sourceHash": "7d68f38e8f2dec5534ad0ad290f2439a183755e365b278d0bbbc26db630b36b1",
+  "schemaVersion": 2,
+  "exportId": "export-55f6f168a8fbe1c6f39712de208eaf43",
+  "generatedAt": "2026-09-11T08:17:39.458Z",
+  "designSha256": "b99a189718786bfa5027c603879891121a8cd6671a3ff829a3d12da2a9990159",
+  "role": "product_assembly",
+  "stateHash": "2fc2f0bf06fbd434ca6dfaa9988aed35bf8b455711cf60888e994b4b75ab8d1b",
+  "stateManifest": {
+    "schemaVersion": 2,
+    "designId": "pup_cup_cooler",
+    "role": "product_assembly",
+    "design": {
+      "buildNumber": 44,
+      "sourceHash": "7d68f38e8f2dec5534ad0ad290f2439a183755e365b278d0bbbc26db630b36b1",
+      "designSha256": "4b009c4284b3487c01f9f950e805e3ea2239842550791e4374e252879c106d15",
+      "manifestSha256": "f7b45e92283dc80269520ce88850af528b235af986bdc92d88692b81e211f630",
+      "stepSha256": "be87e4b06576dc3bf66de450eae4f7f9f8143807cecc44d430e9154b4a64e0b7",
+      "pcbReleases": []
+    },
+    "brief": {
+      "path": "design/pup_cup_cooler/README.md",
+      "sha256": "2c8d434b78b252ed418f7787120c9678f9eeba694c1741af7a2b21de8cef38b0"
+    },
+    "requirement": {
+      "artifactContractPath": "product/contract.json",
+      "artifactContractSha256": "acc25452c36f90feb92c6b888fa43b46a2ec8c3159af486347225ae6779a63fd",
+      "designRequirementSha256": "d64933cd22aec576d61750abadfcca760df2d6201d4d42f29f0a5bdd90522fc3",
+      "inputs": []
+    },
+    "delivery": {
+      "target": "manufacturing_handoff",
+      "formats": [
+        "step"
+      ]
+    },
+    "stateHash": "2fc2f0bf06fbd434ca6dfaa9988aed35bf8b455711cf60888e994b4b75ab8d1b"
+  },
+  "buildArtifacts": {
+    "manifestSha256": "f7b45e92283dc80269520ce88850af528b235af986bdc92d88692b81e211f630",
+    "stepSha256": "be87e4b06576dc3bf66de450eae4f7f9f8143807cecc44d430e9154b4a64e0b7"
+  },
+  "exportAlgorithm": {
+    "version": 1,
+    "bootstrapSha256": "2bf557334c52ec5d092ce927635d10591a87b85e6c441c3f4aa3411ff2379a39"
+  },
+  "sourceHashes": {
+    "dog_shell/dog_shell": "489ad61647a9526e53509fd4d1afbe28704035a44f7414b5b9ce09488f0583f6",
+    "reference_mug/reference_mug": "84d0837849307e2f99b8bd4ecb84a813798b762f89e779b25c262fb63957cf14"
+  },
+  "assetHashes": {},
+  "shapeHashes": {
+    "reference_mug": "f41ff8c252638ce655c9adc08ad75862133b317c893a3c6dc643ae7f767f5970",
+    "rigid_shell": "a0c40eb901e1cb7ec68f93f98761ef0fa272f1b833257c22953884d8575ce443"
+  },
+  "runtime": {
+    "manifestHash": "f9c58100b4c663a62714d22560b6653bdd33f8b154e4d3a9827f111185b6a0e0",
+    "pythonVersion": "3.12.13",
+    "build123dVersion": "0.10.0",
+    "ocpVersion": "7.8.1.1.post1",
+    "cadpyHash": "74f250de9b3dff3b5e0b94523625dd13c3710d3f81c487102225650971b064a6"
+  },
+  "artifacts": [
+    {
+      "path": "manufacturing/pup_cup_cooler/releases/export-55f6f168a8fbe1c6f39712de208eaf43/model.step",
+      "role": "model/step",
+      "sha256": "be87e4b06576dc3bf66de450eae4f7f9f8143807cecc44d430e9154b4a64e0b7",
+      "sizeBytes": 2893056
+    }
+  ],
+  "interference": {
+    "summary": "No interference across 1 object pairs.",
+    "counts": {
+      "objects": 2,
+      "pairs": 1,
+      "exact": 0,
+      "cached": 1,
+      "interference": 0,
+      "undeclared": 0,
+      "over_budget": 0,
+      "undetermined": 0
+    },
+    "overlaps": []
+  },
+  "authority": {
+    "version": 1,
+    "algorithm": "hmac-sha256",
+    "keyId": "e3feb410afb165b7f160f3031c5c9e97",
+    "projectId": "3e199da3-6b19-4679-9f0d-b040fc192d39",
+    "receiptPath": "manufacturing/pup_cup_cooler/releases/export-55f6f168a8fbe1c6f39712de208eaf43/receipt.json",
+    "payloadSha256": "5968c5777ad3c8f75a79083962271228613d6bf50504732143e886aa59c7f4ca",
+    "mac": "1d07f78cc3adb59c02141b6147974a09ba066cbd7c1274ad197d0b5b484fe999"
+  },
+  "status": "reviewed",
+  "review": {
+    "reviewId": "review-44-62d03c93-f0b1-4369-bba1-1c2027f08abc",
+    "path": ".work/builds/cad/pup_cup_cooler/reviews/review-44-62d03c93-f0b1-4369-bba1-1c2027f08abc/receipt.json",
+    "sha256": "ccc1add93285c934a3d4216a0a4f62513b950cb2ba20c3138cd499fc3d9e113c"
+  }
+}

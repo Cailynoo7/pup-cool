@@ -16,13 +16,12 @@ shell_hind_spacing=param('shell_hind_spacing',27.0); shell_hind_reach=param('she
 shell_hind_toe_extension=param('shell_hind_toe_extension',12.0); shell_torso_setback=param('shell_torso_setback',1.5); shell_mount_angle=param('shell_mount_angle',25.0)
 def rounded(w,d,h,r):
  b=Box(w,d,h); return fillet(b.edges(),r)
+def on_surface(edge,shape):
+ return min(f.distance_to(Vertex(*edge.position_at(.5))) for f in shape.faces())<1e-5
 rigid_shell_lower_width=param('rigid_shell_lower_width',40.0); rigid_shell_lower_depth=param('rigid_shell_lower_depth',32.0); rigid_shell_lower_height=param('rigid_shell_lower_height',28.0)
 rigid_shell_lower_round=param('rigid_shell_lower_round',12.0); rigid_shell_lower_join=param('rigid_shell_lower_join',2.0)
-rigid_shell_hip_bulge=param('rigid_shell_hip_bulge',4.0)
-rigid_shell_hip_rear_offset=param('rigid_shell_hip_rear_offset',2.0)
-rigid_shell_hip_setback=param('rigid_shell_hip_setback',1.5)
-rigid_shell_hip_bottom_lift=param('rigid_shell_hip_bottom_lift',1.0)
-# One skin from seat to upper torso; no separate thigh or rump blocks.
+rigid_shell_hip_bulge=param('rigid_shell_hip_bulge',4.0); rigid_shell_hip_rear_offset=param('rigid_shell_hip_rear_offset',2.0)
+rigid_shell_hip_setback=param('rigid_shell_hip_setback',1.5); rigid_shell_hip_bottom_lift=param('rigid_shell_hip_bottom_lift',1.0)
 hsections=[]
 for dz,w,d,dy in [(1,18,14,3),(3,32,25,3),(8,rigid_shell_lower_width+rigid_shell_hip_bulge,rigid_shell_lower_depth+1,2),(14,rigid_shell_lower_width+rigid_shell_hip_bulge,rigid_shell_lower_depth+2,1),(20,rigid_shell_lower_width+2,rigid_shell_lower_depth+1,0),(26,torso_width+2,torso_depth*.64,0),(32,torso_width,torso_depth*.64,0),(40,torso_width,torso_depth*.64,0),(44,torso_width,torso_depth*.64,0),(50,torso_width-4,torso_depth*.56,0),(56,torso_width-16,torso_depth*.32,0)]:
  z=shell_seat_z+dz-rigid_shell_hip_bottom_lift*max(0,(8-dz)/7)
@@ -35,7 +34,12 @@ rigid_shell_muzzle_depth_factor=param('rigid_shell_muzzle_depth_factor',0.8); ri
 md=muzzle_depth*rigid_shell_muzzle_depth_factor; muzzle_shift=muzzle_depth-md
 rigid_shell_outlet_width_factor=param('rigid_shell_outlet_width_factor',0.85)
 muzzle=Pos(0,-1+muzzle_shift/2,23)*rounded(muzzle_width*rigid_shell_muzzle_width_factor,md,muzzle_height,min(8,md/2-0.1))
-shell=head+body+muzzle
+rigid_shell_neck_blend=param('rigid_shell_neck_blend',2.0)
+neck=head+body
+neck_edges=[e for e in neck.edges() if on_surface(e,head) and on_surface(e,body)]
+assert len(neck_edges)==16
+neck=fillet(neck_edges,rigid_shell_neck_blend)
+shell=neck+muzzle
 MUG_R=40.0; MUG_OUTER=43.5 # project reference mug
 rr=min(shell_hind_width,shell_hind_height)/2; ss=shell_hind_reach+shell_hind_toe_extension-2*rr
 foot_y=shell_hind_y-shell_hind_toe_extension/2; fz=shell_seat_z+rr; ay=radians(shell_mount_angle)
@@ -60,14 +64,14 @@ rigid_shell_ear_cushion_round=param('rigid_shell_ear_cushion_round',5.8)
 rigid_shell_arm_raise_angle=param('rigid_shell_arm_raise_angle',15.0); rigid_shell_hook_curl_reduction=param('rigid_shell_hook_curl_reduction',0.4)
 rigid_shell_ear_root_blend=param('rigid_shell_ear_root_blend',0.6); rigid_shell_ear_end_round=param('rigid_shell_ear_end_round',0.8); rigid_shell_ear_top_x=param('rigid_shell_ear_top_x',16.0)
 rigid_shell_arm_extra_raise=param('rigid_shell_arm_extra_raise',6.0); rigid_shell_ear_lower_scale=param('rigid_shell_ear_lower_scale',0.9); rigid_shell_ear_blend_extra=param('rigid_shell_ear_blend_extra',0.3)
-rigid_shell_ear_embed=param('rigid_shell_ear_embed',4.0)
-rigid_shell_ear_lower_extension=param('rigid_shell_ear_lower_extension',3.0)
-rigid_shell_ear_root_raise=param('rigid_shell_ear_root_raise',2.0)
-rigid_shell_ear_thickening=param('rigid_shell_ear_thickening',1.08)
-rigid_shell_ear_tip_out=param('rigid_shell_ear_tip_out',1.0)
-rigid_shell_ear_root_extra=param('rigid_shell_ear_root_extra',1.2)
-rigid_shell_shoulder_soft=param('rigid_shell_shoulder_soft',1.5)
-rigid_shell_hip_soft_extra=param('rigid_shell_hip_soft_extra',1.0)
+rigid_shell_ear_embed=param('rigid_shell_ear_embed',4.0); rigid_shell_ear_lower_extension=param('rigid_shell_ear_lower_extension',3.0)
+rigid_shell_ear_root_raise=param('rigid_shell_ear_root_raise',2.0); rigid_shell_ear_thickening=param('rigid_shell_ear_thickening',1.08)
+rigid_shell_ear_tip_out=param('rigid_shell_ear_tip_out',1.0); rigid_shell_ear_root_extra=param('rigid_shell_ear_root_extra',1.2)
+rigid_shell_shoulder_soft=param('rigid_shell_shoulder_soft',1.5); rigid_shell_hip_soft_extra=param('rigid_shell_hip_soft_extra',1.0)
+rigid_shell_arm_root_y_factor=param('rigid_shell_arm_root_y_factor',1.56)
+rigid_shell_arm_root_z_factor=param('rigid_shell_arm_root_z_factor',1.56)
+rigid_shell_cap_blend=param('rigid_shell_cap_blend',1.0)
+rigid_shell_wrist_blend=param('rigid_shell_wrist_blend',1.0)
 r=rigid_shell_hook_radius*rigid_shell_limb_thickness_factor; br=rigid_shell_hook_bend_radius-rigid_shell_hook_curl_reduction; bs=rigid_shell_hook_bend_start
 phi=radians(rigid_shell_arm_raise_angle+rigid_shell_arm_extra_raise)
 target_drop=(rigid_shell_hook_tip_drop+rigid_shell_hook_radius)*rigid_shell_hook_drop_ratio
@@ -95,13 +99,28 @@ for s in (-1,):
  hook=sweep(Plane(origin=start,z_dir=path.tangent_at(0))*Circle(r),path=path)+Pos(path.position_at(1))*Sphere(r)+Pos(start)*Sphere(r)
  wrist=(mount.inverse()*Vertex(*start)).center(); root_world=start-path.tangent_at(0)*rigid_shell_straight_root_reach
  shoulder=(mount.inverse()*Vertex(*root_world)).center(); sr=(rigid_shell_shoulder_radius-rigid_shell_root_radius_reduction)*rigid_shell_limb_thickness_factor
- spine=Line(wrist,shoulder); sections=[]
- for t in [0,0.33,0.7,1]: sections.append(Plane(origin=spine.position_at(t),z_dir=spine.tangent_at(t))*Circle(r+(sr-r)*t))
- arm=loft(sections)+Pos(shoulder)*Sphere(sr)
+ spine=Line(wrist,shoulder)
  pivot=Vector(MUG_R*sin(theta),-40+MUG_R*cos(theta),0)
  tilt=Pos(pivot)*Rot(Z=-degrees(theta))*Rot(X=degrees(phi))*Rot(Z=degrees(theta))*Pos(-pivot)
- final_arm=mount.inverse()*tilt*mount*arm; upper=mount.inverse()*tilt*(mount*arm+hook)
- final_root=(mount.inverse()*tilt*mount*Vertex(*shoulder)).center(); roots.extend([final_root,Vector(-final_root.X,final_root.Y,final_root.Z)])
+ transform=mount.inverse()*tilt*mount
+ final_root=(transform*Vertex(*shoulder)).center(); roots.extend([final_root,Vector(-final_root.X,final_root.Y,final_root.Z)])
+ def yz_matrix(center,fy,fz):
+  return Matrix([[1,0,0,0],[0,fy,0,center.Y*(1-fy)],[0,0,fz,center.Z*(1-fz)],[0,0,0,1]])
+ sections=[]
+ for t in [0,.2,.4,.65,.85,1]:
+  center=(transform*Vertex(*spine.position_at(t))).center()
+  profile=transform*(Plane(origin=spine.position_at(t),z_dir=spine.tangent_at(t))*Circle(r+(sr-r)*t))
+  blend=max(0,(t-.2)/.8); blend=blend*blend*(3-2*blend)
+  sections.append(profile.transform_geometry(yz_matrix(center,1+(rigid_shell_arm_root_y_factor-1)*blend,1+(rigid_shell_arm_root_z_factor-1)*blend)))
+ cap=(Pos(final_root)*Sphere(sr)).transform_geometry(yz_matrix(final_root,rigid_shell_arm_root_y_factor,rigid_shell_arm_root_z_factor))
+ final_arm=loft(sections)+cap
+ cap_edges=[e for e in final_arm.edges() if e.geom_type==GeomType.BSPLINE and on_surface(e,cap)]
+ final_arm=fillet(cap_edges,rigid_shell_cap_blend)
+ final_hook=mount.inverse()*tilt*hook
+ upper=final_arm+final_hook
+ wrist_edges=[e for e in upper.edges() if on_surface(e,final_hook) and on_surface(e,final_arm)]
+ assert len(wrist_edges)==4
+ upper=fillet(wrist_edges,rigid_shell_wrist_blend)
  assert final_arm.distance_to(head)>0.5
  assert abs((mount*upper).bounding_box().min.Z+target_drop)<0.0001
  arms.extend([final_arm,final_arm.mirror(Plane.YZ)]); uppers.extend([upper,upper.mirror(Plane.YZ)])
@@ -124,9 +143,6 @@ for x in (-7,0,7):
 p=Plane(origin=(0,shell_head_y+17,-4),x_dir=(1,0,0),z_dir=(0,-1,0)); shell=shell-extrude(p*Circle(button_hole_diameter/2),amount=8)
 p=Plane(origin=(0,shell_head_y+5,shell_seat_z-1)); shell=shell-extrude(p*SlotOverall(usb_cutout_width,usb_cutout_height),amount=7)
 for upper in uppers: shell=shell+upper
-shoulder_edges=[e for e in shell.edges() if e.geom_type==GeomType.BSPLINE and abs(e.center().X)>10 and 3<e.center().Z<6 and 15<e.center().Y<18 and any(e.distance_to(u)<1e-5 for u in uppers)]
-assert len(shoulder_edges)==2
-shell=fillet(shoulder_edges,rigid_shell_shoulder_soft)
 for ear in ears: shell=shell+ear
 assert len(shell.solids())==1 and shell.is_valid
 assert abs(uppers[0].volume-uppers[1].volume)<1e-6
@@ -135,4 +151,4 @@ wall=Pos(0,-40,-35)*Cylinder(MUG_OUTER,70)
 for foot in feet:
  assert (mount*foot).distance_to(wall)<0.0001
  assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
-publish('rigid_shell',shell,'Continuous torso hips')
+publish('rigid_shell',shell,'Fuller roots soft neck')
