@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "12b25ca07f7c42aa51b23475fc97642b14fd04ac2add44e767d6648dde228f8d",
+  "requirements_digest": "05aee44a63c313002ffbf1e31d3ef967bcf8a242e931d38721c071cf50ff5ffe",
   "items": [
     {
       "id": "fan",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "B73尾巴向外移2 mm，上臂主体改三次放样，臀底边R0.8；物料及电子包络未变。根部细碎分片仍在；外观模型无内部功能结构。"
+  "cad_revision_note": "双下臂缩短15%及逆X挂杯需求已记录，物料身份/电子包络不变。挂杯旋转方向与爪尖勾入深度的取舍待用户选择。仅完成计算候选，正式CAD/STEP仍为B77；不能把候选接触解当作稳定性验证。"
 }

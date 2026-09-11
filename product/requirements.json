@@ -229,7 +229,28 @@
     "hip_bottom_surface_refinement": {
       "value": "优化屁股底端的曲面平滑度，保持完整圆润后脚。",
       "source": "user"
+    },
+    "lower_arm_shortening": {
+      "value": {
+        "both_sides_percent": 15
+      },
+      "source": "user"
+    },
+    "lower_arm_length_definition": {
+      "value": "下臂按爪钩前的直线中心线段解释：11 mm缩至9.35 mm；上臂、腕端连接点、爪钩弯曲及截面粗细保持。该定义为本次计算默认。",
+      "source": "default"
+    },
+    "mount_rotation_revision": {
+      "value": "缩短下臂后，小狗整体沿X轴逆向旋转，角度由模型和双脚抵杯壁、双爪勾杯沿的状态计算；目标为提高挂杯稳定性。",
+      "source": "user"
     }
   },
-  "open_questions": []
+  "open_questions": [
+    {
+      "id": "mount_pose_priority",
+      "question": "下臂缩短后，优先保持X逆向旋转，还是保留原勾入深度；是否允许调整爪钩形状？",
+      "reason": "固定爪钩形状时，保持5.5 mm勾入求得X角27.094°（正向），并发现0.359 mm³身体穿插；逆转2°无显著穿插但勾入仅1.703 mm，不能宣称稳定性提升。",
+      "owner": "user"
+    }
+  ]
 }
