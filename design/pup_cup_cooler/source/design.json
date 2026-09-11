@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 53,
-  "sourceHash": "4a6e4e7c630d95bd16e82c255f09b2734b9b386cd699d1307ce2e5c661810e3c",
+  "buildNumber": 55,
+  "sourceHash": "1e48f60905748187a8ae809fd1512818ad472a62ba6d2a99f94884bab200638b",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -40,7 +40,7 @@
       "target": "dog_shell",
       "label": "Locally faired limb roots",
       "kind": "generated",
-      "shapeHash": "c8ef8cf8b2535ee7f8c26f09a796e90c0cbbdd4e73f6ce306327d89b8f170078",
+      "shapeHash": "af25b3ad728b94c2f269b3700fec42ac49e148780f38db9823504b845221a5cf",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-11T08:57:58.283Z",
+  "updatedAt": "2026-09-11T09:16:49.180Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -222,14 +222,14 @@
       "rigid_shell_leg_fair_depth": 24,
       "rigid_shell_leg_fair_height": 13,
       "rigid_shell_leg_fair_span": 0.8,
-      "rigid_shell_fair_inset": 0.03,
+      "rigid_shell_fair_inset": 0.2,
       "rigid_shell_fair_embed": 1.2,
       "rigid_shell_arm_fair_inner_x": 14,
       "rigid_shell_arm_fair_outer_x": 21.2,
       "rigid_shell_arm_fair_radius": 11,
       "rigid_shell_leg_fair_start_y": 0,
       "rigid_shell_leg_fair_end_y": 28,
-      "rigid_shell_leg_fair_radius": 13
+      "rigid_shell_leg_fair_radius": 11
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,
