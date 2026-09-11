@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 72,
-  "sourceHash": "04045eb046c4c71c0ffe3b5e5d85f47742993f1a1eca8127d18008396ecd3052",
+  "buildNumber": 73,
+  "sourceHash": "e6a85d0309d3ac2d4ae5e103d44da85b3d8e8aac1944626955e0e35aa1936706",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "492d202e4f76ebf65d90339cc3d40951d5340dde2ad72c48b19bf967297593e4"
+          "sha256": "f8fa1b6de99cc5aa72f79954db106c2279669565ee790b58ec9c4c31668ad62f"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Lower tail local fairings",
+      "label": "Refined arm and seat",
       "kind": "generated",
-      "shapeHash": "31e5a4d19f5a2fa18924893bb69f34a7638f546b25acf9e7adbf38a50d4bb920",
+      "shapeHash": "fd3fc6b03a06bc631eea97a23ad481145f7d54c40179b002bc07e6ae39e7bec1",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-11T11:35:31.269Z",
+  "updatedAt": "2026-09-11T12:20:13.816Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -231,7 +231,9 @@
       "rigid_shell_leg_fair_end_y": 28,
       "rigid_shell_leg_fair_radius": 11,
       "rigid_shell_fair_trim_radial_margin": 0.3,
-      "rigid_shell_fair_trim_end_margin": 0.5
+      "rigid_shell_fair_trim_end_margin": 0.5,
+      "rigid_shell_bottom_edge_soft": 0.8,
+      "rigid_shell_tail_outward": 2
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

@@ -18,6 +18,16 @@ def rounded(w,d,h,r):
  b=Box(w,d,h); return fillet(b.edges(),r)
 def on_surface(edge,shape):
  return min(f.distance_to(Vertex(*edge.position_at(.5))) for f in shape.faces())<1e-5
+# Cubic interpolation of the accepted arm sections; no additional root fillet.
+from OCP.BRepOffsetAPI import BRepOffsetAPI_ThruSections
+def fair_loft(profiles):
+ builder=BRepOffsetAPI_ThruSections(True,False,1e-6)
+ builder.SetMaxDegree(3)
+ for profile in profiles: builder.AddWire(profile.faces()[0].outer_wire().wrapped)
+ builder.Build()
+ result=Solid(builder.Shape())
+ assert result.is_valid
+ return result
 rigid_shell_lower_width=param('rigid_shell_lower_width',40.0); rigid_shell_lower_depth=param('rigid_shell_lower_depth',32.0); rigid_shell_lower_height=param('rigid_shell_lower_height',28.0)
 rigid_shell_lower_round=param('rigid_shell_lower_round',12.0); rigid_shell_lower_join=param('rigid_shell_lower_join',2.0)
 rigid_shell_hip_bulge=param('rigid_shell_hip_bulge',4.0); rigid_shell_hip_rear_offset=param('rigid_shell_hip_rear_offset',2.0)
@@ -28,6 +38,10 @@ for dz,w,d,dy in [(1,18,14,3),(3,32,25,3),(8,rigid_shell_lower_width+rigid_shell
  cy=shell_head_y+shell_torso_setback+dy*rigid_shell_hip_rear_offset/2+rigid_shell_hip_setback*min(1,max(0,(-z-8)/12))
  hsections.append(Plane(origin=(0,cy,z))*RectangleRounded(w,d,min(w,d)*0.43))
 body=loft(hsections)
+# Soften only the bottom-cap edge, not the limb-to-body junctions or feet.
+rigid_shell_bottom_edge_soft=param('rigid_shell_bottom_edge_soft',0.8)
+bottom_edges=[e for e in body.edges() if abs(e.bounding_box().min.Z-shell_seat_z)<1e-5 and abs(e.bounding_box().max.Z-shell_seat_z)<1e-5]
+body=fillet(bottom_edges,rigid_shell_bottom_edge_soft)
 rigid_shell_head_narrowing=param('rigid_shell_head_narrowing',6.0); rigid_shell_head_round=param('rigid_shell_head_round',17.8)
 head=Pos(0,shell_head_y,shell_head_z)*rounded(head_width-rigid_shell_head_narrowing,head_depth,head_height,rigid_shell_head_round)
 rigid_shell_muzzle_depth_factor=param('rigid_shell_muzzle_depth_factor',0.8); rigid_shell_muzzle_width_factor=param('rigid_shell_muzzle_width_factor',0.9)
@@ -113,7 +127,7 @@ for s in (-1,):
   blend=max(0,(t-.2)/.8); blend=blend*blend*(3-2*blend)
   sections.append(profile.transform_geometry(yz_matrix(center,1+(rigid_shell_arm_root_y_factor-1)*blend,1+(rigid_shell_arm_root_z_factor-1)*blend)))
  cap=(Pos(final_root)*Sphere(sr)).transform_geometry(yz_matrix(final_root,rigid_shell_arm_root_y_factor,rigid_shell_arm_root_z_factor))
- final_arm=loft(sections)+cap
+ final_arm=fair_loft(sections)+cap
  cap_edges=[e for e in final_arm.edges() if e.geom_type==GeomType.BSPLINE and on_surface(e,cap)]
  final_arm=fillet(cap_edges,rigid_shell_cap_blend)
  final_hook=mount.inverse()*tilt*hook
@@ -169,7 +183,8 @@ for axis,c,a0,a1,cap_limit,span in [('x',(0,roots[1].Y,roots[1].Z),rigid_shell_a
 rigid_shell_tail_axis_length=param('rigid_shell_tail_axis_length',8.0); rigid_shell_tail_out_angle=param('rigid_shell_tail_out_angle',25.0)
 rigid_shell_tail_root_y=param('rigid_shell_tail_root_y',34.0); rigid_shell_tail_root_z=param('rigid_shell_tail_root_z',-29.0)
 rigid_shell_tail_curve=param('rigid_shell_tail_curve',5.0); rigid_shell_tail_tip_radius=param('rigid_shell_tail_tip_radius',0.45)
-tstart=Vector(0,rigid_shell_tail_root_y,rigid_shell_tail_root_z); tend=tstart+Vector(0,rigid_shell_tail_curve,rigid_shell_tail_axis_length)
+rigid_shell_tail_outward=param('rigid_shell_tail_outward',2.0)
+tstart=Vector(0,rigid_shell_tail_root_y+rigid_shell_tail_outward,rigid_shell_tail_root_z); tend=tstart+Vector(0,rigid_shell_tail_curve,rigid_shell_tail_axis_length)
 tpath=Bezier(tstart,tstart+Vector(0,0,rigid_shell_tail_axis_length*.65),tend); tsections=[]
 for t,scale in [(0,1),(.35,.9),(.7,.5),(1,rigid_shell_tail_tip_radius/shell_tail_radius)]: tsections.append(Plane(origin=tpath.position_at(t),z_dir=tpath.tangent_at(t))*Circle(shell_tail_radius*scale))
 tail=loft(tsections)+Pos(tstart)*Sphere(shell_tail_radius)+Pos(tend)*Sphere(rigid_shell_tail_tip_radius)
@@ -189,4 +204,4 @@ wall=Pos(0,-40,-35)*Cylinder(MUG_OUTER,70)
 for foot in feet:
  assert (mount*foot).distance_to(wall)<0.0001
  assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
-publish('rigid_shell',shell,'Lower tail local fairings')
+publish('rigid_shell',shell,'Refined arm and seat')

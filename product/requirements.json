@@ -150,11 +150,11 @@
       "source": "user"
     },
     "ear_arm_alignment_interpretation": {
-      "value": "单侧前肢建模后镜像；抬转总角21度，爪尖沿下5.5 mm保持。耳下段截面缩至90%，耳根局部圆角0.9 mm。尾轴长8 mm、含圆端总长15 mm，向后外侧倾25度。",
+      "value": "单侧前肢建模后镜像；抬转总角21度，爪尖沿下5.5 mm保持。尾轴长10.4 mm、外弯量6.5 mm、根半径4.55 mm、尖半径0.585 mm，尾巴本体坐标起点(0,35,-33)。",
       "source": "default"
     },
     "tail_refinement": {
-      "value": "尾根沿臀部外表面向屁股底部移低，即当前侧视图偏右下方，不是沿单一Z轴平移；以新尾根为基准将长度和粗细整体放大30%。",
+      "value": "保留沿臀部移低后的尾巴高度和放大30%的大小，尾巴向屁股外伸出一点，避免陷入臀部。",
       "source": "user"
     },
     "muzzle_refinement": {
@@ -169,7 +169,7 @@
       "source": "user"
     },
     "sculpture_interpretation": {
-      "value": "B72尾根沿臀部下移，尾巴各线性尺寸为B66的1.3倍。臂根及腿根仍保留B66过渡及可见边界；分离截面平滑并集方案未能放样成有效实体，未采用。不新增整圈倒圆，不采用圆柱窗口修剪。",
+      "value": "上臂主体放样由五次改为三次，保持六个截面位置与臂根Y/Z因子1.56；根部细碎分片仍存在，不宣称完成整体重新布线。臀底仅柔化原底面边缘R0.8 mm，原腰臀主曲面与后脚保持。尾根本体Y方向外移2 mm，尾巴大小及Z位置保持。",
       "source": "default"
     },
     "mouth_only_refinement": {
@@ -199,7 +199,7 @@
       "source": "default"
     },
     "limb_join_softening": {
-      "value": "改用局部曲面重构处理臂根与躯干、腿根与躯干接缝，不再重复整圈倒圆；保留坐姿和挂杯位置",
+      "value": "当前手臂根部与躯干的衔接造型可以，在此造型基础上优化上臂和根部衔接处的布线；不重复根部整圈倒圆，不采用圆柱窗口修剪，保留坐姿和挂杯位置。",
       "source": "user"
     },
     "hind_foot_refinement": {
@@ -217,10 +217,18 @@
     "tail_root_position_mm": {
       "value": [
         0,
-        33,
+        35,
         -33
       ],
       "source": "default"
+    },
+    "tail_outward_shift_mm": {
+      "value": 2,
+      "source": "default"
+    },
+    "hip_bottom_surface_refinement": {
+      "value": "优化屁股底端的曲面平滑度，保持完整圆润后脚。",
+      "source": "user"
     }
   },
   "open_questions": []
