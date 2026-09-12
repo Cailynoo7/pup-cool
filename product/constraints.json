@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "ready",
+  "status": "draft",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -37,11 +37,12 @@
     "inlet_location": "rear_of_head",
     "outlet_location": "mouth",
     "outlet_slot_mm": {
-      "w": 18,
-      "h": 5
+      "w": 12.24,
+      "h": 6
     },
     "jet_down_angle_deg": 25,
-    "minimum_air_gap_around_inlet_mm": 3
+    "minimum_air_gap_around_inlet_mm": 3,
+    "outlet_slot_source": "B103实际模型及requirements.outlet_width_refinement；原18×5为旧概念尺寸"
   },
   "battery": {
     "format": "14500",
@@ -81,7 +82,7 @@
     "production_pads": "cleanable silicone"
   },
   "manufacturing": {
-    "prototype": "FDM with shell split near sagittal/underside seam; functional surfaces oriented upward where possible",
+    "prototype": "完整前壳加背面维护盖，分缝避开正脸、胸腹及杯沿承力区；待内腔和拆装路径确定后建模",
     "production": "injection molded two-part rigid shell with separate soft pads and maintenance cover",
     "minimum_rigid_wall_mm": 2.0,
     "shell_fit_clearance_per_side_mm": 0.25
@@ -102,6 +103,12 @@
     {
       "id": "battery_thermal",
       "mitigation": "0.5 A default charge current and temperature validation inside closed shell"
+    },
+    {
+      "id": "functional_interfaces_missing",
+      "mitigation": "确认风机几何接口、电池装配形式及板件架构；细项见assembly-interface-draft.json，不从方盒包络臆造实物接口。"
     }
-  ]
+  ],
+  "assembly_interface_draft": "product/assembly-interface-draft.json",
+  "functional_assembly_ready": false
 }

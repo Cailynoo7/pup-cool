@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "status": "ready",
-  "bom_ready": true,
-  "requirements_digest": "f7a24491a802f9b38e08dbaac66ff0bf516c32e900ab749bdd13f524521c7a6d",
+  "status": "draft",
+  "bom_ready": false,
+  "requirements_digest": "2b9944462fbae7a668a1b1f42ea314e94132b7588d2b5ca90bac20a81d672b05",
   "items": [
     {
       "id": "fan",
@@ -30,7 +30,9 @@
           "d": 25,
           "h": 10
         },
-        "location": "head"
+        "location": "head",
+        "assembly_interface_status": "unresolved_for_functional_cavity",
+        "interface_draft": "product/assembly-interface-draft.json"
       },
       "part_identity": "148ab77486f6fd79"
     },
@@ -60,7 +62,9 @@
           "length": 51.5
         },
         "location": "torso",
-        "orientation": "沿本体直立躯干轴线，挂杯时随整个外壳倾转；内部安装尚待验证"
+        "orientation": "沿本体直立躯干轴线，挂杯时随整个外壳倾转；内部安装尚待验证",
+        "assembly_interface_status": "unresolved_for_functional_cavity",
+        "interface_draft": "product/assembly-interface-draft.json"
       },
       "part_identity": "d02e2683fde4b88d"
     },
@@ -90,7 +94,9 @@
           "d": 16,
           "h": 5
         },
-        "location": "直立本体背部；整体挂杯旋转，底部端口与板卡安装仍待验证"
+        "location": "直立本体背部；整体挂杯旋转，底部端口与板卡安装仍待验证",
+        "assembly_interface_status": "unresolved_for_functional_cavity",
+        "interface_draft": "product/assembly-interface-draft.json"
       },
       "part_identity": "6f97fd7b02ad3186"
     },
@@ -147,9 +153,35 @@
       "part_identity": "ae9c90ec8983faae"
     }
   ],
-  "unresolved_items": [],
-  "supply_risks": [
-    "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
+  "unresolved_items": [
+    {
+      "id": "fan_mechanical_interface",
+      "component_refs": [
+        "fan"
+      ],
+      "design_critical": true,
+      "description": "实际风壳外形、吸入口、侧出口和压持/固定界面未确定；25×25×10包络不足以制作密封风道。"
+    },
+    {
+      "id": "battery_assembly_variant",
+      "component_refs": [
+        "battery"
+      ],
+      "design_critical": true,
+      "description": "带引线电池包或电芯加电池座未确定，需要包含端子的完整装配包络。"
+    },
+    {
+      "id": "control_board_architecture",
+      "component_refs": [
+        "control_board"
+      ],
+      "design_critical": true,
+      "description": "控制板为未实现的定制包络，需确定定制板/模块方案和USB-C、按钮、固定与接插件接口。"
+    }
   ],
-  "cad_revision_note": "B99后脑8个7×2 mm胶囊口，圆心本体XZ=(0,29)，分布半径8.5 mm，间隔45°。保持B98臀腿R1.7及B97脚掌和整体姿态。电子物料不变；尚未实现内部风道。"
+  "supply_risks": [
+    "当前规格行不是已验证实物型号；缺项是风道/端子/板件接口，不是采购价格或库存。",
+    "已对B103进行临时包络空间试算，列出的直放布局不满足安装或壁厚要求；不据此断言所有布局不可行。"
+  ],
+  "cad_revision_note": "B103外形保持。本轮进入功能装配前置接口补全；完整前壳加背面维护盖已确认，实际内腔及零件装配尚未建模。"
 }

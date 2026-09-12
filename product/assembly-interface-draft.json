@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "scope": "B103功能内腔与装配的前置硬件接口；不是已建模或已验证装配",
+  "baseline": {"design_id":"pup_cup_cooler","build_number":103,"source_hash":"caf36c5fbe2b677bcb6961d94d5d036002c5029241817b519d6cf36b17c8f93a","geometry_modified":false},
+  "coordinate_frame": "B103小狗本体：X左右，Y向背后，Z向头顶；全部尺寸mm，随整狗挂杯变换",
+  "requirements": {
+    "exterior": {"value":"以B103外形为基础，保持脸鼻耳、臂根比例、前爪、后脚及挂杯姿态，不以整体放大解决内部空间问题","source":"user"},
+    "shell_split": {"value":"完整前壳加背面维护盖；不沿正脸或胸腹中线分割","source":"user"},
+    "rear_access": {"value":"维护开口覆盖后脑风机区和背部电子区；优先一体后盖，若颈部瓶颈妨碍拆装再评估分成后脑盖和背盖，不改变前壳连续外观","source":"default"},
+    "wall_target_mm": {"value":2.2,"source":"default"},
+    "minimum_general_wall_mm": {"value":2.0,"source":"default"},
+    "split_clearance_per_side_mm": {"value":0.25,"source":"default"},
+    "load_paths": {"value":"前爪至肩部、后脚至臀部承力区保留在固定前壳；盖与盖边不得切断承力区","source":"default"}
+  },
+  "items": [
+    {"bom_id":"fan","quantity":1,"current_envelope_mm":[25,25,10],"status":"interface_unresolved","missing":["真实风壳外形和外伸耳位","吸入口直径及位置","侧向出风口截面、方向和位置","可压持区域与引线出口"],"candidate_layout":{"source":"default","center_local_mm":[0,17,30.5],"axis_aligned_envelope_xyz_mm":[25,10,25],"status":"rejected_for_direct_rectangular_cavity","reason":"26×11×26预留腔距现有表面最小0.2609008213 mm，低于壁厚目标；需真实圆角/蜗壳轮廓及重新排布"},"retention_proposal":{"value":"独立可拆风机托架，避开吸入口和侧出口压持，密封适配件连接嘴部风道；不得凭包络编造安装孔","source":"default"}},
+    {"bom_id":"battery","quantity":1,"current_envelope_mm":{"diameter":14.6,"length":51.5},"status":"assembly_variant_unresolved","missing":["带引线电池包或可拆电芯加电池座","完整装配包络包括端子、保护板、绝缘层及连接器"],"candidate_layout":{"source":"default","center_local_mm":[0,16,-10],"axis":"Z","status":"rejected_at_this_position","outside_current_solid_volume_mm3":51.9993328089},"reservation_only":{"source":"default","diameter_mm":15.6,"length_mm":55.5,"not_vendor_spec":true,"status":"not_fit_verified"},"retention_proposal":{"value":"从背部装入可拆托架，优先供应商预制带引线电池包，固定不依靠电池受压；不把外形缩小当作解决手段","source":"default"}},
+    {"bom_id":"control_board","quantity":1,"current_envelope_mm":[36,16,5],"status":"board_architecture_unresolved","missing":["定制板还是现有模块","板边留空/固定界面","USB-C连接器和按钮位置","接插件及线缆拔插包络"],"candidate_layout":{"source":"default","center_local_mm":[0,28,-13],"axis_aligned_envelope_xyz_mm":[16,5,36],"status":"rejected_at_this_position","outside_current_solid_volume_mm3":277.0884720466},"alternative_layout":{"source":"default","center_local_mm":[11.5,18,-14],"reservation_xyz_mm":[6,17,37],"outside_current_solid_volume_mm3":0,"minimum_distance_to_current_surface_mm":1.3070672256,"status":"contained_but_below_wall_target_not_selected"},"retention_proposal":{"value":"板卡与外露USB-C安装在固定前壳/可拆内托架，不让维护盖拉扯USB线；背部按钮由独立机构或小板实现，具体接口随板型冻结","source":"default"}}
+  ],
+  "airflow_design": {"source":"default","path":"后脑8胶囊口→进风静压腔→风机吸入口→侧出口密封转接→独立嘴部风道","isolation":"风道与电池/电路舱分离，不能把整个躯干空腔当风道","keep_existing_mouth_opening_mm":[12.24,6],"inlet_spacing_target_mm":3,"verification_needed":["装配后进出风连通且不短路回流","密封件与后盖接缝关系","风机性能及实物风量，不由空腔容积推断"]},
+  "assembly_order_proposal": ["从背部开口安装嘴部风道与风机托架","安装固定前壳上的USB-C组件或带USB-C的内托架","放入电池托架与板件托架，连接线束并固定应力释放","核查旋转件和线缆、盖缝无干涉","安装后盖并保留可无损拆卸能力"],
+  "readiness": {"appearance_baseline_valid":true,"hardware_interfaces_ready":false,"cavity_geometry_created":false,"assembly_fit_verified":false,"print_parts_created":false},
+  "lookup_evidence": {"cad_catalog":"返回的轴承/紧固件候选均不是2510离心风机，全部不采用","step_parts":"2510 blower检索0条","electrical_catalog":"返回电容和晶振，均为不相关结果，不采用任何供应商代码","web_search":"本轮原生网页检索未返回可用厂商图纸；未将不可达/无结果本身作为设计阻碍"},
+  "risks": [{"id":"nominal_vs_real","detail":"2510并不能确定蜗壳出风口或孔位；假编号是设计规格，不是经验证的制造商型号"},{"id":"layout_not_proof_of_impossibility","detail":"这里只否定列出的试摆，未穷举布局；现有按钮/USB/嘴部盲槽也会影响布尔余量，不能据此判定B103整体无法安装"},{"id":"closure_not_frozen","detail":"暂定后向可拆紧固与定位台阶；螺钉、嵌件和柱位需在空间布局确定后用标准组件确定，未建模"}]
+}

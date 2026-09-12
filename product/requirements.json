@@ -93,8 +93,8 @@
       "source": "default"
     },
     "serviceability": {
-      "value": "上下壳隐藏卡扣与后部维护盖组合；电池、风机和控制板可在不破坏外壳的情况下更换",
-      "source": "default"
+      "value": "以B103外形为基础采用完整前壳加背面维护盖，开展风机、电池、控制板内腔与装配设计；从背面无损拆装，不沿正脸或胸腹中线分割。",
+      "source": "user"
     },
     "prototype_envelope_mm": {
       "value": {
