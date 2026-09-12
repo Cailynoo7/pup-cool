@@ -1,0 +1,16 @@
+{
+ "schema_version":1,
+ "date":"2026-09-12",
+ "status":"evidence_review_complete_three_speed_unverified",
+ "bom_ready":false,
+ "items":[],
+ "requirement":{"value":"保留三档要求，不修改需求或冻结结构","source":"user"},
+ "sources":[{"model":"UB3H3-700","path":"product/references/SUNON-UB3H3-700-D01000931F-00-ed10.pdf","pages":[3,5,6],"review":"product/sunon17-interface-review.json"},{"model":"UB3H3-500B","path":"product/references/SUNON-UB3H3-500B-ed4.pdf","url":"https://www.sunon.com/PROSEARCH_FILES/%28D01002160F-00%29-4.pdf","sha256":"2ca1d6c629b352d3e11a050c34fe98c186fb7e08863bb169e502bfd9bdf75320","spec":"D01002160F-00","edition":4,"revision_date_printed":"02.01.2023","release_stamp":"2023.03.01","visually_inspected_pages":[1,5,6,7]}],
+ "findings":[{"method":"power_or_ground_PWM","verdict":"explicitly_prohibited","evidence":"UB3H3-700 p6; UB3H3-500B p7 note7"},{"method":"third_wire_PWM_input_on_UB3H3_500B","verdict":"not_a_control_input","evidence":"p5 yellow third wire; p6 F Type Frequency Generator, FG Output transistor and user pullup. Feedback only; do not drive this output."},{"method":"three_regulated_DC_voltage_levels","verdict":"not_manufacturer_approved_by_acquired_documents","evidence":"Operating voltage range is not a three-speed control specification. No approved voltage-speed points, transients or low-speed startup across conditions established."},{"method":"custom_manufacturer_control_variant","verdict":"manufacturer_directs_contact_not_confirmed_available","evidence":"p7 note7 directs contact SUNON to customize product design if speed needs adjustment. No exact controlled variant, pinout, frequency or MOQ obtained."}],
+ "fg_interface":{"model":"UB3H3-500B","type":"open_collector_style_output_with_external_pullup","wire":"yellow","max_pullup_voltage_v":3.5,"max_sink_current_ma":5,"max_low_voltage_v":0.5,"pulses_per_revolution":3,"source_page":6,"note":"Reading speed does not supply a means of commanding speed; no circuit authored"},
+ "conclusion":"Cannot certify either examined standard model for three-speed requirement. Do not conclude all SUNON17mm models physically incapable. Keep 17mm conditional candidate, not selected; 15mm backup not verified for speed control either.",
+ "manufacturer_questions":["Can this exact orderable variant accept three regulated DC levels? Provide approved range, startup method, allowed ripple/transients and speed/flow curves.","If not, provide exact 17mm complete blower controlled variant, pinout and input electrical/timing limits with approval specification.","Confirm full envelope remains compatible and disclose MOQ/sample availability; no acceptance of customization cost or larger size implied."],
+ "verification_after_manufacturer_approval":["Three repeatable distinguishable operating speeds and mouth flows with final duct load","Startup from rest and transitions at all three levels over intended temperature and battery range","Stall recovery, current, noise, ripple and transient behavior"],
+ "external_status":"No manufacturer message sent; no sample test; search yielded no additional usable manufacturer control approval",
+ "requirements_changed":false,"cad_changed":false,"installation_frozen":false,"selected_components":[]
+}
