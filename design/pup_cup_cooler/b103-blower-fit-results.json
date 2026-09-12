@@ -1,0 +1,221 @@
+{
+  "build": 103,
+  "source_hash": "caf36c5fbe2b677bcb6961d94d5d036002c5029241817b519d6cf36b17c8f93a",
+  "method": "temporary analytical envelopes; not installed CAD objects",
+  "full_body_trials": [
+    {
+      "label": "old-position-nominal",
+      "dimensions_xyz_mm": [
+        30,
+        10,
+        30
+      ],
+      "center_local_mm": [
+        0,
+        17,
+        30.5
+      ],
+      "rotation_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "outside_volume_mm3": 44.83243194988734,
+      "min_surface_distance_mm": 0.0
+    },
+    {
+      "label": "center-max",
+      "dimensions_xyz_mm": [
+        30.5,
+        10.5,
+        30.5
+      ],
+      "center_local_mm": [
+        0,
+        16,
+        29
+      ],
+      "rotation_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "outside_volume_mm3": 42.53323263174634,
+      "min_surface_distance_mm": 0.0
+    },
+    {
+      "label": "rear2-max",
+      "dimensions_xyz_mm": [
+        30.5,
+        10.5,
+        30.5
+      ],
+      "center_local_mm": [
+        0,
+        18,
+        29
+      ],
+      "rotation_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "outside_volume_mm3": 39.67941821942386,
+      "min_surface_distance_mm": 0.0
+    },
+    {
+      "label": "lower2-max",
+      "dimensions_xyz_mm": [
+        30.5,
+        10.5,
+        30.5
+      ],
+      "center_local_mm": [
+        0,
+        16,
+        27
+      ],
+      "rotation_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "outside_volume_mm3": 82.26368047511477,
+      "min_surface_distance_mm": 0.0
+    },
+    {
+      "label": "inplane45-max",
+      "dimensions_xyz_mm": [
+        30.5,
+        10.5,
+        30.5
+      ],
+      "center_local_mm": [
+        0,
+        16,
+        29
+      ],
+      "rotation_xyz_deg": [
+        0,
+        45,
+        0
+      ],
+      "outside_volume_mm3": 50.92208986769114,
+      "min_surface_distance_mm": 0.0
+    },
+    {
+      "label": "tilt20-max",
+      "dimensions_xyz_mm": [
+        30.5,
+        10.5,
+        30.5
+      ],
+      "center_local_mm": [
+        0,
+        16,
+        29
+      ],
+      "rotation_xyz_deg": [
+        20,
+        0,
+        0
+      ],
+      "outside_volume_mm3": 38.589318246819076,
+      "min_surface_distance_mm": 0.0
+    },
+    {
+      "label": "horizontal-max",
+      "dimensions_xyz_mm": [
+        30.5,
+        10.5,
+        30.5
+      ],
+      "center_local_mm": [
+        0,
+        16,
+        29
+      ],
+      "rotation_xyz_deg": [
+        90,
+        0,
+        0
+      ],
+      "outside_volume_mm3": 352.93357242509614,
+      "min_surface_distance_mm": 0.0
+    },
+    {
+      "label": "side-facing-max",
+      "dimensions_xyz_mm": [
+        30.5,
+        10.5,
+        30.5
+      ],
+      "center_local_mm": [
+        0,
+        16,
+        29
+      ],
+      "rotation_xyz_deg": [
+        0,
+        0,
+        90
+      ],
+      "outside_volume_mm3": 931.9109413676043,
+      "min_surface_distance_mm": 0.0
+    },
+    {
+      "label": "center-max-plus-rear-inlet3",
+      "dimensions_xyz_mm": [
+        30.5,
+        13.5,
+        30.5
+      ],
+      "center_local_mm": [
+        0,
+        17.5,
+        29
+      ],
+      "rotation_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "outside_volume_mm3": 89.16402192640851,
+      "min_surface_distance_mm": 0.0
+    }
+  ],
+  "head_core_analysis": {
+    "0": {
+      "max_square_side_mm": 28.538661934746923,
+      "shortfall_from_30p5_mm": 1.9613380652530772
+    },
+    "2": {
+      "max_square_side_mm": 25.572505756286855,
+      "shortfall_from_30p5_mm": 4.927494243713145
+    },
+    "2.2": {
+      "max_square_side_mm": 25.27378738992998,
+      "shortfall_from_30p5_mm": 5.2262126100700215
+    },
+    "max": {
+      "corner_signed_distance_mm": 1.3339358209438963,
+      "wall2_deficit_mm": 3.3339358209438963
+    },
+    "nominal": {
+      "corner_signed_distance_mm": 0.9275198571514025,
+      "wall2_deficit_mm": 2.9275198571514025
+    },
+    "bounded_orientation_search": {
+      "pose": [
+        5.465721000347498e-09,
+        15.999999890128919,
+        29.000000035997047,
+        -6.607807737192078e-06,
+        0.0020551378096682745,
+        2.7372315164462417e-06
+      ],
+      "best_max_signed_distance_mm": 1.3339358963778842,
+      "global_impossibility_proof": false
+    }
+  }
+}
