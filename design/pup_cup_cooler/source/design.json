@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 108,
-  "sourceHash": "ff8e11943f0cfd51f578395143996f9ed760d9bba1f734a155541ebbb2cb3934",
+  "buildNumber": 109,
+  "sourceHash": "db3966ffc03ca9719f27b50ef607440ab4b86d0ad6389702693693ef5a4d404a",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "a86933b0bd252c1e10a35dc2a4701977a5fa4be96f846d4253cbdc0e84a3eec7"
+          "sha256": "611e33f8c2b0d5f9b31fb56e030bd239fb9ca33ecfe7c198e352724c69ff754f"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Shallow shoulder roots",
+      "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "451d978e9406888ca7a91bf6d00a17514b135dbae16409723b03469e46d5edff",
+      "shapeHash": "93cbc0b2ff86a78cb3eb6bef6e9eb549df353b9b0c3d97708077ef671959894f",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-12T13:53:51.740Z",
+  "updatedAt": "2026-09-12T14:08:52.520Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
