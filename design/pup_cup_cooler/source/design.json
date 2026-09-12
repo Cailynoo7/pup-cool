@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 98,
-  "sourceHash": "27a24ed3eae9742471d6372e39706397dbc0831aa65b9ffce79f5aa5c38affda",
+  "buildNumber": 99,
+  "sourceHash": "349e6b2af37b7902c73f24f26678dd9e59e0e088e8f260586674c26c42483fc5",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "39de3ecf19a362862f682ebe09a22cd98a07d151b75898295be1d761bd6a75e4"
+          "sha256": "2c5b77d6328f7e43d00f8966cdfe00e10657170f02ec13b7abc351b79ef434a8"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Rounded enlarged soles",
+      "label": "Radial rear intakes",
       "kind": "generated",
-      "shapeHash": "8123cf94f0501efb96f5eb039e1a5971c05e8a283c72c3156f1479510e942879",
+      "shapeHash": "7cabfaf6acf303e4b6bbe0e8337ccc895115bfeeb2afd70ae6c9e5dc44d0beb2",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-12T06:15:05.017Z",
+  "updatedAt": "2026-09-12T06:42:14.545Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -254,7 +254,15 @@
       "rigid_shell_hind_sole_height": 19,
       "rigid_shell_hind_ankle_y": 0,
       "rigid_shell_hind_sole_width": 14,
-      "rigid_shell_hind_sole_round": 1
+      "rigid_shell_hind_sole_round": 1,
+      "rigid_shell_intake_count": 8,
+      "rigid_shell_intake_length": 7,
+      "rigid_shell_intake_width": 2,
+      "rigid_shell_intake_radius": 8.5,
+      "rigid_shell_intake_center_x": 0,
+      "rigid_shell_intake_center_z": 29,
+      "rigid_shell_intake_phase": 0,
+      "rigid_shell_intake_depth": 7
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

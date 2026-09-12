@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "05ebc2595680471e2932f4c105942bcb7ec88b3a28e8bf3ad34a8c7aad67bee1",
+  "requirements_digest": "f7a24491a802f9b38e08dbaac66ff0bf516c32e900ab749bdd13f524521c7a6d",
   "items": [
     {
       "id": "fan",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "B97扩大脚掌至名义14×19 mm，周边R1，下方圆角外轮廓与腿底Z=-40齐平，脚尖贴壁且整体姿态不动；电子物料不变。"
+  "cad_revision_note": "B99后脑8个7×2 mm胶囊口，圆心本体XZ=(0,29)，分布半径8.5 mm，间隔45°。保持B98臀腿R1.7及B97脚掌和整体姿态。电子物料不变；尚未实现内部风道。"
 }

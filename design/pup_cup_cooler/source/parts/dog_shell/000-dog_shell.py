@@ -219,8 +219,26 @@ for t,wx,dy in [(0,.15,.18),(.13,rigid_shell_nose_lower_ratio,.68),(.40,.86,.96)
 nose=loft(npf); shell=shell+nose
 a=radians(outlet_angle-shell_mount_angle)
 p=Plane(origin=(0,-12,shell_mouth_z),x_dir=(1,0,0),z_dir=(0,cos(a),sin(a))); shell=shell-extrude(p*SlotOverall(outlet_width*rigid_shell_outlet_width_factor,outlet_height),amount=23)
-for x in (-7,0,7):
- p=Plane(origin=(x,shell_head_y+head_depth/2+1,34),x_dir=(1,0,0),z_dir=(0,-1,0)); shell=shell-extrude(p*SlotOverall(9,2,rotation=90),amount=7)
+# Eight equally spaced radial capsule intakes on the posterior head.
+intake_count=param('rigid_shell_intake_count',8)
+intake_length=param('rigid_shell_intake_length',7.0)
+intake_width=param('rigid_shell_intake_width',2.0)
+intake_radius=param('rigid_shell_intake_radius',8.5)
+intake_center_x=param('rigid_shell_intake_center_x',0.0)
+intake_center_z=param('rigid_shell_intake_center_z',29.0)
+intake_phase=param('rigid_shell_intake_phase',0.0)
+intake_depth=param('rigid_shell_intake_depth',7.0)
+assert int(intake_count)==8 and intake_length>intake_width>0
+intake_tools=[]
+for i in range(int(intake_count)):
+ angle=intake_phase+i*360/intake_count; th=radians(angle)
+ p=Plane(origin=(intake_center_x+intake_radius*cos(th),shell_head_y+head_depth/2+1,intake_center_z+intake_radius*sin(th)),x_dir=(1,0,0),z_dir=(0,-1,0))
+ tool=extrude(p*SlotOverall(intake_length,intake_width,rotation=angle),amount=intake_depth)
+ assert all(tool.distance_to(other)>0 for other in intake_tools)
+ removed=shell.intersect(tool); assert removed and sum(q.volume for q in removed.solids())>1
+ intake_tools.append(tool); shell=shell-tool
+assert len(intake_tools)==8
+print('INTAKES',len(intake_tools),'PITCH_DEG',360/intake_count,'CAPSULE',intake_length,intake_width,'CENTER_RADIUS',intake_radius)
 p=Plane(origin=(0,shell_head_y+17,-4),x_dir=(1,0,0),z_dir=(0,-1,0)); shell=shell-extrude(p*Circle(button_hole_diameter/2),amount=8)
 p=Plane(origin=(0,shell_head_y+5,shell_seat_z-1)); shell=shell-extrude(p*SlotOverall(usb_cutout_width,usb_cutout_height),amount=7)
 for ear in ears: shell=shell+ear
@@ -249,4 +267,4 @@ for name,obj in [('left_paw',uppers[0]),('right_paw',uppers[1]),('left_foot',fee
 for upper in uppers: assert abs((contact_mount*upper).bounding_box().min.Z+rigid_shell_contact_tip_depth)<1e-4
 for foot in feet: assert foot.is_valid and abs(foot.bounding_box().min.Z-shell_seat_z)<1e-5
 print('SOLVED_POSE',solved_angle,solved_y,solved_z,'FOREARM_LENGTH',(rigid_shell_hook_outer_reach-bs)*rigid_shell_forearm_length_ratio)
-publish('rigid_shell',shell,'Rounded enlarged soles')
+publish('rigid_shell',shell,'Radial rear intakes')

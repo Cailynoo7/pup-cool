@@ -40,7 +40,7 @@
       "source": "user"
     },
     "air_inlet": {
-      "value": "头部后方多缝隙进风区，手持和杯壁均不应遮挡",
+      "value": "头部正后方共8个胶囊型进风口，以后脑中心放射状排列，等角间隔45°；手持和杯壁均不应遮挡。",
       "source": "user"
     },
     "charging_port": {
@@ -304,6 +304,21 @@
         "front_reach_mm": 9.697185516357422,
         "transition": "七截面按五次平滑函数渐变；各截面底部固定Z=-40；外周圆角后重新求解脚尖贴壁。",
         "limits": "平整脚底面下沿Z约-39，包围它的圆角外轮廓最低Z=-40，与腿底齐平。仍可辨认曲面分界，不宣称G2连续。"
+      },
+      "source": "default"
+    },
+    "air_inlet_geometry": {
+      "value": {
+        "capsule_length_mm": 7,
+        "capsule_width_mm": 2,
+        "center_circle_radius_mm": 8.5,
+        "center_local_xz_mm": [
+          0,
+          29
+        ],
+        "phase_deg": 0,
+        "tool_depth_mm": 7,
+        "scope": "外观凹口；尚未连接风道。"
       },
       "source": "default"
     }
