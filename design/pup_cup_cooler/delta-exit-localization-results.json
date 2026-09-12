@@ -1,0 +1,128 @@
+{
+  "total": {
+    "volume_mm3": 1.890891400742242,
+    "min_xyz": [
+      -10.000000001,
+      18.0,
+      37.0
+    ],
+    "max_xyz": [
+      -9.026750087970095,
+      20.0,
+      39.0
+    ]
+  },
+  "pieces": [
+    {
+      "index": 0,
+      "kind": "segment",
+      "intersection": {
+        "volume_mm3": 0
+      }
+    },
+    {
+      "index": 1,
+      "kind": "segment",
+      "intersection": {
+        "volume_mm3": 0
+      }
+    },
+    {
+      "index": 2,
+      "kind": "segment",
+      "intersection": {
+        "volume_mm3": 0
+      }
+    },
+    {
+      "index": 3,
+      "kind": "segment",
+      "intersection": {
+        "volume_mm3": 0
+      }
+    },
+    {
+      "index": 4,
+      "kind": "segment",
+      "intersection": {
+        "volume_mm3": 0
+      }
+    },
+    {
+      "index": 5,
+      "kind": "node",
+      "intersection": {
+        "volume_mm3": 1.890890046124919,
+        "min_xyz": [
+          -10.000000001,
+          18.0,
+          37.0
+        ],
+        "max_xyz": [
+          -9.026750087970024,
+          20.0,
+          39.0
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "kind": "node",
+      "intersection": {
+        "volume_mm3": 0
+      }
+    },
+    {
+      "index": 7,
+      "kind": "node",
+      "intersection": {
+        "volume_mm3": 0
+      }
+    },
+    {
+      "index": 8,
+      "kind": "node",
+      "intersection": {
+        "volume_mm3": 0
+      }
+    },
+    {
+      "index": 9,
+      "kind": "node",
+      "intersection": {
+        "volume_mm3": 0
+      }
+    },
+    {
+      "index": 10,
+      "kind": "node",
+      "intersection": {
+        "volume_mm3": 0
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "index": 0,
+      "intersection": {
+        "volume_mm3": 1.890891400742242,
+        "min_xyz": [
+          -10.000000001,
+          18.0,
+          37.0
+        ],
+        "max_xyz": [
+          -9.026750087970095,
+          20.0,
+          39.0
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "intersection": {
+        "volume_mm3": 0
+      }
+    }
+  ]
+}
