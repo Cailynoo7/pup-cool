@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "bom_ready": false,
+  "date": "2026-09-12",
+  "items": [],
+  "selected_components": [],
+  "make_buy_decision": {"value":"购买完整离心风机及预制带线电池包，DIY风道与托架，定制控制板；保持B103外形与底部USB-C位置","source":"user"},
+  "alternatives": [{
+    "id":"delta_bfb0305la_c", "role":"fan", "manufacturer":"Delta Electronics", "part_number":"BFB0305LA-C", "quantity":1,
+    "status":"verified_document_candidate_not_selected_not_fit_verified",
+    "product_url":"https://www.delta-fan.com/BFB0305LA-C.html",
+    "datasheet_url":"https://www.delta-fan.com/Download/Spec/BFB0305LA-C.pdf",
+    "local_datasheet":"product/references/BFB0305LA-C.pdf",
+    "sha256":"0cccda7dea479101da1822c8e2a2dc27424a91bb7d3d68e1592bf9aafa9bb33a",
+    "document_revision":"00, June 16 2017",
+    "source":"research",
+    "mechanical":{
+      "source_page":8,
+      "body_nominal_mm":[30,30,10],"body_tolerance_plus_minus_mm":[0.5,0.5,0.5],"body_max_mm":[30.5,30.5,10.5],
+      "holes":{"count":2,"diameter_mm":2.4,"diameter_tolerance_mm":0.3,"diagonal_hole_axis_separation_xy_mm":[24,24],"axis_separation_tolerance_mm":0.3,"note":"两个对角孔，不是四孔阵列"},
+      "lead_length_mm":145,"lead_length_tolerance_mm":10,"wire":"UL1571 AWG30","polarity":{"red":"positive","black":"negative"},"termination":"bare leads; no plug shown",
+      "outlet_dimension_marked_mm":21,"outlet_note":"侧视图标注21 mm；净开口另一边及密封搭接边并未完整定尺寸，不能用总厚10 mm当净风口宽度",
+      "inlet_note":"图示开放进气面，吸入口精确净直径未标注；避免压持叶轮",
+      "mechanical_interface_complete":false
+    },
+    "electrical":{"source_page":4,"rated_voltage_v":5,"operating_voltage_v":[4.5,5.5],"average_current_a":0.09,"maximum_average_current_a":0.13,"peak_current_a":null,"average_power_w":0.45,"maximum_average_power_w":0.65,"note":"峰值电流不是最大平均电流，原规格要求示波器测量；不能直接替换为单节电池直供风机。需评估5V升压及其PCB空间。"},
+    "performance":{"free_airflow_m3_min":0.030,"shutoff_pressure_mmH2O":3.66,"note":"两个不同端点，不可同时达到，不代表嘴部风量；P-Q曲线在PDF第7页"},
+    "tradeoff":{"against_project_reference_mm":[25,25,10],"nominal_difference_mm":[5,5,0],"assessment":"超出早期参考包络，尚未做B103三维适配检验，不证明外壳必须变大。先保留备选，不采购、不改模型。"},
+    "stock":"unknown","procurement_status":"external_procurement_required"
+  }],
+  "battery_search":{"status":"unresolved","catalog_total_rows":19,"accepted_rows":0,"rejection":"结果包含10300/13300/14400等电芯、18650多串电池组、1.5V自带USB口电池等；没有验证为预制带线14500包的条目，不替换用户所选形式。Akyga已读分类页也未提供匹配包资料。","manufacturer_category":"https://www.akyga.com/products/183-batteries/188-rechargeable-batteries/"},
+  "supply_risks":["没有已证明可适配B103的主选风机","没有完整14500电池包和连接器尺寸","没有合格第二供应源","库存和价格未核实，仅作为采购提醒"],
+  "unresolved_items":[{"role":"fan","owner":"assistant","detail":"更小型号证据或30mm候选实际装配评估；出口密封界面需图纸补充/实物测量"},{"role":"battery","owner":"assistant","detail":"完整预制包及插头尺寸，不能用裸电芯代替"}],
+  "cad_modified":false
+}

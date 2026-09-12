@@ -230,5 +230,10 @@
     "确认完整预制14500电池包尺寸",
     "按实际轮廓重排，确保壳厚和装入路径，再建内腔与背盖"
   ],
-  "source_acquisition_report": "product/component-sourcing-attempt.json"
+  "source_acquisition_report": "product/component-sourcing-attempt.json",
+  "make_buy_decision": {
+    "value": "购买完整离心风机及预制带线电池包，DIY风道与托架，定制控制板；保持B103外形与底部USB-C位置",
+    "source": "user"
+  },
+  "candidate_review": "product/blower-candidate-review.json"
 }

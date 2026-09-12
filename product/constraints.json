@@ -42,7 +42,8 @@
     },
     "jet_down_angle_deg": 25,
     "minimum_air_gap_around_inlet_mm": 3,
-    "outlet_slot_source": "B103实际模型及requirements.outlet_width_refinement；原18×5为旧概念尺寸"
+    "outlet_slot_source": "B103实际模型及requirements.outlet_width_refinement；原18×5为旧概念尺寸",
+    "reference_only": true
   },
   "battery": {
     "format": "14500",
@@ -52,7 +53,8 @@
     },
     "orientation": "along_upright_body_axis_rotates_with_whole_product",
     "nominal_voltage_v": 3.7,
-    "protection": "control-board overcharge/overdischarge/overcurrent/short-circuit"
+    "protection": "control-board overcharge/overdischarge/overcurrent/short-circuit",
+    "envelope_status": "裸电芯参考，不是完整电池包最大尺寸"
   },
   "control_board": {
     "max_envelope_mm": {
@@ -110,5 +112,10 @@
     }
   ],
   "assembly_interface_draft": "product/assembly-interface-draft.json",
-  "functional_assembly_ready": false
+  "functional_assembly_ready": false,
+  "make_buy_decision": {
+    "value": "购买完整离心风机及预制带线电池包，DIY风道与托架，定制控制板；保持B103外形与底部USB-C位置",
+    "source": "user"
+  },
+  "candidate_review": "product/blower-candidate-review.json"
 }
