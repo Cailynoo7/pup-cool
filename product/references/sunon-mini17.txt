@@ -1,0 +1,311 @@
+
+
+<!DOCTYPE html>
+
+<html>
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta http-equiv="X-UA-Compatible" content="ie=edge, chrome=1" /><title>
+	17X17X3 mm
+</title><meta name="author" content="">
+<meta name="description" content="
+
+	
+		
+			Model (IP55)
+			:
+			UB3H3-500 / UB3H3-700
+		
+		
+			Model (IP58)
+			:
+			UB3H3-500B / UB3H3-700B
+		
+		
+			Operating Voltage (V)
+			:
+			2.0~3.5
+		
+		
+			Voltage (V)
+			:
+			3
+		
+		
+			Power ...">
+<meta name="keywords" content=""><link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" type="text/css" href="/en/css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="/en/css/revolution-slider.css" />
+    <link rel="stylesheet" type="text/css" href="/en/css/animate.css" />
+    <link rel="stylesheet" type="text/css" href="/en/css/menu.css" />
+
+    
+    <script src="/en/js/jquery.min.js"></script>
+    <script src="/en/js/Comm_Menu_Header.js"></script>
+    <script>
+	/*map 專用*/
+        // 建立cookie
+        function createCookie(name, value, days, path) {
+                var expires = "";
+                if (days) {
+                    var date = new Date();
+                    date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                    expires = "; expires=" + date.toUTCString();
+                }
+
+                var cookieStr = name + "=" + value +
+                    expires +
+                    "; path=" + (path || "/") +
+                    "; SameSite=Lax" +
+                    "; Secure";
+
+                document.cookie = cookieStr;
+            }
+        //讀取
+        function readCookie(name) {
+            var nameEQ = name + "=";
+            var ca = document.cookie.split(';');
+            for (var i = 0; i < ca.length; i++) {
+                var c = ca[i];
+                while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+                if (c.indexOf(nameEQ) === 0) return c.substring(nameEQ.length, c.length);
+            }
+            return null;
+        }
+        //刪除
+        function eraseCookie(name) {
+            createCookie(name, "", -1);
+        }
+    </script>
+    
+    <link rel="stylesheet" type="text/css" href="css/page.css">
+    <link rel="stylesheet" type="text/css" href="css/pro.css">
+    <link rel="stylesheet" type="text/css" href="css/mob.css">
+    <!-- 下拉選單 -->
+    <link rel="stylesheet" href="css/dom.selectizing.css">
+
+
+    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MTPRS78');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QG7E5N16FS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-QG7E5N16FS');
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PF47SSCZ');</script>
+<!-- End Google Tag Manager -->
+
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MTPRS78"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PF47SSCZ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <div id="page">
+        <header class="header"></header>
+        <form method="post" action="./Product.aspx?view=view2&amp;oid=3664C1FB5D2E74F0&amp;pid=24A2EF034985542B&amp;cid=E10FB4803EEC409A" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTk3MjA3NzY1MQ8WAh4TVmFsaWRhdGVSZXF1ZXN0TW9kZQIBFgJmD2QWBGYPZBYEAgMPZBYCZg8WAh4EVGV4dAUKMTdYMTdYMyBtbWQCBA8WAh8BBbMCPG1ldGEgbmFtZT0iYXV0aG9yIiBjb250ZW50PSIiPg0KPG1ldGEgbmFtZT0iZGVzY3JpcHRpb24iIGNvbnRlbnQ9IgoKCQoJCQoJCQlNb2RlbCAoSVA1NSkKCQkJOgoJCQlVQjNIMy01MDAgLyBVQjNIMy03MDAKCQkKCQkKCQkJTW9kZWwgKElQNTgpCgkJCToKCQkJVUIzSDMtNTAwQiAvIFVCM0gzLTcwMEIKCQkKCQkKCQkJT3BlcmF0aW5nIFZvbHRhZ2UgKFYpCgkJCToKCQkJMi4wfjMuNQoJCQoJCQoJCQlWb2x0YWdlIChWKQoJCQk6CgkJCTMKCQkKCQkKCQkJUG93ZXIgLi4uIj4NCjxtZXRhIG5hbWU9ImtleXdvcmRzIiBjb250ZW50PSIiPmQCAQ9kFgICAQ9kFgICAQ9kFgICAQ9kFgJmDxYCHgtfIUl0ZW1Db3VudAIBFgJmD2QWBmYPFQMSTWlnaHR5IE1pbmkgQmxvd2VyCjE3WDE3WDMgbW3DDjxpbWcgYWx0PSIiIHNyYz0iL2VuL2Rvd25sb2FkL3Byb2R1Y3QvTU1GL0lQNTUuNTguZ2lmIiAvPjxpbWcgYWx0PSIiIHNyYz0iL2VuL2Rvd25sb2FkL3Byb2R1Y3QvTU1GL0hGLmdpZiIgLz4KPHRhYmxlIGJvcmRlcj0iMCIgY2VsbHBhZGRpbmc9IjAiIGNlbGxzcGFjaW5nPSIwIiBzdHlsZT0iZm9udC1zaXplOm1lZGl1bTsiPgoJPHRib2R5PgoJCTx0cj4KCQkJPHRkIGJnY29sb3I9IiNGNEY0RjQiIHN0eWxlPSJ3aWR0aDogNDAlOyI+TW9kZWwgKElQNTUpPC90ZD4KCQkJPHRkIGJnY29sb3I9IiNGNEY0RjQiPjo8L3RkPgoJCQk8dGQgYmdjb2xvcj0iI0Y0RjRGNCIgc3R5bGU9IndpZHRoOiA2MCU7Ij5VQjNIMy01MDAgLyBVQjNIMy03MDA8L3RkPgoJCTwvdHI+CgkJPHRyPgoJCQk8dGQgYmdjb2xvcj0iI0U2RjRGQSI+TW9kZWwgKElQNTgpPC90ZD4KCQkJPHRkIGJnY29sb3I9IiNFNkY0RkEiPjo8L3RkPgoJCQk8dGQgYmdjb2xvcj0iI0U2RjRGQSI+VUIzSDMtNTAwQiAvIFVCM0gzLTcwMEI8L3RkPgoJCTwvdHI+CgkJPHRyPgoJCQk8dGQgYmdjb2xvcj0iI0Y0RjRGNCI+T3BlcmF0aW5nIFZvbHRhZ2UgKFYpPC90ZD4KCQkJPHRkIGJnY29sb3I9IiNGNEY0RjQiPjo8L3RkPgoJCQk8dGQgYmdjb2xvcj0iI0Y0RjRGNCI+Mi4wfjMuNTwvdGQ+CgkJPC90cj4KCQk8dHI+CgkJCTx0ZCBiZ2NvbG9yPSIjRTZGNEZBIj5Wb2x0YWdlIChWKTwvdGQ+CgkJCTx0ZCBiZ2NvbG9yPSIjRTZGNEZBIj46PC90ZD4KCQkJPHRkIGJnY29sb3I9IiNFNkY0RkEiPjM8L3RkPgoJCTwvdHI+CgkJPHRyPgoJCQk8dGQgYmdjb2xvcj0iI0Y0RjRGNCI+UG93ZXIgQ3VycmVudCAobUEpPC90ZD4KCQkJPHRkIGJnY29sb3I9IiNGNEY0RjQiPjo8L3RkPgoJCQk8dGQgYmdjb2xvcj0iI0Y0RjRGNCI+Mzc8L3RkPgoJCTwvdHI+CgkJPHRyPgoJCQk8dGQgYmdjb2xvcj0iI0U2RjRGQSI+UG93ZXIgQ29uc3VtcHRpb24gKFdhdHRzKTwvdGQ+CgkJCTx0ZCBiZ2NvbG9yPSIjRTZGNEZBIj46PC90ZD4KCQkJPHRkIGJnY29sb3I9IiNFNkY0RkEiPjAuMTA8L3RkPgoJCTwvdHI+CgkJPHRyPgoJCQk8dGQgYmdjb2xvcj0iI0Y0RjRGNCI+U3BlZWQgKFJQTSk8L3RkPgoJCQk8dGQgYmdjb2xvcj0iI0Y0RjRGNCI+OjwvdGQ+CgkJCTx0ZCBiZ2NvbG9yPSIjRjRGNEY0Ij4xMjUwMDwvdGQ+CgkJPC90cj4KCQk8dHI+CgkJCTx0ZCBiZ2NvbG9yPSIjRTZGNEZBIj5BaXIgRmxvdyAobC9taW4pPC90ZD4KCQkJPHRkIGJnY29sb3I9IiNFNkY0RkEiPjo8L3RkPgoJCQk8dGQgYmdjb2xvcj0iI0U2RjRGQSI+Ni41PC90ZD4KCQk8L3RyPgoJCTx0cj4KCQkJPHRkIGJnY29sb3I9IiNGNEY0RjQiPlN0YXRpYyBQcmVzc3VyZSAoUGEpPC90ZD4KCQkJPHRkIGJnY29sb3I9IiNGNEY0RjQiPjo8L3RkPgoJCQk8dGQgYmdjb2xvcj0iI0Y0RjRGNCI+NDAuMzQ8L3RkPgoJCTwvdHI+CgkJPHRyPgoJCQk8dGQgYmdjb2xvcj0iI0U2RjRGQSI+Tm9pc2UgKGRCKEEpKTwvdGQ+CgkJCTx0ZCBiZ2NvbG9yPSIjRTZGNEZBIj46PC90ZD4KCQkJPHRkIGJnY29sb3I9IiNFNkY0RkEiPjMyLjAgLyAzMCBjbTwvdGQ+CgkJPC90cj4KCQk8dHI+CgkJCTx0ZCBiZ2NvbG9yPSIjRjRGNEY0Ij5MZWFkIFdpcmU8L3RkPgoJCQk8dGQgYmdjb2xvcj0iI0Y0RjRGNCI+OjwvdGQ+CgkJCTx0ZCBiZ2NvbG9yPSIjRjRGNEY0Ij4zIFdpcmVzICgzcmQgRiB0eXBlKSAvIFVCNVUzLTUwMChCKTxiciAvPgoJCQk8YnIgLz4KCQkJMiBXaXJlcyAvJm5ic3A7VUI1VTMtNzAwKEIpPC90ZD4KCQk8L3RyPgoJCTx0cj4KCQkJPHRkPiZuYnNwOzwvdGQ+CgkJCTx0ZD4mbmJzcDs8L3RkPgoJCQk8dGQ+Jm5ic3A7PC90ZD4KCQk8L3RyPgoJPC90Ym9keT4KPC90YWJsZT4KZAIBDxYEHwIC/////w8eB1Zpc2libGVoZAIDDxYEHwJmHwNnZBgBBRhjdGwwMCRDb250ZW50JE11bHRpVmlldzEPD2QCAWRKnZ8pCxpZyja4KyP9WcKRtkbFwZtlwfdxnB6SemMCKg==" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="E567AD57" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAAKD5NOVuzYNw/WqMMC/J4rFM59Tp2FQGJi2AUFzswer/A+7ptc41LXLynr1cODS3oOMvKhSJp8WlFHdpB4sR7hy" />
+            
+    <section class="pro_ban banner" style="background: url(images/app_ban.jpg)no-repeat;">
+        <div class="container">
+            <div class="ban-tit text-center">
+                <h4>PRODUCT</h4>
+                <h3>Product</h3>
+            </div>
+        </div>
+    </section>
+
+    
+            <section class="dir_dow section-padding">
+                <div class="container">
+                    
+                            <h3 class="thr-tit px-15">Mighty Mini Blower</h3>
+                            <h4 class="four-tit px-15">17X17X3 mm</h4>
+                            <p class="px-15"><img alt="" src="/en/download/product/MMF/IP55.58.gif" /><img alt="" src="/en/download/product/MMF/HF.gif" />
+<table border="0" cellpadding="0" cellspacing="0" style="font-size:medium;">
+	<tbody>
+		<tr>
+			<td bgcolor="#F4F4F4" style="width: 40%;">Model (IP55)</td>
+			<td bgcolor="#F4F4F4">:</td>
+			<td bgcolor="#F4F4F4" style="width: 60%;">UB3H3-500 / UB3H3-700</td>
+		</tr>
+		<tr>
+			<td bgcolor="#E6F4FA">Model (IP58)</td>
+			<td bgcolor="#E6F4FA">:</td>
+			<td bgcolor="#E6F4FA">UB3H3-500B / UB3H3-700B</td>
+		</tr>
+		<tr>
+			<td bgcolor="#F4F4F4">Operating Voltage (V)</td>
+			<td bgcolor="#F4F4F4">:</td>
+			<td bgcolor="#F4F4F4">2.0~3.5</td>
+		</tr>
+		<tr>
+			<td bgcolor="#E6F4FA">Voltage (V)</td>
+			<td bgcolor="#E6F4FA">:</td>
+			<td bgcolor="#E6F4FA">3</td>
+		</tr>
+		<tr>
+			<td bgcolor="#F4F4F4">Power Current (mA)</td>
+			<td bgcolor="#F4F4F4">:</td>
+			<td bgcolor="#F4F4F4">37</td>
+		</tr>
+		<tr>
+			<td bgcolor="#E6F4FA">Power Consumption (Watts)</td>
+			<td bgcolor="#E6F4FA">:</td>
+			<td bgcolor="#E6F4FA">0.10</td>
+		</tr>
+		<tr>
+			<td bgcolor="#F4F4F4">Speed (RPM)</td>
+			<td bgcolor="#F4F4F4">:</td>
+			<td bgcolor="#F4F4F4">12500</td>
+		</tr>
+		<tr>
+			<td bgcolor="#E6F4FA">Air Flow (l/min)</td>
+			<td bgcolor="#E6F4FA">:</td>
+			<td bgcolor="#E6F4FA">6.5</td>
+		</tr>
+		<tr>
+			<td bgcolor="#F4F4F4">Static Pressure (Pa)</td>
+			<td bgcolor="#F4F4F4">:</td>
+			<td bgcolor="#F4F4F4">40.34</td>
+		</tr>
+		<tr>
+			<td bgcolor="#E6F4FA">Noise (dB(A))</td>
+			<td bgcolor="#E6F4FA">:</td>
+			<td bgcolor="#E6F4FA">32.0 / 30 cm</td>
+		</tr>
+		<tr>
+			<td bgcolor="#F4F4F4">Lead Wire</td>
+			<td bgcolor="#F4F4F4">:</td>
+			<td bgcolor="#F4F4F4">3 Wires (3rd F type) / UB5U3-500(B)<br />
+			<br />
+			2 Wires /&nbsp;UB5U3-700(B)</td>
+		</tr>
+		<tr>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+</p>
+
+                            
+                            <div class="row mx-0">
+                                
+                            </div>
+                        
+                    <div class="text-center">
+                        <a id="Content_LinkButton1" class="btn-more" href="javascript:__doPostBack(&#39;ctl00$Content$LinkButton1&#39;,&#39;&#39;)">Back</a>
+                    </div>
+                </div>
+            </section>
+            <section class="inq section-padding">
+                <div class="container">
+                    <h3 class="sec-tit text-left">Request</h3>
+                    <div class="row">
+                        <div class="col-md-5 col-sm-12">
+                            <p>
+Please leave your messages and inquiries,<br>
+we'll contact you soon.
+                            </p>
+                        </div>
+                        <div class="col-md-7 col-sm-12 text-center">
+                            <a href="ProductDemand.aspx?v=0&pid=24A2EF034985542B" class="btn btn_send">Submit</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        
+
+        
+
+<script type="text/javascript">
+//<![CDATA[
+SetMenu("<section class=\"page_nav_bar\">\r\n\t<ul class=\"page_nav_link\">\r\n        <li><a href=\"index.aspx\">\r\n            <img src=\"images/icon_home.svg\" alt=\"\" width=\"24px\" /></a></li>\r\n        <li><a href=\"ProductList.aspx\">Product</a></li>\r\n        <li>\r\n    <div class=\"selectizing-wrapper z-9\">\r\n        <select class=\"custom-select-one\">\r\n            <option value=\"pro_search.aspx\">Product Search</option><option value=\"Product.aspx?cid=8A0979860984964B&oid=A34FE6AC5B0BF41C\">DC Fan & Blower</option><option value=\"Product.aspx?cid=3541BFF9B4F2CC12&oid=74ABC306DA266562\">EC Fan</option><option value=\"Product.aspx?cid=E10FB4803EEC409A&oid=3664C1FB5D2E74F0\" selected=\"selected\">Mighty Mini Fan & Blower</option><option value=\"Product.aspx?cid=83DF3825E839CE33&oid=8EA6113F2B66D906\">Cooling Module</option><option value=\"Product.aspx?cid=A3353A800399CA95&oid=9DB0B239D6A40978\">Ventilation Fan</option><option value=\"Product.aspx?cid=49ED7F8804E0B3CC&oid=8B02D1C94F52D5F8\">Fan Accessories</option><option value=\"Product.aspx?cid=8CCE26E261ED01CA&oid=5DA26B37A5B7541A\">Flow2one Series</option><option value=\"Product.aspx?cid=C2B8CB69C3AA065A&oid=CAB1A9B4409E4B04\">HVLS Fan</option><option value=\"Product.aspx?cid=006EBECA04D0198C&oid=05574FF34AF662F6\">Customized Liquid Cooling for Data Centers</option>\r\n        </select>\r\n    </div>\r\n</li><li>\r\n    <div class=\"selectizing-wrapper z-9\">\r\n        <select class=\"custom-select-one\">\r\n            <option value=\"Product.aspx?cid=E10FB4803EEC409A&oid=3664C1FB5D2E74F0\" selected=\"selected\">Raising the Possibility of Micro-Product, SUNON Mighty Mini Fans</option>\r\n        </select>\r\n    </div>\r\n</li>\r\n    </ul>\r\n</section>");//]]>
+</script>
+</form>
+        <footer class="footer"></footer>
+        <div id="privacyBottomBar" class="expand">
+            <div class="container">
+                <a class="privacyBarAcceptBtn" href="javascript:;" onclick="ActionCookie();">I Accept</a>
+This website uses cookies to enhance your visit experience and gather statistics on network traffic. If you continue to use this website, that means you agree to our use of cookies. For further details, please click on our <a href="privacy.aspx">Privacy Policy</a>.
+            </div>
+        </div>
+    </div>
+    <div class="scroll-to-top scroll-to-target" data-target="html">
+        <img src="images/gotop.svg" />
+    </div>
+    <script src="/en/js/popper.min.js"></script>
+    <script src="/en/js/bootstrap.min.js"></script>
+    <script src="/en/js/wow-1.3.0.min.js"></script>
+    
+    
+    <script src="/en/js/script.js"></script>
+    <!-- MENU -->  
+    <script src="/en/js/dom.selectizing.js"></script>  
+    <script src="/en/js/Comm_Menu.js"></script>
+    <script type="text/javascript">
+        function ActionCookie() {
+            var r = confirm("請問您同意我們的隱私及Cookies政策嗎?");
+            if (r == true) {
+                setCookie('SunonPrivacy', '1');
+                $('#privacyBottomBar').removeClass('expand').hide();
+            }
+        }
+
+        if (getCookie('SunonPrivacy') == null)
+            $('#privacyBottomBar').addClass('expand').show();
+        else
+            $('#privacyBottomBar').removeClass('expand').hide();
+
+        function setCookie(key, value) {
+            var expires = new Date();
+            expires.setTime(expires.getTime() + (3650 * 24 * 60 * 60 * 1000));
+            var cookieStr = key + '=' + value +
+                ';expires=' + expires.toUTCString() +
+                ';path=/' +
+                ';SameSite=Lax' +
+                ';Secure';
+            document.cookie = cookieStr;
+        }
+
+        function getCookie(key) {
+            var keyValue = document.cookie.match('(^|;) ?' + key + '=([^;]*)(;|$)');
+            return keyValue ? keyValue[2] : null;
+        }
+
+	$(function () {               
+            var $url = location.href;
+            if ($url.indexOf('map.aspx') === -1) {
+                eraseCookie('datamap');
+                eraseCookie('datacountry');
+            }
+        });        
+    </script>
+</body>
+</html>

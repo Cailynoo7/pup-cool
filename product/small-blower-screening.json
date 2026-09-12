@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-12",
+  "status": "draft_partial_evidence",
+  "bom_ready": false,
+  "items": [],
+  "selected_components": [],
+  "scope": "Smaller complete blower screening only; no CAD modification, no final selection",
+  "baseline": "B103; design/pup_cup_cooler/b103-blower-fit-review.md",
+  "candidates": [
+    {
+      "manufacturer": "SUNON",
+      "family": "Mighty Mini Blower",
+      "models_listed": [
+        "UB3H3-500",
+        "UB3H3-700",
+        "UB3H3-500B",
+        "UB3H3-700B"
+      ],
+      "source": "research",
+      "source_url": "https://www.sunon.com/en/Product.aspx?view=view2&oid=3664C1FB5D2E74F0&pid=24A2EF034985542B&cid=E10FB4803EEC409A",
+      "local_source": "product/references/sunon-mini17.txt",
+      "nominal_size_mm": [
+        17,
+        17,
+        3
+      ],
+      "tolerance_mm": null,
+      "maximum_overall_dimensions_mm": null,
+      "inlet_dimensions": null,
+      "outlet_dimensions": null,
+      "mounting_and_lead_exit": null,
+      "voltage_v": 3,
+      "operating_voltage_v": [
+        2,
+        3.5
+      ],
+      "listed_airflow_l_min": 6.5,
+      "listed_static_pressure_pa": 40.34,
+      "performance_note": "Page lists values without full P-Q curve; not delivered mouth flow and not simultaneous operating point",
+      "rank": "first_for_drawing_request_not_final_selection",
+      "ranking_source": "default",
+      "ranking_reason": "Both small nominal envelopes; this page lists larger airflow than 15mm family, retain as first evidence target rather than automatically choosing smallest",
+      "data_conflict": "Lead-wire row names UB5U3-500(B)/700(B), not UB3H3. Do not infer two/three-wire suffix meaning until corrected exact drawing.",
+      "supplier_detail_result": "UB3H3-700 no_exact_match; returned MOSFET rows rejected",
+      "procurement_status": "external_procurement_required",
+      "stock": "unknown",
+      "fit_status": "not_verified",
+      "source_sha256": "9075c25e4cb3164c50df5a6bc920920d7f3e575b1e4eeebfc10ff61b98df5b65"
+    },
+    {
+      "manufacturer": "SUNON",
+      "family": "Mighty Mini Blower",
+      "models_listed": [
+        "UB3F3-500",
+        "UB3F3-700",
+        "UB3F3-500B",
+        "UB3F3-700B"
+      ],
+      "source": "research",
+      "source_url": "https://www.sunon.com/en/Product.aspx?view=view2&oid=3664C1FB5D2E74F0&pid=F4C0EC5A18037553&cid=E10FB4803EEC409A",
+      "local_source": "product/references/sunon-mini15.txt",
+      "nominal_size_mm": [
+        15,
+        15,
+        3
+      ],
+      "tolerance_mm": null,
+      "maximum_overall_dimensions_mm": null,
+      "inlet_dimensions": null,
+      "outlet_dimensions": null,
+      "mounting_and_lead_exit": null,
+      "voltage_v": 3,
+      "operating_voltage_v": [
+        2,
+        3.5
+      ],
+      "listed_airflow_l_min": 4.53,
+      "listed_static_pressure_pa": 33.85,
+      "performance_note": "No full P-Q curve acquired; not delivered mouth flow",
+      "rank": "secondary_for_drawing_request_not_final_selection",
+      "data_conflict": "Lead-wire row names UB5U3-500(B)/700(B), not UB3F3. Exact interface unresolved.",
+      "procurement_status": "external_procurement_required",
+      "stock": "unknown",
+      "fit_status": "not_verified",
+      "source_sha256": "e0e939f62d145fc43f647a73ffa33e4903d94c51414a81a8e0fbd6f0f9b7958f"
+    }
+  ],
+  "screening_interpretation": "Nominal dimensions are below old 30mm candidate and 25mm design reference, but 25.57mm head-core bound from previous report was conditional on a 10.5mm-thick centered analytical box. It is not a certified usable cavity or permission to assume tolerances. No new geometry fit verdict from nominal dimensions alone.",
+  "electrical_risk": "Both list operating maximum3.5V. Do not assume direct single-cell lithium-ion connection; regulated supply architecture and exact fan datasheet required. Bottom USB-C position unchanged.",
+  "mechanical_open_items": [
+    "exact suffix and drawing revision",
+    "maximum body including projections with tolerances",
+    "inlet diameter/location and keepout",
+    "outlet clear cross-section/location and sealing land",
+    "mounting/allowed clamp regions",
+    "lead exit and terminal envelope"
+  ],
+  "next_action": "Use manufacturer product-specific inquiry with listed model families; obtain approval drawing or sample measurements. No request sent and no order placed.",
+  "lookup_limits": [
+    "Native web search returned no usable results",
+    "SUNON resolved through actual website navigation to two product pages",
+    "Same Sky guessed centrifugal-blowers category URL returned404; not proof product unavailable",
+    "No PDF/dimension drawing link in either downloaded SUNON product page"
+  ],
+  "unresolved_roles": [
+    {
+      "role": "fan",
+      "owner": "assistant",
+      "reason": "Two real family candidates found, exact mechanical interfaces incomplete; no selected replacement"
+    }
+  ]
+}
