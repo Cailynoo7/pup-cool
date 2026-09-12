@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-12",
+  "status": "reviewed_partial_interfaces_not_selected",
+  "bom_ready": false,
+  "items": [],
+  "priority": {"value": "SUNON17mm first; 15mm backup; no installation freeze", "source": "user"},
+  "exact_candidate": "SUNON UB3H3-700",
+  "source": {"kind": "research", "url": "https://www.sunon.com/en/PROSEARCH_FILES/%28D01000931F-00%29-10.pdf", "path": "product/references/SUNON-UB3H3-700-D01000931F-00-ed10.pdf", "sha256": "0ed964487459d3813343ea51e2d242ed3c39ab6d3907734692fa0691e6167a9f", "spec": "D01000931F-00", "edition": 10, "revision_date_as_printed": "07.12.2018", "issue_stamp": "2018.07.26", "current_production_revision_verified": false, "visual_pages": [5,6,10]},
+  "mechanical": {
+    "page": 5,
+    "width_mm": {"nominal":17,"plus":0.3,"minus":0.3,"maximum":17.3},
+    "height_mm": {"nominal":17,"plus":0.3,"minus":0.3,"maximum":17.3},
+    "body_thickness_mm": {"nominal":3,"plus":0.5,"minus":0,"maximum":3.5},
+    "reference_total_thickness_mm": 3.8,
+    "reference_total_thickness_note": "Drawing parenthesized (3.8), not a toleranced maximum. Do not use 3.5 as full assembly thickness or 3.8 as certified maximum.",
+    "maximum_complete_envelope_mm": null,
+    "inlet": {"description":"Blade-side opening depicted with guard; exact clear diameter, guard projection and keepout not dimensioned", "diameter_mm":null,"keepout_mm":null},
+    "outlet": {"description":"One directional exhaust; AIR FLOW arrow shown. Clear section, datum location and sealing land not dimensioned", "width_mm":null,"height_mm":null,"sealing_land_mm":null},
+    "mounting": {"preferred":"Blade face up or shaft horizontal", "hole_pattern":null,"allowed_clamp_regions":null,"clamp_force_limit":null,"note":"Do not treat illustrated small circles as verified fixing holes; do not press blade or remove balancing glue"},
+    "b103_fit": "Previous 17x17x3 nominal box results remain conceptual only; no new geometry test or installation pose chosen"
+  },
+  "leads": {"page":5,"count":2,"spec":"UL10064","awg":32,"positive":"red","negative":"black","length_mm":100,"length_tolerance_mm":5,"end_strip_mm":5,"end_strip_tolerance_mm":0.3,"exit":"Lower-right corner in blade-side view on page5; exact coordinates/strain-relief envelope not dimensioned","connector_in_standard_sample":false,"manufacturer_recommended_connector_families":"JST SUR; page lists 02SUR-32S,03SUR-32S,04SUR-32S for Mighty Mini family, not fitted to this standard sample","connector_selected":false,"page10_restrictions":["Do not cut fan or lead wires","Do not pull fan by wires","Do not push blade"],"website_conflict_resolution":"Exact UB3H3-700 PDF confirms two-wire interface. Does not establish -500 or B suffix variants or UB3F3 interface."},
+  "electrical": {"rated_v":3,"operating_v":[2,3.5],"starting_v_at25C":2,"rated_current_ma":37,"power_or_ground_pwm_allowed":false,"speed_control_status":"Manufacturer directs customer to contact SUNON for customized design if speed adjustment needed; operating range is not a validated three-speed method", "controller_implication":"Do not apply generic MOSFET supply chopping to this candidate. Retain user speed requirements; implementation unresolved."},
+  "unresolved_items": ["Toleranced full thickness including guard/projections", "Inlet clear dimensions and keepout", "Outlet clear section/datum and sealing land", "Permitted frame retention and loads", "Lead exit coordinates, bend/strain-relief envelope and ordered connector variant", "Manufacturer-approved speed control compatible with product requirements", "Current production revision and variant correspondence"],
+  "alternative": {"family":"SUNON UB3F3 15mm", "status":"backup_only; no new mechanical evidence; do not inherit UB3H3 facts"},
+  "cad_changed": false,
+  "installation_frozen": false,
+  "selected_components": []
+}

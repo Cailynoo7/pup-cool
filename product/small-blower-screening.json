@@ -41,12 +41,13 @@
       "rank": "first_for_drawing_request_not_final_selection",
       "ranking_source": "default",
       "ranking_reason": "Both small nominal envelopes; this page lists larger airflow than 15mm family, retain as first evidence target rather than automatically choosing smallest",
-      "data_conflict": "Lead-wire row names UB5U3-500(B)/700(B), not UB3H3. Do not infer two/three-wire suffix meaning until corrected exact drawing.",
+      "data_conflict": "UB3H3-700 two-wire interface resolved by D01000931F-00 edition10 p5; website family mismatch remains for other variants",
       "supplier_detail_result": "UB3H3-700 no_exact_match; returned MOSFET rows rejected",
       "procurement_status": "external_procurement_required",
       "stock": "unknown",
-      "fit_status": "not_verified",
-      "source_sha256": "9075c25e4cb3164c50df5a6bc920920d7f3e575b1e4eeebfc10ff61b98df5b65"
+      "fit_status": "nominal_concept_pass_only; full envelope and interfaces unresolved",
+      "source_sha256": "9075c25e4cb3164c50df5a6bc920920d7f3e575b1e4eeebfc10ff61b98df5b65",
+      "exact_variant_review": "product/sunon17-interface-review.json"
     },
     {
       "manufacturer": "SUNON",
@@ -89,14 +90,13 @@
   "screening_interpretation": "Nominal dimensions are below old 30mm candidate and 25mm design reference, but 25.57mm head-core bound from previous report was conditional on a 10.5mm-thick centered analytical box. It is not a certified usable cavity or permission to assume tolerances. No new geometry fit verdict from nominal dimensions alone.",
   "electrical_risk": "Both list operating maximum3.5V. Do not assume direct single-cell lithium-ion connection; regulated supply architecture and exact fan datasheet required. Bottom USB-C position unchanged.",
   "mechanical_open_items": [
-    "exact suffix and drawing revision",
-    "maximum body including projections with tolerances",
-    "inlet diameter/location and keepout",
-    "outlet clear cross-section/location and sealing land",
-    "mounting/allowed clamp regions",
-    "lead exit and terminal envelope"
+    "UB3H3-700 full projection thickness tolerance",
+    "inlet clear dimensions and keepout",
+    "outlet clear section/location/sealing land",
+    "permitted retention",
+    "lead exit and connector arrangement"
   ],
-  "next_action": "Use manufacturer product-specific inquiry with listed model families; obtain approval drawing or sample measurements. No request sent and no order placed.",
+  "next_action": "Obtain full guard/projection tolerance, port and retention dimensions, and approved speed control; inquiry draft updated, not sent.",
   "lookup_limits": [
     "Native web search returned no usable results",
     "SUNON resolved through actual website navigation to two product pages",
@@ -109,5 +109,6 @@
       "owner": "assistant",
       "reason": "Two real family candidates found, exact mechanical interfaces incomplete; no selected replacement"
     }
-  ]
+  ],
+  "current_evidence_review": "product/sunon17-interface-review.json"
 }

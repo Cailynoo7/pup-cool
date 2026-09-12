@@ -22,7 +22,7 @@
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "已取得Delta BFB0305LA-C规格书，30×30×10 mm候选超出25mm参考包络，仅备选，尚未验证B103适配；不得把未核实BFB02505HHA当作实物。",
+      "supply_risk": "原25mm行仅未验证参考，不是已选实物。UB3H3-700取得规格书，部分公差和两线接口已确认；完整厚度、风口、夹持接口和调速方案未定。15mm保留备选；不冻结安装。",
       "selection_reason": "同尺寸离心风机比轴流风机更适合弯曲且扁平的嘴部风道",
       "cad_relevance": {
         "envelope_mm": {
@@ -39,12 +39,13 @@
         "value": "由助手选择适合B103的风机",
         "source": "user"
       },
-      "selection_status": "documented_alternative_only_fit_unresolved",
+      "selection_status": "unresolved_sunon17_priority_candidate_not_selected",
       "sourcing_report": "product/component-sourcing-attempt.json",
       "drawing_request": "product/component-drawing-request.md",
       "alternatives": [
         "product/blower-candidate-review.json#delta_bfb0305la_c"
-      ]
+      ],
+      "candidate_interface_review": "product/sunon17-interface-review.json"
     },
     {
       "id": "battery",
@@ -232,7 +233,8 @@
   ],
   "supply_risks": [
     "当前规格行不是已验证实物型号；缺项是风道/端子/板件接口，不是采购价格或库存。",
-    "已对B103进行临时包络空间试算，列出的直放布局不满足安装或壁厚要求；不据此断言所有布局不可行。"
+    "已对B103进行临时包络空间试算，列出的直放布局不满足安装或壁厚要求；不据此断言所有布局不可行。",
+    "SUNON UB3H3-700规格书第6页禁止电源端/地端PWM；通用MOSFET斩波调速方案不能直接用于此候选，原三档需求不变。"
   ],
   "cad_revision_note": "B103外形保持。本轮进入功能装配前置接口补全；完整前壳加背面维护盖已确认，实际内腔及零件装配尚未建模。",
   "user_choices_resolved": true,
