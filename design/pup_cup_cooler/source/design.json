@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 90,
-  "sourceHash": "1a5f19d4ce385f42c5bdfbf1b6ec2ab745c8d37328b9fc7755dcf7581bedee7b",
+  "buildNumber": 92,
+  "sourceHash": "224651d4308430cdd61fed1c5e12cb75e392e891bccbd16ae73f281943d083ea",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "921022f6208b99dcae5312e68f6a9e33d59193bc5df36dc89eb1899a8f665ea6"
+          "sha256": "44f5eb4c12cf66552e21d2c26695c6fb0b4b2607f49bd53ee25db11881cd53b6"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Tapered nose and hip blend",
+      "label": "Local hip transition",
       "kind": "generated",
-      "shapeHash": "868e04ff17b1343d9e5bc54cb784c2fb99c41501227ba072dad314e104da8bc3",
+      "shapeHash": "179acf97c3ebdcd4f8da9375d2745304f5e8684294f18199f06d068fca899689",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-11T14:55:13.340Z",
+  "updatedAt": "2026-09-12T03:20:08.303Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -246,7 +246,9 @@
       "rigid_shell_nose_depth": 5,
       "rigid_shell_nose_y": -5.2,
       "rigid_shell_nose_z": 27.3,
-      "rigid_shell_nose_lower_ratio": 0.55
+      "rigid_shell_nose_lower_ratio": 0.55,
+      "rigid_shell_hip_local_radius": 1.5,
+      "rigid_shell_hip_local_z": -36
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,
