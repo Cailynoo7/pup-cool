@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 103,
-  "sourceHash": "caf36c5fbe2b677bcb6961d94d5d036002c5029241817b519d6cf36b17c8f93a",
+  "buildNumber": 104,
+  "sourceHash": "e1fa5721c0bb44116c6fcecaba2d03507c134b3e783abb70352287ebab006d3d",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -40,7 +40,7 @@
       "target": "dog_shell",
       "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "de3707e247bb8422c681c681fb7d0abf7dc4e4d9f1ac688889334b8da1d808b4",
+      "shapeHash": "93cbc0b2ff86a78cb3eb6bef6e9eb549df353b9b0c3d97708077ef671959894f",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-12T08:14:45.915Z",
+  "updatedAt": "2026-09-12T13:19:09.062Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -263,7 +263,7 @@
       "rigid_shell_intake_center_z": 29,
       "rigid_shell_intake_phase": 0,
       "rigid_shell_intake_depth": 7,
-      "rigid_shell_arm_root_x_factor": 0.8,
+      "rigid_shell_arm_root_x_factor": 1,
       "rigid_shell_arm_root_y_increment": 1.1,
       "rigid_shell_arm_root_z_increment": 1.1
     },
