@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 97,
-  "sourceHash": "69af12e52ec55ad3e90a3883e5720d470633920ddec8535b3747cc46ce90d441",
+  "buildNumber": 98,
+  "sourceHash": "27a24ed3eae9742471d6372e39706397dbc0831aa65b9ffce79f5aa5c38affda",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -40,7 +40,7 @@
       "target": "dog_shell",
       "label": "Rounded enlarged soles",
       "kind": "generated",
-      "shapeHash": "1a1aec9a772a0b485e47a620b1eadb0a63cb824d7e54cc07894d5916600523f5",
+      "shapeHash": "8123cf94f0501efb96f5eb039e1a5971c05e8a283c72c3156f1479510e942879",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-12T06:01:00.063Z",
+  "updatedAt": "2026-09-12T06:15:05.017Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -247,7 +247,7 @@
       "rigid_shell_nose_y": -5.2,
       "rigid_shell_nose_z": 27.3,
       "rigid_shell_nose_lower_ratio": 0.55,
-      "rigid_shell_hip_local_radius": 1.5,
+      "rigid_shell_hip_local_radius": 1.7,
       "rigid_shell_hip_local_z": -36,
       "rigid_shell_hind_tip_scale": 0.7,
       "rigid_shell_hind_toe_lift": 4.25,
