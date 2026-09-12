@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 104,
-  "sourceHash": "e1fa5721c0bb44116c6fcecaba2d03507c134b3e783abb70352287ebab006d3d",
+  "buildNumber": 108,
+  "sourceHash": "ff8e11943f0cfd51f578395143996f9ed760d9bba1f734a155541ebbb2cb3934",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "611e33f8c2b0d5f9b31fb56e030bd239fb9ca33ecfe7c198e352724c69ff754f"
+          "sha256": "a86933b0bd252c1e10a35dc2a4701977a5fa4be96f846d4253cbdc0e84a3eec7"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Reshaped shoulder roots",
+      "label": "Shallow shoulder roots",
       "kind": "generated",
-      "shapeHash": "93cbc0b2ff86a78cb3eb6bef6e9eb549df353b9b0c3d97708077ef671959894f",
+      "shapeHash": "451d978e9406888ca7a91bf6d00a17514b135dbae16409723b03469e46d5edff",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-12T13:19:09.062Z",
+  "updatedAt": "2026-09-12T13:53:51.740Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -265,7 +265,13 @@
       "rigid_shell_intake_depth": 7,
       "rigid_shell_arm_root_x_factor": 1,
       "rigid_shell_arm_root_y_increment": 1.1,
-      "rigid_shell_arm_root_z_increment": 1.1
+      "rigid_shell_arm_root_z_increment": 1.1,
+      "rigid_shell_root_transition_start_y": 6,
+      "rigid_shell_root_transition_end_y": 30,
+      "rigid_shell_root_upper_crest_z": 14.6,
+      "rigid_shell_root_embedded_end_x": 8,
+      "rigid_shell_root_transition_half_width": 4.9,
+      "rigid_shell_root_transition_half_height": 6.7
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

@@ -1,0 +1,41 @@
+{
+  "before_build": 104,
+  "after_build": 108,
+  "before_step_sha256": "1eee3f3904c38cc0c086c9e759a070681a2b34ec6365af3f87afa8f03eac10ff",
+  "after_step_sha256": "6ab0a6f4c0704fbe7e7782c40e5e6879613d4e04f831903469f2aa689e6cce7e",
+  "valid": true,
+  "dog_solids": 1,
+  "regions": {
+    "head_above_z18": {
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged_within_1e_minus5_mm3": true
+    },
+    "body_below_z_minus5": {
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged_within_1e_minus5_mm3": true
+    },
+    "front_paws_y_below5_9": {
+      "removed_mm3": 18303.359425827424,
+      "added_mm3": 18303.415236444667,
+      "unchanged_within_1e_minus5_mm3": false,
+      "interpretation": "Coincident STEP boolean returned nearly entire operands; not usable as unchanged-volume proof. See bidirectional surface samples separately; these are sampled, not exhaustive."
+    },
+    "rear_y_above31": {
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged_within_1e_minus5_mm3": true
+    }
+  },
+  "front_paw_surface_samples": {
+    "before_to_after": {
+      "samples": 98,
+      "max_surface_distance_mm": 1.6397256055020428e-08
+    },
+    "after_to_before": {
+      "samples": 108,
+      "max_surface_distance_mm": 8.253408071156534e-10
+    }
+  }
+}
