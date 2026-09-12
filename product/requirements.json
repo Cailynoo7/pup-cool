@@ -9,7 +9,7 @@
       "source": "user"
     },
     "character_form": {
-      "value": "Q版小狗在平台上呈身体直立的坐姿；两条后腿自然前伸且后脚保持完整光滑凸曲面，不按杯壁布尔切削；挂杯时同一本体整体前倾，前爪搭沿、后脚抵壁，使脸部风口朝向杯中",
+      "value": "Q版小狗在水平平台上身体直立坐姿；后脚底板竖直朝前，正面可见两脚底，脚尖略高于腿；挂杯时同一本体整体前倾，前爪搭沿、后脚尖抵壁。",
       "source": "user"
     },
     "reference_concept": {
@@ -118,7 +118,7 @@
       "source": "default"
     },
     "hind_leg_support": {
-      "value": "圆润完整的两个后脚与杯壁相切支撑，通过前爪搭沿和后脚抵壁共同确定整体前倾的挂杯姿态，本体不预制前倾",
+      "value": "保持现有挂杯位置和整体姿势不动，只重构两只后脚末端，使新脚尖恰好与参考杯外壁接触，无穿插。",
       "source": "user"
     },
     "platform_pose": {
@@ -204,7 +204,7 @@
       "source": "user"
     },
     "hind_foot_refinement": {
-      "value": "以B36腰臀和完整后脚为基础，仅重构腿根与躯干交界；不保留脚尖缩细、平底及上翘改动",
+      "value": "当前后脚末端先缩小30%，再重构朝前竖直的脚底板和略高于腿的脚尖；不改其他部位及整体姿势。",
       "source": "user"
     },
     "arm_root_yz_thickening": {
@@ -228,7 +228,7 @@
       "source": "default"
     },
     "hip_bottom_surface_refinement": {
-      "value": "优化屁股底端的曲面平滑度，保持完整圆润后脚。",
+      "value": "保留臀底和腿根当前造型，本轮仅改后脚末端。",
       "source": "user"
     },
     "lower_arm_shortening": {
@@ -287,11 +287,27 @@
       "source": "user"
     },
     "hip_thigh_transition_rebuild": {
-      "value": "优化屁股底部与大腿根部接缝，重建局部过渡面，柔化平滑接缝；保持圆脚和挂杯姿势。",
+      "value": "臀腿接缝柔化要求保留；本轮不改腿根，仅重构缩小的后脚末端、脚底板及脚尖。",
       "source": "user"
     },
     "nose_implementation": {
       "value": "B90六截面放样，名义宽8、深5、高5.5 mm，中心(0,-5.2,27.3)，下部截面宽比例0.55，底端圆收。",
+      "source": "default"
+    },
+    "hind_foot_implementation": {
+      "value": {
+        "build": 95,
+        "tip_width_mm": 10.5,
+        "tip_height_mm": 10.5,
+        "original_section_mm": 15,
+        "tip_section_scale": 0.7,
+        "local_sole_plane_y_mm": -10.20694484296632,
+        "local_sole_center_z_mm": -28.25,
+        "local_toe_top_z_mm": -23,
+        "local_leg_top_z_mm": -25,
+        "contact_local_z_mm": -23.764175471930635,
+        "scope": "末端截面宽高缩小30%；轴向长度因脚尖贴壁重求解，不宣称整体体积或三轴均缩小30%。脚底板本体坐姿时竖直朝前；踝部仍可见过渡线。"
+      },
       "source": "default"
     }
   },

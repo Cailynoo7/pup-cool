@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 92,
-  "sourceHash": "224651d4308430cdd61fed1c5e12cb75e392e891bccbd16ae73f281943d083ea",
+  "buildNumber": 95,
+  "sourceHash": "61526f8db90d31089f73c8ada96de8dd922e3f4844de0772f4a22f20b1559b27",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "44f5eb4c12cf66552e21d2c26695c6fb0b4b2607f49bd53ee25db11881cd53b6"
+          "sha256": "8595d3fc25b5f34f09b2f02dfe4d3eac20ca08f362e3f63a3792526238666c1d"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Local hip transition",
+      "label": "Upright hind soles",
       "kind": "generated",
-      "shapeHash": "179acf97c3ebdcd4f8da9375d2745304f5e8684294f18199f06d068fca899689",
+      "shapeHash": "afc2e265f914826d9f6dadce070083078d92eab735e301cd61a4985b22a09d70",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-12T03:20:08.303Z",
+  "updatedAt": "2026-09-12T05:38:18.984Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -248,7 +248,11 @@
       "rigid_shell_nose_z": 27.3,
       "rigid_shell_nose_lower_ratio": 0.55,
       "rigid_shell_hip_local_radius": 1.5,
-      "rigid_shell_hip_local_z": -36
+      "rigid_shell_hip_local_z": -36,
+      "rigid_shell_hind_tip_scale": 0.7,
+      "rigid_shell_hind_toe_lift": 4.25,
+      "rigid_shell_hind_sole_height": 10.5,
+      "rigid_shell_hind_ankle_y": 0
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

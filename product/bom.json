@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "a61a10a02b40d11a70a4468bbf05c40a8711f5cfff3d49cc6a3c1797f4144a75",
+  "requirements_digest": "639e728a98f5cfd77a2a6e2ce83db62f405a127885eb8e8e9d4dbd4c232b6d8f",
   "items": [
     {
       "id": "fan",
@@ -151,5 +151,5 @@
   "supply_risks": [
     "最终风机和电芯的采购型号需在量产前冻结；现有标准包络已足够完成本轮CAD概念结构。"
   ],
-  "cad_revision_note": "B90倒三角圆鼻完成。臀腿径向补面重建产生尖片，最终半径限制1 mm使补面埋于实体，不宣称接缝平滑完成；原腿根补面也不再露出。电子物料不变，挂杯姿势和5.5 mm爪深保持。"
+  "cad_revision_note": "B95后脚末端10.5×10.5 mm，截面宽高缩小30%，竖直朝前脚底板，抬高脚尖并求解局部前伸量贴杯壁；腿根、前爪及姿态源构造不变。电子物料无变化。"
 }

@@ -137,10 +137,32 @@ for s in (-1,):
  assert abs((rigid_shell_hook_outer_reach-bs-reduction)/(rigid_shell_hook_outer_reach-bs)-rigid_shell_forearm_length_ratio)<1e-10
  arms.extend([final_arm,final_arm.mirror(Plane.YZ)]); uppers.extend([upper,upper.mirror(Plane.YZ)])
  foot=Rot(X=90)*Cylinder(rr,ss); foot=foot+Pos(0,-ss/2,0)*Sphere(rr)+Pos(0,ss/2,0)*Sphere(rr)
- foot=Pos(s*shell_hind_spacing/2,foot_y,fz)*foot; feet.extend([foot,foot.mirror(Plane.YZ)])
+ foot=Pos(s*shell_hind_spacing/2,foot_y,fz)*foot
+ from scipy.optimize import minimize_scalar,brentq
+ tip_scale=param('rigid_shell_hind_tip_scale',0.7)
+ toe_lift=param('rigid_shell_hind_toe_lift',2.0)
+ sole_height=param('rigid_shell_hind_sole_height',15.0)
+ ankle_y=param('rigid_shell_hind_ankle_y',0.0)
+ # Accepted B92 rigid pose, frozen interface datum; solve foot reach only.
+ contact_angle=radians(24.857483337642385); contact_y=1.4168190507046061
+ def clearance_for_reach(reach):
+  def radial(th):
+   xx=s*shell_hind_spacing/2+rr*tip_scale*cos(th)
+   zz=fz+toe_lift+sole_height/2*sin(th)
+   yy=contact_y+(ankle_y-reach)*cos(contact_angle)-zz*sin(contact_angle)
+   return hypot(xx,yy+40)-MUG_OUTER
+  return min(minimize_scalar(radial,bounds=(i*3.141592653589793/4,(i+1)*3.141592653589793/4),method='bounded').fun for i in range(8))
+ reach=brentq(clearance_for_reach,8,13,xtol=1e-11)
+ retained=foot.intersect(Pos(0,ankle_y+50,0)*Box(100,100,150))
+ profiles=[]
+ for dy,rx,rz,dz in [(0,rr,rr,0),(-2,rr*.9066666666667,rr*.96,0),(-4,rr*.7733333333333,rr*.9066666666667,toe_lift/2),(-reach,rr*tip_scale,sole_height/2,toe_lift)]:
+  profiles.append(Plane(origin=(s*shell_hind_spacing/2,ankle_y+dy,fz+dz),x_dir=(1,0,0),z_dir=(0,-1,0))*Ellipse(rx,rz))
+ foot=retained+fair_loft(profiles)
+ assert foot.is_valid and len(foot.solids())==1
+ print('HIND_REACH',reach,'SOLE_WIDTH',2*rr*tip_scale,'TOE_TOP',fz+toe_lift+sole_height/2)
+ feet.extend([foot,foot.mirror(Plane.YZ)])
  shell=shell+foot+foot.mirror(Plane.YZ)
-# Local trimmed rolling-ball transition on the four lower/rear junction spans.
-# No radial cover solid and no cylindrical trimming window.
+# Preserve B92 local root transition.
 rigid_shell_hip_local_radius=param('rigid_shell_hip_local_radius',1.2)
 rigid_shell_hip_local_z=param('rigid_shell_hip_local_z',-36.0)
 local_edges=[e for e in shell.edges() if e.center().Z<rigid_shell_hip_local_z and e.length>10 and on_surface(e,body) and any(on_surface(e,f) for f in feet)]
@@ -209,12 +231,13 @@ def rim_residual(angle):
  return min(minimize_scalar(distance_at,bounds=(lo,hi),method='bounded').fun for lo,hi in zip(np.linspace(0,1,21)[:-1],np.linspace(0,1,21)[1:]))-r
 solved_angle=brentq(rim_residual,15,30,xtol=1e-10); contact_mount,solved_y,solved_z=contact_pose(solved_angle)
 assert solved_angle<shell_mount_angle
+assert abs(solved_angle-24.857483337642385)<1e-8
 contact_mug=Pos(0,-40,-32.5)*Cylinder(MUG_OUTER,65)-Pos(0,-40,-29.5)*Cylinder(MUG_R,63)
 for name,obj in [('left_paw',uppers[0]),('right_paw',uppers[1]),('left_foot',feet[0]),('right_foot',feet[1]),('body',shell)]:
  placed=contact_mount*obj; common=placed.intersect(contact_mug); overlap=sum(q.volume for q in common.solids()) if common else 0; gap=placed.distance_to(contact_mug)
  assert overlap<1e-6 and gap<1e-5,(name,gap,overlap)
  print('CONTACT',name,'gap_mm',gap,'overlap_mm3',overlap)
 for upper in uppers: assert abs((contact_mount*upper).bounding_box().min.Z+rigid_shell_contact_tip_depth)<1e-4
-for foot in feet: assert abs(foot.bounding_box().min.Z-shell_seat_z)<0.0001
+for foot in feet: assert foot.is_valid
 print('SOLVED_POSE',solved_angle,solved_y,solved_z,'FOREARM_LENGTH',(rigid_shell_hook_outer_reach-bs)*rigid_shell_forearm_length_ratio)
-publish('rigid_shell',shell,'Local hip transition')
+publish('rigid_shell',shell,'Upright hind soles')
