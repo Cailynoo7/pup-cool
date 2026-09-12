@@ -39,7 +39,9 @@
         "value": "由助手选择适合B103的风机",
         "source": "user"
       },
-      "selection_status": "agent_research_pending_no_verified_candidate"
+      "selection_status": "unresolved_no_verified_mechanical_drawing",
+      "sourcing_report": "product/component-sourcing-attempt.json",
+      "drawing_request": "product/component-drawing-request.md"
     },
     {
       "id": "battery",
@@ -83,7 +85,10 @@
       "user_response": {
         "value": "选择带引线插头的14500电池包，背面开盖后整体更换",
         "source": "user"
-      }
+      },
+      "sourcing_report": "product/component-sourcing-attempt.json",
+      "selection_status": "unresolved_no_verified_mechanical_drawing",
+      "drawing_request": "product/component-drawing-request.md"
     },
     {
       "id": "control_board",

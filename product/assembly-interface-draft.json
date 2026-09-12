@@ -119,7 +119,6 @@
       ],
       "status": "custom_board_selected_mechanical_layout_pending",
       "missing": [
-        "定制板还是现有模块",
         "板边留空/固定界面",
         "USB-C连接器和按钮位置",
         "接插件及线缆拔插包络"
@@ -230,5 +229,6 @@
     "取得可信离心风机机械图并锁定型号/接口",
     "确认完整预制14500电池包尺寸",
     "按实际轮廓重排，确保壳厚和装入路径，再建内腔与背盖"
-  ]
+  ],
+  "source_acquisition_report": "product/component-sourcing-attempt.json"
 }

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-12",
+  "status": "blocked_source_acquisition",
+  "selected_components": [],
+  "selection_complete": false,
+  "mechanical_dimensions_complete": false,
+  "baseline_design": "B103",
+  "cad_changed": false,
+  "bottom_usb_c_changed": false,
+  "user_delegation": "Already authorized; no repeat choice requested",
+  "lookups": [
+    {"method":"native_web_search","queries":["25mm blower fan 25 25 10 mechanical drawing Sunon","14500 battery pack JST dimensions drawing rechargeable"],"result":"no usable results returned"},
+    {"method":"web_read_url","url":"https://www.cuidevices.com/product/resource/cbm-25b.pdf","result":"fetch_failed","identity_verified":false},
+    {"method":"web_read_url","url":"https://www.same-sky.com/product/resource/cbm-25b.pdf","result":"fetch_failed","identity_verified":false},
+    {"method":"web_read_url","url":"https://www.eemb.com/public/Download/Rechargeable-Lithium-Battery/Li-ion-Battery/LIR14500.pdf","result":"HTTP 500","identity_verified":false},
+    {"method":"electronics_detail","query":"CBM-2506B-050","result":"no_exact_match; unrelated CBM and HDMI cable rows rejected","identity_verified":false},
+    {"method":"web_read_url","url":"https://www.sunon.com/en/products.aspx","result":"HTTP 404","identity_verified":false},
+    {"method":"web_read_url","url":"https://www.powerstream.com/14500.htm","result":"HTTP 404","identity_verified":false},
+    {"method":"workspace_glob","query":"product/**/*.pdf","result":"no files"}
+  ],
+  "interpretation": "No source facts were obtained. Failed guessed resource addresses and catalog misses do not establish that manufacturers or products are unavailable. Query strings are not selected candidates or verified part numbers.",
+  "dimension_evidence": {
+    "fan_25x25x10_mm": "existing project target only",
+    "cell_d14p6_l51p5_mm": "existing project reference only; not full pack",
+    "reservation_d15p6_l55p5_mm": "existing unverified temporary clearance reservation",
+    "connector_and_outlet": "unknown"
+  },
+  "risks": [
+    {"id":"missing_outlet_and_mounting","owner":"assistant","detail":"Cannot freeze sealed duct or support interfaces without actual blower mechanical data"},
+    {"id":"missing_complete_pack","owner":"assistant","detail":"Cell dimensions do not establish pack/connector/lead dimensions"},
+    {"id":"fit_not_tested","owner":"assistant","detail":"No newly verified candidate means no valid new B103 candidate fit verdict"}
+  ],
+  "next_evidence_route": "Obtain supplier reply or uploaded original dimensioned drawing with exact model/revision. Draft request at product/component-drawing-request.md; not sent. Do not repeat identical failed resource addresses.",
+  "unresolved_roles": ["fan","battery"]
+}
