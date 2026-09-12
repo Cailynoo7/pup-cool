@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-12",
+  "status": "partial_interface_review_not_routing_verified",
+  "items": [],
+  "bom_ready": false,
+  "asset": {
+    "path": "product/references/BSB0205HP-00EFG.STP",
+    "url": "https://www.delta-fan.com/Download/3D/BSB0205HP-00EFG.STP",
+    "link_source": "https://www.delta-fan.com/products/bsb0205hp-00efg.html",
+    "sha256": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a",
+    "bytes": 1233254,
+    "solids": 2,
+    "bounds_xyz_mm": [
+      [
+        12,
+        32
+      ],
+      [
+        -0.275,
+        5
+      ],
+      [
+        -10,
+        10
+      ]
+    ],
+    "nominal_dimensions_mm": [
+      20,
+      5.275,
+      20
+    ],
+    "note": "Matches nominal20mm and5.28mm rounding. STEP is nominal, not toleranced maximum. No long leads in overall bounds; model does not provide full wire route."
+  },
+  "drawing_review": {
+    "path": "product/references/BSB0205HP-00EFG.pdf",
+    "physical_page": 7,
+    "printed_page": 5,
+    "visually_observed": [
+      "Both broad face views show openings exposing impeller; front face has multiple sector openings around label, reverse has larger opening crossed by support",
+      "OUTLET arrow points to bottom narrow edge in drawing",
+      "Four leads leave upper-left corner of label-side drawing, opposite outlet edge",
+      "Leads shown diagonally outward; no numeric exit angle or minimum bend radius specified"
+    ],
+    "inference": "Both broad-face openings must be treated as keepouts until manufacturer confirms intake requirements. Do not assume opposite broad face may be sealed against a tray."
+  },
+  "b103_implications": [
+    "Previous rear-only3mm intake reservation is insufficient evidence for two-face opening clearance; prior fit remains conditional and is not revoked as a numerical calculation",
+    "Previous left-side raceway is directionally plausible only if label-face view is mapped accordingly; upper-corner transition not modeled",
+    "Do not route wires across either broad-face openings or bottom outlet; consider upper-corner-to-side-to-torso path",
+    "Outlet is in plane of broad faces; it will not automatically face forward toward mouth when thickness is aligned fore-aft; an elbow/duct route remains necessary",
+    "The referenceY17 combined margin0.287mm is not proof sufficient for corner turns, retention or second-face intake clearance"
+  ],
+  "unknowns": [
+    "Full STEP visual/topological opening measurements and orientation registration to B103",
+    "Toleranced clear inlet/outlet section and seal land",
+    "Continuous53mm maximum lead route, bend radius and service slack",
+    "Board connector location and combined battery/board interference",
+    "Rear cover removal and fan mounting arrangement"
+  ],
+  "conclusion": "Official nominal geometry acquired and envelope checked. Wiring is plausible along perimeter, not verified. Cannot freeze route or claim complete assembly fit.",
+  "requirements_changed": false,
+  "cad_changed": false,
+  "installation_frozen": false,
+  "step_observation": "Read-only tessellated three orthographic views generated and inspected; no assembly import, no Workbench build. Opening net dimensions not certified from tessellation."
+}
