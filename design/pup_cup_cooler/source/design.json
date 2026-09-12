@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 99,
-  "sourceHash": "349e6b2af37b7902c73f24f26678dd9e59e0e088e8f260586674c26c42483fc5",
+  "buildNumber": 100,
+  "sourceHash": "122eeafba7ba155fc9e63525a39dff6204d861a6cf99f87ef79afd6806b2398e",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -40,7 +40,7 @@
       "target": "dog_shell",
       "label": "Radial rear intakes",
       "kind": "generated",
-      "shapeHash": "7cabfaf6acf303e4b6bbe0e8337ccc895115bfeeb2afd70ae6c9e5dc44d0beb2",
+      "shapeHash": "49e14beb68a56e7cac497f5a89e525d080595fc820ad692f96db7d8a36c29314",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-12T06:42:14.545Z",
+  "updatedAt": "2026-09-12T07:09:49.848Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -226,7 +226,7 @@
       "rigid_shell_fair_embed": 1.2,
       "rigid_shell_arm_fair_inner_x": 14,
       "rigid_shell_arm_fair_outer_x": 21.2,
-      "rigid_shell_arm_fair_radius": 11,
+      "rigid_shell_arm_fair_radius": 1,
       "rigid_shell_leg_fair_start_y": 0,
       "rigid_shell_leg_fair_end_y": 28,
       "rigid_shell_leg_fair_radius": 1,
