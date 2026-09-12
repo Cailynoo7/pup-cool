@@ -1,0 +1,230 @@
+{
+  "build": 103,
+  "status": "conditional_concept_only",
+  "rows": [
+    {
+      "y": 14,
+      "case": "fan",
+      "outside_mm3": 0,
+      "distance_mm": 0.3100000000000005,
+      "wall_margin_mm": -1.8899999999999997,
+      "concept_pass": false
+    },
+    {
+      "y": 14,
+      "case": "fan_inlet",
+      "outside_mm3": 0,
+      "distance_mm": 0.3100000000000005,
+      "wall_margin_mm": -1.8899999999999997,
+      "concept_pass": false
+    },
+    {
+      "y": 14,
+      "case": "cable_side",
+      "outside_mm3": 0,
+      "distance_mm": 3.2215878779614697,
+      "wall_margin_mm": 1.0215878779614695,
+      "concept_pass": true
+    },
+    {
+      "y": 14,
+      "case": "all",
+      "outside_mm3": 0,
+      "distance_mm": 0.3100000000000005,
+      "wall_margin_mm": -1.8899999999999997,
+      "concept_pass": false
+    },
+    {
+      "y": 16,
+      "case": "fan",
+      "outside_mm3": 0,
+      "distance_mm": 2.3100000000000005,
+      "wall_margin_mm": 0.11000000000000032,
+      "concept_pass": true
+    },
+    {
+      "y": 16,
+      "case": "fan_inlet",
+      "outside_mm3": 0,
+      "distance_mm": 2.3100000000000005,
+      "wall_margin_mm": 0.11000000000000032,
+      "concept_pass": true
+    },
+    {
+      "y": 16,
+      "case": "cable_side",
+      "outside_mm3": 0,
+      "distance_mm": 2.8832275608964286,
+      "wall_margin_mm": 0.6832275608964284,
+      "concept_pass": true
+    },
+    {
+      "y": 16,
+      "case": "all",
+      "outside_mm3": 0,
+      "distance_mm": 2.3100000000000005,
+      "wall_margin_mm": 0.11000000000000032,
+      "concept_pass": true
+    },
+    {
+      "y": 17,
+      "case": "fan",
+      "outside_mm3": 0,
+      "distance_mm": 3.3100000000000005,
+      "wall_margin_mm": 1.1100000000000003,
+      "concept_pass": true
+    },
+    {
+      "y": 17,
+      "case": "fan_inlet",
+      "outside_mm3": 0,
+      "distance_mm": 3.3100000000000005,
+      "wall_margin_mm": 1.1100000000000003,
+      "concept_pass": true
+    },
+    {
+      "y": 17,
+      "case": "cable_side",
+      "outside_mm3": 0,
+      "distance_mm": 2.486930418756667,
+      "wall_margin_mm": 0.286930418756667,
+      "concept_pass": true
+    },
+    {
+      "y": 17,
+      "case": "all",
+      "outside_mm3": 0,
+      "distance_mm": 2.486930418756667,
+      "wall_margin_mm": 0.286930418756667,
+      "concept_pass": true
+    },
+    {
+      "y": 18,
+      "case": "fan",
+      "outside_mm3": 0,
+      "distance_mm": 4.3100000000000005,
+      "wall_margin_mm": 2.1100000000000003,
+      "concept_pass": true
+    },
+    {
+      "y": 18,
+      "case": "fan_inlet",
+      "outside_mm3": 0,
+      "distance_mm": 4.309999999999999,
+      "wall_margin_mm": 2.1099999999999985,
+      "concept_pass": true
+    },
+    {
+      "y": 18,
+      "case": "cable_side",
+      "outside_mm3": 0,
+      "distance_mm": 2.037065628506857,
+      "wall_margin_mm": -0.16293437149314327,
+      "concept_pass": false
+    },
+    {
+      "y": 18,
+      "case": "all",
+      "outside_mm3": 0,
+      "distance_mm": 2.037065628506857,
+      "wall_margin_mm": -0.16293437149314327,
+      "concept_pass": false
+    },
+    {
+      "y": 19,
+      "case": "fan",
+      "outside_mm3": 0,
+      "distance_mm": 5.309999999999999,
+      "wall_margin_mm": 3.1099999999999985,
+      "concept_pass": true
+    },
+    {
+      "y": 19,
+      "case": "fan_inlet",
+      "outside_mm3": 0,
+      "distance_mm": 3.3099999999999987,
+      "wall_margin_mm": 1.1099999999999985,
+      "concept_pass": true
+    },
+    {
+      "y": 19,
+      "case": "cable_side",
+      "outside_mm3": 0,
+      "distance_mm": 1.538078219349355,
+      "wall_margin_mm": -0.6619217806506452,
+      "concept_pass": false
+    },
+    {
+      "y": 19,
+      "case": "all",
+      "outside_mm3": 0,
+      "distance_mm": 1.538078219349355,
+      "wall_margin_mm": -0.6619217806506452,
+      "concept_pass": false
+    },
+    {
+      "y": 20,
+      "case": "fan",
+      "outside_mm3": 0,
+      "distance_mm": 4.879469825119408,
+      "wall_margin_mm": 2.6794698251194076,
+      "concept_pass": true
+    },
+    {
+      "y": 20,
+      "case": "fan_inlet",
+      "outside_mm3": 0,
+      "distance_mm": 2.3099999999999987,
+      "wall_margin_mm": 0.10999999999999854,
+      "concept_pass": true
+    },
+    {
+      "y": 20,
+      "case": "cable_side",
+      "outside_mm3": 0,
+      "distance_mm": 0.9943432142626473,
+      "wall_margin_mm": -1.2056567857373528,
+      "concept_pass": false
+    },
+    {
+      "y": 20,
+      "case": "all",
+      "outside_mm3": 0,
+      "distance_mm": 0.9943432142626473,
+      "wall_margin_mm": -1.2056567857373528,
+      "concept_pass": false
+    },
+    {
+      "y": 22,
+      "case": "fan",
+      "outside_mm3": 0,
+      "distance_mm": 3.3100000000000023,
+      "wall_margin_mm": 1.110000000000002,
+      "concept_pass": true
+    },
+    {
+      "y": 22,
+      "case": "fan_inlet",
+      "outside_mm3": 0,
+      "distance_mm": 0.3099999999999987,
+      "wall_margin_mm": -1.8900000000000015,
+      "concept_pass": false
+    },
+    {
+      "y": 22,
+      "case": "cable_side",
+      "outside_mm3": 0.01786000670596459,
+      "distance_mm": 0.0,
+      "wall_margin_mm": -2.2,
+      "concept_pass": false
+    },
+    {
+      "y": 22,
+      "case": "all",
+      "outside_mm3": 0.01786000670596459,
+      "distance_mm": 0.0,
+      "wall_margin_mm": -2.2,
+      "concept_pass": false
+    }
+  ]
+}
