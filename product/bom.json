@@ -22,7 +22,7 @@
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "量产前需锁定出口方向、风量、噪声和安装孔位完全一致的型号",
+      "supply_risk": "风机选型已授权，不再询问用户型号；本轮网页检索无可用结果，BFB02505HHA精确查询无匹配，厂商尺寸图尚未取得。保持现有包络规格，不声称已选定实物。",
       "selection_reason": "同尺寸离心风机比轴流风机更适合弯曲且扁平的嘴部风道",
       "cad_relevance": {
         "envelope_mm": {
@@ -34,7 +34,12 @@
         "assembly_interface_status": "unresolved_for_functional_cavity",
         "interface_draft": "product/assembly-interface-draft.json"
       },
-      "part_identity": "148ab77486f6fd79"
+      "part_identity": "148ab77486f6fd79",
+      "selection_authority": {
+        "value": "由助手选择适合B103的风机",
+        "source": "user"
+      },
+      "selection_status": "agent_research_pending_no_verified_candidate"
     },
     {
       "id": "battery",
@@ -66,7 +71,11 @@
         "assembly_interface_status": "unresolved_for_functional_cavity",
         "interface_draft": "product/assembly-interface-draft.json"
       },
-      "part_identity": "d02e2683fde4b88d"
+      "part_identity": "d02e2683fde4b88d",
+      "user_response": {
+        "value": "尚不了解带引线电池包与可取出电芯加电池座的区别，未选定",
+        "source": "user"
+      }
     },
     {
       "id": "control_board",
@@ -96,9 +105,29 @@
         },
         "location": "直立本体背部；整体挂杯旋转，底部端口与板卡安装仍待验证",
         "assembly_interface_status": "unresolved_for_functional_cavity",
-        "interface_draft": "product/assembly-interface-draft.json"
+        "interface_draft": "product/assembly-interface-draft.json",
+        "mechanical_contract": {
+          "source": "default",
+          "board_outline_mm": [
+            36,
+            16
+          ],
+          "board_thickness_target_mm": 1.6,
+          "populated_envelope_mm": [
+            36,
+            16,
+            5
+          ],
+          "retention": "两条长边各留1.5 mm无器件压持带，由可拆内托架边缘压持；不预设安装孔",
+          "ports": "USB-C保持臀底，背键保持背面；独立接口小板/线束与主板布局在CAD装配时确定",
+          "status": "design_target_not_fabricated_or_fit_verified"
+        }
       },
-      "part_identity": "6f97fd7b02ad3186"
+      "part_identity": "6f97fd7b02ad3186",
+      "selection_authority": {
+        "value": "继续定制板，由助手安排板形与安装接口",
+        "source": "user"
+      }
     },
     {
       "id": "grip_pads",
@@ -160,7 +189,9 @@
         "fan"
       ],
       "design_critical": true,
-      "description": "实际风壳外形、吸入口、侧出口和压持/固定界面未确定；25×25×10包络不足以制作密封风道。"
+      "description": "实际风壳外形、吸入口、侧出口和压持/固定界面未确定；25×25×10包络不足以制作密封风道。",
+      "owner": "assistant",
+      "user_choice_resolved": true
     },
     {
       "id": "battery_assembly_variant",
@@ -176,7 +207,9 @@
         "control_board"
       ],
       "design_critical": true,
-      "description": "控制板为未实现的定制包络，需确定定制板/模块方案和USB-C、按钮、固定与接插件接口。"
+      "description": "定制板架构已选定；机械接口目标已记录，具体姿态及USB-C/按钮线束安装需布局验证。",
+      "owner": "assistant",
+      "user_choice_resolved": true
     }
   ],
   "supply_risks": [
