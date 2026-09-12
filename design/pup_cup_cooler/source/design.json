@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 102,
-  "sourceHash": "544046730be3e44320a995fb18cf6343973c5633341f70fd4077fd21041aac0d",
+  "buildNumber": 103,
+  "sourceHash": "caf36c5fbe2b677bcb6961d94d5d036002c5029241817b519d6cf36b17c8f93a",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "2c5b77d6328f7e43d00f8966cdfe00e10657170f02ec13b7abc351b79ef434a8"
+          "sha256": "611e33f8c2b0d5f9b31fb56e030bd239fb9ca33ecfe7c198e352724c69ff754f"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Radial rear intakes",
+      "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "49e14beb68a56e7cac497f5a89e525d080595fc820ad692f96db7d8a36c29314",
+      "shapeHash": "de3707e247bb8422c681c681fb7d0abf7dc4e4d9f1ac688889334b8da1d808b4",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-12T08:03:05.006Z",
+  "updatedAt": "2026-09-12T08:14:45.915Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -262,7 +262,10 @@
       "rigid_shell_intake_center_x": 0,
       "rigid_shell_intake_center_z": 29,
       "rigid_shell_intake_phase": 0,
-      "rigid_shell_intake_depth": 7
+      "rigid_shell_intake_depth": 7,
+      "rigid_shell_arm_root_x_factor": 0.8,
+      "rigid_shell_arm_root_y_increment": 1.1,
+      "rigid_shell_arm_root_z_increment": 1.1
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

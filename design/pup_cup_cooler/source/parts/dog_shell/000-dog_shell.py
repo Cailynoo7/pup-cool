@@ -112,14 +112,19 @@ for s in (-1,):
  spine=Line(wrist,shoulder); pivot=Vector(MUG_R*sin(theta),-40+MUG_R*cos(theta),0)
  tilt=Pos(pivot)*Rot(Z=-degrees(theta))*Rot(X=degrees(phi))*Rot(Z=degrees(theta))*Pos(-pivot); transform=mount.inverse()*tilt*mount
  final_root=(transform*Vertex(*shoulder)).center(); roots.extend([final_root,Vector(-final_root.X,final_root.Y,final_root.Z)])
- def yz_matrix(center,fy,fz):
-  return Matrix([[1,0,0,0],[0,fy,0,center.Y*(1-fy)],[0,0,fz,center.Z*(1-fz)],[0,0,0,1]])
+ def yz_matrix(center,fy,fz,fx=1):
+  return Matrix([[fx,0,0,center.X*(1-fx)],[0,fy,0,center.Y*(1-fy)],[0,0,fz,center.Z*(1-fz)],[0,0,0,1]])
+ # User change relative to B102, about the unchanged local root center.
+ # Independent axial factors avoid shrinking the unchanged hook radius.
+ rigid_shell_arm_root_x_factor=param('rigid_shell_arm_root_x_factor',0.8)
+ rigid_shell_arm_root_y_increment=param('rigid_shell_arm_root_y_increment',1.1)
+ rigid_shell_arm_root_z_increment=param('rigid_shell_arm_root_z_increment',1.1)
  sections=[]
  for t in [0,.2,.4,.65,.85,1]:
   center=(transform*Vertex(*spine.position_at(t))).center(); profile=transform*(Plane(origin=spine.position_at(t),z_dir=spine.tangent_at(t))*Circle(r+(sr-r)*t))
   blend=max(0,(t-.2)/.8); blend=blend*blend*(3-2*blend)
-  sections.append(profile.transform_geometry(yz_matrix(center,1+(rigid_shell_arm_root_y_factor-1)*blend,1+(rigid_shell_arm_root_z_factor-1)*blend)))
- cap=(Pos(final_root)*Sphere(sr)).transform_geometry(yz_matrix(final_root,rigid_shell_arm_root_y_factor,rigid_shell_arm_root_z_factor))
+  sections.append(profile.transform_geometry(yz_matrix(center,1+(rigid_shell_arm_root_y_factor*rigid_shell_arm_root_y_increment-1)*blend,1+(rigid_shell_arm_root_z_factor*rigid_shell_arm_root_z_increment-1)*blend,1+(rigid_shell_arm_root_x_factor-1)*blend)))
+ cap=(Pos(final_root)*Sphere(sr)).transform_geometry(yz_matrix(final_root,rigid_shell_arm_root_y_factor*rigid_shell_arm_root_y_increment,rigid_shell_arm_root_z_factor*rigid_shell_arm_root_z_increment,rigid_shell_arm_root_x_factor))
  final_arm=fair_loft(sections)+cap
  cap_edges=[e for e in final_arm.edges() if e.geom_type==GeomType.BSPLINE and on_surface(e,cap)]
  final_arm=fillet(cap_edges,rigid_shell_cap_blend)
@@ -180,31 +185,7 @@ shell=fillet(local_edges,rigid_shell_hip_local_radius)
 assert shell.is_valid and len(shell.solids())==1
 for upper in uppers: shell=shell+upper
 import numpy as np
-from scipy.ndimage import gaussian_filter
-from OCP.IntCurvesFace import IntCurvesFace_ShapeIntersector
-from OCP.gp import gp_Lin,gp_Pnt,gp_Dir
-rigid_shell_arm_fair_span=param('rigid_shell_arm_fair_span',0.65)
-rigid_shell_fair_inset=param('rigid_shell_fair_inset',0.1)
-rigid_shell_arm_fair_inner_x=param('rigid_shell_arm_fair_inner_x',14.0)
-rigid_shell_arm_fair_outer_x=param('rigid_shell_arm_fair_outer_x',21.2)
-rigid_shell_arm_fair_radius=param('rigid_shell_arm_fair_radius',11.0)
-fairings=[]; anatomy=shell
-for c,a0,a1,cap_limit,span in [((0,roots[1].Y,roots[1].Z),rigid_shell_arm_fair_inner_x,rigid_shell_arm_fair_outer_x,rigid_shell_arm_fair_radius,rigid_shell_arm_fair_span)]:
- it=IntCurvesFace_ShapeIntersector(); it.Load(anatomy.wrapped,1e-7)
- ts=np.linspace(a0,a1,29); angs=np.arange(72)*2*np.pi/72; raw=[]
- for t in ts:
-  origin=(t,c[1],c[2]); rs=[]; assert anatomy.is_inside(Vector(*origin))
-  for th in angs:
-   direction=(0,np.cos(th),np.sin(th)); it.Perform(gp_Lin(gp_Pnt(*origin),gp_Dir(*direction)),0,cap_limit)
-   ds=[it.WParameter(i) for i in range(1,it.NbPnt()+1) if it.WParameter(i)>1e-6]; rs.append(min(ds+[cap_limit]))
-  raw.append(rs)
- smooth=gaussian_filter(np.array(raw),(span/(ts[1]-ts[0]),2),mode=('nearest','wrap')); profiles=[]
- for i,t in enumerate(ts):
-  border=max(0,1-min(t-a0,a1-t)/span); rs=smooth[i]-rigid_shell_fair_inset-border*span
-  pts=[(float(t),c[1]+float(r)*cos(float(th)),c[2]+float(r)*sin(float(th))) for r,th in zip(rs,angs)]
-  profiles.append(Face(Wire([Edge.make_spline(pts,periodic=True)])))
- patch=loft(profiles); assert patch.is_valid
- fairings.extend([patch,patch.mirror(Plane.YZ)]); shell=shell+patch+patch.mirror(Plane.YZ)
+# Retired shoulder covering patch removed from source, not hidden inside the body.
 rigid_shell_tail_axis_length=param('rigid_shell_tail_axis_length',8.0); rigid_shell_tail_out_angle=param('rigid_shell_tail_out_angle',25.0)
 rigid_shell_tail_root_y=param('rigid_shell_tail_root_y',34.0); rigid_shell_tail_root_z=param('rigid_shell_tail_root_z',-29.0)
 rigid_shell_tail_curve=param('rigid_shell_tail_curve',5.0); rigid_shell_tail_tip_radius=param('rigid_shell_tail_tip_radius',0.45); rigid_shell_tail_outward=param('rigid_shell_tail_outward',2.0)
@@ -267,4 +248,5 @@ for name,obj in [('left_paw',uppers[0]),('right_paw',uppers[1]),('left_foot',fee
 for upper in uppers: assert abs((contact_mount*upper).bounding_box().min.Z+rigid_shell_contact_tip_depth)<1e-4
 for foot in feet: assert foot.is_valid and abs(foot.bounding_box().min.Z-shell_seat_z)<1e-5
 print('SOLVED_POSE',solved_angle,solved_y,solved_z,'FOREARM_LENGTH',(rigid_shell_hook_outer_reach-bs)*rigid_shell_forearm_length_ratio)
-publish('rigid_shell',shell,'Radial rear intakes')
+print('ROOT_SCALE_B102',rigid_shell_arm_root_x_factor,rigid_shell_arm_root_y_increment,rigid_shell_arm_root_z_increment)
+publish('rigid_shell',shell,'Reshaped shoulder roots')
