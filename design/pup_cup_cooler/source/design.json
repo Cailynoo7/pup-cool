@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 100,
-  "sourceHash": "122eeafba7ba155fc9e63525a39dff6204d861a6cf99f87ef79afd6806b2398e",
+  "buildNumber": 102,
+  "sourceHash": "544046730be3e44320a995fb18cf6343973c5633341f70fd4077fd21041aac0d",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-12T07:09:49.848Z",
+  "updatedAt": "2026-09-12T08:03:05.006Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
