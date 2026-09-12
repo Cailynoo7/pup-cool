@@ -1,0 +1,230 @@
+{
+  "status": "concept_comparison_no_verified_route",
+  "rows": [
+    {
+      "name": "A_original",
+      "points": [
+        [
+          -10,
+          19,
+          38
+        ],
+        [
+          -12,
+          19,
+          38
+        ],
+        [
+          -12,
+          19,
+          21
+        ],
+        [
+          -10,
+          19,
+          14
+        ],
+        [
+          -6,
+          20,
+          6
+        ],
+        [
+          -6,
+          20,
+          0
+        ]
+      ],
+      "length_mm": 41.28010988928052,
+      "solids": 1,
+      "start_ball_missing_mm3": 0,
+      "outside_mm3": 0,
+      "surface_distance_mm": 3.0874007049215293,
+      "air_overlap_mm3": 0,
+      "step_overlap_mm3": 1.890891400742242,
+      "additional_overlap_beyond_start_mm3": 0
+    },
+    {
+      "name": "B_diagonal_down",
+      "points": [
+        [
+          -10,
+          19,
+          38
+        ],
+        [
+          -12,
+          19,
+          36
+        ],
+        [
+          -12,
+          19,
+          21
+        ],
+        [
+          -10,
+          19,
+          14
+        ],
+        [
+          -6,
+          20,
+          6
+        ],
+        [
+          -6,
+          20,
+          0
+        ]
+      ],
+      "length_mm": 40.10853701402671,
+      "solids": 1,
+      "start_ball_missing_mm3": 0,
+      "outside_mm3": 0,
+      "surface_distance_mm": 3.0874007049215293,
+      "air_overlap_mm3": 0,
+      "step_overlap_mm3": 2.0338929884519783,
+      "additional_overlap_beyond_start_mm3": 0.14300208045904172
+    },
+    {
+      "name": "C_diagonal_up",
+      "points": [
+        [
+          -10,
+          19,
+          38
+        ],
+        [
+          -12,
+          19,
+          40
+        ],
+        [
+          -12,
+          19,
+          21
+        ],
+        [
+          -10,
+          19,
+          14
+        ],
+        [
+          -6,
+          20,
+          6
+        ],
+        [
+          -6,
+          20,
+          0
+        ]
+      ],
+      "length_mm": 44.10853701402671,
+      "solids": 1,
+      "start_ball_missing_mm3": 0,
+      "outside_mm3": 0,
+      "surface_distance_mm": 3.0874007049215293,
+      "air_overlap_mm3": 0,
+      "step_overlap_mm3": 1.9661709282290656,
+      "additional_overlap_beyond_start_mm3": 0.07527728510549644
+    },
+    {
+      "name": "D_forward_side",
+      "points": [
+        [
+          -10,
+          19,
+          38
+        ],
+        [
+          -12,
+          17,
+          38
+        ],
+        [
+          -12,
+          17,
+          23
+        ],
+        [
+          -12,
+          19,
+          21
+        ],
+        [
+          -10,
+          19,
+          14
+        ],
+        [
+          -6,
+          20,
+          6
+        ],
+        [
+          -6,
+          20,
+          0
+        ]
+      ],
+      "length_mm": 42.9369641387729,
+      "solids": 1,
+      "start_ball_missing_mm3": 0,
+      "outside_mm3": 0,
+      "surface_distance_mm": 3.08740070492153,
+      "air_overlap_mm3": 0,
+      "step_overlap_mm3": 2.0339441853776785,
+      "additional_overlap_beyond_start_mm3": 0.14305406950236765
+    },
+    {
+      "name": "E_rear_side",
+      "points": [
+        [
+          -10,
+          19,
+          38
+        ],
+        [
+          -12,
+          21,
+          38
+        ],
+        [
+          -12,
+          21,
+          23
+        ],
+        [
+          -12,
+          19,
+          21
+        ],
+        [
+          -10,
+          19,
+          14
+        ],
+        [
+          -6,
+          20,
+          6
+        ],
+        [
+          -6,
+          20,
+          0
+        ]
+      ],
+      "length_mm": 42.9369641387729,
+      "solids": 1,
+      "start_ball_missing_mm3": 0,
+      "outside_mm3": 0,
+      "surface_distance_mm": 3.0874007049215293,
+      "air_overlap_mm3": 0,
+      "step_overlap_mm3": 2.008940759651359,
+      "additional_overlap_beyond_start_mm3": 0.11805060415096387
+    }
+  ]
+}
