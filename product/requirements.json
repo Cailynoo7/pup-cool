@@ -204,7 +204,7 @@
       "source": "user"
     },
     "hind_foot_refinement": {
-      "value": "当前后脚末端先缩小30%，再重构朝前竖直的脚底板和略高于腿的脚尖；不改其他部位及整体姿势。",
+      "value": "扩大后脚掌，保持脚尖抵杯壁；直立水平坐姿时脚掌下沿与大腿底部齐平并触及水平面；柔化脚底板外周和脚踝过渡，其他部位和整体姿势不动。",
       "source": "user"
     },
     "arm_root_yz_thickening": {
@@ -296,17 +296,14 @@
     },
     "hind_foot_implementation": {
       "value": {
-        "build": 95,
-        "tip_width_mm": 10.5,
-        "tip_height_mm": 10.5,
-        "original_section_mm": 15,
-        "tip_section_scale": 0.7,
-        "local_sole_plane_y_mm": -10.20694484296632,
-        "local_sole_center_z_mm": -28.25,
-        "local_toe_top_z_mm": -23,
-        "local_leg_top_z_mm": -25,
-        "contact_local_z_mm": -23.764175471930635,
-        "scope": "末端截面宽高缩小30%；轴向长度因脚尖贴壁重求解，不宣称整体体积或三轴均缩小30%。脚底板本体坐姿时竖直朝前；踝部仍可见过渡线。"
+        "build": 97,
+        "nominal_sole_width_mm": 14,
+        "nominal_sole_height_mm": 19,
+        "perimeter_round_mm": 1,
+        "local_bottom_z_mm": -40,
+        "front_reach_mm": 9.697185516357422,
+        "transition": "七截面按五次平滑函数渐变；各截面底部固定Z=-40；外周圆角后重新求解脚尖贴壁。",
+        "limits": "平整脚底面下沿Z约-39，包围它的圆角外轮廓最低Z=-40，与腿底齐平。仍可辨认曲面分界，不宣称G2连续。"
       },
       "source": "default"
     }

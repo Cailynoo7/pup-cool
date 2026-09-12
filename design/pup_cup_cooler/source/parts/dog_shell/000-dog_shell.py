@@ -138,28 +138,37 @@ for s in (-1,):
  arms.extend([final_arm,final_arm.mirror(Plane.YZ)]); uppers.extend([upper,upper.mirror(Plane.YZ)])
  foot=Rot(X=90)*Cylinder(rr,ss); foot=foot+Pos(0,-ss/2,0)*Sphere(rr)+Pos(0,ss/2,0)*Sphere(rr)
  foot=Pos(s*shell_hind_spacing/2,foot_y,fz)*foot
- from scipy.optimize import minimize_scalar,brentq
- tip_scale=param('rigid_shell_hind_tip_scale',0.7)
- toe_lift=param('rigid_shell_hind_toe_lift',2.0)
- sole_height=param('rigid_shell_hind_sole_height',15.0)
+ # Enlarged sole with bottom datum shared by leg; width and height independent.
+ sole_width=param('rigid_shell_hind_sole_width',14.0)
+ sole_height=param('rigid_shell_hind_sole_height',19.0)
  ankle_y=param('rigid_shell_hind_ankle_y',0.0)
- # Accepted B92 rigid pose, frozen interface datum; solve foot reach only.
- contact_angle=radians(24.857483337642385); contact_y=1.4168190507046061
- def clearance_for_reach(reach):
-  def radial(th):
-   xx=s*shell_hind_spacing/2+rr*tip_scale*cos(th)
-   zz=fz+toe_lift+sole_height/2*sin(th)
-   yy=contact_y+(ankle_y-reach)*cos(contact_angle)-zz*sin(contact_angle)
-   return hypot(xx,yy+40)-MUG_OUTER
-  return min(minimize_scalar(radial,bounds=(i*3.141592653589793/4,(i+1)*3.141592653589793/4),method='bounded').fun for i in range(8))
- reach=brentq(clearance_for_reach,8,13,xtol=1e-11)
+ sole_round=param('rigid_shell_hind_sole_round',1.0)
+ # B92/B95 accepted assembly pose is an immutable reference for this local solve.
+ foot_pose=Pos(0,1.4168190507046061,3.131276117980878)*Rot(X=24.857483337642385)
+ foot_mug=Pos(0,-40,-32.5)*Cylinder(MUG_OUTER,65)-Pos(0,-40,-29.5)*Cylinder(MUG_R,63)
  retained=foot.intersect(Pos(0,ankle_y+50,0)*Box(100,100,150))
- profiles=[]
- for dy,rx,rz,dz in [(0,rr,rr,0),(-2,rr*.9066666666667,rr*.96,0),(-4,rr*.7733333333333,rr*.9066666666667,toe_lift/2),(-reach,rr*tip_scale,sole_height/2,toe_lift)]:
-  profiles.append(Plane(origin=(s*shell_hind_spacing/2,ankle_y+dy,fz+dz),x_dir=(1,0,0),z_dir=(0,-1,0))*Ellipse(rx,rz))
- foot=retained+fair_loft(profiles)
+ def sole_front(reach):
+  profiles=[]
+  for t in [0,.1,.25,.5,.75,.9,1]:
+   w=t*t*t*(10-15*t+6*t*t)
+   rx=rr+(sole_width/2-rr)*w; rz=rr+(sole_height/2-rr)*w
+   profiles.append(Plane(origin=(s*shell_hind_spacing/2,ankle_y-reach*t,shell_seat_z+rz),x_dir=(1,0,0),z_dir=(0,-1,0))*Ellipse(rx,rz))
+  fore=fair_loft(profiles)
+  es=[e for e in fore.edges() if abs(e.bounding_box().min.Y-(ankle_y-reach))<1e-4 and abs(e.bounding_box().max.Y-(ankle_y-reach))<1e-4]
+  assert len(es)>0
+  return fillet(es,sole_round)
+ low,high=6.0,14.0
+ assert (foot_pose*sole_front(low)).distance_to(foot_mug)>1e-5
+ assert (foot_pose*sole_front(high)).distance_to(foot_mug)<1e-5
+ for _ in range(25):
+  mid=(low+high)/2
+  if (foot_pose*sole_front(mid)).distance_to(foot_mug)>1e-7:low=mid
+  else:high=mid
+ reach=low;fore=sole_front(reach)
+ foot=retained+fore
  assert foot.is_valid and len(foot.solids())==1
- print('HIND_REACH',reach,'SOLE_WIDTH',2*rr*tip_scale,'TOE_TOP',fz+toe_lift+sole_height/2)
+ assert abs(fore.bounding_box().min.Z-shell_seat_z)<1e-5
+ print('HIND_SOLE',sole_width,sole_height,'REACH',reach,'BOTTOM',fore.bounding_box().min.Z)
  feet.extend([foot,foot.mirror(Plane.YZ)])
  shell=shell+foot+foot.mirror(Plane.YZ)
 # Preserve B92 local root transition.
@@ -238,6 +247,6 @@ for name,obj in [('left_paw',uppers[0]),('right_paw',uppers[1]),('left_foot',fee
  assert overlap<1e-6 and gap<1e-5,(name,gap,overlap)
  print('CONTACT',name,'gap_mm',gap,'overlap_mm3',overlap)
 for upper in uppers: assert abs((contact_mount*upper).bounding_box().min.Z+rigid_shell_contact_tip_depth)<1e-4
-for foot in feet: assert foot.is_valid
+for foot in feet: assert foot.is_valid and abs(foot.bounding_box().min.Z-shell_seat_z)<1e-5
 print('SOLVED_POSE',solved_angle,solved_y,solved_z,'FOREARM_LENGTH',(rigid_shell_hook_outer_reach-bs)*rigid_shell_forearm_length_ratio)
-publish('rigid_shell',shell,'Upright hind soles')
+publish('rigid_shell',shell,'Rounded enlarged soles')

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 95,
-  "sourceHash": "61526f8db90d31089f73c8ada96de8dd922e3f4844de0772f4a22f20b1559b27",
+  "buildNumber": 97,
+  "sourceHash": "69af12e52ec55ad3e90a3883e5720d470633920ddec8535b3747cc46ce90d441",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "8595d3fc25b5f34f09b2f02dfe4d3eac20ca08f362e3f63a3792526238666c1d"
+          "sha256": "39de3ecf19a362862f682ebe09a22cd98a07d151b75898295be1d761bd6a75e4"
         }
       ],
       "dependencies": []
@@ -38,9 +38,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Upright hind soles",
+      "label": "Rounded enlarged soles",
       "kind": "generated",
-      "shapeHash": "afc2e265f914826d9f6dadce070083078d92eab735e301cd61a4985b22a09d70",
+      "shapeHash": "1a1aec9a772a0b485e47a620b1eadb0a63cb824d7e54cc07894d5916600523f5",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-12T05:38:18.984Z",
+  "updatedAt": "2026-09-12T06:01:00.063Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -251,8 +251,10 @@
       "rigid_shell_hip_local_z": -36,
       "rigid_shell_hind_tip_scale": 0.7,
       "rigid_shell_hind_toe_lift": 4.25,
-      "rigid_shell_hind_sole_height": 10.5,
-      "rigid_shell_hind_ankle_y": 0
+      "rigid_shell_hind_sole_height": 19,
+      "rigid_shell_hind_ankle_y": 0,
+      "rigid_shell_hind_sole_width": 14,
+      "rigid_shell_hind_sole_round": 1
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,
