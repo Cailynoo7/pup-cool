@@ -45,7 +45,7 @@
       "id": "battery",
       "role": "energy_storage",
       "name": "14500单节锂离子电芯",
-      "description": "3.7 V标称电压，CAD最大包络Ø14.6×51.5 mm；保护由控制板实现",
+      "description": "供应商预制14500带引线插头单节电池包；电芯参考包络Ø14.6×51.5 mm，完整电池包尺寸需包括绝缘包覆、端子和出线，不能当作同尺寸已验证电池包。",
       "designators": [],
       "quantity": 1,
       "supplier": "Qualified battery pack vendor",
@@ -59,7 +59,7 @@
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "容量、放电倍率和端子形式需与最终风机电流及装配方式匹配",
+      "supply_risk": "选用供应商预制带线电池包，不自行焊电芯；完整组件最大尺寸和连接器仍需取得，55.5 mm长仅为试算预留，非厂家规格。",
       "selection_reason": "相较18650可显著降低Q版身体宽度和重量，同时满足便携原型空间",
       "cad_relevance": {
         "envelope_mm": {
@@ -69,11 +69,19 @@
         "location": "torso",
         "orientation": "沿本体直立躯干轴线，挂杯时随整个外壳倾转；内部安装尚待验证",
         "assembly_interface_status": "unresolved_for_functional_cavity",
-        "interface_draft": "product/assembly-interface-draft.json"
+        "interface_draft": "product/assembly-interface-draft.json",
+        "assembly_variant": {
+          "value": "wired_pack_with_disconnectable_plug",
+          "source": "user"
+        },
+        "retention_proposal": {
+          "value": "可拆托架柔性带固定，避开出线端夹压，从背面整体取出",
+          "source": "default"
+        }
       },
       "part_identity": "d02e2683fde4b88d",
       "user_response": {
-        "value": "尚不了解带引线电池包与可取出电芯加电池座的区别，未选定",
+        "value": "选择带引线插头的14500电池包，背面开盖后整体更换",
         "source": "user"
       }
     },
@@ -199,7 +207,9 @@
         "battery"
       ],
       "design_critical": true,
-      "description": "带引线电池包或电芯加电池座未确定，需要包含端子的完整装配包络。"
+      "description": "带引线电池包形式已确定；完整包覆/端子/连接器尺寸由助手选型补齐。",
+      "owner": "assistant",
+      "user_choice_resolved": true
     },
     {
       "id": "control_board_architecture",
@@ -216,5 +226,6 @@
     "当前规格行不是已验证实物型号；缺项是风道/端子/板件接口，不是采购价格或库存。",
     "已对B103进行临时包络空间试算，列出的直放布局不满足安装或壁厚要求；不据此断言所有布局不可行。"
   ],
-  "cad_revision_note": "B103外形保持。本轮进入功能装配前置接口补全；完整前壳加背面维护盖已确认，实际内腔及零件装配尚未建模。"
+  "cad_revision_note": "B103外形保持。本轮进入功能装配前置接口补全；完整前壳加背面维护盖已确认，实际内腔及零件装配尚未建模。",
+  "user_choices_resolved": true
 }

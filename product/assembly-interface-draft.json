@@ -82,10 +82,9 @@
         "diameter": 14.6,
         "length": 51.5
       },
-      "status": "assembly_variant_unresolved",
+      "status": "wired_pack_selected_full_dimensions_pending",
       "missing": [
-        "带引线电池包或可拆电芯加电池座",
-        "完整装配包络包括端子、保护板、绝缘层及连接器"
+        "完整电池包的包覆、端子、出线和连接器包络"
       ],
       "candidate_layout": {
         "source": "default",
@@ -106,8 +105,8 @@
         "status": "not_fit_verified"
       },
       "retention_proposal": {
-        "value": "从背部装入可拆托架，优先供应商预制带引线电池包，固定不依靠电池受压；不把外形缩小当作解决手段",
-        "source": "default"
+        "value": "选定供应商预制带引线插头的14500电池包；可拆托架固定，从背面整体取出",
+        "source": "user"
       }
     },
     {
@@ -118,7 +117,7 @@
         16,
         5
       ],
-      "status": "board_architecture_unresolved",
+      "status": "custom_board_selected_mechanical_layout_pending",
       "missing": [
         "定制板还是现有模块",
         "板边留空/固定界面",
@@ -221,8 +220,15 @@
       "source": "user"
     },
     "battery": {
-      "value": "尚不理解两种装配形式，待解释后选择",
+      "value": "带插头引线的14500电池包，拆背盖整体更换",
       "source": "user"
     }
-  }
+  },
+  "user_choices_resolved": true,
+  "remaining_work_owner": "assistant",
+  "remaining_work": [
+    "取得可信离心风机机械图并锁定型号/接口",
+    "确认完整预制14500电池包尺寸",
+    "按实际轮廓重排，确保壳厚和装入路径，再建内腔与背盖"
+  ]
 }
