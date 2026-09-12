@@ -1,0 +1,140 @@
+{
+  "status": "not_passed_step_collision",
+  "rows": [
+    {
+      "y": 17,
+      "points": [
+        [
+          -10,
+          17,
+          38
+        ],
+        [
+          -12,
+          17,
+          38
+        ],
+        [
+          -12,
+          17,
+          21
+        ],
+        [
+          -10,
+          19,
+          14
+        ],
+        [
+          -6,
+          20,
+          6
+        ],
+        [
+          -6,
+          20,
+          0
+        ]
+      ],
+      "route_radius_mm": 1,
+      "centerline_length_mm": 41.54983443527075,
+      "route_solids": 1,
+      "route_outside_mm3": 0,
+      "route_surface_distance_mm": 3.1208232792143953,
+      "air_surface_distance_mm": 0.3099999999999987,
+      "air_outside_mm3": 0,
+      "route_air_overlap_mm3": 0,
+      "route_max_box_overlap_mm3": 2.4085543677521737,
+      "route_nominal_step_overlap_mm3": 1.8908915777670927
+    },
+    {
+      "y": 18,
+      "points": [
+        [
+          -10,
+          18,
+          38
+        ],
+        [
+          -12,
+          18,
+          38
+        ],
+        [
+          -12,
+          18,
+          21
+        ],
+        [
+          -10,
+          19,
+          14
+        ],
+        [
+          -6,
+          20,
+          6
+        ],
+        [
+          -6,
+          20,
+          0
+        ]
+      ],
+      "route_radius_mm": 1,
+      "centerline_length_mm": 41.348469228349536,
+      "route_solids": 1,
+      "route_outside_mm3": 0,
+      "route_surface_distance_mm": 3.106645661182303,
+      "air_surface_distance_mm": 1.3099999999999987,
+      "air_outside_mm3": 0,
+      "route_air_overlap_mm3": 0,
+      "route_max_box_overlap_mm3": 2.4085543677521737,
+      "route_nominal_step_overlap_mm3": 1.890891400742244
+    },
+    {
+      "y": 19,
+      "points": [
+        [
+          -10,
+          19,
+          38
+        ],
+        [
+          -12,
+          19,
+          38
+        ],
+        [
+          -12,
+          19,
+          21
+        ],
+        [
+          -10,
+          19,
+          14
+        ],
+        [
+          -6,
+          20,
+          6
+        ],
+        [
+          -6,
+          20,
+          0
+        ]
+      ],
+      "route_radius_mm": 1,
+      "centerline_length_mm": 41.28010988928052,
+      "route_solids": 1,
+      "route_outside_mm3": 0,
+      "route_surface_distance_mm": 3.0874007049215293,
+      "air_surface_distance_mm": 2.3099999999999987,
+      "air_outside_mm3": 0,
+      "route_air_overlap_mm3": 0,
+      "route_max_box_overlap_mm3": 2.4085543677521737,
+      "route_nominal_step_overlap_mm3": 1.890891400742242
+    }
+  ]
+}
