@@ -1,0 +1,468 @@
+{
+  "build": 103,
+  "status": "nominal_envelope_only",
+  "tolerances_verified": false,
+  "interfaces_verified": false,
+  "rows": [
+    {
+      "size_mm": 17,
+      "fan_center_local_mm": [
+        0,
+        14,
+        29
+      ],
+      "rear_inlet_reservation_mm": 0,
+      "envelope_xyz_mm": [
+        17,
+        3,
+        17
+      ],
+      "envelope_center_local_mm": [
+        0,
+        14.0,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 1.5,
+      "margin_above_wall2p2_mm": -0.7000000000000002,
+      "concept_pass": false
+    },
+    {
+      "size_mm": 17,
+      "fan_center_local_mm": [
+        0,
+        14,
+        29
+      ],
+      "rear_inlet_reservation_mm": 3,
+      "envelope_xyz_mm": [
+        17,
+        6,
+        17
+      ],
+      "envelope_center_local_mm": [
+        0,
+        15.5,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 1.5,
+      "margin_above_wall2p2_mm": -0.7000000000000002,
+      "concept_pass": false
+    },
+    {
+      "size_mm": 17,
+      "fan_center_local_mm": [
+        0,
+        16,
+        29
+      ],
+      "rear_inlet_reservation_mm": 0,
+      "envelope_xyz_mm": [
+        17,
+        3,
+        17
+      ],
+      "envelope_center_local_mm": [
+        0,
+        16.0,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 3.5,
+      "margin_above_wall2p2_mm": 1.2999999999999998,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 17,
+      "fan_center_local_mm": [
+        0,
+        16,
+        29
+      ],
+      "rear_inlet_reservation_mm": 3,
+      "envelope_xyz_mm": [
+        17,
+        6,
+        17
+      ],
+      "envelope_center_local_mm": [
+        0,
+        17.5,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 3.5,
+      "margin_above_wall2p2_mm": 1.2999999999999998,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 17,
+      "fan_center_local_mm": [
+        0,
+        18,
+        29
+      ],
+      "rear_inlet_reservation_mm": 0,
+      "envelope_xyz_mm": [
+        17,
+        3,
+        17
+      ],
+      "envelope_center_local_mm": [
+        0,
+        18.0,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 5.5,
+      "margin_above_wall2p2_mm": 3.3,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 17,
+      "fan_center_local_mm": [
+        0,
+        18,
+        29
+      ],
+      "rear_inlet_reservation_mm": 3,
+      "envelope_xyz_mm": [
+        17,
+        6,
+        17
+      ],
+      "envelope_center_local_mm": [
+        0,
+        19.5,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 5.5,
+      "margin_above_wall2p2_mm": 3.3,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 17,
+      "fan_center_local_mm": [
+        0,
+        20,
+        29
+      ],
+      "rear_inlet_reservation_mm": 0,
+      "envelope_xyz_mm": [
+        17,
+        3,
+        17
+      ],
+      "envelope_center_local_mm": [
+        0,
+        20.0,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 6.5,
+      "margin_above_wall2p2_mm": 4.3,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 17,
+      "fan_center_local_mm": [
+        0,
+        20,
+        29
+      ],
+      "rear_inlet_reservation_mm": 3,
+      "envelope_xyz_mm": [
+        17,
+        6,
+        17
+      ],
+      "envelope_center_local_mm": [
+        0,
+        21.5,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 3.5,
+      "margin_above_wall2p2_mm": 1.2999999999999998,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 17,
+      "fan_center_local_mm": [
+        0,
+        22,
+        29
+      ],
+      "rear_inlet_reservation_mm": 0,
+      "envelope_xyz_mm": [
+        17,
+        3,
+        17
+      ],
+      "envelope_center_local_mm": [
+        0,
+        22.0,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 4.5,
+      "margin_above_wall2p2_mm": 2.3,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 17,
+      "fan_center_local_mm": [
+        0,
+        22,
+        29
+      ],
+      "rear_inlet_reservation_mm": 3,
+      "envelope_xyz_mm": [
+        17,
+        6,
+        17
+      ],
+      "envelope_center_local_mm": [
+        0,
+        23.5,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 1.5,
+      "margin_above_wall2p2_mm": -0.7000000000000002,
+      "concept_pass": false
+    },
+    {
+      "size_mm": 15,
+      "fan_center_local_mm": [
+        0,
+        14,
+        29
+      ],
+      "rear_inlet_reservation_mm": 0,
+      "envelope_xyz_mm": [
+        15,
+        3,
+        15
+      ],
+      "envelope_center_local_mm": [
+        0,
+        14.0,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 1.5,
+      "margin_above_wall2p2_mm": -0.7000000000000002,
+      "concept_pass": false
+    },
+    {
+      "size_mm": 15,
+      "fan_center_local_mm": [
+        0,
+        14,
+        29
+      ],
+      "rear_inlet_reservation_mm": 3,
+      "envelope_xyz_mm": [
+        15,
+        6,
+        15
+      ],
+      "envelope_center_local_mm": [
+        0,
+        15.5,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 1.5,
+      "margin_above_wall2p2_mm": -0.7000000000000002,
+      "concept_pass": false
+    },
+    {
+      "size_mm": 15,
+      "fan_center_local_mm": [
+        0,
+        16,
+        29
+      ],
+      "rear_inlet_reservation_mm": 0,
+      "envelope_xyz_mm": [
+        15,
+        3,
+        15
+      ],
+      "envelope_center_local_mm": [
+        0,
+        16.0,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 3.5,
+      "margin_above_wall2p2_mm": 1.2999999999999998,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 15,
+      "fan_center_local_mm": [
+        0,
+        16,
+        29
+      ],
+      "rear_inlet_reservation_mm": 3,
+      "envelope_xyz_mm": [
+        15,
+        6,
+        15
+      ],
+      "envelope_center_local_mm": [
+        0,
+        17.5,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 3.5,
+      "margin_above_wall2p2_mm": 1.2999999999999998,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 15,
+      "fan_center_local_mm": [
+        0,
+        18,
+        29
+      ],
+      "rear_inlet_reservation_mm": 0,
+      "envelope_xyz_mm": [
+        15,
+        3,
+        15
+      ],
+      "envelope_center_local_mm": [
+        0,
+        18.0,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 5.5,
+      "margin_above_wall2p2_mm": 3.3,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 15,
+      "fan_center_local_mm": [
+        0,
+        18,
+        29
+      ],
+      "rear_inlet_reservation_mm": 3,
+      "envelope_xyz_mm": [
+        15,
+        6,
+        15
+      ],
+      "envelope_center_local_mm": [
+        0,
+        19.5,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 5.5,
+      "margin_above_wall2p2_mm": 3.3,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 15,
+      "fan_center_local_mm": [
+        0,
+        20,
+        29
+      ],
+      "rear_inlet_reservation_mm": 0,
+      "envelope_xyz_mm": [
+        15,
+        3,
+        15
+      ],
+      "envelope_center_local_mm": [
+        0,
+        20.0,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 6.5,
+      "margin_above_wall2p2_mm": 4.3,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 15,
+      "fan_center_local_mm": [
+        0,
+        20,
+        29
+      ],
+      "rear_inlet_reservation_mm": 3,
+      "envelope_xyz_mm": [
+        15,
+        6,
+        15
+      ],
+      "envelope_center_local_mm": [
+        0,
+        21.5,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 3.5,
+      "margin_above_wall2p2_mm": 1.2999999999999998,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 15,
+      "fan_center_local_mm": [
+        0,
+        22,
+        29
+      ],
+      "rear_inlet_reservation_mm": 0,
+      "envelope_xyz_mm": [
+        15,
+        3,
+        15
+      ],
+      "envelope_center_local_mm": [
+        0,
+        22.0,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 4.5,
+      "margin_above_wall2p2_mm": 2.3,
+      "concept_pass": true
+    },
+    {
+      "size_mm": 15,
+      "fan_center_local_mm": [
+        0,
+        22,
+        29
+      ],
+      "rear_inlet_reservation_mm": 3,
+      "envelope_xyz_mm": [
+        15,
+        6,
+        15
+      ],
+      "envelope_center_local_mm": [
+        0,
+        23.5,
+        29
+      ],
+      "outside_volume_mm3": 0,
+      "min_surface_distance_mm": 1.5,
+      "margin_above_wall2p2_mm": -0.7000000000000002,
+      "concept_pass": false
+    }
+  ]
+}
