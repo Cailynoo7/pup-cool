@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 116,
-  "sourceHash": "f61149a6ecc28e54380eaae3b739b966a466b401a48ae94dd0d0bc4ff5fcecc9",
+  "buildNumber": 118,
+  "sourceHash": "7d1f42b879aa058f9051bd83bd6163ea79ac7db8344ab5152dcce89c20c8d5f7",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -15,6 +15,13 @@
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
           "sha256": "42143176b5ef4fb5aaa215084a8873df4e7b1685c9d0f97ec7dfba72640a200c"
+        },
+        {
+          "id": "muzzle_seam_finish",
+          "target": "dog_shell",
+          "order": 1,
+          "path": "design/pup_cup_cooler/source/parts/dog_shell/001-muzzle_seam_finish.py",
+          "sha256": "2ea7ed4337e88c8f0d6fbb037c7c39afa198d5df785d72ca4f127f06a287e159"
         }
       ],
       "dependencies": []
@@ -40,7 +47,7 @@
       "target": "dog_shell",
       "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "5b06d62873a4f39c3c13ee9609bfa32d75bf98f834e6ba3fefaac91e87228cd0",
+      "shapeHash": "eaf25ccc3572e0eb4e548a0b4724af4eb399462b2dd284c102a5aaae7fc96a90",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +97,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-13T03:50:56.635Z",
+  "updatedAt": "2026-09-13T04:07:02.767Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -271,7 +278,8 @@
       "rigid_shell_root_upper_crest_z": 14.6,
       "rigid_shell_root_embedded_end_x": 8,
       "rigid_shell_root_transition_half_width": 4.9,
-      "rigid_shell_root_transition_half_height": 6.7
+      "rigid_shell_root_transition_half_height": 6.7,
+      "rigid_shell_muzzle_blend": 1.5
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,
