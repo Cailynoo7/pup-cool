@@ -114,8 +114,6 @@ for s in (-1,):
  final_root=(transform*Vertex(*shoulder)).center(); roots.extend([final_root,Vector(-final_root.X,final_root.Y,final_root.Z)])
  def yz_matrix(center,fy,fz,fx=1):
   return Matrix([[fx,0,0,center.X*(1-fx)],[0,fy,0,center.Y*(1-fy)],[0,0,fz,center.Z*(1-fz)],[0,0,0,1]])
- # User change relative to B102, about the unchanged local root center.
- # Independent axial factors avoid shrinking the unchanged hook radius.
  rigid_shell_arm_root_x_factor=param('rigid_shell_arm_root_x_factor',0.8)
  rigid_shell_arm_root_y_increment=param('rigid_shell_arm_root_y_increment',1.1)
  rigid_shell_arm_root_z_increment=param('rigid_shell_arm_root_z_increment',1.1)
@@ -143,12 +141,10 @@ for s in (-1,):
  arms.extend([final_arm,final_arm.mirror(Plane.YZ)]); uppers.extend([upper,upper.mirror(Plane.YZ)])
  foot=Rot(X=90)*Cylinder(rr,ss); foot=foot+Pos(0,-ss/2,0)*Sphere(rr)+Pos(0,ss/2,0)*Sphere(rr)
  foot=Pos(s*shell_hind_spacing/2,foot_y,fz)*foot
- # Enlarged sole with bottom datum shared by leg; width and height independent.
  sole_width=param('rigid_shell_hind_sole_width',14.0)
  sole_height=param('rigid_shell_hind_sole_height',19.0)
  ankle_y=param('rigid_shell_hind_ankle_y',0.0)
  sole_round=param('rigid_shell_hind_sole_round',1.0)
- # B92/B95 accepted assembly pose is an immutable reference for this local solve.
  foot_pose=Pos(0,1.4168190507046061,3.131276117980878)*Rot(X=24.857483337642385)
  foot_mug=Pos(0,-40,-32.5)*Cylinder(MUG_OUTER,65)-Pos(0,-40,-29.5)*Cylinder(MUG_R,63)
  retained=foot.intersect(Pos(0,ankle_y+50,0)*Box(100,100,150))
@@ -176,16 +172,19 @@ for s in (-1,):
  print('HIND_SOLE',sole_width,sole_height,'REACH',reach,'BOTTOM',fore.bounding_box().min.Z)
  feet.extend([foot,foot.mirror(Plane.YZ)])
  shell=shell+foot+foot.mirror(Plane.YZ)
-# Preserve B92 local root transition.
 rigid_shell_hip_local_radius=param('rigid_shell_hip_local_radius',1.2)
 rigid_shell_hip_local_z=param('rigid_shell_hip_local_z',-36.0)
 local_edges=[e for e in shell.edges() if e.center().Z<rigid_shell_hip_local_z and e.length>10 and on_surface(e,body) and any(on_surface(e,f) for f in feet)]
 assert len(local_edges)==4
 shell=fillet(local_edges,rigid_shell_hip_local_radius)
 assert shell.is_valid and len(shell.solids())==1
-for upper in uppers: shell=shell+upper
+for upper in uppers:
+ base_shell=shell
+ joined=base_shell+upper
+ arm_body_edges=[e for e in joined.edges() if on_surface(e,base_shell) and on_surface(e,upper) and e.center().Y>13.5 and e.length>1]
+ assert len(arm_body_edges)==5
+ shell=fillet(arm_body_edges,rigid_shell_shoulder_soft)
 import numpy as np
-# Retired shoulder covering patch removed from source, not hidden inside the body.
 rigid_shell_tail_axis_length=param('rigid_shell_tail_axis_length',8.0); rigid_shell_tail_out_angle=param('rigid_shell_tail_out_angle',25.0)
 rigid_shell_tail_root_y=param('rigid_shell_tail_root_y',34.0); rigid_shell_tail_root_z=param('rigid_shell_tail_root_z',-29.0)
 rigid_shell_tail_curve=param('rigid_shell_tail_curve',5.0); rigid_shell_tail_tip_radius=param('rigid_shell_tail_tip_radius',0.45); rigid_shell_tail_outward=param('rigid_shell_tail_outward',2.0)
@@ -200,7 +199,6 @@ for t,wx,dy in [(0,.15,.18),(.13,rigid_shell_nose_lower_ratio,.68),(.40,.86,.96)
 nose=loft(npf); shell=shell+nose
 a=radians(outlet_angle-shell_mount_angle)
 p=Plane(origin=(0,-12,shell_mouth_z),x_dir=(1,0,0),z_dir=(0,cos(a),sin(a))); shell=shell-extrude(p*SlotOverall(outlet_width*rigid_shell_outlet_width_factor,outlet_height),amount=23)
-# Eight equally spaced radial capsule intakes on the posterior head.
 intake_count=param('rigid_shell_intake_count',8)
 intake_length=param('rigid_shell_intake_length',7.0)
 intake_width=param('rigid_shell_intake_width',2.0)

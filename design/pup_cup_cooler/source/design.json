@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 110,
-  "sourceHash": "0b43af0d7095e5b580ca7720dbe32ae8fc45fa1171900ebcef2f6210f26eb6b6",
+  "buildNumber": 112,
+  "sourceHash": "5f6c0230eaa6a31d9bcede3d7698772531c5f2952fee621f4afb8f4ce6d02d7a",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "611e33f8c2b0d5f9b31fb56e030bd239fb9ca33ecfe7c198e352724c69ff754f"
+          "sha256": "42143176b5ef4fb5aaa215084a8873df4e7b1685c9d0f97ec7dfba72640a200c"
         }
       ],
       "dependencies": []
@@ -40,7 +40,7 @@
       "target": "dog_shell",
       "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "d59bba440a3b67b1aaf3efb55a28b7c63257406651019444733ec50cb81b8fb2",
+      "shapeHash": "883a3e388b20f0983cb39281726a6e5ab268e90f38416bfca3e2d66aed260fa7",
       "transform": {
         "positionMm": [
           0,
@@ -90,7 +90,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-13T02:46:47.587Z",
+  "updatedAt": "2026-09-13T03:24:21.756Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -201,7 +201,7 @@
       "rigid_shell_ear_thickening": 1.08,
       "rigid_shell_ear_tip_out": 1,
       "rigid_shell_ear_root_extra": 1.2,
-      "rigid_shell_shoulder_soft": 1.5,
+      "rigid_shell_shoulder_soft": 0.5,
       "rigid_shell_hip_soft_extra": 1,
       "rigid_shell_hip_bulge": 4,
       "rigid_shell_hip_rear_offset": 2,
