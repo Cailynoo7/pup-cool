@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-13",
+  "status": "recommended_pose_selected_cavity_not_created",
+  "design_id": "pup_cup_cooler",
+  "build_number": 132,
+  "exterior_baseline": {
+    "equivalent_to_build": 118,
+    "current_build_before_import": 122,
+    "rigid_shell_shape_hash": "eaf25ccc3572e0eb4e548a0b4724af4eb399462b2dd284c102a5aaae7fc96a90"
+  },
+  "fan": {
+    "manufacturer": "Delta Electronics",
+    "mpn": "BSB0205HP-00EFG",
+    "source_path": "product/references/BSB0205HP-00EFG.STP",
+    "source_sha256": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a",
+    "imported_object_id": "delta_blower",
+    "imported_solid_count": 2
+  },
+  "common_target": {
+    "fan_geometry_center_world_mm": [0, 4, 37],
+    "reason": "位于后脑8孔阵列后方中心，保留左右对称并避开耳根"
+  },
+  "candidates": [
+    {
+      "id": "A",
+      "relative_pitch_to_dog_deg": 0,
+      "world_rotation_deg": [24.857483337642385, 0, 0],
+      "world_position_mm": [-23.115288, 2.3728768425730076, 34.89201114049675],
+      "shared_volume_with_solid_shell_mm3": 696.424705,
+      "max_overlap_depth_mm": 14.2249,
+      "verdict": "rejected",
+      "reason": "两大面最接近前后方向，但出口主要向下，需在颈部进行接近90度的前转弯道"
+    },
+    {
+      "id": "B",
+      "relative_pitch_to_dog_deg": -45,
+      "world_rotation_deg": [-20.142516662357615, 0, 0],
+      "world_position_mm": [-23.115288, 1.358876964337263, 36.65997660122185],
+      "shared_volume_with_solid_shell_mm3": 677.507957,
+      "max_overlap_depth_mm": 19.9356,
+      "verdict": "acceptable_not_selected",
+      "reason": "出口朝嘴部下方且进气覆盖良好，但前倾偏大，后盖深度与前下角腔体余量较紧"
+    },
+    {
+      "id": "C",
+      "relative_pitch_to_dog_deg": -65,
+      "world_rotation_deg": [-40.142516662357615, 0, 0],
+      "world_position_mm": [-23.115288, 1.4018613212158635, 37.58379980047172],
+      "shared_volume_with_solid_shell_mm3": 696.424705,
+      "max_overlap_depth_mm": 11.8057,
+      "verdict": "rejected",
+      "reason": "出口最接近嘴部方向，但上缘切入进气孔覆盖带、下缘靠近颈部，后侧静压腔和拆出路径变差"
+    },
+    {
+      "id": "D",
+      "relative_pitch_to_dog_deg": -35,
+      "world_rotation_deg": [-10.142516662357615, 0, 0],
+      "world_position_mm": [-23.115288, 1.4580460013821401, 36.206516118540726],
+      "world_bbox_mm": {
+        "min": [-11.115289996810716, -0.3029264384481664, 25.562537083708044],
+        "max": [8.884712146901789, 8.060647220914577, 46.050243988971935]
+      },
+      "shared_volume_with_solid_shell_mm3": 677.663937,
+      "max_overlap_depth_mm": 19.8006,
+      "verdict": "recommended",
+      "reason": "兼顾后脑进气阵列覆盖、较小前后投影、出口朝头颈前下方和上侧线束引出；作为后续风机腔与风道的设计基准"
+    }
+  ],
+  "interpretation": {
+    "current_overlap": "风机放在尚未挖空的实心外壳内，因此重叠是腔体占位量，不是已完成装配或允许实体相交",
+    "inlet_clearance": "尚未创建3 mm静压净空，下一阶段必须围绕两侧大面建立进气腔",
+    "outlet_connection": "尚未创建风机出口到12.24×6 mm嘴口的密封风道",
+    "service_path": "尚未创建背部维护开口和风机拆出通道"
+  },
+  "next_stage": "以候选D为固定基准，建立风机最大包络腔、两面进气静压空间和出口转接概念，再验证2.0 mm最小外壳壁厚"
+}

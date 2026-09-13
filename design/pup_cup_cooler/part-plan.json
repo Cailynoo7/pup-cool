@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "status": "selected",
+  "design_id": "pup_cup_cooler",
+  "generated_on": "2026-09-13",
+  "items": [
+    {
+      "id": "delta_blower",
+      "role": "air_mover",
+      "quantity": 1,
+      "requested_identity": {
+        "manufacturer": "Delta Electronics",
+        "mpn": "BSB0205HP-00EFG"
+      },
+      "classification": "exact",
+      "source_type": "project_asset",
+      "source_path": "product/references/BSB0205HP-00EFG.STP",
+      "source_url": "https://www.delta-fan.com/Download/3D/BSB0205HP-00EFG.STP",
+      "sha256": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a",
+      "nominal_dimensions_mm": [20, 5.28, 20],
+      "maximum_body_dimensions_mm": [20.2, 5.38, 20.2],
+      "mounting_interface": {
+        "hole_count": 2,
+        "hole_diameter_mm": 1.8,
+        "diagonal_pitch_xy_mm": [17, 17]
+      },
+      "selection_reason": "用户授权选型；项目已保存厂家官方PDF与STEP，型号、外形、安装孔、PWM接口和文件哈希均已有证据。",
+      "catalog_result": "no_verified_catalog_candidate; exact manufacturer project asset retained",
+      "substitution_allowed": false
+    }
+  ],
+  "unresolved_items": []
+}

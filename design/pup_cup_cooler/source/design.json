@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 122,
-  "sourceHash": "092656d3c81bb529668b2cd7f3956ac689a30609ade5d261b257fe4c891eff87",
+  "buildNumber": 132,
+  "sourceHash": "930ac541345a74864900c71d6c5c36794ba4ebc023c4d7a0ac48084a4e3534c6",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -36,6 +36,20 @@
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/reference_mug/000-reference_mug.py",
           "sha256": "84d0837849307e2f99b8bd4ecb84a813798b762f89e779b25c262fb63957cf14"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "imports",
+      "label": "imports",
+      "cells": [
+        {
+          "id": "delta_blower",
+          "target": "imports",
+          "order": 0,
+          "path": "design/pup_cup_cooler/source/parts/imports/000-delta_blower.py",
+          "sha256": "a3dc9902bfa5e1fded557911bce52a761a1c9efac183b71beb029d37604e3524"
         }
       ],
       "dependencies": []
@@ -93,11 +107,53 @@
         ]
       },
       "datums": []
+    },
+    {
+      "id": "delta_blower",
+      "target": "imports",
+      "label": "Delta blower",
+      "kind": "imported",
+      "shapeHash": "827ea2bf8af9cb4898c75229754b882847ff0325a5d88c5c6a344e8507a7ad9b",
+      "transform": {
+        "positionMm": [
+          -23.115288,
+          1.4580460013821401,
+          36.206516118540726
+        ],
+        "rotationDeg": [
+          -10.142516662357615,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "id": "delta_blower",
+      "kind": "step",
+      "path": "design/pup_cup_cooler/source/assets/de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a.step",
+      "sha256": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a",
+      "label": "Delta blower",
+      "provenance": {
+        "sourcePath": "product/references/BSB0205HP-00EFG.STP",
+        "provider": "Delta Electronics",
+        "sourceUrl": "https://www.delta-fan.com/Download/3D/BSB0205HP-00EFG.STP",
+        "sourceVersion": "BSB0205HP-00EFG official STEP",
+        "license": "manufacturer-provided CAD",
+        "declaredSha256": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a"
+      }
+    }
+  ],
   "fits": [],
-  "updatedAt": "2026-09-13T05:07:55.874Z",
+  "updatedAt": "2026-09-13T06:42:23.912Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -293,6 +349,7 @@
       "reference_mug_handle_height": 36,
       "reference_mug_handle_thickness": 5,
       "reference_mug_handle_depth": 8
-    }
+    },
+    "imports": {}
   }
 }
