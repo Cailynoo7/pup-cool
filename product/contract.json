@@ -31,6 +31,12 @@
       "id": "nekojita_fufu",
       "source": "user_requested",
       "description": "情感化杯缘吹风产品场景与尺度参考；外部网页地址记录在product/README.md中"
+    },
+    {
+      "id": "reference_mug_geometry",
+      "source": "existing_workspace",
+      "description": "80 mm标称马克杯场景基准，用于观察小狗相对杯沿的位置；不承担产品夹持功能，也不进入产品制造STEP",
+      "path": "design/reference_mug"
     }
   ],
   "assembly_story": {
@@ -48,7 +54,7 @@
       {
         "role": "product_assembly",
         "design_id": "pup_cup_cooler",
-        "description": "Q版小狗杯缘吹风机外观与结构包络装配",
+        "description": "Q版小狗杯缘吹风机外观与结构包络装配；制造交付不包含参考杯",
         "delivery_target": "manufacturing_handoff",
         "required_formats": [
           "step"
@@ -60,6 +66,19 @@
         ],
         "reference_ids": [
           "nekojita_fufu"
+        ]
+      },
+      {
+        "role": "scene_reference",
+        "design_id": "reference_mug",
+        "description": "80 mm标称参考杯，仅用于共享场景中的挂杯姿态和接口检查，不属于产品制造交付",
+        "delivery_target": "visual_review",
+        "required_formats": [
+          "step"
+        ],
+        "interface_ids": [],
+        "reference_ids": [
+          "reference_mug_geometry"
         ]
       }
     ]
