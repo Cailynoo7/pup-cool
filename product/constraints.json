@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "draft",
+  "status": "ready_for_cad",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -28,12 +28,12 @@
   },
   "air_system": {
     "fan_envelope_mm": {
-      "w": 25,
-      "d": 25,
-      "h": 10
+      "w": 20.2,
+      "d": 5.38,
+      "h": 20.2
     },
     "fan_type": "centrifugal_blower",
-    "rated_voltage_v": 3.7,
+    "rated_voltage_v": 5,
     "inlet_location": "rear_of_head",
     "outlet_location": "mouth",
     "outlet_slot_mm": {
@@ -43,18 +43,53 @@
     "jet_down_angle_deg": 25,
     "minimum_air_gap_around_inlet_mm": 3,
     "outlet_slot_source": "B103实际模型及requirements.outlet_width_refinement；原18×5为旧概念尺寸",
-    "reference_only": true
+    "reference_only": false,
+    "fan_mpn": "BSB0205HP-00EFG",
+    "fan_manufacturer": "Delta Electronics",
+    "fan_nominal_mm": {
+      "w": 20,
+      "d": 5.28,
+      "h": 20
+    },
+    "operating_voltage_v": [
+      2,
+      5.5
+    ],
+    "mounting": {
+      "holes": 2,
+      "diameter_mm": 1.8,
+      "diagonal_pitch_xy_mm": [
+        17,
+        17
+      ]
+    },
+    "inlet_keepout": "both_broad_faces_open_with_minimum_3mm_free_space",
+    "outlet_interface": "bottom_narrow_edge_to_custom_sealed_adapter_using_official_step_geometry",
+    "wire_exit": "label_face_upper_left; four leads 50±3mm",
+    "cad_model": "product/references/BSB0205HP-00EFG.STP"
   },
   "battery": {
     "format": "14500",
     "max_envelope_mm": {
-      "diameter": 14.6,
-      "length": 51.5
+      "diameter": 15.6,
+      "length": 55.5
     },
     "orientation": "along_upright_body_axis_rotates_with_whole_product",
     "nominal_voltage_v": 3.7,
     "protection": "control-board overcharge/overdischarge/overcurrent/short-circuit",
-    "envelope_status": "裸电芯参考，不是完整电池包最大尺寸"
+    "envelope_status": "冻结的成品电池包最大采购规格，含绝缘包覆与端部余量；线束和插头另设维修空间",
+    "lead_corridor_mm": {
+      "minimum_section": [
+        4,
+        4
+      ],
+      "service_length": 25
+    },
+    "disconnect_pocket_mm": [
+      10,
+      7,
+      5
+    ]
   },
   "control_board": {
     "max_envelope_mm": {
@@ -75,7 +110,20 @@
       "location": "lowest_butt_surface",
       "input": "5V, source capability >=1A",
       "default_charge_current_a": 0.5
-    }
+    },
+    "mechanical_contract": {
+      "outline_mm": [
+        36,
+        16
+      ],
+      "thickness_mm": 1.6,
+      "populated_height_mm": 5,
+      "edge_retention_clearance_mm": 1.5,
+      "mounting_holes": 0,
+      "usb_c_location": "lowest_butt_surface",
+      "button_location": "rear_surface"
+    },
+    "charging_operation": "PCB阶段验证边充边用；验证前原型默认充电时风机停止"
   },
   "materials": {
     "prototype_shell": "PETG or ABS/ASA, 2.0-2.4 mm walls",
@@ -112,10 +160,12 @@
     }
   ],
   "assembly_interface_draft": "product/assembly-interface-draft.json",
-  "functional_assembly_ready": false,
+  "functional_assembly_ready": true,
   "make_buy_decision": {
     "value": "购买完整离心风机及预制带线电池包，DIY风道与托架，定制控制板；保持B103外形与底部USB-C位置",
     "source": "user"
   },
-  "candidate_review": "product/blower-candidate-review.json"
+  "candidate_review": "product/pwm-blower-screening.json",
+  "hardware_interfaces_ready": true,
+  "functional_assembly_status": "ready_to_begin_internal_cad_not_yet_modeled_or_fit_verified"
 }

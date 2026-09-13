@@ -1,62 +1,87 @@
 {
   "schema_version": 1,
-  "status": "draft",
-  "bom_ready": false,
-  "requirements_digest": "2b9944462fbae7a668a1b1f42ea314e94132b7588d2b5ca90bac20a81d672b05",
+  "status": "ready_for_cad",
+  "bom_ready": true,
+  "requirements_digest": "7d63bbd58ebf8a92b430c517d423868928693d487c7244ce3efb2e04036cb018",
   "items": [
     {
       "id": "fan",
       "role": "air_mover",
-      "name": "25×25×10 mm 3.7 V微型离心风机",
-      "description": "头部离心风机，侧向出口接嘴部风道；CAD按25×25×10 mm包络预留",
+      "name": "Delta BSB0205HP-00EFG 20 mm微型离心风机",
+      "description": "完整四线PWM离心风机；本体名义20×20×5.28 mm，公差最大包络20.2×20.2×5.38 mm；2×Ø1.8 mm安装孔，X/Y对角节距17 mm；两侧大面开口均按进气净空处理，底部窄边出风口接自制密封风道。",
       "designators": [],
       "quantity": 1,
-      "supplier": "Multiple qualified suppliers",
-      "manufacturer": "Multiple qualified suppliers",
-      "part_number": "BLOWER-2510-3V7-SPEC",
+      "supplier": "Delta Electronics / qualified distributor",
+      "manufacturer": "Delta Electronics",
+      "part_number": "BSB0205HP-00EFG",
       "procurement_status": "external_procurement_required",
       "stock": "unknown",
-      "source": "default",
+      "source": "research",
       "assembly": {
         "method": "manual",
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "原25mm行仅未验证参考，不是已选实物。UB3H3-700取得规格书，部分公差和两线接口已确认；完整厚度、风口、夹持接口和调速方案未定。15mm保留备选；不冻结安装。",
-      "selection_reason": "同尺寸离心风机比轴流风机更适合弯曲且扁平的嘴部风道",
+      "supply_risk": "订购时核对型号后缀与规格修订；官方STEP不含完整导线路径，50±3 mm导线及弯曲余量在CAD中单独预留。库存和价格是采购提醒，不阻挡机械设计。",
+      "selection_reason": "用户已授权助手选择完整离心风机；该型号具有官方机械图、官方STEP和厂家支持的20–50 kHz PWM输入，可在更小头部空间内实现三档控制。",
       "cad_relevance": {
-        "envelope_mm": {
-          "w": 25,
-          "d": 25,
-          "h": 10
+        "nominal_body_mm": {
+          "w": 20,
+          "h": 20,
+          "t": 5.28
         },
-        "location": "head",
-        "assembly_interface_status": "unresolved_for_functional_cavity",
-        "interface_draft": "product/assembly-interface-draft.json"
+        "maximum_body_mm": {
+          "w": 20.2,
+          "h": 20.2,
+          "t": 5.38
+        },
+        "mounting": {
+          "holes": 2,
+          "diameter_mm": 1.8,
+          "diameter_tolerance_mm": 0.1,
+          "diagonal_pitch_xy_mm": [
+            17,
+            17
+          ],
+          "pitch_tolerance_mm": 0.1
+        },
+        "location": "rear_head",
+        "broad_face_keepout": "两侧大面开口均保留至少3 mm自由进气空间，不以托架封堵",
+        "outlet": "图纸底部窄边出口；以官方STEP实际轮廓制作密封转接，不从名义方盒推断开口尺寸",
+        "wire_exit": "标签面左上角四线出线；预留50±3 mm、32 AWG线束及维修余量",
+        "assembly_interface_status": "resolved_for_cad_from_official_step_and_drawing",
+        "cad_model": {
+          "format": "step",
+          "path": "product/references/BSB0205HP-00EFG.STP",
+          "sha256": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a"
+        }
       },
-      "part_identity": "148ab77486f6fd79",
+      "part_identity": "3e2b4c895291016d",
       "selection_authority": {
         "value": "由助手选择适合B103的风机",
         "source": "user"
       },
-      "selection_status": "unresolved_sunon17_priority_candidate_not_selected",
+      "selection_status": "selected_interface_resolved_from_official_pdf_and_step",
       "sourcing_report": "product/component-sourcing-attempt.json",
       "drawing_request": "product/component-drawing-request.md",
       "alternatives": [
-        "product/blower-candidate-review.json#delta_bfb0305la_c"
+        "SUNON UB3H3-700仅作两线不可电源PWM备选，不作为本版主风机"
       ],
-      "candidate_interface_review": "product/sunon17-interface-review.json"
+      "candidate_interface_review": "product/sunon17-interface-review.json",
+      "mpn": "BSB0205HP-00EFG",
+      "source_url": "https://www.delta-fan.com/products/bsb0205hp-00efg.html",
+      "datasheet_url": "https://www.delta-fan.com/Download/Spec/BSB0205HP-00EFG.pdf"
     },
     {
       "id": "battery",
       "role": "energy_storage",
-      "name": "预制带线14500单节锂离子电池包（型号未定）",
-      "description": "供应商预制14500带引线插头单节电池包；电芯参考包络Ø14.6×51.5 mm，完整电池包尺寸需包括绝缘包覆、端子和出线，不能当作同尺寸已验证电池包。",
+      "name": "预制带线14500单节锂离子电池包（机械采购规格）",
+      "description": "供应商预装绝缘包覆、引线和可断开2针插头的14500单节电池包；CAD最大圆柱包络Ø15.6×55.5 mm，另预留端部出线弯曲走廊和插头维修口。禁止弹簧电池座、自行点焊或直接焊接裸电芯。",
       "designators": [],
       "quantity": 1,
       "supplier": "Qualified battery pack vendor",
       "manufacturer": "Multiple qualified suppliers",
-      "part_number": "14500-LIION-51P5-SPEC",
+      "part_number": "14500-WIRED-PACK-MAX15P6X55P5",
       "procurement_status": "external_procurement_required",
       "stock": "unknown",
       "source": "default",
@@ -65,16 +90,16 @@
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "选用供应商预制带线电池包，不自行焊电芯；完整组件最大尺寸和连接器仍需取得，55.5 mm长仅为试算预留，非厂家规格。",
-      "selection_reason": "相较18650可显著降低Q版身体宽度和重量，同时满足便携原型空间",
+      "supply_risk": "供应商必须确认成品包覆后不超过Ø15.6×55.5 mm并预装极性明确的可断开2针插头；具体商店、容量、库存和价格不阻挡CAD。",
+      "selection_reason": "用户已确定预制带线插头电池包并要求仅从后盖维修更换；以最大采购包络冻结机械接口可避免依赖未验证裸电芯尺寸。",
       "cad_relevance": {
         "envelope_mm": {
-          "diameter": 14.6,
-          "length": 51.5
+          "diameter": 15.6,
+          "length": 55.5
         },
         "location": "torso",
         "orientation": "沿本体直立躯干轴线，挂杯时随整个外壳倾转；内部安装尚待验证",
-        "assembly_interface_status": "unresolved_for_functional_cavity",
+        "assembly_interface_status": "resolved_for_cad_by_procurement_maximum",
         "interface_draft": "product/assembly-interface-draft.json",
         "assembly_variant": {
           "value": "wired_pack_with_disconnectable_plug",
@@ -83,15 +108,28 @@
         "retention_proposal": {
           "value": "可拆托架柔性带固定，避开出线端夹压，从背面整体取出",
           "source": "default"
-        }
+        },
+        "envelope_basis": "maximum_procurement_specification_including_wrap_and_end_relief",
+        "lead_corridor_mm": {
+          "minimum_section": [
+            4,
+            4
+          ],
+          "service_length": 25
+        },
+        "disconnect_pocket_mm": [
+          10,
+          7,
+          5
+        ]
       },
-      "part_identity": "d02e2683fde4b88d",
+      "part_identity": "9a6420843c89f90a",
       "user_response": {
         "value": "选择带引线插头的14500电池包，背面开盖后整体更换",
         "source": "user"
       },
       "sourcing_report": "product/component-sourcing-attempt.json",
-      "selection_status": "unresolved_no_verified_mechanical_drawing",
+      "selection_status": "resolved_by_maximum_procurement_specification",
       "drawing_request": "product/component-drawing-request.md"
     },
     {
@@ -112,7 +150,7 @@
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "本轮未进入PCB设计，电路与EMC需在后续PCB阶段验证",
+      "supply_risk": "PCB尚未设计；36×16×5 mm、1.6 mm板厚、长边1.5 mm无器件压持带及端口基准是CAD机械合同。充电时是否允许风机运行留待PCB电源路径与热验证，原型机械布局按充电时停风的保守工况预留。",
       "selection_reason": "单板集成功能可减少线束和体积，并让背部按钮与底部USB-C位置受控",
       "cad_relevance": {
         "envelope_mm": {
@@ -121,7 +159,7 @@
           "h": 5
         },
         "location": "直立本体背部；整体挂杯旋转，底部端口与板卡安装仍待验证",
-        "assembly_interface_status": "unresolved_for_functional_cavity",
+        "assembly_interface_status": "resolved_for_cad_mechanical_reservation",
         "interface_draft": "product/assembly-interface-draft.json",
         "mechanical_contract": {
           "source": "default",
@@ -137,7 +175,8 @@
           ],
           "retention": "两条长边各留1.5 mm无器件压持带，由可拆内托架边缘压持；不预设安装孔",
           "ports": "USB-C保持臀底，背键保持背面；独立接口小板/线束与主板布局在CAD装配时确定",
-          "status": "design_target_not_fabricated_or_fit_verified"
+          "status": "mechanical_contract_frozen_for_cad",
+          "charging_operation_note": "PCB阶段验证边充边用；在验证前原型默认充电时风机停止"
         }
       },
       "part_identity": "6f97fd7b02ad3186",
@@ -199,48 +238,18 @@
       "part_identity": "ae9c90ec8983faae"
     }
   ],
-  "unresolved_items": [
-    {
-      "id": "fan_mechanical_interface",
-      "component_refs": [
-        "fan"
-      ],
-      "design_critical": true,
-      "description": "实际风壳外形、吸入口、侧出口和压持/固定界面未确定；25×25×10包络不足以制作密封风道。",
-      "owner": "assistant",
-      "user_choice_resolved": true
-    },
-    {
-      "id": "battery_assembly_variant",
-      "component_refs": [
-        "battery"
-      ],
-      "design_critical": true,
-      "description": "带引线电池包形式已确定；完整包覆/端子/连接器尺寸由助手选型补齐。",
-      "owner": "assistant",
-      "user_choice_resolved": true
-    },
-    {
-      "id": "control_board_architecture",
-      "component_refs": [
-        "control_board"
-      ],
-      "design_critical": true,
-      "description": "定制板架构已选定；机械接口目标已记录，具体姿态及USB-C/按钮线束安装需布局验证。",
-      "owner": "assistant",
-      "user_choice_resolved": true
-    }
-  ],
+  "unresolved_items": [],
   "supply_risks": [
-    "当前规格行不是已验证实物型号；缺项是风道/端子/板件接口，不是采购价格或库存。",
-    "已对B103进行临时包络空间试算，列出的直放布局不满足安装或壁厚要求；不据此断言所有布局不可行。",
-    "SUNON UB3H3-700规格书第6页禁止电源端/地端PWM；通用MOSFET斩波调速方案不能直接用于此候选，原三档需求不变。"
+    "Delta风机官方STEP不含完整导线；CAD须为标签面左上角出线和维修余量建线束走廊。",
+    "电池由最大采购规格解决机械接口；下单时必须筛掉超过Ø15.6×55.5 mm或无可断开插头的电池包。",
+    "控制板电气设计、EMC、实际三档风量及边充边用能力属于PCB与样机验证，不阻挡当前内部机械布局。"
   ],
-  "cad_revision_note": "B103外形保持。本轮进入功能装配前置接口补全；完整前壳加背面维护盖已确认，实际内腔及零件装配尚未建模。",
+  "cad_revision_note": "Build122外形几何等同Build118。硬件接口已冻结，可开始真实风机STEP导入、内部布局、贯通风道、托架与后盖设计；尚未完成装配CAD。",
   "user_choices_resolved": true,
   "make_buy_decision": {
     "value": "购买完整离心风机及预制带线电池包，DIY风道与托架，定制控制板；保持B103外形与底部USB-C位置",
     "source": "user"
   },
-  "candidate_review": "product/blower-candidate-review.json"
+  "candidate_review": "product/pwm-blower-screening.json",
+  "hardware_interfaces_ready": true
 }

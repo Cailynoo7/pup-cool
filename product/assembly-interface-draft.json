@@ -1,17 +1,18 @@
 {
   "schema_version": 1,
-  "status": "draft",
-  "scope": "B103功能内腔与装配的前置硬件接口；不是已建模或已验证装配",
+  "status": "hardware_interfaces_ready_for_internal_cad",
+  "scope": "Build122（外形等同Build118）功能内腔与装配的冻结机械接口；空腔和装配尚未建模",
   "baseline": {
     "design_id": "pup_cup_cooler",
-    "build_number": 103,
-    "source_hash": "caf36c5fbe2b677bcb6961d94d5d036002c5029241817b519d6cf36b17c8f93a",
-    "geometry_modified": false
+    "build_number": 122,
+    "source_hash": "092656d3c81bb529668b2cd7f3956ac689a30609ade5d261b257fe4c891eff87",
+    "geometry_modified": false,
+    "exterior_equivalent_to_build": 118
   },
-  "coordinate_frame": "B103小狗本体：X左右，Y向背后，Z向头顶；全部尺寸mm，随整狗挂杯变换",
+  "coordinate_frame": "Build122小狗本体：X左右，Y向背后，Z向头顶；全部尺寸mm，随整狗挂杯变换",
   "requirements": {
     "exterior": {
-      "value": "以B103外形为基础，保持脸鼻耳、臂根比例、前爪、后脚及挂杯姿态，不以整体放大解决内部空间问题",
+      "value": "保持Build118外形几何，不以整体放大解决内部空间问题",
       "source": "user"
     },
     "shell_split": {
@@ -44,69 +45,93 @@
       "bom_id": "fan",
       "quantity": 1,
       "current_envelope_mm": [
-        25,
-        25,
-        10
+        20.2,
+        5.38,
+        20.2
       ],
-      "status": "interface_unresolved",
-      "missing": [
-        "真实风壳外形和外伸耳位",
-        "吸入口直径及位置",
-        "侧向出风口截面、方向和位置",
-        "可压持区域与引线出口"
-      ],
+      "status": "interface_resolved_from_official_pdf_and_step",
+      "missing": [],
       "candidate_layout": {
         "source": "default",
-        "center_local_mm": [
-          0,
-          17,
-          30.5
-        ],
-        "axis_aligned_envelope_xyz_mm": [
-          25,
-          10,
-          25
-        ],
-        "status": "rejected_for_direct_rectangular_cavity",
-        "reason": "26×11×26预留腔距现有表面最小0.2609008213 mm，低于壁厚目标；需真实圆角/蜗壳轮廓及重新排布"
+        "status": "not_yet_placed_in_build122",
+        "next_action": "import official STEP and evaluate rear-head orientations without altering exterior"
       },
       "retention_proposal": {
-        "value": "独立可拆风机托架，避开吸入口和侧出口压持，密封适配件连接嘴部风道；不得凭包络编造安装孔",
+        "value": "独立可拆托架通过2×Ø1.8孔或孔周非开口区域定位；两侧大面不夹持，底边出风口接密封转接",
         "source": "default"
+      },
+      "selected_part": {
+        "manufacturer": "Delta Electronics",
+        "mpn": "BSB0205HP-00EFG",
+        "nominal_mm": [
+          20,
+          5.28,
+          20
+        ],
+        "maximum_mm": [
+          20.2,
+          5.38,
+          20.2
+        ],
+        "step": "product/references/BSB0205HP-00EFG.STP"
+      },
+      "mounting": {
+        "holes": 2,
+        "diameter_mm": 1.8,
+        "diagonal_pitch_xy_mm": [
+          17,
+          17
+        ]
+      },
+      "air_keepouts": {
+        "broad_faces": "both open; minimum 3 mm free space",
+        "outlet": "bottom narrow edge to sealed custom adapter"
+      },
+      "wire_keepout": {
+        "exit": "label-face upper-left",
+        "lead_length_mm": [
+          47,
+          53
+        ],
+        "route": "upper corner to side raceway then torso"
       }
     },
     {
       "bom_id": "battery",
       "quantity": 1,
       "current_envelope_mm": {
-        "diameter": 14.6,
-        "length": 51.5
+        "diameter": 15.6,
+        "length": 55.5
       },
-      "status": "wired_pack_selected_full_dimensions_pending",
-      "missing": [
-        "完整电池包的包覆、端子、出线和连接器包络"
-      ],
+      "status": "interface_resolved_by_maximum_procurement_specification",
+      "missing": [],
       "candidate_layout": {
         "source": "default",
-        "center_local_mm": [
-          0,
-          16,
-          -10
-        ],
-        "axis": "Z",
-        "status": "rejected_at_this_position",
-        "outside_current_solid_volume_mm3": 51.9993328089
+        "status": "not_yet_placed_in_build122",
+        "next_action": "evaluate diagonal or side-offset torso placement after fan and duct are fixed"
       },
       "reservation_only": {
         "source": "default",
         "diameter_mm": 15.6,
         "length_mm": 55.5,
-        "not_vendor_spec": true,
-        "status": "not_fit_verified"
+        "procurement_maximum": true,
+        "status": "frozen_for_cad"
       },
       "retention_proposal": {
         "value": "选定供应商预制带引线插头的14500电池包；可拆托架固定，从背面整体取出",
         "source": "user"
+      },
+      "lead_and_connector_keepout": {
+        "corridor_section_mm": [
+          4,
+          4
+        ],
+        "service_length_mm": 25,
+        "disconnect_pocket_mm": [
+          10,
+          7,
+          5
+        ]
       }
     },
     {
@@ -117,26 +142,12 @@
         16,
         5
       ],
-      "status": "custom_board_selected_mechanical_layout_pending",
-      "missing": [
-        "板边留空/固定界面",
-        "USB-C连接器和按钮位置",
-        "接插件及线缆拔插包络"
-      ],
+      "status": "mechanical_interface_frozen_for_cad",
+      "missing": [],
       "candidate_layout": {
         "source": "default",
-        "center_local_mm": [
-          0,
-          28,
-          -13
-        ],
-        "axis_aligned_envelope_xyz_mm": [
-          16,
-          5,
-          36
-        ],
-        "status": "rejected_at_this_position",
-        "outside_current_solid_volume_mm3": 277.0884720466
+        "status": "not_yet_placed_in_build122",
+        "next_action": "place after fan duct and battery corridor reserve the remaining torso volume"
       },
       "alternative_layout": {
         "source": "default",
@@ -157,7 +168,24 @@
       "retention_proposal": {
         "value": "板卡与外露USB-C安装在固定前壳/可拆内托架，不让维护盖拉扯USB线；背部按钮由独立机构或小板实现，具体接口随板型冻结",
         "source": "default"
-      }
+      },
+      "mechanical_contract": {
+        "outline_mm": [
+          36,
+          16
+        ],
+        "thickness_mm": 1.6,
+        "populated_envelope_mm": [
+          36,
+          16,
+          5
+        ],
+        "edge_clamp_keepout_mm": 1.5,
+        "mounting_holes": 0,
+        "usb_c": "lowest butt surface",
+        "button": "rear surface"
+      },
+      "power_note": "边充边用在PCB阶段验证；验证前原型默认充电时停风"
     }
   ],
   "airflow_design": {
@@ -176,15 +204,14 @@
     ]
   },
   "assembly_order_proposal": [
-    "从背部开口安装嘴部风道与风机托架",
-    "安装固定前壳上的USB-C组件或带USB-C的内托架",
-    "放入电池托架与板件托架，连接线束并固定应力释放",
-    "核查旋转件和线缆、盖缝无干涉",
-    "安装后盖并保留可无损拆卸能力"
+    "导入并定位Delta BSB0205HP-00EFG官方STEP，确定后脑姿态、两面进气净空和拆出方向",
+    "建立风机出口到现有12.24×6 mm嘴口的独立密封风道，同时与电子舱隔离",
+    "在剩余躯干空间布置Ø15.6×55.5 mm电池最大包络、线束走廊和36×16×5 mm控制板",
+    "确定完整前壳加背面维护盖开口、托架与线束应力释放，再进行壁厚和拆装验证"
   ],
   "readiness": {
     "appearance_baseline_valid": true,
-    "hardware_interfaces_ready": false,
+    "hardware_interfaces_ready": true,
     "cavity_geometry_created": false,
     "assembly_fit_verified": false,
     "print_parts_created": false
@@ -226,14 +253,14 @@
   "user_choices_resolved": true,
   "remaining_work_owner": "assistant",
   "remaining_work": [
-    "取得可信离心风机机械图并锁定型号/接口",
-    "确认完整预制14500电池包尺寸",
-    "按实际轮廓重排，确保壳厚和装入路径，再建内腔与背盖"
+    "在Build122导入官方风机STEP并完成多姿态空间筛选",
+    "建立贯通且隔离的风道和风机托架",
+    "布置电池、控制板、线束与背盖，并验证2.0 mm最小壁厚和拆装路径"
   ],
   "source_acquisition_report": "product/component-sourcing-attempt.json",
   "make_buy_decision": {
     "value": "购买完整离心风机及预制带线电池包，DIY风道与托架，定制控制板；保持B103外形与底部USB-C位置",
     "source": "user"
   },
-  "candidate_review": "product/blower-candidate-review.json"
+  "candidate_review": "product/pwm-blower-screening.json"
 }
