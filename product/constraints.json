@@ -89,13 +89,19 @@
       10,
       7,
       5
-    ]
+    ],
+    "connector": {
+      "system": "JST PH compatible 2-pin",
+      "board_header_bom_id": "battery_connector",
+      "mating_direction": "toward_rear_service_opening",
+      "polarity": "must_match_PCB_silkscreen_and_supplier_pack"
+    }
   },
   "control_board": {
     "max_envelope_mm": {
       "w": 36,
       "d": 16,
-      "h": 5
+      "h": 5.5
     },
     "location": "upper_back",
     "button": {
@@ -117,11 +123,56 @@
         16
       ],
       "thickness_mm": 1.6,
-      "populated_height_mm": 5,
+      "populated_height_mm": 5.5,
       "edge_retention_clearance_mm": 1.5,
       "mounting_holes": 0,
       "usb_c_location": "lowest_butt_surface",
-      "button_location": "rear_surface"
+      "button_location": "rear_surface",
+      "edge_components": {
+        "usb_c": {
+          "bom_id": "usb_c_receptacle",
+          "mpn": "TYPE-C-31-M-12",
+          "body_envelope_mm": [
+            9.0,
+            7.35,
+            3.2
+          ],
+          "cutout_mm": [
+            9.2,
+            3.6
+          ],
+          "face": "lowest_butt_surface",
+          "orientation": "horizontal_outward"
+        },
+        "button_switch": {
+          "bom_id": "user_switch",
+          "mpn": "TS-1088-AR02016",
+          "body_envelope_mm": [
+            3.9,
+            3.0,
+            2.0
+          ],
+          "face": "rear_surface",
+          "actuation": "parallel_to_pcb_outward"
+        },
+        "battery_connector": {
+          "bom_id": "battery_connector",
+          "mpn": "S2B-PH-SM4-TB(LF)(SN)",
+          "body_envelope_mm": [
+            7.9,
+            8.6,
+            5.5
+          ],
+          "face": "rear_service_side",
+          "mating_direction": "toward_rear_service_opening"
+        }
+      },
+      "retention": "无安装孔；内托架夹持板边无器件区，避让三个板边器件和其插拔/按压路径",
+      "wiring_keepouts": {
+        "fan_leads": "沿侧壁走线，避开风机两侧进气静压区",
+        "battery_leads": "4×4 mm最小通道，25 mm维修余量",
+        "service_extraction": "电池与JST PH插头可从后盖方向抽出，不穿越风机中央进气"
+      }
     },
     "charging_operation": "PCB阶段验证边充边用；验证前原型默认充电时风机停止"
   },
@@ -132,7 +183,7 @@
     "production_pads": "cleanable silicone"
   },
   "manufacturing": {
-    "prototype": "完整前壳加背面维护盖，分缝避开正脸、胸腹及杯沿承力区；待内腔和拆装路径确定后建模",
+    "prototype": "完整前壳加后脑维护盖；电子托架需从后盖装入，USB-C与按钮接口位于固定壳体，电池仅从后盖拆换。",
     "production": "injection molded two-part rigid shell with separate soft pads and maintenance cover",
     "minimum_rigid_wall_mm": 2.0,
     "shell_fit_clearance_per_side_mm": 0.25
@@ -155,8 +206,8 @@
       "mitigation": "0.5 A default charge current and temperature validation inside closed shell"
     },
     {
-      "id": "functional_interfaces_missing",
-      "mitigation": "确认风机几何接口、电池装配形式及板件架构；细项见assembly-interface-draft.json，不从方盒包络臆造实物接口。"
+      "id": "selected_edge_component_substitution",
+      "mitigation": "USB-C C165948、侧按C720477或JST PH C295747任一替换都必须重新核对封装、板边和壳体接口；不得仅按功能等价替换。"
     }
   ],
   "assembly_interface_draft": "product/assembly-interface-draft.json",
@@ -167,5 +218,5 @@
   },
   "candidate_review": "product/pwm-blower-screening.json",
   "hardware_interfaces_ready": true,
-  "functional_assembly_status": "ready_to_begin_internal_cad_not_yet_modeled_or_fit_verified"
+  "functional_assembly_status": "hardware_constraints_ready_for_build153_electronics_layout"
 }

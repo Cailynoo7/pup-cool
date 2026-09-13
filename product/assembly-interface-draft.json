@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "status": "fan_cavity_and_dual_inlet_plenums_created",
-  "scope": "Build136：保持Build118外观，已建立姿态D风机包络腔、双侧进气静压空间及8孔内连通；风道、托架和维护盖尚未建模",
+  "status": "rear_service_complete_electronics_interfaces_resolved",
+  "scope": "Build153：风机姿态D、腔体、静压区、嘴部风道和后维护系统已冻结；本版补齐电池、USB-C、侧按开关及JST PH接口，下一步为真实电子布局。",
   "baseline": {
     "design_id": "pup_cup_cooler",
-    "build_number": 136,
-    "source_hash": "60a08a53f5199c247cfb4e665b198ddd9a943853cbccad8d30ea1e3e8b75255a",
-    "geometry_modified": true,
-    "exterior_equivalent_to_build": 118
+    "build_number": 153,
+    "geometry_modified": false,
+    "exterior_equivalent_to_build": 118,
+    "note": "本文件本轮仅更新硬件约束；CAD仍为已交付Build153，尚未加入电子布局。"
   },
   "coordinate_frame": "Build122小狗本体：X左右，Y向背后，Z向头顶；全部尺寸mm，随整狗挂杯变换",
   "requirements": {
@@ -153,7 +153,17 @@
           10,
           7,
           5
-        ]
+        ],
+        "board_connector": {
+          "bom_id": "battery_connector",
+          "mpn": "S2B-PH-SM4-TB(LF)(SN)",
+          "envelope_mm": [
+            7.9,
+            8.6,
+            5.5
+          ],
+          "mating_direction": "toward_rear_service_opening"
+        }
       }
     },
     {
@@ -162,9 +172,9 @@
       "current_envelope_mm": [
         36,
         16,
-        5
+        5.5
       ],
-      "status": "mechanical_interface_frozen_for_cad",
+      "status": "mechanical_interface_resolved_with_real_edge_components",
       "missing": [],
       "candidate_layout": {
         "source": "default",
@@ -200,12 +210,42 @@
         "populated_envelope_mm": [
           36,
           16,
-          5
+          5.5
         ],
         "edge_clamp_keepout_mm": 1.5,
         "mounting_holes": 0,
-        "usb_c": "lowest butt surface",
-        "button": "rear surface"
+        "usb_c": {
+          "bom_id": "usb_c_receptacle",
+          "body_envelope_mm": [
+            9.0,
+            7.35,
+            3.2
+          ],
+          "cutout_mm": [
+            9.2,
+            3.6
+          ],
+          "location": "lowest butt surface"
+        },
+        "button": {
+          "bom_id": "user_switch",
+          "body_envelope_mm": [
+            3.9,
+            3.0,
+            2.0
+          ],
+          "location": "rear surface",
+          "external_cap_diameter_mm": 8
+        },
+        "battery_connector": {
+          "bom_id": "battery_connector",
+          "body_envelope_mm": [
+            7.9,
+            8.6,
+            5.5
+          ],
+          "mating_direction": "rear service opening"
+        }
       },
       "power_note": "边充边用在PCB阶段验证；验证前原型默认充电时停风"
     }
@@ -226,10 +266,11 @@
     ]
   },
   "assembly_order_proposal": [
-    "导入并定位Delta BSB0205HP-00EFG官方STEP，确定后脑姿态、两面进气净空和拆出方向",
-    "建立风机出口到现有12.24×6 mm嘴口的独立密封风道，同时与电子舱隔离",
-    "在剩余躯干空间布置Ø15.6×55.5 mm电池最大包络、线束走廊和36×16×5 mm控制板",
-    "确定完整前壳加背面维护盖开口、托架与线束应力释放，再进行壁厚和拆装验证"
+    "从Build153保留冻结的风机、风道、后盖和外观几何",
+    "布置Ø15.6×55.5 mm预制14500电池包，使其仅沿后盖方向拆出",
+    "布置36×16 mm控制板，并将USB-C C165948对准臀底、侧按C720477对准背部按键、JST PH C295747朝向后维护区",
+    "建立风机四线、电池两线及维修余量通道，避开两侧进气静压区、底部卡扣和后盖抽出路径",
+    "检查板卡夹持、接口操作、插头拔插和电池拆换顺序"
   ],
   "readiness": {
     "appearance_baseline_valid": true,
@@ -275,9 +316,9 @@
   "user_choices_resolved": true,
   "remaining_work_owner": "assistant",
   "remaining_work": [
-    "建立风机底边出口到12.24×6 mm嘴口的独立密封转接风道",
-    "设计后脑/背部维护开口、风机托架和线束通道，并在分壳截面中复核2.0 mm最小壁厚与拆装路径",
-    "风道冻结后布置电池和控制板"
+    "从Build153布置Ø15.6×55.5 mm电池包、36×16 mm控制板及三个真实板边器件",
+    "建立并验证风机、电池、USB-C与按钮线束通道，避开双侧进气和后盖抽出路径",
+    "验证电池仅通过后维护盖拆换，USB-C和背部按钮可操作且板卡可装配"
   ],
   "source_acquisition_report": "product/component-sourcing-attempt.json",
   "make_buy_decision": {

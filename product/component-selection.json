@@ -5,43 +5,81 @@
     {
       "id": "fan",
       "role": "air_mover",
-      "name": "25×25×10 mm 3.7 V微型离心风机",
-      "description": "头部离心风机，侧向出口接嘴部风道；CAD按25×25×10 mm包络预留",
+      "name": "Delta BSB0205HP-00EFG 20 mm微型离心风机",
+      "description": "完整四线PWM离心风机；本体名义20×20×5.28 mm，公差最大包络20.2×20.2×5.38 mm；2×Ø1.8 mm安装孔，X/Y对角节距17 mm；两侧大面开口均按进气净空处理，底部窄边出风口接自制密封风道。",
       "designators": [],
       "quantity": 1,
-      "supplier": "Multiple qualified suppliers",
-      "manufacturer": "Multiple qualified suppliers",
-      "part_number": "BLOWER-2510-3V7-SPEC",
+      "supplier": "Delta Electronics / qualified distributor",
+      "manufacturer": "Delta Electronics",
+      "part_number": "BSB0205HP-00EFG",
       "procurement_status": "external_procurement_required",
       "stock": "unknown",
-      "source": "default",
+      "source": "research",
       "assembly": {
         "method": "manual",
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "量产前需锁定出口方向、风量、噪声和安装孔位完全一致的型号",
-      "selection_reason": "同尺寸离心风机比轴流风机更适合弯曲且扁平的嘴部风道",
+      "supply_risk": "订购时核对型号后缀与规格修订；官方STEP不含完整导线路径，50±3 mm导线及弯曲余量在CAD中单独预留。库存和价格是采购提醒，不阻挡机械设计。",
+      "selection_reason": "用户已授权助手选择完整离心风机；该型号具有官方机械图、官方STEP和厂家支持的20–50 kHz PWM输入，可在更小头部空间内实现三档控制。",
       "cad_relevance": {
-        "envelope_mm": {
-          "w": 25,
-          "d": 25,
-          "h": 10
+        "nominal_body_mm": {
+          "w": 20,
+          "h": 20,
+          "t": 5.28
         },
-        "location": "head"
+        "maximum_body_mm": {
+          "w": 20.2,
+          "h": 20.2,
+          "t": 5.38
+        },
+        "mounting": {
+          "holes": 2,
+          "diameter_mm": 1.8,
+          "diameter_tolerance_mm": 0.1,
+          "diagonal_pitch_xy_mm": [
+            17,
+            17
+          ],
+          "pitch_tolerance_mm": 0.1
+        },
+        "location": "rear_head",
+        "broad_face_keepout": "两侧大面开口均保留至少3 mm自由进气空间，不以托架封堵",
+        "outlet": "图纸底部窄边出口；以官方STEP实际轮廓制作密封转接，不从名义方盒推断开口尺寸",
+        "wire_exit": "标签面左上角四线出线；预留50±3 mm、32 AWG线束及维修余量",
+        "assembly_interface_status": "resolved_for_cad_from_official_step_and_drawing",
+        "cad_model": {
+          "format": "step",
+          "path": "product/references/BSB0205HP-00EFG.STP",
+          "sha256": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a"
+        }
       },
-      "part_identity": "148ab77486f6fd79"
+      "part_identity": "3e2b4c895291016d",
+      "selection_authority": {
+        "value": "由助手选择适合B103的风机",
+        "source": "user"
+      },
+      "selection_status": "selected_interface_resolved_from_official_pdf_and_step",
+      "sourcing_report": "product/component-sourcing-attempt.json",
+      "drawing_request": "product/component-drawing-request.md",
+      "alternatives": [
+        "SUNON UB3H3-700仅作两线不可电源PWM备选，不作为本版主风机"
+      ],
+      "candidate_interface_review": "product/sunon17-interface-review.json",
+      "mpn": "BSB0205HP-00EFG",
+      "source_url": "https://www.delta-fan.com/products/bsb0205hp-00efg.html",
+      "datasheet_url": "https://www.delta-fan.com/Download/Spec/BSB0205HP-00EFG.pdf"
     },
     {
       "id": "battery",
       "role": "energy_storage",
-      "name": "14500单节锂离子电芯",
-      "description": "3.7 V标称电压，CAD最大包络Ø14.6×51.5 mm；保护由控制板实现",
+      "name": "预制带线14500单节锂离子电池包（机械采购规格）",
+      "description": "供应商预装绝缘包覆、引线和JST PH 2.0 mm兼容2针插头的14500单节电池包；CAD最大圆柱包络Ø15.6×55.5 mm，另预留端部出线弯曲走廊和插头维修口。禁止弹簧电池座、自行点焊或直接焊接裸电芯。",
       "designators": [],
       "quantity": 1,
       "supplier": "Qualified battery pack vendor",
       "manufacturer": "Multiple qualified suppliers",
-      "part_number": "14500-LIION-51P5-SPEC",
+      "part_number": "14500-WIRED-PACK-MAX15P6X55P5",
       "procurement_status": "external_procurement_required",
       "stock": "unknown",
       "source": "default",
@@ -50,23 +88,54 @@
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "容量、放电倍率和端子形式需与最终风机电流及装配方式匹配",
-      "selection_reason": "相较18650可显著降低Q版身体宽度和重量，同时满足便携原型空间",
+      "supply_risk": "供应商必须确认成品包覆后不超过Ø15.6×55.5 mm、极性明确，并预装与JST PH 2.0 mm板端座兼容的2针插头；具体商店、容量、库存和价格不阻挡CAD。",
+      "selection_reason": "用户已确定预制带线插头电池包并要求仅从后盖维修更换；以最大采购包络冻结机械接口可避免依赖未验证裸电芯尺寸。",
       "cad_relevance": {
         "envelope_mm": {
-          "diameter": 14.6,
-          "length": 51.5
+          "diameter": 15.6,
+          "length": 55.5
         },
         "location": "torso",
-        "orientation": "沿本体直立躯干轴线，挂杯时随整个外壳倾转；内部安装尚待验证"
+        "orientation": "沿本体直立躯干轴线，挂杯时随整个外壳倾转；内部安装尚待验证",
+        "assembly_interface_status": "resolved_for_cad_by_procurement_maximum",
+        "interface_draft": "product/assembly-interface-draft.json",
+        "assembly_variant": {
+          "value": "wired_pack_with_disconnectable_plug",
+          "source": "user"
+        },
+        "retention_proposal": {
+          "value": "可拆托架柔性带固定，避开出线端夹压，从背面整体取出",
+          "source": "default"
+        },
+        "envelope_basis": "maximum_procurement_specification_including_wrap_and_end_relief",
+        "lead_corridor_mm": {
+          "minimum_section": [
+            4,
+            4
+          ],
+          "service_length": 25
+        },
+        "disconnect_pocket_mm": [
+          10,
+          7,
+          5
+        ],
+        "mating_connector": "JST PH 2.0 mm 2-pin compatible plug; mates with BOM battery_connector C295747"
       },
-      "part_identity": "d02e2683fde4b88d"
+      "part_identity": "2b5610e0700ef4f4",
+      "user_response": {
+        "value": "选择带引线插头的14500电池包，背面开盖后整体更换",
+        "source": "user"
+      },
+      "sourcing_report": "product/component-sourcing-attempt.json",
+      "selection_status": "resolved_by_maximum_procurement_specification",
+      "drawing_request": "product/component-drawing-request.md"
     },
     {
       "id": "control_board",
       "role": "control_and_power",
       "name": "定制控制板包络",
-      "description": "含MCU、风机MOSFET驱动、USB-C 5 V输入、单节锂电充电与保护；最大36×16×5 mm",
+      "description": "定制36×16 mm控制板；板上集成MCU、风机驱动、单节锂电充电/保护，并采用已选USB-C卧贴母座、侧向轻触开关和JST PH卧贴电池座。",
       "designators": [],
       "quantity": 1,
       "supplier": "Custom PCB / PCBA",
@@ -80,23 +149,187 @@
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "本轮未进入PCB设计，电路与EMC需在后续PCB阶段验证",
+      "supply_risk": "PCB尚未设计；36×16 mm板框是CAD上限。已选边缘器件会占用板边和高度：USB-C约9.0×7.35×3.2 mm，侧按开关3.9×3.0×2.0 mm，JST PH卧贴座7.9×8.6×5.5 mm，因此整板原5 mm高度上限修订为连接器区5.5 mm。充电时运行风机仍待PCB电源路径与热验证。",
       "selection_reason": "单板集成功能可减少线束和体积，并让背部按钮与底部USB-C位置受控",
       "cad_relevance": {
         "envelope_mm": {
           "w": 36,
           "d": 16,
-          "h": 5
+          "h": 5.5
         },
-        "location": "直立本体背部；整体挂杯旋转，底部端口与板卡安装仍待验证"
+        "location": "直立本体背部；整体挂杯旋转，底部端口与板卡安装仍待验证",
+        "assembly_interface_status": "resolved_for_cad_mechanical_reservation",
+        "interface_draft": "product/assembly-interface-draft.json",
+        "mechanical_contract": {
+          "source": "default",
+          "board_outline_mm": [
+            36,
+            16
+          ],
+          "board_thickness_target_mm": 1.6,
+          "populated_envelope_mm": [
+            36,
+            16,
+            5.5
+          ],
+          "retention": "两条长边各留1.5 mm无器件压持带，由可拆内托架边缘压持；不预设安装孔",
+          "ports": "USB-C C165948固定在臀底板边；侧按开关C720477固定在后侧板边；JST PH C295747朝后盖维修区水平拔插",
+          "status": "mechanical_contract_resolved_with_selected_edge_components",
+          "charging_operation_note": "PCB阶段验证边充边用；在验证前原型默认充电时风机停止",
+          "edge_retention": "长边压持仅用于无器件区；USB-C、侧按开关和JST PH插座所在板边设局部中断，不跨器件施压"
+        }
       },
-      "part_identity": "6f97fd7b02ad3186"
+      "part_identity": "0ba2aebd3da1589e",
+      "selection_authority": {
+        "value": "继续定制板，由助手安排板形与安装接口",
+        "source": "user"
+      }
+    },
+    {
+      "id": "usb_c_receptacle",
+      "role": "charging_port",
+      "name": "TYPE-C-31-M-12 16P卧贴USB-C母座",
+      "description": "底部5 V充电接口；16P卧贴母座，机械图外壳约9.0×7.35×3.2 mm，接口中心按PCB板边布置，壳体开口沿插拔方向预留。",
+      "designators": [
+        "J1"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "韩国韩荣",
+      "part_number": "C165948",
+      "mpn": "TYPE-C-31-M-12",
+      "lcsc_code": "C165948",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "supplier_part_number": "C165948",
+      "package": "SMD, 16P horizontal USB-C",
+      "stock": "in-stock (244677 observed 2026-09-13)",
+      "unit_price_cny": 1.051,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/177331.html",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20220525/466408E853115E789EDB0DDC29077C05.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230219/3E861F43795E38979FD2C74B28EE327C.jpg",
+      "assembly": {
+        "method": "smt",
+        "population": "mounted",
+        "jlc_smt_verified": true
+      },
+      "required_user_evidence": [],
+      "supply_risk": "JLC Extended器件，会产生扩展库装配费；沉板替代型不可在未重做板边与壳体接口时直接替换。",
+      "selection_reason": "成熟16P卧贴接口、库存充足；机械图可冻结底部开口和板边位置。Basic库未找到满足同一机械接口的可信候选。",
+      "cad_relevance": {
+        "body_envelope_mm": [
+          9.0,
+          7.35,
+          3.2
+        ],
+        "orientation": "horizontal at PCB edge; cable insertion outward through lowest butt surface",
+        "shell_cutout_mm": [
+          9.2,
+          3.6
+        ],
+        "board_edge_projection_mm": 1.55,
+        "datasheet_path": "references/suppliers/c165948/c165948-datasheet.pdf"
+      },
+      "part_identity": "27ad0faa804fee10"
+    },
+    {
+      "id": "user_switch",
+      "role": "speed_power_input",
+      "name": "TS-1088-AR02016侧向轻触开关",
+      "description": "背部单键的PCB侧按开关；SPST，3.9×3.0×2.0 mm，160 gf，按压方向平行PCB，外部Ø8 mm按键帽通过短推杆触发。",
+      "designators": [
+        "SW1"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "XUNPU(讯普)",
+      "part_number": "C720477",
+      "mpn": "TS-1088-AR02016",
+      "lcsc_code": "C720477",
+      "jlc_smt_library": "basic",
+      "procurement_status": "selected",
+      "supplier_part_number": "C720477",
+      "package": "SMD,4x3mm side-actuated",
+      "stock": "in-stock (750995 observed 2026-09-13)",
+      "unit_price_cny": 0.306,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/763484.html",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250228/25197FFBD8C324CED9BAE653CB77866F.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250918/9AF53489CAAD171E3A387F9DD9E1D50B.jpg",
+      "assembly": {
+        "method": "smt",
+        "population": "mounted",
+        "jlc_smt_verified": true
+      },
+      "required_user_evidence": [],
+      "supply_risk": "无防水等级；壳体按钮需迷宫间隙或柔性帽减少飞溅直达。",
+      "selection_reason": "JLC Basic、库存充足，侧向动作允许主板贴近背壳且不需要独立按键小板。",
+      "cad_relevance": {
+        "body_envelope_mm": [
+          3.9,
+          3.0,
+          2.0
+        ],
+        "actuation_direction": "parallel_to_pcb_outward_to_rear_shell",
+        "operating_force_gf": 160,
+        "external_cap_diameter_mm": 8,
+        "cap_radial_clearance_per_side_mm": 0.2,
+        "travel_clearance_mm": 0.4,
+        "datasheet_path": "references/suppliers/c720477/c720477-datasheet.pdf"
+      },
+      "part_identity": "898d42d26cb87cc0"
+    },
+    {
+      "id": "battery_connector",
+      "role": "battery_disconnect",
+      "name": "JST S2B-PH-SM4-TB(LF)(SN) 2针卧贴座",
+      "description": "14500带线电池包的板端可断开接口；PH系列2.0 mm间距、卧贴、2 A，板上最大约7.9×8.6×5.5 mm，插头从板边朝后维护区水平插拔。",
+      "designators": [
+        "J2"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "JST",
+      "part_number": "C295747",
+      "mpn": "S2B-PH-SM4-TB(LF)(SN)",
+      "lcsc_code": "C295747",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "supplier_part_number": "C295747",
+      "package": "SMD,P=2mm,horizontal",
+      "stock": "in-stock (24091 observed 2026-09-13)",
+      "unit_price_cny": 1.475,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/280164.html",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20210203/C295747_344B2E64535E381E727D98C302AB61C7.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230107/8A0885812D76BCEAB8497C162911C91F.jpg",
+      "assembly": {
+        "method": "smt",
+        "population": "mounted",
+        "jlc_smt_verified": true
+      },
+      "required_user_evidence": [],
+      "supply_risk": "JLC Extended器件；电池供应商必须配同系列2针插头并按PCB丝印极性装线。",
+      "selection_reason": "锁扣式2.0 mm线对板接口、额定2 A，水平拔插方向适合后盖维修路径。",
+      "cad_relevance": {
+        "body_envelope_mm": [
+          7.9,
+          8.6,
+          5.5
+        ],
+        "mating_direction": "horizontal_outward_from_pcb_edge_toward_rear_service_opening",
+        "service_grip_clearance_mm": 10,
+        "pitch_mm": 2.0,
+        "datasheet_path": "references/suppliers/c295747/c295747-datasheet.pdf"
+      },
+      "part_identity": "70430e3cb0f06933"
     },
     {
       "id": "grip_pads",
       "role": "cup_grip",
       "name": "双爪柔性防滑垫",
-      "description": "仅两个前爪柔性垫；后脚为完整光滑凸曲面，不做杯壁减料，不冒充独立后脚垫",
+      "description": "双前爪未来防滑层：左右镜像，直径10.4 mm，整体抬转21度，勾弯中心半径5.6 mm、内弯半径0.4 mm、爪尖沿下5.5 mm。柔性层未建模，需匹配当前爪面。",
       "designators": [],
       "quantity": 2,
       "supplier": "Custom molded/printed part",
@@ -111,7 +344,7 @@
       },
       "required_user_evidence": [],
       "supply_risk": "食品接触与耐清洁材料需量产认证",
-      "selection_reason": "前爪承担杯沿挂靠，前伸后腿提供下方杯壁支撑；摩擦和载荷需后续实测",
+      "selection_reason": "下弯爪形成内侧脱出限位，柔性层仍用于减小侧滑和振动；不把刚性接触视为稳定性验证",
       "cad_relevance": {
         "travel_mm": 2.0,
         "paw_center_spacing_mm": 27
@@ -156,5 +389,15 @@
       "candidate": "定制软包锂电池约45×25×8 mm",
       "tradeoff": "更贴合曲面身体，但供应、认证和防刺穿结构更复杂"
     }
-  ]
+  ],
+  "requirements_digest": "2b9944462fbae7a668a1b1f42ea314e94132b7588d2b5ca90bac20a81d672b05",
+  "bom_ready": true,
+  "selection_revision_note": "旧25×25×10 mm风机与裸14500描述已由正式BOM中的Delta风机、预制带线电池包及三个真实板边器件取代。",
+  "supply_risks": [
+    "Delta风机官方STEP不含完整导线；CAD须为标签面左上角出线和维修余量建线束走廊。",
+    "电池由最大采购规格解决机械接口；下单时必须筛掉超过Ø15.6×55.5 mm、无JST PH兼容插头或极性不明确的电池包。",
+    "USB-C与JST PH板端座为JLC Extended器件；若为降低装配费而替换，必须重新核对封装和壳体接口。",
+    "控制板电路、EMC、实际三档风量及边充边用能力属于PCB与样机验证；验证前默认充电停风。"
+  ],
+  "unresolved_items": []
 }
