@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "date": "2026-09-13",
-  "status": "fan_envelope_cavity_and_dual_inlet_plenums_created",
+  "status": "fan_cavity_reviewed_and_sealed_outlet_duct_added",
   "design_id": "pup_cup_cooler",
-  "build_number": 136,
+  "build_number": 140,
   "fan": {
     "manufacturer": "Delta Electronics",
     "mpn": "BSB0205HP-00EFG",
@@ -41,12 +41,28 @@
       ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/60a08a53f5199c247cfb4e665b198ddd9a943853cbccad8d30ea1e3e8b75255a/look-c9fe02007c8fc040d665dda8/workbench_back.png"
     ]
   },
+  "wall_review": {
+    "status": "targeted section and normal-ray review completed",
+    "report": "product/build136-wall-thickness-review.json",
+    "raw_samples": "product/build136-wall-thickness-sampling.json",
+    "section_image": "product/build136-fan-cavity-sections.png",
+    "general_wall_target_mm": [2.2, 2.4],
+    "continuous_wall_absolute_minimum_mm": 2.0,
+    "structural_and_sealed_zone_target_mm": [2.8, 3.0]
+  },
+  "outlet_duct": {
+    "status": "created in Build140",
+    "report": "product/fan-duct-design.json",
+    "entry_capsule_mm": [12.4, 6.2],
+    "mouth_capsule_mm": [12.24, 6.0],
+    "fan_pose_changed": false,
+    "exterior_mouth_changed": false
+  },
   "limitations": {
-    "minimum_wall_analysis": "automatic thin-wall analysis is unavailable in the current CAD runtime; no exterior breakthrough was visible, but the exact 2.0 mm minimum wall must be rechecked with the future maintenance-cover split and section geometry",
+    "whole_product_thickness_map": "not produced; the completed review is targeted to the fan cavity and duct transition",
     "fan_retention": "not created",
     "service_opening": "not created",
-    "outlet_duct": "not created",
-    "airflow_performance": "not inferred from cavity volume"
+    "airflow_performance": "not inferred from CAD connectivity; verify leakage and pressure drop on the first functional prototype"
   },
-  "next_stage": "design the sealed fan outlet adapter and mouth duct while keeping this cavity and pose fixed"
+  "next_stage": "design fan retention and the rear maintenance opening while keeping pose D, both inlet plenums, and the sealed mouth duct fixed"
 }

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-13",
+  "status": "sealed_pose_d_blower_to_mouth_duct_created",
+  "design_id": "pup_cup_cooler",
+  "build_number": 140,
+  "fan": {
+    "manufacturer": "Delta Electronics",
+    "mpn": "BSB0205HP-00EFG",
+    "pose_reference": "D",
+    "relative_pitch_to_dog_deg": -35,
+    "source": "product/references/BSB0205HP-00EFG.pdf page 7 and official STEP"
+  },
+  "mouth_exit": {
+    "capsule_width_mm": 12.24,
+    "capsule_height_mm": 6.0,
+    "exterior_aperture_changed": false
+  },
+  "duct_void": {
+    "entry_capsule_mm": [12.4, 6.2],
+    "mid_capsule_mm": [12.6, 6.2],
+    "exit_capsule_mm": [12.24, 6.0],
+    "fan_cavity_overlap_mm": 0.8,
+    "mouth_tunnel_overlap_mm": 3.0,
+    "centerline": "Bezier transition from the pose-D blower bottom edge to the existing mouth axis",
+    "symmetry": "centered on dog local X=0",
+    "construction": "single valid lofted solid used as an internal subtractive tool"
+  },
+  "connectivity_validation": {
+    "fan_end": "duct core overlaps the common fan cavity; source assertion passed",
+    "mouth_end": "duct core overlaps the existing mouth tunnel; source assertion passed",
+    "shell_after_subtraction": "one valid rigid-shell solid; source assertion passed",
+    "visual_core_check": "temporary core was isolated with the real fan in Build139, then deleted in Build140",
+    "fan_core_overlap_mm3": 23.986506,
+    "fan_core_overlap_depth_mm": 0.4287
+  },
+  "wall_strategy": {
+    "normal_shell_target_mm": [2.2, 2.4],
+    "absolute_continuous_wall_minimum_mm": 2.0,
+    "duct_side_rib_minimum_mm": 2.5,
+    "duct_side_rib_preferred_mm": 3.0,
+    "entry_width_vs_cavity_side_margin_mm_per_side": 5.4,
+    "thin_lower_cavity_zone": "treated as the intended duct opening, not as a load-bearing wall",
+    "rear_intake_bridges": "keep exterior capsules unchanged and avoid further enlargement",
+    "top_tangent_zone": "do not place maintenance-cover seams, screws, or snaps within 3 mm"
+  },
+  "validation": {
+    "fan_to_rigid_shell_interference": "none",
+    "minimum_fan_to_rigid_shell_clearance_mm": 0.3704,
+    "exterior_visual_change": false,
+    "rear_intake_visual_change": false,
+    "fan_pose_changed": false,
+    "evidence": [
+      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/966047bae77698ca061cb77d3543426566713c0565bc90a7b6552609ac14147e/look-7e352e7be0502cc412eae4ff/workbench_front.png",
+      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/966047bae77698ca061cb77d3543426566713c0565bc90a7b6552609ac14147e/look-7e352e7be0502cc412eae4ff/workbench_back.png",
+      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/5915227098a681eb2effd444badedf664e51282b4bf3774c42eef83d910c6144/look-c8437d9020f5dfcca34c77e9/workbench_iso.png",
+      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/5915227098a681eb2effd444badedf664e51282b4bf3774c42eef83d910c6144/look-c8437d9020f5dfcca34c77e9/workbench_right.png"
+    ]
+  },
+  "limitations": {
+    "effective_fan_outlet_aperture": "the supplier drawing identifies the outlet edge but does not dimension a certified effective aperture; verify pressure drop and leakage on the first functional prototype",
+    "airflow_performance": "not inferred from CAD connectivity",
+    "fan_retention": "not created",
+    "service_opening": "not created"
+  },
+  "next_stage": "design the fan retention and rear maintenance opening without changing pose D, the inlet plenums, or the duct"
+}

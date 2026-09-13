@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-13",
+  "status": "reviewed_with_exact_step_sections_and_normal_ray_sampling",
+  "design_id": "pup_cup_cooler",
+  "reviewed_build_number": 136,
+  "source_step": "manufacturing/pup_cup_cooler/releases/export-d970f2a15915a8cc147ac82823397e68/model.step",
+  "source_step_sha256": "fb2571745b0b80c9e4e14e4e0127be25bafb21176cef6c4596cd3fc29051d5c2",
+  "method": {
+    "section_curves": "OCC section curves through the exact exported rigid-shell solid at dog-local sagittal X=0 and the fan-mid transverse plane",
+    "normal_rays": "7 by 7 samples over the flat region of each rounded fan-cavity face; openings and non-adjacent hits are reported separately",
+    "raw_data": "product/build136-wall-thickness-sampling.json",
+    "section_image": "product/build136-fan-cavity-sections.png",
+    "limitation": "this is a targeted fan-zone review, not a whole-product medial-axis thickness map"
+  },
+  "continuous_region_results_mm": {
+    "left_side_min": 5.2901,
+    "right_side_min": 5.2901,
+    "front_toward_muzzle_min": 9.1375,
+    "rear_intake_bridge_local_min": 0.6946,
+    "lower_transition_local_min": 0.5555,
+    "upper_tangent_corner_local_min": 0.413
+  },
+  "interpretation": {
+    "left_and_right": "substantial structure remains; these faces are not thickness-limiting",
+    "front": "substantial material remains toward the muzzle; a centered duct can pass without approaching the exterior minimum",
+    "rear": "sub-2 mm values are localized around the eight capsule openings and narrow bridges, not a uniform rear-wall thickness",
+    "lower": "sub-2 mm values and openings mark the intended outlet/duct transition zone; do not treat this zone as a structural wall or expand it to full cavity width",
+    "upper": "the 0.413 mm values are tangent slivers where the rounded cavity approaches the curved head shell; keep service seams and fasteners away"
+  },
+  "recommendations_mm": {
+    "general_head_and_duct_outer_wall_target": [2.2, 2.4],
+    "continuous_wall_absolute_minimum": 2.0,
+    "fan_mount_service_frame_and_sealed_junction_target": [2.8, 3.0],
+    "duct_side_rib_minimum": 2.5,
+    "duct_side_rib_preferred": 3.0,
+    "maintenance_seam_offset_from_upper_tangent_zone_minimum": 3.0,
+    "rear_intake_bridge_thickness_target": 2.0
+  },
+  "decision": "Build136 is acceptable as the cavity baseline provided the lower thin zone is consumed only by a centered outlet duct, both side ribs are retained, the intake apertures are not enlarged, and the future maintenance cover avoids the upper tangent corners."
+}

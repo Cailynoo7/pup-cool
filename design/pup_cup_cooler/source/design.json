@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 136,
-  "sourceHash": "60a08a53f5199c247cfb4e665b198ddd9a943853cbccad8d30ea1e3e8b75255a",
+  "buildNumber": 140,
+  "sourceHash": "1928123d2900f9addbe78142ae187c82f03bca31760ad064e3f43563536b03ba",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -22,6 +22,13 @@
           "order": 1,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/001-muzzle_seam_finish.py",
           "sha256": "11fdbc86e748a04d0fa217d7fd41c00d6230867e4497577c4bdbbb702adf20b7"
+        },
+        {
+          "id": "outlet_duct",
+          "target": "dog_shell",
+          "order": 2,
+          "path": "design/pup_cup_cooler/source/parts/dog_shell/002-outlet_duct.py",
+          "sha256": "30f4f3b4e6cd402d9e46bfaa60bc50b3d2a5a5f740f93da18429181cfb6fd137"
         }
       ],
       "dependencies": []
@@ -61,7 +68,7 @@
       "target": "dog_shell",
       "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "cc1e9ef6c1dbbb17b2a818903b654663e22eff5ac5bc354827f5ee7126a738fb",
+      "shapeHash": "2bb770492013c5f3601a331ad529db3fa9df68f98927322f8220f728c6f5b422",
       "transform": {
         "positionMm": [
           0,
@@ -153,7 +160,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-13T07:08:36.958Z",
+  "updatedAt": "2026-09-13T08:13:36.102Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -343,7 +350,13 @@
       "rigid_shell_fan_rear_overlap": 1,
       "rigid_shell_fan_perimeter_bypass": 1.5,
       "rigid_shell_fan_cavity_round": 0.5,
-      "rigid_shell_fan_intake_link_extension": 12
+      "rigid_shell_fan_intake_link_extension": 12,
+      "rigid_shell_duct_entry_width": 12.4,
+      "rigid_shell_duct_entry_height": 6.2,
+      "rigid_shell_duct_mid_width": 12.6,
+      "rigid_shell_duct_mid_height": 6.2,
+      "rigid_shell_duct_entry_overlap": 0.8,
+      "rigid_shell_duct_mouth_overlap": 3
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,
