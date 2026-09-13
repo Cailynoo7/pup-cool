@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "date": "2026-09-13",
-  "status": "fan_cavity_reviewed_and_sealed_outlet_duct_added",
+  "status": "fan_cavity_duct_and_isolated_pose_d_mount_created",
   "design_id": "pup_cup_cooler",
-  "build_number": 140,
+  "build_number": 145,
   "fan": {
     "manufacturer": "Delta Electronics",
     "mpn": "BSB0205HP-00EFG",
@@ -58,11 +58,20 @@
     "fan_pose_changed": false,
     "exterior_mouth_changed": false
   },
+  "fan_mount": {
+    "status": "created in Build145",
+    "report": "product/fan-mount-design.json",
+    "carrier": "removable rigid right/top L-frame",
+    "isolator": "one-piece TPU L-liner shown in its installed compressed-state envelope",
+    "fan_pose_changed": false,
+    "inlet_and_outlet_obstruction": "none"
+  },
   "limitations": {
     "whole_product_thickness_map": "not produced; the completed review is targeted to the fan cavity and duct transition",
-    "fan_retention": "not created",
     "service_opening": "not created",
-    "airflow_performance": "not inferred from CAD connectivity; verify leakage and pressure drop on the first functional prototype"
+    "maintenance_cover": "not created",
+    "airflow_performance": "not inferred from CAD connectivity; verify leakage and pressure drop on the first functional prototype",
+    "vibration_performance": "verify TPU preload, tonal noise, and carrier rattle on the first functional prototype"
   },
-  "next_stage": "design fan retention and the rear maintenance opening while keeping pose D, both inlet plenums, and the sealed mouth duct fixed"
+  "next_stage": "design the rear maintenance opening and cover around the 23.5 by 23.5 mm pose-D insertion bundle"
 }

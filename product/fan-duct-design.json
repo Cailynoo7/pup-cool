@@ -57,11 +57,17 @@
       ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/5915227098a681eb2effd444badedf664e51282b4bf3774c42eef83d910c6144/look-c8437d9020f5dfcca34c77e9/workbench_right.png"
     ]
   },
+  "fan_mount": {
+    "status": "created in Build145",
+    "report": "product/fan-mount-design.json",
+    "outlet_obstruction": "none",
+    "fan_pose_changed": false
+  },
   "limitations": {
     "effective_fan_outlet_aperture": "the supplier drawing identifies the outlet edge but does not dimension a certified effective aperture; verify pressure drop and leakage on the first functional prototype",
     "airflow_performance": "not inferred from CAD connectivity",
-    "fan_retention": "not created",
-    "service_opening": "not created"
+    "service_opening": "not created",
+    "maintenance_cover": "not created"
   },
-  "next_stage": "design the fan retention and rear maintenance opening without changing pose D, the inlet plenums, or the duct"
+  "next_stage": "design the rear maintenance opening and cover around the isolated pose-D fan assembly"
 }

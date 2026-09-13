@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 140,
-  "sourceHash": "1928123d2900f9addbe78142ae187c82f03bca31760ad064e3f43563536b03ba",
+  "buildNumber": 146,
+  "sourceHash": "65c128e83ee9ea0202f634305f9da71d97c7c706941d1f66d1b85da3e14aaf4b",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -57,6 +57,20 @@
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/imports/000-delta_blower.py",
           "sha256": "a3dc9902bfa5e1fded557911bce52a761a1c9efac183b71beb029d37604e3524"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "fan_mount",
+      "label": "fan_mount",
+      "cells": [
+        {
+          "id": "fan_mount",
+          "target": "fan_mount",
+          "order": 0,
+          "path": "design/pup_cup_cooler/source/parts/fan_mount/000-fan_mount.py",
+          "sha256": "09da2b71635372825d38b75f2e74848f2101778b968f92db85afabe80dd58425"
         }
       ],
       "dependencies": []
@@ -140,6 +154,58 @@
         ]
       },
       "datums": []
+    },
+    {
+      "id": "fan_carrier",
+      "target": "fan_mount",
+      "label": "Fan carrier",
+      "kind": "generated",
+      "shapeHash": "473d3a631c02019820fc76c3557b012e7e5431aa5fd69b2126d4f992be975e4a",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "fan_isolators",
+      "target": "fan_mount",
+      "label": "TPU L-liner",
+      "kind": "generated",
+      "shapeHash": "4758845410a7b6b88568963bca562e0d23f7f7d8cbfb08923d314d947815efa5",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
     }
   ],
   "assets": [
@@ -160,7 +226,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-13T08:13:36.102Z",
+  "updatedAt": "2026-09-13T09:12:32.054Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -369,6 +435,25 @@
       "reference_mug_handle_thickness": 5,
       "reference_mug_handle_depth": 8
     },
-    "imports": {}
+    "imports": {},
+    "fan_mount": {
+      "fan_carrier_rail_thickness": 1.3,
+      "fan_carrier_depth": 5.6,
+      "fan_carrier_right_inner_x": 10,
+      "fan_carrier_top_inner_z": 9.9,
+      "fan_carrier_wall_clearance": 0.3,
+      "fan_isolator_lip_thickness": 0.6,
+      "fan_isolator_lip_overlap": 0.14,
+      "fan_isolator_pad_span": 3,
+      "fan_isolator_shell_overlap": 0.05,
+      "fan_isolator_lip_plan": 1.8,
+      "fan_isolator_radial_preload": 0.12,
+      "fan_isolator_outlet_opening": 13.2,
+      "fan_isolator_wire_relief": 3.8,
+      "fan_isolator_installed_gap": 0.03,
+      "fan_isolator_depth": 5,
+      "fan_isolator_right_z_min": -10.2,
+      "fan_isolator_top_x_min": -4.5
+    }
   }
 }
