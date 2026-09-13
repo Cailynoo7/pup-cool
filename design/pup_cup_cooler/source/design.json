@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 146,
-  "sourceHash": "65c128e83ee9ea0202f634305f9da71d97c7c706941d1f66d1b85da3e14aaf4b",
+  "buildNumber": 153,
+  "sourceHash": "e71578f4f7fd3603f33095dd49bbd658dcbb1f53a22dcebebcce6e3d9705bb9c",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -29,20 +29,13 @@
           "order": 2,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/002-outlet_duct.py",
           "sha256": "30f4f3b4e6cd402d9e46bfaa60bc50b3d2a5a5f740f93da18429181cfb6fd137"
-        }
-      ],
-      "dependencies": []
-    },
-    {
-      "id": "reference_mug",
-      "label": "reference_mug",
-      "cells": [
+        },
         {
-          "id": "reference_mug",
-          "target": "reference_mug",
-          "order": 0,
-          "path": "design/pup_cup_cooler/source/parts/reference_mug/000-reference_mug.py",
-          "sha256": "84d0837849307e2f99b8bd4ecb84a813798b762f89e779b25c262fb63957cf14"
+          "id": "rear_service",
+          "target": "dog_shell",
+          "order": 3,
+          "path": "design/pup_cup_cooler/source/parts/dog_shell/003-rear_service.py",
+          "sha256": "1caaf2a9c136380db9d807ff91ea4133584d402d4ce9f827e11bf43d6d4f9e99"
         }
       ],
       "dependencies": []
@@ -78,19 +71,19 @@
   ],
   "objects": [
     {
-      "id": "rigid_shell",
+      "id": "fan_axial_stops",
       "target": "dog_shell",
-      "label": "Reshaped shoulder roots",
+      "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "2bb770492013c5f3601a331ad529db3fa9df68f98927322f8220f728c6f5b422",
+      "shapeHash": "3bd2dce4f923db2ce8d3b99e2679d165c374ac8aa6c975f85f189c004f89c65f",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507046061,
-          3.131276117980878
+          0,
+          0
         ],
         "rotationDeg": [
-          24.857483337642385,
+          0,
           0,
           0
         ],
@@ -104,11 +97,11 @@
       "datums": []
     },
     {
-      "id": "reference_mug",
-      "target": "reference_mug",
-      "label": "80mm reference mug",
+      "id": "rear_cover",
+      "target": "dog_shell",
+      "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "f41ff8c252638ce655c9adc08ad75862133b317c893a3c6dc643ae7f767f5970",
+      "shapeHash": "a9df5b3a68eb520c61022177b67aa6be8b20e2171cb5a63bff7c61ce8b1dc3a9",
       "transform": {
         "positionMm": [
           0,
@@ -117,6 +110,32 @@
         ],
         "rotationDeg": [
           0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "rigid_shell",
+      "target": "dog_shell",
+      "label": "Reshaped shoulder roots",
+      "kind": "generated",
+      "shapeHash": "bdd4be6d1cacf0992d4e308ab5291ba0bf1cb5aeff72e38be3384e871c81edd7",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
           0,
           0
         ],
@@ -160,7 +179,7 @@
       "target": "fan_mount",
       "label": "Fan carrier",
       "kind": "generated",
-      "shapeHash": "473d3a631c02019820fc76c3557b012e7e5431aa5fd69b2126d4f992be975e4a",
+      "shapeHash": "c89d6c3c06d6e824326f5cbaaeec36986759f541620df1203f96b76ef83c54b7",
       "transform": {
         "positionMm": [
           0,
@@ -186,7 +205,7 @@
       "target": "fan_mount",
       "label": "TPU L-liner",
       "kind": "generated",
-      "shapeHash": "4758845410a7b6b88568963bca562e0d23f7f7d8cbfb08923d314d947815efa5",
+      "shapeHash": "21897b9a2b1a20c75683d1c880e49f814b2ee00d054ab708ebb2aaa7cb1cb6c4",
       "transform": {
         "positionMm": [
           0,
@@ -226,7 +245,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-13T09:12:32.054Z",
+  "updatedAt": "2026-09-13T10:20:16.671Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -422,18 +441,31 @@
       "rigid_shell_duct_mid_width": 12.6,
       "rigid_shell_duct_mid_height": 6.2,
       "rigid_shell_duct_entry_overlap": 0.8,
-      "rigid_shell_duct_mouth_overlap": 3
-    },
-    "reference_mug": {
-      "reference_mug_inner_diameter": 80,
-      "reference_mug_wall": 3.5,
-      "reference_mug_height": 65,
-      "reference_mug_base": 4,
-      "reference_mug_center_y": -40,
-      "reference_mug_handle_width": 24,
-      "reference_mug_handle_height": 36,
-      "reference_mug_handle_thickness": 5,
-      "reference_mug_handle_depth": 8
+      "rigid_shell_duct_mouth_overlap": 3,
+      "rear_cover_width": 29,
+      "rear_cover_height": 31,
+      "rear_cover_corner_radius": 6.25,
+      "rear_cover_perimeter_gap": 0.25,
+      "rear_cover_cut_depth": 22,
+      "rear_cover_capture_depth": 20.5,
+      "rear_cover_center_z": 29,
+      "rear_cover_top_tongue_width": 5,
+      "rear_cover_top_tongue_depth": 3,
+      "rear_cover_top_tongue_height": 1.2,
+      "rear_cover_top_tongue_spacing": 14,
+      "rear_cover_screw_z": 15.5,
+      "rear_cover_screw_engagement": 4.5,
+      "rear_cover_latch_width": 5,
+      "rear_cover_latch_arm_length": 8,
+      "rear_cover_latch_arm_thickness": 0.9,
+      "rear_cover_latch_undercut": 0.45,
+      "rear_cover_latch_clearance": 0.25,
+      "fan_axial_stop_width": 3.5,
+      "fan_axial_stop_height": 4,
+      "fan_axial_stop_depth": 4.35,
+      "fan_axial_stop_installed_gap": 0.05,
+      "fan_axial_stop_x": 6,
+      "fan_axial_stop_z": -5
     },
     "imports": {},
     "fan_mount": {

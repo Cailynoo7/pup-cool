@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "date": "2026-09-13",
-  "status": "fan_cavity_duct_and_isolated_pose_d_mount_created",
+  "status": "fan_cavity_duct_mount_and_rear_service_cover_created",
   "design_id": "pup_cup_cooler",
-  "build_number": 145,
+  "build_number": 153,
   "fan": {
     "manufacturer": "Delta Electronics",
     "mpn": "BSB0205HP-00EFG",
@@ -66,12 +66,20 @@
     "fan_pose_changed": false,
     "inlet_and_outlet_obstruction": "none"
   },
-  "limitations": {
-    "whole_product_thickness_map": "not produced; the completed review is targeted to the fan cavity and duct transition",
-    "service_opening": "not created",
-    "maintenance_cover": "not created",
-    "airflow_performance": "not inferred from CAD connectivity; verify leakage and pressure drop on the first functional prototype",
-    "vibration_performance": "verify TPU preload, tonal noise, and carrier rattle on the first functional prototype"
+  "rear_service": {
+    "status": "created in Build152",
+    "report": "product/rear-service-design.json",
+    "opening_tool_mm": [29.5, 31.5],
+    "cover_mm": [29.0, 31.0],
+    "retention": "two hidden upper tongues and one hidden lower cantilever latch",
+    "fan_axial_stop": "two removable TPU pads captured by the cover",
+    "intake_capsules_changed": false
   },
-  "next_stage": "design the rear maintenance opening and cover around the 23.5 by 23.5 mm pose-D insertion bundle"
+  "limitations": {
+    "whole_product_thickness_map": "not produced; the completed review is targeted to the fan cavity, duct transition, mount, and rear service opening",
+    "airflow_performance": "not inferred from CAD connectivity; verify leakage and pressure drop on the first functional prototype",
+    "vibration_performance": "verify TPU preload, tonal noise, carrier rattle, and rear-cover resonance on the first functional prototype",
+    "latch_cycle_life": "verify repeated opening and closing on the first printed cover"
+  },
+  "next_stage": "place the battery pack, control PCB, USB-C connector, rear button mechanism, and wire path"
 }

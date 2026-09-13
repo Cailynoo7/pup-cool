@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-13",
+  "status": "rear_service_opening_cover_latch_and_fan_axial_stops_created",
+  "design_id": "pup_cup_cooler",
+  "build_number": 153,
+  "cover": {
+    "object_id": "rear_cover",
+    "construction": "single removable cover extracted from the original curved rear-head shell",
+    "intake_capsule_count": 8,
+    "intake_capsules_moved_or_reshaped": false,
+    "nominal_size_mm": [29.0, 31.0],
+    "corner_radius_mm": 6.25,
+    "perimeter_gap_mm_per_side": 0.25,
+    "outer_opening_tool_mm": [29.5, 31.5],
+    "capture_depth_mm": 20.5,
+    "cut_depth_mm": 22.0,
+    "exterior_fasteners": "none"
+  },
+  "retention": {
+    "method": "two hidden upper locating tongues plus one hidden lower cantilever latch",
+    "upper_tongues": {
+      "count": 2,
+      "width_mm": 5.0,
+      "depth_mm": 3.0,
+      "height_mm": 1.2,
+      "center_spacing_mm": 14.0,
+      "pocket_clearance_mm_per_side": 0.25
+    },
+    "lower_latch": {
+      "count": 1,
+      "width_mm": 5.0,
+      "arm_length_mm": 8.0,
+      "arm_thickness_mm": 0.9,
+      "length_to_thickness_ratio": 8.89,
+      "undercut_mm": 0.45,
+      "pocket_clearance_mm_per_side": 0.25,
+      "release": "lift the lower cover seam to deflect the internal arm; no additional exterior release hole"
+    },
+    "screw_joint_attempt": {
+      "status": "rejected and removed",
+      "reason": "M2.5 countersunk and button hardware were unavailable in the installed standard library; M3 standard length exceeded the blind-hole relief limit at the curved cover location",
+      "result": "no screw geometry remains in Build152"
+    }
+  },
+  "fan_axial_stops": {
+    "object_id": "fan_axial_stops",
+    "material_prototype": "TPU 85A-95A",
+    "material_production": "cleanable silicone",
+    "count": 2,
+    "each_installed_envelope_mm": [3.5, 4.35, 4.0],
+    "fan_frame_centers_x_mm": [-6.0, 6.0],
+    "fan_frame_center_z_mm": -5.0,
+    "cad_representation": "installed compressed-state envelope",
+    "fan_side_gap_mm": 0.05,
+    "cover_side_contact": "nominal contact in complementary shallow pockets",
+    "total_face_projection_mm2": 28.0,
+    "nominal_fan_face_percentage": 7.0,
+    "free_state_axial_oversize_mm": {
+      "starting_value": 0.08,
+      "tuning_increment": 0.04,
+      "note": "tune after first print; do not represent the free-state oversize as a collision in the assembly STEP"
+    },
+    "keepouts": [
+      "central rear fan inlet",
+      "upper-left wire corner",
+      "right and top rigid carrier",
+      "bottom blower outlet"
+    ]
+  },
+  "assembly_sequence": [
+    "install the TPU L-liner into the rigid L-carrier",
+    "seat the blower in pose D and route the wire through the upper-left corner",
+    "insert the blower assembly through the rear opening and seat the bottom outlet into the sealed duct",
+    "place the two TPU axial-stop pads into the rear-cover pockets",
+    "insert the two upper cover tongues into their pockets",
+    "rotate the lower cover edge inward until the cantilever latch engages"
+  ],
+  "service_sequence": [
+    "lift the lower cover seam to release the internal cantilever latch",
+    "rotate the lower edge outward",
+    "withdraw the two upper tongues",
+    "remove the cover and both axial-stop pads together",
+    "withdraw the blower carrier assembly along the pose-D broad-face axis"
+  ],
+  "validation": {
+    "all_object_pairs": "no solid interference across 21 checked pairs",
+    "rear_cover_to_shell": "nominal contact at the locating and latch interfaces with a 0.25 mm perimeter seam",
+    "axial_stops_to_cover_gap_mm": 0.0,
+    "axial_stops_to_fan_gap_mm": 0.05,
+    "axial_stops_to_carrier_gap_mm": 2.25,
+    "axial_stops_to_radial_liner_gap_mm": 1.1658,
+    "axial_stops_to_shell_gap_mm": 0.5088,
+    "fan_to_cover_gap_mm": 0.4847,
+    "carrier_to_cover_gap_mm": 0.2172,
+    "opening_path": "cover-hidden views show the blower and L-carrier directly accessible without a fixed crossbar",
+    "exterior_changed_beyond_service_seam": false
+  },
+  "visual_evidence": [
+    ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/aea32a36450baa33313eab4ba12fe5d1ba78c88b4589ad386cd102e05eec63d1/look-123743c4a227a4087f6779c7/workbench_back.png",
+    ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/aea32a36450baa33313eab4ba12fe5d1ba78c88b4589ad386cd102e05eec63d1/look-123743c4a227a4087f6779c7/workbench_iso_back.png",
+    ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/aea32a36450baa33313eab4ba12fe5d1ba78c88b4589ad386cd102e05eec63d1/look-4649ed34d1eda336038f90fb/workbench_back.png",
+    ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/aea32a36450baa33313eab4ba12fe5d1ba78c88b4589ad386cd102e05eec63d1/look-4649ed34d1eda336038f90fb/workbench_iso_back.png"
+  ],
+  "first_article_checks": [
+    "confirm the cover can be opened repeatedly without whitening or cracking the 0.9 mm PETG latch arm",
+    "confirm the eight intake capsules remain unobstructed after cover installation",
+    "tune the TPU axial oversize so the blower cannot rattle but the cover still closes without excessive force",
+    "compare blower noise and rear-cover vibration at all three PWM speed settings"
+  ],
+  "next_stage": "design and place the battery pack, custom PCB, USB-C connector, rear button mechanism, and wire path"
+}

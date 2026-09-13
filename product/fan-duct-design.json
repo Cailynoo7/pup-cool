@@ -63,11 +63,15 @@
     "outlet_obstruction": "none",
     "fan_pose_changed": false
   },
+  "rear_service": {
+    "status": "created in Build153",
+    "report": "product/rear-service-design.json",
+    "intake_capsules_changed": false,
+    "central_rear_inlet_obstruction": "none"
+  },
   "limitations": {
     "effective_fan_outlet_aperture": "the supplier drawing identifies the outlet edge but does not dimension a certified effective aperture; verify pressure drop and leakage on the first functional prototype",
-    "airflow_performance": "not inferred from CAD connectivity",
-    "service_opening": "not created",
-    "maintenance_cover": "not created"
+    "airflow_performance": "not inferred from CAD connectivity"
   },
-  "next_stage": "design the rear maintenance opening and cover around the isolated pose-D fan assembly"
+  "next_stage": "place the battery pack, control PCB, USB-C connector, rear button mechanism, and wire path without changing the frozen fan duct"
 }

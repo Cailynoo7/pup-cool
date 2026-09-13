@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "date": "2026-09-13",
-  "status": "pose_d_removable_carrier_and_tpu_l_liner_created",
+  "status": "pose_d_mount_rear_service_and_axial_retention_created",
   "design_id": "pup_cup_cooler",
-  "build_number": 146,
+  "build_number": 153,
   "fan": {
     "manufacturer": "Delta Electronics",
     "mpn": "BSB0205HP-00EFG",
@@ -13,10 +13,9 @@
   },
   "selection_rationale": {
     "supplier_mounting_holes": "two 1.8 mm holes on a 17 by 17 mm diagonal pattern",
-    "chosen_method": "removable rigid L-carrier plus one-piece TPU L-liner",
-    "why_not_rigid_screws": "the 1.8 mm fan holes leave little printable pin or screw clearance in the available envelope and a hard fastener would create a direct vibration path",
-    "why_asymmetric": "the real official STEP is offset inside the frozen cavity; measured local clearances are about 0.485 mm left, 0.371 mm outlet-side, 2.715 mm right, and 2.829 mm top",
-    "why_no_left_or_outlet_liner": "the remaining gaps cannot support a durable printable TPU wall without either excessive compression or collision with the rounded cavity"
+    "chosen_method": "removable rigid L-carrier, one-piece TPU radial L-liner, and two cover-captured TPU axial pads",
+    "why_not_rigid_fan_screws": "the 1.8 mm fan holes leave little printable pin or screw clearance and a hard fastener would create a direct vibration path",
+    "why_asymmetric": "the official STEP is offset inside the frozen cavity; local clearances are about 0.485 mm left, 0.371 mm outlet-side, 2.715 mm right, and 2.829 mm top"
   },
   "rigid_carrier": {
     "object_id": "fan_carrier",
@@ -27,32 +26,40 @@
     "top_inner_z_mm": 9.9,
     "nominal_wall_clearance_mm": 0.3,
     "minimum_measured_fan_clearance_mm": 1.1153,
-    "minimum_measured_shell_clearance_mm": 0.2172,
-    "hard_interference_with_fan": "none",
-    "hard_interference_with_shell": "none",
-    "open_regions": [
-      "both broad-face inlet centers",
-      "bottom sealed outlet adapter",
-      "upper-left supplier wire corner"
-    ]
+    "minimum_measured_shell_clearance_mm": 0.3,
+    "hard_interference": "none"
   },
-  "isolator": {
+  "radial_isolator": {
     "object_id": "fan_isolators",
     "material_prototype": "TPU 85A-95A",
-    "material_production": "cleanable silicone",
-    "construction": "one-piece L-liner between the blower and the rigid carrier on the right and top sides",
+    "construction": "one-piece L-liner between the blower and rigid carrier on the right and top sides",
     "solid_count": 1,
-    "cad_representation": "installed compressed-state envelope with no solid interference",
+    "cad_representation": "installed compressed-state envelope",
     "fan_side_cad_gap_mm": 0.03,
     "carrier_side_contact": "nominal contact",
     "shell_clearance_mm": 1.4,
-    "depth_mm": 5.0,
     "free_state_prototype_oversize_mm": {
-      "starting_radial_range": [0.08, 0.12],
-      "tuning_increment": 0.04,
-      "note": "apply to the printable free-state liner after measuring the selected TPU and fan sample; the assembly STEP remains the compressed installed state"
-    },
-    "axial_retention": "not part of the liner; the future maintenance cover must provide a compliant rear stop without hard-clamping the blower"
+      "starting_range": [0.08, 0.12],
+      "tuning_increment": 0.04
+    }
+  },
+  "axial_isolators": {
+    "object_id": "fan_axial_stops",
+    "report": "product/rear-service-design.json",
+    "material_prototype": "TPU 85A-95A",
+    "count": 2,
+    "each_installed_envelope_mm": [3.5, 4.35, 4.0],
+    "fan_side_gap_mm": 0.05,
+    "cover_side_contact": "nominal contact",
+    "carrier_clearance_mm": 2.25,
+    "radial_liner_clearance_mm": 1.1658,
+    "shell_clearance_mm": 0.5088,
+    "total_face_projection_mm2": 28.0,
+    "placement": "left and right lower rear fan edge, clear of the central inlet, wire corner, carrier, and outlet",
+    "free_state_axial_oversize_mm": {
+      "starting_value": 0.08,
+      "tuning_increment": 0.04
+    }
   },
   "airflow_keepouts": {
     "front_inlet_plenum_mm": 3.0,
@@ -63,46 +70,46 @@
     "wire_corner_obstruction": "none"
   },
   "service_interface": {
-    "insertion_direction": "from the future rear maintenance opening along the fan broad-face axis",
-    "assembly_bundle_outer_mm_approx": [22.42, 5.6, 22.53],
-    "recommended_minimum_clear_aperture_normal_to_insertion_mm": [23.5, 23.5],
-    "clearance_basis_mm_per_side": 0.25,
-    "final_axial_retention": "future maintenance cover must prevent rearward withdrawal and carry a small compliant stop pad",
+    "status": "implemented",
+    "report": "product/rear-service-design.json",
+    "opening_tool_mm": [29.5, 31.5],
+    "cover_mm": [29.0, 31.0],
+    "insertion_direction": "through the rear opening along the pose-D broad-face axis",
+    "retention": "two hidden upper tongues and one hidden lower cantilever latch",
+    "cover_fasteners": "none",
     "service_sequence": [
-      "fit the free-state TPU L-liner into the rigid L-carrier",
-      "seat the blower against the liner while keeping the bottom outlet and upper-left wire corner open",
-      "route the four-wire lead through the open upper-left corner",
-      "insert the assembly through the rear opening along the pose-D axis",
-      "seat the blower outlet into the sealed duct adapter",
-      "install the maintenance cover with a compliant axial stop"
+      "release the lower latch and rotate the lower cover edge outward",
+      "withdraw the two upper cover tongues",
+      "remove the cover and axial TPU pads",
+      "withdraw the blower carrier assembly along the pose-D axis"
     ]
   },
   "collision_validation": {
-    "all_object_pairs": "no solid interference",
-    "fan_to_liner_gap_mm": 0.03,
-    "liner_to_carrier_gap_mm": 0.0,
-    "liner_to_shell_gap_mm": 1.4,
+    "all_object_pairs": "no solid interference across 21 checked pairs",
+    "fan_to_radial_liner_gap_mm": 0.03,
+    "fan_to_axial_stops_gap_mm": 0.05,
+    "axial_stops_to_cover_gap_mm": 0.0,
     "fan_to_carrier_gap_mm": 1.1153,
-    "carrier_to_shell_gap_mm": 0.2172
+    "carrier_to_shell_gap_mm": 0.3,
+    "fan_to_cover_gap_mm": 0.4847,
+    "carrier_to_cover_gap_mm": 0.2172
   },
   "visual_validation": {
-    "exterior_changed": false,
+    "exterior_changed_beyond_rear_service_seam": false,
     "fan_pose_changed": false,
-    "rear_intakes_changed": false,
+    "rear_intake_capsules_changed": false,
     "mouth_changed": false,
+    "cover_hidden_path_clear": true,
     "evidence": [
-      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/65c128e83ee9ea0202f634305f9da71d97c7c706941d1f66d1b85da3e14aaf4b/look-99cf30322cfac6d21b62647e/workbench_iso.png",
-      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/65c128e83ee9ea0202f634305f9da71d97c7c706941d1f66d1b85da3e14aaf4b/look-99cf30322cfac6d21b62647e/workbench_right.png",
-      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/65c128e83ee9ea0202f634305f9da71d97c7c706941d1f66d1b85da3e14aaf4b/look-4b0b85c8aa311636aaea7dad/workbench_iso_back.png",
-      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/65c128e83ee9ea0202f634305f9da71d97c7c706941d1f66d1b85da3e14aaf4b/look-4b0b85c8aa311636aaea7dad/workbench_back.png"
+      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/aea32a36450baa33313eab4ba12fe5d1ba78c88b4589ad386cd102e05eec63d1/look-123743c4a227a4087f6779c7/workbench_back.png",
+      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/aea32a36450baa33313eab4ba12fe5d1ba78c88b4589ad386cd102e05eec63d1/look-123743c4a227a4087f6779c7/workbench_iso_back.png",
+      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/aea32a36450baa33313eab4ba12fe5d1ba78c88b4589ad386cd102e05eec63d1/look-4649ed34d1eda336038f90fb/workbench_back.png"
     ]
   },
   "limitations": {
-    "maintenance_opening": "not yet cut into the rigid shell",
-    "maintenance_cover": "not yet modeled",
-    "axial_retention": "depends on the future maintenance cover",
     "physical_vibration_test": "required on the first functional prototype",
-    "material_tuning": "adjust the free-state TPU oversize after measuring the selected print material and fan sample"
+    "material_tuning": "adjust radial and axial free-state TPU oversize after measuring the selected material and fan sample",
+    "latch_cycle_life": "verify on the first printed cover"
   },
-  "next_stage": "design the rear maintenance opening and cover around the 23.5 by 23.5 mm insertion aperture, including a compliant axial stop"
+  "next_stage": "place the battery pack, custom PCB, USB-C connector, rear button mechanism, and wire path"
 }
