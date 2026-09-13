@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 132,
-  "sourceHash": "930ac541345a74864900c71d6c5c36794ba4ebc023c4d7a0ac48084a4e3534c6",
+  "buildNumber": 136,
+  "sourceHash": "60a08a53f5199c247cfb4e665b198ddd9a943853cbccad8d30ea1e3e8b75255a",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -21,7 +21,7 @@
           "target": "dog_shell",
           "order": 1,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/001-muzzle_seam_finish.py",
-          "sha256": "2ea7ed4337e88c8f0d6fbb037c7c39afa198d5df785d72ca4f127f06a287e159"
+          "sha256": "11fdbc86e748a04d0fa217d7fd41c00d6230867e4497577c4bdbbb702adf20b7"
         }
       ],
       "dependencies": []
@@ -61,7 +61,7 @@
       "target": "dog_shell",
       "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "eaf25ccc3572e0eb4e548a0b4724af4eb399462b2dd284c102a5aaae7fc96a90",
+      "shapeHash": "cc1e9ef6c1dbbb17b2a818903b654663e22eff5ac5bc354827f5ee7126a738fb",
       "transform": {
         "positionMm": [
           0,
@@ -153,7 +153,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-13T06:42:23.912Z",
+  "updatedAt": "2026-09-13T07:08:36.958Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -337,7 +337,13 @@
       "rigid_shell_root_transition_half_height": 6.7,
       "rigid_shell_muzzle_blend": 1.5,
       "rigid_shell_paw_force_flatten": 0.8,
-      "rigid_shell_paw_tip_width_scale": 0.96
+      "rigid_shell_paw_tip_width_scale": 0.96,
+      "rigid_shell_fan_body_clearance": 0.3,
+      "rigid_shell_fan_inlet_gap": 3,
+      "rigid_shell_fan_rear_overlap": 1,
+      "rigid_shell_fan_perimeter_bypass": 1.5,
+      "rigid_shell_fan_cavity_round": 0.5,
+      "rigid_shell_fan_intake_link_extension": 12
     },
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

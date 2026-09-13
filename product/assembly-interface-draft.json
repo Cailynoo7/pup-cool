@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "status": "fan_pose_screened_cavity_not_created",
-  "scope": "Build122（外形等同Build118）功能内腔与装配的冻结机械接口；空腔和装配尚未建模",
+  "status": "fan_cavity_and_dual_inlet_plenums_created",
+  "scope": "Build136：保持Build118外观，已建立姿态D风机包络腔、双侧进气静压空间及8孔内连通；风道、托架和维护盖尚未建模",
   "baseline": {
     "design_id": "pup_cup_cooler",
-    "build_number": 132,
-    "source_hash": "930ac541345a74864900c71d6c5c36794ba4ebc023c4d7a0ac48084a4e3534c6",
+    "build_number": 136,
+    "source_hash": "60a08a53f5199c247cfb4e665b198ddd9a943853cbccad8d30ea1e3e8b75255a",
     "geometry_modified": true,
     "exterior_equivalent_to_build": 118
   },
@@ -53,7 +53,7 @@
       "missing": [],
       "candidate_layout": {
         "source": "research",
-        "status": "recommended_pose_selected_cavity_not_created",
+        "status": "pose_D_cavity_and_dual_inlet_plenums_created",
         "screening_report": "product/fan-placement-screening.json",
         "object_id": "delta_blower",
         "fan_geometry_center_world_mm": [
@@ -72,8 +72,10 @@
           0
         ],
         "relative_pitch_to_dog_deg": -35,
-        "current_overlap_with_solid_shell_mm3": 677.663937,
-        "interpretation": "外壳尚未挖腔；当前重叠是占位体积，不是已完成装配"
+        "current_overlap_with_solid_shell_mm3": 0,
+        "interpretation": "风机已置于真实减材腔内且无实体交叠；尚无托架、维护开口和出口风道，不能称为可装配成品",
+        "minimum_measured_clearance_mm": 0.3704,
+        "cavity_report": "product/fan-cavity-design.json"
       },
       "retention_proposal": {
         "value": "独立可拆托架通过2×Ø1.8孔或孔周非开口区域定位；两侧大面不夹持，底边出风口接密封转接",
@@ -103,8 +105,9 @@
         ]
       },
       "air_keepouts": {
-        "broad_faces": "both open; minimum 3 mm free space",
-        "outlet": "bottom narrow edge to sealed custom adapter"
+        "broad_faces": "front 3.0 mm; rear 4.0 mm; both satisfy minimum 3 mm",
+        "outlet": "bottom narrow edge to sealed custom adapter",
+        "intake_connectivity": "all eight rear capsules connect to the common rear plenum by asserted inward extensions"
       },
       "wire_keepout": {
         "exit": "label-face upper-left",
@@ -231,7 +234,7 @@
   "readiness": {
     "appearance_baseline_valid": true,
     "hardware_interfaces_ready": true,
-    "cavity_geometry_created": false,
+    "cavity_geometry_created": true,
     "assembly_fit_verified": false,
     "print_parts_created": false
   },
@@ -272,9 +275,8 @@
   "user_choices_resolved": true,
   "remaining_work_owner": "assistant",
   "remaining_work": [
-    "以推荐姿态D建立风机最大包络腔和两侧大面至少3 mm进气静压空间",
     "建立风机底边出口到12.24×6 mm嘴口的独立密封转接风道",
-    "设计后脑/背部维护开口、风机托架和线束通道，再验证2.0 mm最小壁厚及拆装路径",
+    "设计后脑/背部维护开口、风机托架和线束通道，并在分壳截面中复核2.0 mm最小壁厚与拆装路径",
     "风道冻结后布置电池和控制板"
   ],
   "source_acquisition_report": "product/component-sourcing-attempt.json",

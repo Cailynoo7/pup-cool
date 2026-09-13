@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-13",
+  "status": "fan_envelope_cavity_and_dual_inlet_plenums_created",
+  "design_id": "pup_cup_cooler",
+  "build_number": 136,
+  "fan": {
+    "manufacturer": "Delta Electronics",
+    "mpn": "BSB0205HP-00EFG",
+    "object_id": "delta_blower",
+    "pose_reference": "D",
+    "geometry_center_world_mm": [0, 4, 37],
+    "relative_pitch_to_dog_deg": -35
+  },
+  "cavity": {
+    "fan_maximum_envelope_mm": [20.2, 5.38, 20.2],
+    "fan_body_clearance_per_side_mm": 0.3,
+    "perimeter_bypass_mm": 1.5,
+    "rounded_void_envelope_mm": [23.2, 12.98, 23.2],
+    "internal_corner_radius_mm": 0.5,
+    "minimum_measured_fan_to_shell_clearance_mm": 0.3704,
+    "interference": "none"
+  },
+  "inlet_plenums": {
+    "front_broad_face_free_depth_mm": 3.0,
+    "rear_broad_face_free_depth_mm": 4.0,
+    "requirement_minimum_mm": 3.0,
+    "rear_extra_overlap_mm": 1.0,
+    "intake_capsule_count": 8,
+    "intake_axis_extension_beyond_original_mm": 12.0,
+    "connectivity_check": "all eight capsule tools intersect the common fan void; build assertion passed"
+  },
+  "visual_validation": {
+    "exterior_changed": false,
+    "rear_capsule_shape_changed": false,
+    "new_exterior_breakthroughs_seen": false,
+    "fan_pose_changed": false,
+    "evidence": [
+      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/0d56367c9f43fd05cabe98d2c8b6b464be6574a70742d1449a18d5b143cbc5b2/look-7f82711469d510aba2fb0b10/workbench_back.png",
+      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/60a08a53f5199c247cfb4e665b198ddd9a943853cbccad8d30ea1e3e8b75255a/look-c9fe02007c8fc040d665dda8/workbench_right.png",
+      ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/60a08a53f5199c247cfb4e665b198ddd9a943853cbccad8d30ea1e3e8b75255a/look-c9fe02007c8fc040d665dda8/workbench_back.png"
+    ]
+  },
+  "limitations": {
+    "minimum_wall_analysis": "automatic thin-wall analysis is unavailable in the current CAD runtime; no exterior breakthrough was visible, but the exact 2.0 mm minimum wall must be rechecked with the future maintenance-cover split and section geometry",
+    "fan_retention": "not created",
+    "service_opening": "not created",
+    "outlet_duct": "not created",
+    "airflow_performance": "not inferred from cavity volume"
+  },
+  "next_stage": "design the sealed fan outlet adapter and mouth duct while keeping this cavity and pose fixed"
+}
