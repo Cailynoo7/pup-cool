@@ -49,9 +49,7 @@ hook=Pos(0,latch_inner_y-1.70,latch_bottom_z)*Box(rear_cover_latch_width,rear_co
 rear_cover=rear_cover+root+arm+hook
 latch_pocket=Pos(0,latch_inner_y-1.70,latch_bottom_z)*Box(rear_cover_latch_width+2*rear_cover_latch_clearance,rear_cover_latch_undercut+2*rear_cover_latch_clearance,1.2+2*rear_cover_latch_clearance)
 service_shell=service_shell-latch_pocket
-# Two removable TPU axial-stop pads. Build146 fan rear face is local Y=2.6375
-# in the frozen pose-D frame. The CAD state retains 0.05 mm before compression;
-# the printable free state is intentionally oversized after first-article tuning.
+# Two removable TPU axial-stop pads.
 FAN_FRAME=Pos(0.0,16.5810107580242,29.645123771972028)*Rot(X=-35.0)
 FAN_REAR_Y=2.6375
 stop_center_y=FAN_REAR_Y+fan_axial_stop_installed_gap+fan_axial_stop_depth/2

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 153,
-  "sourceHash": "e71578f4f7fd3603f33095dd49bbd658dcbb1f53a22dcebebcce6e3d9705bb9c",
+  "buildNumber": 216,
+  "sourceHash": "7180bf454ce1648c609b80ff7d7e9a8d38b446e0d0efd16c81c3bbc782579a85",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -35,7 +35,7 @@
           "target": "dog_shell",
           "order": 3,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/003-rear_service.py",
-          "sha256": "1caaf2a9c136380db9d807ff91ea4133584d402d4ce9f827e11bf43d6d4f9e99"
+          "sha256": "73b5d5c60d42d8589b6efdea1901ab3db7f13f5f835fd8a0c2a1bafc4940196d"
         }
       ],
       "dependencies": []
@@ -67,23 +67,37 @@
         }
       ],
       "dependencies": []
+    },
+    {
+      "id": "electronics_layout",
+      "label": "electronics_layout",
+      "cells": [
+        {
+          "id": "electronics_layout",
+          "target": "electronics_layout",
+          "order": 0,
+          "path": "design/pup_cup_cooler/source/parts/electronics_layout/000-electronics_layout.py",
+          "sha256": "7e285b7ae571ab759655bb3e55129f43a933f003279af0c7f162e84ec9c3d402"
+        }
+      ],
+      "dependencies": []
     }
   ],
   "objects": [
     {
-      "id": "fan_axial_stops",
+      "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Fan axial stops",
+      "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "3bd2dce4f923db2ce8d3b99e2679d165c374ac8aa6c975f85f189c004f89c65f",
+      "shapeHash": "bdd4be6d1cacf0992d4e308ab5291ba0bf1cb5aeff72e38be3384e871c81edd7",
       "transform": {
         "positionMm": [
           0,
-          0,
-          0
+          1.4168190507046061,
+          3.131276117980878
         ],
         "rotationDeg": [
-          0,
+          24.857483337642385,
           0,
           0
         ],
@@ -101,7 +115,7 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "a9df5b3a68eb520c61022177b67aa6be8b20e2171cb5a63bff7c61ce8b1dc3a9",
+      "shapeHash": "af83dc6421640fafc2a28b98467c7291855946735c24f5888decfefb1eee1fad",
       "transform": {
         "positionMm": [
           0,
@@ -123,19 +137,19 @@
       "datums": []
     },
     {
-      "id": "rigid_shell",
+      "id": "fan_axial_stops",
       "target": "dog_shell",
-      "label": "Reshaped shoulder roots",
+      "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "bdd4be6d1cacf0992d4e308ab5291ba0bf1cb5aeff72e38be3384e871c81edd7",
+      "shapeHash": "21022b8e376fafbed98caff1edccae006e6753a605f13b9d28e185d3d50b8676",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507046061,
-          3.131276117980878
+          0,
+          0
         ],
         "rotationDeg": [
-          24.857483337642385,
+          0,
           0,
           0
         ],
@@ -225,6 +239,240 @@
         ]
       },
       "datums": []
+    },
+    {
+      "id": "battery_header",
+      "target": "electronics_layout",
+      "label": "Battery header",
+      "kind": "generated",
+      "shapeHash": "385d3bea6212cf883441c04cdce8ccc4b907228fffd0b4e18e27e46f2a3dfb84",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "battery_pack",
+      "target": "electronics_layout",
+      "label": "14500 battery",
+      "kind": "generated",
+      "shapeHash": "314559884aabd33524bcabf6c1b10584ae718b7b5a00cd9b25e71d5b77c6ec81",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "button_cap",
+      "target": "electronics_layout",
+      "label": "Button cap",
+      "kind": "generated",
+      "shapeHash": "979e42be8047ae49bd79d1b81d674d7cb067c865446f121dd2e92c5299352c11",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "main_pcb",
+      "target": "electronics_layout",
+      "label": "Main PCB",
+      "kind": "generated",
+      "shapeHash": "e6c5a8126dcc2fcd2bd8be6176c1bd3cc4360ce52e0dc5fc89337f2420d0bdb9",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "switch_pcb",
+      "target": "electronics_layout",
+      "label": "Switch PCB",
+      "kind": "generated",
+      "shapeHash": "e71b4ca111b781b3538ee364057523531bf972ad7747d0d649ebbaf191c1df9b",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "usb_connector",
+      "target": "electronics_layout",
+      "label": "USB-C port",
+      "kind": "generated",
+      "shapeHash": "0d0fb224b6cb96757c288c86113a7925cfe7edc2b0b15fe3a6d8539b1f10b43f",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "usb_pcb",
+      "target": "electronics_layout",
+      "label": "USB PCB",
+      "kind": "generated",
+      "shapeHash": "de79166e178f77cdd2a41d6f1dc7fb460a175c84549ec260479330ceb689560d",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "user_switch",
+      "target": "electronics_layout",
+      "label": "Rear switch",
+      "kind": "generated",
+      "shapeHash": "ed8521119793ee19f1c4073940451289c6c75a9556b63ec4fe08056b94e45dc9",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "wire_harnesses",
+      "target": "electronics_layout",
+      "label": "Wire harnesses",
+      "kind": "generated",
+      "shapeHash": "9c515a1b4f95b2895fc821e089592737e1d0311dc835665d485a922b05e24599",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
     }
   ],
   "assets": [
@@ -245,7 +493,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-13T10:20:16.671Z",
+  "updatedAt": "2026-09-14T05:32:28.141Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -465,7 +713,36 @@
       "fan_axial_stop_depth": 4.35,
       "fan_axial_stop_installed_gap": 0.05,
       "fan_axial_stop_x": 6,
-      "fan_axial_stop_z": -5
+      "fan_axial_stop_z": -5,
+      "electronics_cavity_clearance": 0.5,
+      "electronics_battery_x": -9.5,
+      "electronics_battery_y": 15.5,
+      "electronics_battery_z": -9,
+      "electronics_battery_pitch": -20,
+      "electronics_pcb_x": 1.8,
+      "electronics_pcb_y": 21.5,
+      "electronics_pcb_z": -7.5,
+      "electronics_usb_y": 22,
+      "electronics_usb_z": -34,
+      "electronics_header_z": -1,
+      "electronics_harness_radius": 1.5,
+      "rigid_shell_cavity_clearance": 0.35,
+      "rigid_shell_battery_x": -7.5,
+      "rigid_shell_battery_y": 10.5,
+      "rigid_shell_battery_z": -13,
+      "rigid_shell_battery_pitch": -12,
+      "rigid_shell_pcb_x": 3,
+      "rigid_shell_pcb_y": 11,
+      "rigid_shell_pcb_z": -7.5,
+      "rigid_shell_usb_z": -31.5,
+      "rigid_shell_wire_channel_diameter": 3,
+      "hip_transition_lower_z": -22,
+      "hip_transition_upper_z": -6,
+      "hip_transition_center_y": 17.5,
+      "hip_transition_lower_width": 44,
+      "hip_transition_lower_depth": 40,
+      "hip_transition_upper_width": 36,
+      "hip_transition_upper_depth": 32
     },
     "imports": {},
     "fan_mount": {
@@ -486,6 +763,33 @@
       "fan_isolator_depth": 5,
       "fan_isolator_right_z_min": -10.2,
       "fan_isolator_top_x_min": -4.5
+    },
+    "electronics_layout": {
+      "battery_x": -7.5,
+      "battery_y": 10.5,
+      "battery_z": -11,
+      "battery_pitch": -20,
+      "main_pcb_height": 34,
+      "main_pcb_depth": 16,
+      "main_pcb_thickness": 1.6,
+      "main_pcb_x": 3,
+      "main_pcb_y": 11,
+      "main_pcb_z": -7.5,
+      "usb_pcb_width": 14,
+      "usb_pcb_height": 10,
+      "usb_pcb_thickness": 1.6,
+      "usb_pcb_x": 0,
+      "usb_pcb_y": 22,
+      "usb_pcb_z": -31.5,
+      "switch_z": -4,
+      "button_cap_diameter": 8,
+      "button_cap_depth": 2,
+      "jst_z": -1,
+      "harness_diameter": 2,
+      "switch_pcb_width": 8,
+      "switch_pcb_height": 7,
+      "switch_pcb_thickness": 1.6,
+      "switch_pcb_y": 27
     }
   }
 }

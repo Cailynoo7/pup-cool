@@ -1,0 +1,130 @@
+{
+  "designId": "pup_cup_cooler",
+  "buildNumber": 216,
+  "sourceHash": "7180bf454ce1648c609b80ff7d7e9a8d38b446e0d0efd16c81c3bbc782579a85",
+  "schemaVersion": 2,
+  "exportId": "export-88c8d4b9a155ef64110a24f119e98447",
+  "generatedAt": "2026-09-14T05:32:28.141Z",
+  "designSha256": "82357e0958baf159cbfcac2cf27a7c25538f550477c119075631c1e896ce42d8",
+  "role": "product_assembly",
+  "stateHash": "5b2e0cdc2f1412124327e4d085ea9e88187dc117b2504fb608ef85749161d4ec",
+  "stateManifest": {
+    "schemaVersion": 2,
+    "designId": "pup_cup_cooler",
+    "role": "product_assembly",
+    "design": {
+      "buildNumber": 216,
+      "sourceHash": "7180bf454ce1648c609b80ff7d7e9a8d38b446e0d0efd16c81c3bbc782579a85",
+      "designSha256": "bf93525a64f88bbd60867806aef99761cb100dddc4b08f09c55de5d0cc937a28",
+      "manifestSha256": "b9996946d552f2828a3e1834c2b7beae26d5b37bd8e729c9796dd5e1cdc99ad0",
+      "stepSha256": "5795b7254e103f0d9a4a4a859f3464efe96539ffcb0554c2ae99bca2df50021a",
+      "pcbReleases": []
+    },
+    "brief": {
+      "path": "design/pup_cup_cooler/README.md",
+      "sha256": "d9df409a9519a6d1a5e01beca63211a9a556707dfa2a82737186b165814d3214"
+    },
+    "requirement": {
+      "artifactContractPath": "product/contract.json",
+      "artifactContractSha256": "2f9d165e5dd672826dd02cc560f48e49e0dea2eac9ebf86681085aaa3f9ffa9c",
+      "designRequirementSha256": "2dafca5c213fc776b23a52d57d1b7c4b6e6093c135b78eff12bfcc7672248adc",
+      "inputs": []
+    },
+    "delivery": {
+      "target": "manufacturing_handoff",
+      "formats": [
+        "step"
+      ]
+    },
+    "stateHash": "5b2e0cdc2f1412124327e4d085ea9e88187dc117b2504fb608ef85749161d4ec"
+  },
+  "buildArtifacts": {
+    "manifestSha256": "b9996946d552f2828a3e1834c2b7beae26d5b37bd8e729c9796dd5e1cdc99ad0",
+    "stepSha256": "5795b7254e103f0d9a4a4a859f3464efe96539ffcb0554c2ae99bca2df50021a"
+  },
+  "exportAlgorithm": {
+    "version": 1,
+    "bootstrapSha256": "2bf557334c52ec5d092ce927635d10591a87b85e6c441c3f4aa3411ff2379a39"
+  },
+  "sourceHashes": {
+    "dog_shell/dog_shell": "42143176b5ef4fb5aaa215084a8873df4e7b1685c9d0f97ec7dfba72640a200c",
+    "dog_shell/muzzle_seam_finish": "11fdbc86e748a04d0fa217d7fd41c00d6230867e4497577c4bdbbb702adf20b7",
+    "dog_shell/outlet_duct": "30f4f3b4e6cd402d9e46bfaa60bc50b3d2a5a5f740f93da18429181cfb6fd137",
+    "dog_shell/rear_service": "73b5d5c60d42d8589b6efdea1901ab3db7f13f5f835fd8a0c2a1bafc4940196d",
+    "electronics_layout/electronics_layout": "7e285b7ae571ab759655bb3e55129f43a933f003279af0c7f162e84ec9c3d402",
+    "fan_mount/fan_mount": "09da2b71635372825d38b75f2e74848f2101778b968f92db85afabe80dd58425",
+    "imports/delta_blower": "a3dc9902bfa5e1fded557911bce52a761a1c9efac183b71beb029d37604e3524"
+  },
+  "assetHashes": {
+    "delta_blower": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a"
+  },
+  "shapeHashes": {
+    "battery_header": "385d3bea6212cf883441c04cdce8ccc4b907228fffd0b4e18e27e46f2a3dfb84",
+    "battery_pack": "314559884aabd33524bcabf6c1b10584ae718b7b5a00cd9b25e71d5b77c6ec81",
+    "button_cap": "979e42be8047ae49bd79d1b81d674d7cb067c865446f121dd2e92c5299352c11",
+    "delta_blower": "827ea2bf8af9cb4898c75229754b882847ff0325a5d88c5c6a344e8507a7ad9b",
+    "fan_axial_stops": "21022b8e376fafbed98caff1edccae006e6753a605f13b9d28e185d3d50b8676",
+    "fan_carrier": "c89d6c3c06d6e824326f5cbaaeec36986759f541620df1203f96b76ef83c54b7",
+    "fan_isolators": "21897b9a2b1a20c75683d1c880e49f814b2ee00d054ab708ebb2aaa7cb1cb6c4",
+    "main_pcb": "e6c5a8126dcc2fcd2bd8be6176c1bd3cc4360ce52e0dc5fc89337f2420d0bdb9",
+    "rear_cover": "af83dc6421640fafc2a28b98467c7291855946735c24f5888decfefb1eee1fad",
+    "rigid_shell": "bdd4be6d1cacf0992d4e308ab5291ba0bf1cb5aeff72e38be3384e871c81edd7",
+    "switch_pcb": "e71b4ca111b781b3538ee364057523531bf972ad7747d0d649ebbaf191c1df9b",
+    "usb_connector": "0d0fb224b6cb96757c288c86113a7925cfe7edc2b0b15fe3a6d8539b1f10b43f",
+    "usb_pcb": "de79166e178f77cdd2a41d6f1dc7fb460a175c84549ec260479330ceb689560d",
+    "user_switch": "ed8521119793ee19f1c4073940451289c6c75a9556b63ec4fe08056b94e45dc9",
+    "wire_harnesses": "9c515a1b4f95b2895fc821e089592737e1d0311dc835665d485a922b05e24599"
+  },
+  "runtime": {
+    "manifestHash": "f9c58100b4c663a62714d22560b6653bdd33f8b154e4d3a9827f111185b6a0e0",
+    "pythonVersion": "3.12.13",
+    "build123dVersion": "0.10.0",
+    "ocpVersion": "7.8.1.1.post1",
+    "cadpyHash": "74f250de9b3dff3b5e0b94523625dd13c3710d3f81c487102225650971b064a6"
+  },
+  "artifacts": [
+    {
+      "path": "manufacturing/pup_cup_cooler/releases/export-88c8d4b9a155ef64110a24f119e98447/model.step",
+      "role": "model/step",
+      "sha256": "5795b7254e103f0d9a4a4a859f3464efe96539ffcb0554c2ae99bca2df50021a",
+      "sizeBytes": 8792269
+    }
+  ],
+  "interference": {
+    "summary": "1 interfering pair, 1 undeclared, 40 undetermined",
+    "counts": {
+      "objects": 15,
+      "pairs": 105,
+      "exact": 2,
+      "cached": 1,
+      "interference": 1,
+      "undeclared": 1,
+      "over_budget": 0,
+      "undetermined": 40
+    },
+    "overlaps": [
+      {
+        "a": "battery_header",
+        "b": "rigid_shell",
+        "verdict": "undeclared",
+        "maxDepthMm": 11.7994,
+        "volumeMm3": 373.67
+      }
+    ]
+  },
+  "authority": {
+    "version": 1,
+    "algorithm": "hmac-sha256",
+    "keyId": "e3feb410afb165b7f160f3031c5c9e97",
+    "projectId": "3e199da3-6b19-4679-9f0d-b040fc192d39",
+    "receiptPath": "manufacturing/pup_cup_cooler/releases/export-88c8d4b9a155ef64110a24f119e98447/receipt.json",
+    "payloadSha256": "05a1efbb41317abf1353a58500aad4ca6ed067a31441d58c49faac3060fcec55",
+    "mac": "c69fd5ecc2e1e363919d2d52ac1c56469ed05dc6c2342dc0c5d81a1bbdfdfe69"
+  },
+  "status": "reviewed",
+  "review": {
+    "reviewId": "review-216-f6991cb9-b2f7-4ad2-a637-4e198e392b02",
+    "path": ".work/builds/cad/pup_cup_cooler/reviews/review-216-f6991cb9-b2f7-4ad2-a637-4e198e392b02/receipt.json",
+    "sha256": "83fb61df6913a9e18c27ccf0504f3a1f8468f317481f8d4a114d005faceafc2c"
+  }
+}
