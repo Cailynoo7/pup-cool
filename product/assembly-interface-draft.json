@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "status": "build262_structural_baseline_complete_usb_c_cutout_retained",
-  "scope": "Build262：保持Build186外轮廓和冻结风机机械系统；删除电子舱、托架、器件与线束空腔，补全连续躯干；关闭后部按键口，仅保留底部USB-C壳体开口。",
+  "status": "build275_redline_structural_baseline_complete_usb_c_cutout_retained",
+  "scope": "Build275：保持冻结风机机械系统、参考杯位置和挂杯姿态；按用户侧视红线重塑连续躯干，前腹稳定扩张2.5 mm、后背扩张4 mm并平滑过渡，尾巴沿直立坐姿本体后方平移4 mm；仅保留底部USB-C壳体开口。",
   "baseline": {
     "design_id": "pup_cup_cooler",
-    "build_number": 262,
+    "build_number": 275,
     "geometry_modified": true,
-    "exterior_equivalent_to_build": 186,
-    "note": "当前CAD是电子系统移除后的结构基线。未来电池、控制板和接口要求仍保留在本文件中，但不得把它们误报为Build262已装配对象。"
+    "exterior_equivalent_to_build": null,
+    "note": "Build275为红线扩壳结构基线。参考杯是独立scene_reference，不进入产品STEP；电子系统仍未恢复。"
   },
   "coordinate_frame": "Build122小狗本体：X左右，Y向背后，Z向头顶；全部尺寸mm，随整狗挂杯变换",
   "requirements": {
     "exterior": {
-      "value": "保持Build186外形几何，不以整体放大解决内部空间问题",
+      "value": "按用户侧视红线在原连续躯干放样上平滑扩壳：前腹约3 mm（Build275稳定实现2.5 mm）、后背4 mm；尾巴沿直立坐姿本体后方平移4 mm。禁止外部补片和参考杯布尔裁切。",
       "source": "user"
     },
     "shell_split": {
@@ -49,7 +49,7 @@
         5.38,
         20.2
       ],
-      "status": "retained_and_collision_checked_in_build262",
+      "status": "retained_and_collision_checked_in_build275",
       "missing": [],
       "candidate_layout": {
         "source": "research",
@@ -73,7 +73,7 @@
         ],
         "relative_pitch_to_dog_deg": -35,
         "current_overlap_with_solid_shell_mm3": 0,
-        "interpretation": "风机、风机腔、静压区、嘴部风道、托架、隔振件和轴向挡块均保留；Build262碰撞分析未发现保留对象间实体干涉。",
+        "interpretation": "风机、风机腔、静压区、嘴部风道、托架、隔振件和轴向挡块均保留；Build275碰撞分析未发现保留对象间实体干涉。",
         "minimum_measured_clearance_mm": 0.3704,
         "cavity_report": "product/fan-cavity-design.json"
       },
@@ -125,7 +125,7 @@
         "diameter": 15.6,
         "length": 55.5
       },
-      "status": "future_hardware_requirement_not_present_in_build262",
+      "status": "future_hardware_requirement_not_present_in_build275",
       "missing": [],
       "candidate_layout": {
         "source": "user",
@@ -174,7 +174,7 @@
         16,
         5.5
       ],
-      "status": "future_hardware_requirement_not_present_in_build262",
+      "status": "future_hardware_requirement_not_present_in_build275",
       "missing": [],
       "candidate_layout": {
         "source": "user",
@@ -198,7 +198,7 @@
         "status": "contained_but_below_wall_target_not_selected"
       },
       "retention_proposal": {
-        "value": "当前Build262不含控制板、USB连接器实体、按钮或托架；仅保留9.2×3.6 mm底部USB-C壳体开口。",
+        "value": "当前Build275不含控制板、USB连接器实体、按钮或托架；仅保留9.2×3.6 mm底部USB-C壳体开口。",
         "source": "default"
       },
       "mechanical_contract": {
@@ -266,7 +266,7 @@
     ]
   },
   "assembly_order_proposal": [
-    "以Build262作为无电子系统的连续躯干结构基线",
+    "以Build275作为无电子系统的连续躯干结构基线",
     "保留Delta风机、风机腔、双侧静压区、嘴部风道、风机托架、隔振件、后盖与轴向挡块",
     "保留底部9.2×3.6 mm USB-C壳体开口，后部按键开口保持关闭",
     "未来仅在新的CAD任务中按保留的硬件约束重新引入电池、PCB、接口器件、托架和线束"

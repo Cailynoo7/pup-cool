@@ -321,6 +321,25 @@
         "scope": "外观凹口；尚未连接风道。"
       },
       "source": "default"
+    },
+    "redline_torso_expansion": {
+      "value": {
+        "reference_image": "product/references/uploads/20260914T131644927Z-1-20260914133702-377-3.png",
+        "upright_body_directions": {
+          "front": "-Y",
+          "rear": "+Y"
+        },
+        "front_target_mm_approx": 3,
+        "rear_target_mm_approx": 4,
+        "tail_action": "沿小狗竖直坐姿本体向后平移",
+        "transition": "严格遵循侧视红线走向，前后均平滑过渡",
+        "constraints": [
+          "参考杯保持显示且位置不动",
+          "挂杯姿态不动",
+          "不得把参考杯合入产品STEP"
+        ]
+      },
+      "source": "user"
     }
   },
   "open_questions": []

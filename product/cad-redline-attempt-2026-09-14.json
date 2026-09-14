@@ -1,15 +1,33 @@
 {
-  "status": "attempt_blocked_no_dog_geometry_committed",
+  "status": "build275_handoff_exported_reviewed",
   "baseline_build": 264,
-  "current_dog_build": 264,
+  "current_dog_build": 275,
   "reference_image": "product/references/uploads/20260914T131644927Z-1-20260914133702-377-3.png",
   "requested_targets": {
-    "front_expansion_mm": {"value": 3, "source": "user"},
-    "rear_expansion_mm": {"value": 4, "source": "user"},
-    "transition": {"value": "严格按侧视红线走向平滑过渡", "source": "user"},
-    "tail_translation_direction": {"value": "小狗竖直坐姿本体向后，不按挂杯世界坐标平移", "source": "user"},
-    "tail_translation_mm_attempted": {"value": 4, "source": "default"},
-    "retain_usb_c_shell_opening": {"value": true, "source": "user"}
+    "front_expansion_mm": {
+      "value": 3,
+      "source": "user"
+    },
+    "rear_expansion_mm": {
+      "value": 4,
+      "source": "user"
+    },
+    "transition": {
+      "value": "严格按侧视红线走向平滑过渡",
+      "source": "user"
+    },
+    "tail_translation_direction": {
+      "value": "小狗竖直坐姿本体向后，不按挂杯世界坐标平移",
+      "source": "user"
+    },
+    "tail_translation_mm_attempted": {
+      "value": 4,
+      "source": "default"
+    },
+    "retain_usb_c_shell_opening": {
+      "value": true,
+      "source": "user"
+    }
   },
   "reference_mug": {
     "design_id": "reference_mug",
@@ -26,14 +44,45 @@
     "weight_zero_low_z_mm": -32,
     "weight_peak_z_mm": -14,
     "weight_zero_high_z_mm": 10,
-    "status": "rejected; not present in current committed CAD"
+    "status": "accepted in Build275",
+    "front_implemented_mm": 2.5,
+    "rear_implemented_mm": 4,
+    "front_window_local_z_mm": [
+      -28,
+      -18,
+      -8
+    ],
+    "tail_rear_translation_mm": 4
   },
   "failures": [
-    {"attempt": 1, "message": "Original 1.75 mm hip fillet failed on expanded torso"},
-    {"attempt": 2, "message": "0.6 mm local hip fillet passed; fixed five-edge shoulder assertion failed"},
-    {"attempt": 3, "message": "Geometric shoulder-edge selection passed; fixed-pose reference cup collision assertion failed", "body_mug_overlap_mm3": 18.901740702613164, "body_mug_distance_mm": 1.831026719408895e-15}
+    {
+      "attempt": 1,
+      "message": "Original 1.75 mm hip fillet failed on expanded torso"
+    },
+    {
+      "attempt": 2,
+      "message": "0.6 mm local hip fillet passed; fixed five-edge shoulder assertion failed"
+    },
+    {
+      "attempt": 3,
+      "message": "Geometric shoulder-edge selection passed; fixed-pose reference cup collision assertion failed",
+      "body_mug_overlap_mm3": 18.901740702613164,
+      "body_mug_distance_mm": 1.831026719408895e-15
+    }
   ],
-  "unchanged": ["Build264 dog geometry", "bottom USB-C shell opening", "fan assembly", "front paws and hind feet", "fixed hanging pose", "tail (attempted translation was not committed)"],
-  "next_geometry_work": "Redistribute front expansion over torso height to follow redline while preserving original cup contact. Do not subtract mug from body/feet, move feet, or weaken no-interference checks. New profile still needs visual review and exact collision validation.",
-  "acceptance": "Not met: no expanded dog STEP delivered. Existing Build264 STEP remains the structural baseline only."
+  "unchanged": [
+    "reference mug geometry and scene position",
+    "bottom USB-C shell opening",
+    "fan assembly",
+    "front paws and hind feet",
+    "fixed hanging pose"
+  ],
+  "next_geometry_work": "None in current query; Build275 chosen after 2.6/2.8/3.0 mm candidates failed existing shoulder/hip smooth-fillet gates.",
+  "acceptance": "Build275 visually checked in right/left/back/bottom views; internal object pairs have no interference; reference mug contact has no interference. Handoff export pending.",
+  "handoff": {
+    "export_id": "export-f6e8d27a909623d01c6922b365f4c704",
+    "step_path": "manufacturing/pup_cup_cooler/releases/export-f6e8d27a909623d01c6922b365f4c704/model.step",
+    "step_sha256": "085707fe94ddcafcb468cbdb1f8bc7380a12bb55715d2383e609fae2c00a6466",
+    "object_pair_interference_count": 0
+  }
 }

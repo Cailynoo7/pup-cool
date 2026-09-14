@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "structural_cad_baseline_ready",
+  "status": "build275_redline_shell_baseline_ready",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -196,7 +196,7 @@
     "production_pads": "cleanable silicone"
   },
   "manufacturing": {
-    "prototype": "完整前壳加后脑维护盖；Build262为电子系统移除的连续躯干结构基线，保留底部USB-C壳体开口，不含电池、PCB、接口器件、托架或线束。",
+    "prototype": "完整前壳加后脑维护盖；Build275在Build264连续躯干基础上按用户侧视红线重塑：前腹峰值2.5 mm、后背4 mm并平滑收回，尾巴沿直立坐姿本体后方平移4 mm；保留底部USB-C壳体开口，不含电子系统。",
     "production": "injection molded two-part rigid shell with separate soft pads and maintenance cover",
     "minimum_rigid_wall_mm": 2.0,
     "shell_fit_clearance_per_side_mm": 0.25
@@ -231,11 +231,11 @@
   },
   "candidate_review": "product/pwm-blower-screening.json",
   "hardware_interfaces_ready": true,
-  "functional_assembly_status": "build262_structural_baseline_complete_electronics_not_installed",
+  "functional_assembly_status": "build275_redline_structural_baseline_electronics_not_installed",
   "current_cad_baseline": {
     "design_id": "pup_cup_cooler",
-    "build_number": 262,
-    "description": "Build186 exterior retained; electronics bays, carriers, boards, battery, connector bodies and harness cavities removed; torso restored as continuous material.",
+    "build_number": 275,
+    "description": "User redline torso loft: front peak 2.5 mm (stable approximation to about 3 mm), rear peak 4 mm, tail translated +4 mm in upright local +Y. Reference mug and fixed hanging pose unchanged.",
     "retained_objects": [
       "rigid_shell",
       "rear_cover",
@@ -253,21 +253,19 @@
     "closed_interfaces": [
       "rear_button_opening"
     ],
-    "retained_mechanical_systems": [
-      "fan cavity",
-      "rear and front plenums",
-      "mouth duct",
-      "rear maintenance cover",
-      "fan axial stops"
-    ],
-    "not_present_in_current_cad": [
-      "battery pack",
-      "control PCB",
-      "USB PCB or connector body",
-      "button or switch PCB",
-      "electronics carrier or liner",
-      "wire harnesses and their cavities"
-    ],
-    "future_hardware_requirements_preserved": true
-  }
+    "reference_mug": {
+      "design_id": "reference_mug",
+      "scene_position_mm": [
+        0,
+        0,
+        0.001
+      ],
+      "included_in_product_step": false
+    },
+    "validation": {
+      "internal_object_interference_count": 0,
+      "reference_mug_relation": "contact_without_interference"
+    }
+  },
+  "requirements_digest": "0ba26bd859731e113fd79e0a0b078dabd7c447ac858a33cc4248ff24602a2020"
 }

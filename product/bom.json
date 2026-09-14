@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready_for_cad",
   "bom_ready": true,
-  "requirements_digest": "7f827c3fab629d5cb7412e24024a2dc23c231ec4c1ece9900d2009a2402c5f08",
+  "requirements_digest": "0ba26bd859731e113fd79e0a0b078dabd7c447ac858a33cc4248ff24602a2020",
   "items": [
     {
       "id": "fan",
@@ -91,7 +91,7 @@
       },
       "required_user_evidence": [],
       "supply_risk": "JST-PH插头极性必须在接入定制PCB前与板端丝印逐线核对；软包不得受尖角、螺钉或刚性卡扣挤压。供应商数据表允许最大400 mA充电和600 mA连续放电，因此控制板默认充电电流需由0.5 A降至不超过0.4 A。",
-      "selection_reason": "在Build186冻结外形和原电子中心/角度下完成包络试装；相较Ø15.6×55.5 mm圆柱占位体体积减少约55%，与主板最小间隙由1.9 mm提高到5.8 mm，与后盖间隙7.36 mm，无需扩壳。",
+      "selection_reason": "该电池曾在Build227的Build186外形内完成包络试装；Build275后续按用户侧视红线扩大外部躯干，但本轮未恢复电子腔，电池身份、尺寸、数量和接口不变。",
       "cad_relevance": {
         "envelope_mm": {
           "x_thickness": 7.8,
@@ -100,7 +100,7 @@
         },
         "location": "torso",
         "orientation": "保持Build186电池中心(-7.5,10.5,-11) mm和X轴-20°姿态；薄面沿左右方向，长边沿躯干轴线",
-        "assembly_interface_status": "fit_verified_in_build227_without_shell_expansion",
+        "assembly_interface_status": "identity_and_envelope_unchanged; prior_build227_fit_evidence retained; electronics absent from build275",
         "interface_draft": "product/assembly-interface-draft.json",
         "assembly_variant": {
           "value": "protected_pouch_pack_with_preinstalled_leads_and_disconnectable_jst_ph_plug",
@@ -180,7 +180,7 @@
           "d": 16,
           "h": 5.5
         },
-        "location": "直立本体背部；整体挂杯旋转，底部端口与板卡安装仍待验证",
+        "location": "直立本体背部；Build275外轮廓已按红线扩张，但电子腔尚未恢复，板卡与底部端口安装仍待后续验证",
         "assembly_interface_status": "resolved_for_cad_mechanical_reservation",
         "interface_draft": "product/assembly-interface-draft.json",
         "mechanical_contract": {
@@ -408,10 +408,10 @@
     "USB-C与JST PH板端座为JLC Extended器件；若为降低装配费而替换，必须重新核对封装和壳体接口。",
     "控制板电路、EMC、实际三档风量及边充边用能力属于PCB与样机验证；验证前默认充电停风。"
   ],
-  "cad_revision_note": "Build153为当前产品CAD基线。风机、风道和后维护系统已冻结；本版补齐USB-C、侧按开关和JST PH电池座的真实机械接口，可开始电池、控制板及线束的电子布局。",
+  "cad_revision_note": "Build275为当前产品CAD结构基线：前腹峰值2.5 mm、后背4 mm、尾巴沿直立本体后方平移4 mm；参考杯和挂杯姿态不动。风机、风道和后维护机械系统保留，电子系统仍未恢复。",
   "user_choices_resolved": true,
   "make_buy_decision": {
-    "value": "购买完整离心风机及预制带线电池包，DIY风道与托架，定制控制板；保持B103外形与底部USB-C位置",
+    "value": "购买完整离心风机及预制带线电池包，DIY风道与托架，定制控制板；采用Build275红线扩壳外形并保留底部USB-C位置",
     "source": "user"
   },
   "candidate_review": "product/pwm-blower-screening.json",
