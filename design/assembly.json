@@ -1,7 +1,21 @@
 {
   "schemaVersion": 2,
   "coordinateFrame": "replicator-world-z-up",
-  "placements": {},
+  "placements": {
+    "reference_mug": {
+      "positionMm": [
+        0,
+        0,
+        0.001
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    }
+  },
   "fits": [],
-  "updatedAt": "2026-09-13T11:08:13.570Z"
+  "updatedAt": "2026-09-14T13:51:23.104Z"
 }
