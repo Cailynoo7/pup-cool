@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "ready_for_cad",
+  "status": "structural_cad_baseline_ready",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -117,7 +117,8 @@
     "location": "upper_back",
     "button": {
       "cap_diameter_mm": 8,
-      "travel_clearance_mm": 0.4
+      "travel_clearance_mm": 0.4,
+      "current_cad_status": "rear shell opening closed; switch remains a future hardware requirement"
     },
     "usb_c": {
       "cutout_mm": {
@@ -126,7 +127,8 @@
       },
       "location": "lowest_butt_surface",
       "input": "5V, source capability >=1A",
-      "default_charge_current_a": 0.4
+      "default_charge_current_a": 0.4,
+      "current_cad_status": "shell cutout retained; connector body and PCB not modeled in Build262"
     },
     "mechanical_contract": {
       "outline_mm": [
@@ -194,7 +196,7 @@
     "production_pads": "cleanable silicone"
   },
   "manufacturing": {
-    "prototype": "完整前壳加后脑维护盖；电子托架需从后盖装入，USB-C与按钮接口位于固定壳体，电池仅从后盖拆换。",
+    "prototype": "完整前壳加后脑维护盖；Build262为电子系统移除的连续躯干结构基线，保留底部USB-C壳体开口，不含电池、PCB、接口器件、托架或线束。",
     "production": "injection molded two-part rigid shell with separate soft pads and maintenance cover",
     "minimum_rigid_wall_mm": 2.0,
     "shell_fit_clearance_per_side_mm": 0.25
@@ -229,5 +231,43 @@
   },
   "candidate_review": "product/pwm-blower-screening.json",
   "hardware_interfaces_ready": true,
-  "functional_assembly_status": "hardware_constraints_ready_for_build153_electronics_layout"
+  "functional_assembly_status": "build262_structural_baseline_complete_electronics_not_installed",
+  "current_cad_baseline": {
+    "design_id": "pup_cup_cooler",
+    "build_number": 262,
+    "description": "Build186 exterior retained; electronics bays, carriers, boards, battery, connector bodies and harness cavities removed; torso restored as continuous material.",
+    "retained_objects": [
+      "rigid_shell",
+      "rear_cover",
+      "fan_axial_stops",
+      "delta_blower",
+      "fan_carrier",
+      "fan_isolators"
+    ],
+    "retained_interfaces": {
+      "bottom_usb_c_cutout_mm": [
+        9.2,
+        3.6
+      ]
+    },
+    "closed_interfaces": [
+      "rear_button_opening"
+    ],
+    "retained_mechanical_systems": [
+      "fan cavity",
+      "rear and front plenums",
+      "mouth duct",
+      "rear maintenance cover",
+      "fan axial stops"
+    ],
+    "not_present_in_current_cad": [
+      "battery pack",
+      "control PCB",
+      "USB PCB or connector body",
+      "button or switch PCB",
+      "electronics carrier or liner",
+      "wire harnesses and their cavities"
+    ],
+    "future_hardware_requirements_preserved": true
+  }
 }

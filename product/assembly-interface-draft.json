@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "status": "rear_service_complete_electronics_interfaces_resolved",
-  "scope": "Build153：风机姿态D、腔体、静压区、嘴部风道和后维护系统已冻结；本版补齐电池、USB-C、侧按开关及JST PH接口，下一步为真实电子布局。",
+  "status": "build262_structural_baseline_complete_usb_c_cutout_retained",
+  "scope": "Build262：保持Build186外轮廓和冻结风机机械系统；删除电子舱、托架、器件与线束空腔，补全连续躯干；关闭后部按键口，仅保留底部USB-C壳体开口。",
   "baseline": {
     "design_id": "pup_cup_cooler",
-    "build_number": 153,
-    "geometry_modified": false,
-    "exterior_equivalent_to_build": 118,
-    "note": "本文件本轮仅更新硬件约束；CAD仍为已交付Build153，尚未加入电子布局。"
+    "build_number": 262,
+    "geometry_modified": true,
+    "exterior_equivalent_to_build": 186,
+    "note": "当前CAD是电子系统移除后的结构基线。未来电池、控制板和接口要求仍保留在本文件中，但不得把它们误报为Build262已装配对象。"
   },
   "coordinate_frame": "Build122小狗本体：X左右，Y向背后，Z向头顶；全部尺寸mm，随整狗挂杯变换",
   "requirements": {
     "exterior": {
-      "value": "保持Build118外形几何，不以整体放大解决内部空间问题",
+      "value": "保持Build186外形几何，不以整体放大解决内部空间问题",
       "source": "user"
     },
     "shell_split": {
@@ -20,8 +20,8 @@
       "source": "user"
     },
     "rear_access": {
-      "value": "维护开口覆盖后脑风机区和背部电子区；优先一体后盖，若颈部瓶颈妨碍拆装再评估分成后脑盖和背盖，不改变前壳连续外观",
-      "source": "default"
+      "value": "后盖覆盖整个8孔后脑风机区域；当前仅服务冻结风机机械系统，不延伸电子舱开口",
+      "source": "user"
     },
     "wall_target_mm": {
       "value": 2.2,
@@ -49,7 +49,7 @@
         5.38,
         20.2
       ],
-      "status": "interface_resolved_from_official_pdf_and_step",
+      "status": "retained_and_collision_checked_in_build262",
       "missing": [],
       "candidate_layout": {
         "source": "research",
@@ -73,7 +73,7 @@
         ],
         "relative_pitch_to_dog_deg": -35,
         "current_overlap_with_solid_shell_mm3": 0,
-        "interpretation": "风机已置于真实减材腔内且无实体交叠；尚无托架、维护开口和出口风道，不能称为可装配成品",
+        "interpretation": "风机、风机腔、静压区、嘴部风道、托架、隔振件和轴向挡块均保留；Build262碰撞分析未发现保留对象间实体干涉。",
         "minimum_measured_clearance_mm": 0.3704,
         "cavity_report": "product/fan-cavity-design.json"
       },
@@ -125,12 +125,12 @@
         "diameter": 15.6,
         "length": 55.5
       },
-      "status": "interface_resolved_by_maximum_procurement_specification",
+      "status": "future_hardware_requirement_not_present_in_build262",
       "missing": [],
       "candidate_layout": {
-        "source": "default",
-        "status": "not_yet_placed_in_build122",
-        "next_action": "evaluate diagonal or side-offset torso placement after fan and duct are fixed"
+        "source": "user",
+        "status": "removed_from_current_cad_baseline",
+        "next_action": "仅在用户后续要求重新引入电子系统时，重新建立可从后盖拆换的电池布局。"
       },
       "reservation_only": {
         "source": "default",
@@ -174,12 +174,12 @@
         16,
         5.5
       ],
-      "status": "mechanical_interface_resolved_with_real_edge_components",
+      "status": "future_hardware_requirement_not_present_in_build262",
       "missing": [],
       "candidate_layout": {
-        "source": "default",
-        "status": "not_yet_placed_in_build122",
-        "next_action": "place after fan duct and battery corridor reserve the remaining torso volume"
+        "source": "user",
+        "status": "removed_from_current_cad_baseline",
+        "next_action": "未来重新引入PCB时保留底部USB-C开口；后部按键壳体开口需重新明确授权后才可恢复。"
       },
       "alternative_layout": {
         "source": "default",
@@ -198,7 +198,7 @@
         "status": "contained_but_below_wall_target_not_selected"
       },
       "retention_proposal": {
-        "value": "板卡与外露USB-C安装在固定前壳/可拆内托架，不让维护盖拉扯USB线；背部按钮由独立机构或小板实现，具体接口随板型冻结",
+        "value": "当前Build262不含控制板、USB连接器实体、按钮或托架；仅保留9.2×3.6 mm底部USB-C壳体开口。",
         "source": "default"
       },
       "mechanical_contract": {
@@ -266,18 +266,21 @@
     ]
   },
   "assembly_order_proposal": [
-    "从Build153保留冻结的风机、风道、后盖和外观几何",
-    "布置36×17×7.8 mm受保护薄型电池包，使其仅沿后盖方向拆出",
-    "布置36×16 mm控制板，并将USB-C C165948对准臀底、侧按C720477对准背部按键、JST PH C295747朝向后维护区",
-    "建立风机四线、电池两线及维修余量通道，避开两侧进气静压区、底部卡扣和后盖抽出路径",
-    "检查板卡夹持、接口操作、插头拔插和电池拆换顺序"
+    "以Build262作为无电子系统的连续躯干结构基线",
+    "保留Delta风机、风机腔、双侧静压区、嘴部风道、风机托架、隔振件、后盖与轴向挡块",
+    "保留底部9.2×3.6 mm USB-C壳体开口，后部按键开口保持关闭",
+    "未来仅在新的CAD任务中按保留的硬件约束重新引入电池、PCB、接口器件、托架和线束"
   ],
   "readiness": {
     "appearance_baseline_valid": true,
     "hardware_interfaces_ready": true,
-    "cavity_geometry_created": true,
-    "assembly_fit_verified": false,
-    "print_parts_created": false
+    "cavity_geometry_created": false,
+    "assembly_fit_verified": true,
+    "print_parts_created": true,
+    "electronics_geometry_present": false,
+    "bottom_usb_c_shell_opening_retained": true,
+    "rear_button_shell_opening_closed": true,
+    "fan_mechanical_system_retained": true
   },
   "lookup_evidence": {
     "cad_catalog": "返回的轴承/紧固件候选均不是2510离心风机，全部不采用",
@@ -314,11 +317,11 @@
     }
   },
   "user_choices_resolved": true,
-  "remaining_work_owner": "assistant",
+  "remaining_work_owner": "future_cad_or_pcb_task",
   "remaining_work": [
-    "在Build186布局中布置36×17×7.8 mm电池包、36×16 mm控制板及三个真实板边器件",
-    "建立并验证风机、电池、USB-C与按钮线束通道，避开双侧进气和后盖抽出路径",
-    "验证电池仅通过后维护盖拆换，USB-C和背部按钮可操作且板卡可装配"
+    "若后续恢复电子系统，按现有电池和PCB约束重新设计内部布局，不得扩壳或破坏冻结风机空间",
+    "为保留的底部USB-C开口重新匹配实际连接器和PCB时，核对位置、插拔路径和防水结构",
+    "后部按键开口当前关闭；任何恢复需作为新的明确CAD要求处理"
   ],
   "source_acquisition_report": "product/component-sourcing-attempt.json",
   "make_buy_decision": {
