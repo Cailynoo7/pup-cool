@@ -1,0 +1,39 @@
+{
+  "status": "attempt_blocked_no_dog_geometry_committed",
+  "baseline_build": 264,
+  "current_dog_build": 264,
+  "reference_image": "product/references/uploads/20260914T131644927Z-1-20260914133702-377-3.png",
+  "requested_targets": {
+    "front_expansion_mm": {"value": 3, "source": "user"},
+    "rear_expansion_mm": {"value": 4, "source": "user"},
+    "transition": {"value": "严格按侧视红线走向平滑过渡", "source": "user"},
+    "tail_translation_direction": {"value": "小狗竖直坐姿本体向后，不按挂杯世界坐标平移", "source": "user"},
+    "tail_translation_mm_attempted": {"value": 4, "source": "default"},
+    "retain_usb_c_shell_opening": {"value": true, "source": "user"}
+  },
+  "reference_mug": {
+    "design_id": "reference_mug",
+    "build": 1,
+    "restored_by": "handoff export refreshing original scene STEP preview; original source and placement unchanged",
+    "export_id": "export-d71e61197b600eb4e22b11bc16ef9adc",
+    "review": "No P0 or P1 findings",
+    "exclude_from_product_step": true
+  },
+  "attempted_geometry": {
+    "method": "modify original torso rounded-rectangle loft sections, no exterior patches",
+    "coordinate_frame": "upright dog local coordinates: front -Y, rear +Y",
+    "front_rear_weight": "quintic smoothstep rise and fall",
+    "weight_zero_low_z_mm": -32,
+    "weight_peak_z_mm": -14,
+    "weight_zero_high_z_mm": 10,
+    "status": "rejected; not present in current committed CAD"
+  },
+  "failures": [
+    {"attempt": 1, "message": "Original 1.75 mm hip fillet failed on expanded torso"},
+    {"attempt": 2, "message": "0.6 mm local hip fillet passed; fixed five-edge shoulder assertion failed"},
+    {"attempt": 3, "message": "Geometric shoulder-edge selection passed; fixed-pose reference cup collision assertion failed", "body_mug_overlap_mm3": 18.901740702613164, "body_mug_distance_mm": 1.831026719408895e-15}
+  ],
+  "unchanged": ["Build264 dog geometry", "bottom USB-C shell opening", "fan assembly", "front paws and hind feet", "fixed hanging pose", "tail (attempted translation was not committed)"],
+  "next_geometry_work": "Redistribute front expansion over torso height to follow redline while preserving original cup contact. Do not subtract mug from body/feet, move feet, or weaken no-interference checks. New profile still needs visual review and exact collision validation.",
+  "acceptance": "Not met: no expanded dog STEP delivered. Existing Build264 STEP remains the structural baseline only."
+}
