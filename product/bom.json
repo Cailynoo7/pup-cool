@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready_for_cad",
   "bom_ready": true,
-  "requirements_digest": "2b9944462fbae7a668a1b1f42ea314e94132b7588d2b5ca90bac20a81d672b05",
+  "requirements_digest": "7f827c3fab629d5cb7412e24024a2dc23c231ec4c1ece9900d2009a2402c5f08",
   "items": [
     {
       "id": "fan",
@@ -75,41 +75,42 @@
     {
       "id": "battery",
       "role": "energy_storage",
-      "name": "预制带线14500单节锂离子电池包（机械采购规格）",
-      "description": "供应商预装绝缘包覆、引线和JST PH 2.0 mm兼容2针插头的14500单节电池包；CAD最大圆柱包络Ø15.6×55.5 mm，另预留端部出线弯曲走廊和插头维修口。禁止弹簧电池座、自行点焊或直接焊接裸电芯。",
+      "name": "Adafruit 3898 / PKCELL LIPO 801735 3.7 V 400 mAh受保护锂聚合物电池包",
+      "description": "供应商成品单节锂聚合物电池包，约36×17×7.8 mm，带保护电路、约25 mm预装引线和2针JST-PH插头；保持后盖整体更换，禁止自行点焊或直接焊接裸电芯。",
       "designators": [],
       "quantity": 1,
-      "supplier": "Qualified battery pack vendor",
-      "manufacturer": "Multiple qualified suppliers",
-      "part_number": "14500-WIRED-PACK-MAX15P6X55P5",
+      "supplier": "Adafruit Industries",
+      "manufacturer": "PKCELL",
+      "part_number": "3898",
       "procurement_status": "external_procurement_required",
-      "stock": "unknown",
-      "source": "default",
+      "stock": "in_stock_checked_2026-09-14",
+      "source": "research",
       "assembly": {
         "method": "manual",
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "供应商必须确认成品包覆后不超过Ø15.6×55.5 mm、极性明确，并预装与JST PH 2.0 mm板端座兼容的2针插头；具体商店、容量、库存和价格不阻挡CAD。",
-      "selection_reason": "用户已确定预制带线插头电池包并要求仅从后盖维修更换；以最大采购包络冻结机械接口可避免依赖未验证裸电芯尺寸。",
+      "supply_risk": "JST-PH插头极性必须在接入定制PCB前与板端丝印逐线核对；软包不得受尖角、螺钉或刚性卡扣挤压。供应商数据表允许最大400 mA充电和600 mA连续放电，因此控制板默认充电电流需由0.5 A降至不超过0.4 A。",
+      "selection_reason": "在Build186冻结外形和原电子中心/角度下完成包络试装；相较Ø15.6×55.5 mm圆柱占位体体积减少约55%，与主板最小间隙由1.9 mm提高到5.8 mm，与后盖间隙7.36 mm，无需扩壳。",
       "cad_relevance": {
         "envelope_mm": {
-          "diameter": 15.6,
-          "length": 55.5
+          "x_thickness": 7.8,
+          "y_width": 17.0,
+          "z_length": 36.0
         },
         "location": "torso",
-        "orientation": "沿本体直立躯干轴线，挂杯时随整个外壳倾转；内部安装尚待验证",
-        "assembly_interface_status": "resolved_for_cad_by_procurement_maximum",
+        "orientation": "保持Build186电池中心(-7.5,10.5,-11) mm和X轴-20°姿态；薄面沿左右方向，长边沿躯干轴线",
+        "assembly_interface_status": "fit_verified_in_build227_without_shell_expansion",
         "interface_draft": "product/assembly-interface-draft.json",
         "assembly_variant": {
-          "value": "wired_pack_with_disconnectable_plug",
+          "value": "protected_pouch_pack_with_preinstalled_leads_and_disconnectable_jst_ph_plug",
           "source": "user"
         },
         "retention_proposal": {
-          "value": "可拆托架柔性带固定，避开出线端夹压，从背面整体取出",
+          "value": "柔性托带或圆角托槽支承软包大面，避开封口边和保护板，从背面整体取出",
           "source": "default"
         },
-        "envelope_basis": "maximum_procurement_specification_including_wrap_and_end_relief",
+        "envelope_basis": "supplier_product_page_and_manufacturer_datasheet",
         "lead_corridor_mm": {
           "minimum_section": [
             4,
@@ -122,16 +123,36 @@
           7,
           5
         ],
-        "mating_connector": "JST PH 2.0 mm 2-pin compatible plug; mates with BOM battery_connector C295747"
+        "mating_connector": "2-pin JST-PH plug; mates with BOM battery_connector C295747 after polarity verification",
+        "fit_evidence": {
+          "cad_build": 227,
+          "main_pcb_clearance_mm": 5.8,
+          "rear_cover_clearance_mm": 7.3584,
+          "rigid_shell_shape_hash": "bdd4be6d1cacf0992d4e308ab5291ba0bf1cb5aeff72e38be3384e871c81edd7"
+        },
+        "electrical_limits": {
+          "nominal_voltage_v": 3.7,
+          "capacity_mah": 400,
+          "maximum_charge_current_a": 0.4,
+          "maximum_continuous_discharge_a": 0.6
+        }
       },
-      "part_identity": "2b5610e0700ef4f4",
+      "part_identity": "bada4355fd214fca",
       "user_response": {
-        "value": "选择带引线插头的14500电池包，背面开盖后整体更换",
+        "value": "先在Build186外形内寻找更小且符合空间的成品电池包，找到合适型号则不扩壳",
         "source": "user"
       },
-      "sourcing_report": "product/component-sourcing-attempt.json",
-      "selection_status": "resolved_by_maximum_procurement_specification",
-      "drawing_request": "product/component-drawing-request.md"
+      "sourcing_report": "product/battery-pack-selection-2026-09-14.json",
+      "selection_status": "selected_and_cad_fit_verified_in_build227",
+      "mpn": "LIPO 801735",
+      "supplier_part_number": "3898",
+      "product_url": "https://www.adafruit.com/product/3898",
+      "source_url": "https://www.adafruit.com/product/3898",
+      "datasheet_url": "https://cdn-shop.adafruit.com/product-files/3898/3898_datasheet.pdf",
+      "alternatives": [
+        "Adafruit 4237 350 mAh短线JST-PH软包，约32.5×25×5 mm；更薄但容量和允许充电电流更低",
+        "SparkFun PRT-13851 400 mAh JST-PH软包；仅作第二采购来源，订购前复核尺寸与极性"
+      ]
     },
     {
       "id": "control_board",

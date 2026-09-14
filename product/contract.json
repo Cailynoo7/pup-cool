@@ -14,14 +14,14 @@
     {
       "id": "air_path",
       "kind": "airflow",
-      "description": "25×25×10 mm风机包络由后脑进风并经嘴部向下25度出风",
+      "description": "Delta BSB0205HP-00EFG最大20.2×20.2×5.38 mm包络，由后脑进风并经嘴部风道向下25度出风",
       "source": "contract_interface",
       "required": true
     },
     {
       "id": "electronics_pack",
       "kind": "internal_fit",
-      "description": "容纳14500电芯、控制板、背部按钮与底部USB-C连接器",
+      "description": "容纳36×17×7.8 mm受保护400 mAh薄型电池包、控制板、背部按钮与内缩底部USB-C连接器",
       "source": "contract_interface",
       "required": true
     }

@@ -52,12 +52,12 @@
       "source": "user"
     },
     "battery_system": {
-      "value": "单节可充电锂离子电池，采用14500尺寸并由电路提供过充、过放、过流和短路保护",
-      "source": "default"
+      "value": "单节3.7 V受保护成品锂聚合物电池包，优先采用已验证适配Build186空间的Adafruit 3898 / PKCELL LIPO 801735（400 mAh、36×17×7.8 mm、预装引线和2针JST-PH插头）；仅从后盖整体更换，禁止自行点焊或直接焊接裸电芯",
+      "source": "research"
     },
     "fan_system": {
-      "value": "头部内置25×25×10 mm级微型离心风机，风道由后脑进风到嘴部出风",
-      "source": "default"
+      "value": "头部内置Delta BSB0205HP-00EFG四线PWM微型离心风机；本体名义20×20×5.28 mm、最大包络20.2×20.2×5.38 mm，后脑双侧进气并经冻结风机腔和嘴部风道出风",
+      "source": "research"
     },
     "stability": {
       "value": "双爪独立支撑并带柔性防滑垫，运行振动下不得滑落；产品重心位于杯壁外侧",

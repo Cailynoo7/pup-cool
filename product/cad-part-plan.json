@@ -11,9 +11,9 @@
     },
     {
       "id": "battery",
-      "requirement": "14500 cell Ø14.6×51.5 mm maximum envelope",
-      "catalog_status": "unsupported",
-      "implementation": "deliberately modeled cylindrical keepout; replace with exact pack STEP after terminal style is selected"
+      "requirement": "Adafruit 3898 / PKCELL LIPO 801735 protected 1S pouch, 36×17×7.8 mm",
+      "catalog_status": "selected_from_supplier_and_datasheet",
+      "implementation": "modeled as exact supplier maximum envelope at the frozen Build186 battery center and pitch; fit verified in Build227"
     },
     {
       "id": "control_board",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 218,
-  "sourceHash": "8a43a5474e9efc9f0118cb48c755e9b951f353c66091e13a06b24383b20f093a",
+  "buildNumber": 228,
+  "sourceHash": "1eb154e71444275efa070f93e41524e519452b9e0553195d30073aef478ca2d5",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -77,7 +77,7 @@
           "target": "electronics_layout",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/electronics_layout/000-electronics_layout.py",
-          "sha256": "7e285b7ae571ab759655bb3e55129f43a933f003279af0c7f162e84ec9c3d402"
+          "sha256": "f425bc7d3c311799aa5cb662a76ef5c0bdfed2b496861b12499f07c7839e2bab"
         }
       ],
       "dependencies": []
@@ -85,19 +85,19 @@
   ],
   "objects": [
     {
-      "id": "rigid_shell",
+      "id": "fan_axial_stops",
       "target": "dog_shell",
-      "label": "Reshaped shoulder roots",
+      "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "c886acb5c459c3b68c0bdc6ae85616a2e7899198f50f52b0d9da226d5a563012",
+      "shapeHash": "3bd2dce4f923db2ce8d3b99e2679d165c374ac8aa6c975f85f189c004f89c65f",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507046061,
-          3.131276117980878
+          0,
+          0
         ],
         "rotationDeg": [
-          24.857483337642385,
+          0,
           0,
           0
         ],
@@ -115,7 +115,7 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "af83dc6421640fafc2a28b98467c7291855946735c24f5888decfefb1eee1fad",
+      "shapeHash": "a9df5b3a68eb520c61022177b67aa6be8b20e2171cb5a63bff7c61ce8b1dc3a9",
       "transform": {
         "positionMm": [
           0,
@@ -137,19 +137,19 @@
       "datums": []
     },
     {
-      "id": "fan_axial_stops",
+      "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Fan axial stops",
+      "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "21022b8e376fafbed98caff1edccae006e6753a605f13b9d28e185d3d50b8676",
+      "shapeHash": "bdd4be6d1cacf0992d4e308ab5291ba0bf1cb5aeff72e38be3384e871c81edd7",
       "transform": {
         "positionMm": [
           0,
-          0,
-          0
+          1.4168190507046061,
+          3.131276117980878
         ],
         "rotationDeg": [
-          0,
+          24.857483337642385,
           0,
           0
         ],
@@ -269,9 +269,9 @@
     {
       "id": "battery_pack",
       "target": "electronics_layout",
-      "label": "14500 battery",
+      "label": "400mAh protected LiPo",
       "kind": "generated",
-      "shapeHash": "314559884aabd33524bcabf6c1b10584ae718b7b5a00cd9b25e71d5b77c6ec81",
+      "shapeHash": "542b5aee30f75c49d4b05f54ac7aa309bbde93b462a0611d059ee174f9d9e12a",
       "transform": {
         "positionMm": [
           0,
@@ -453,7 +453,7 @@
       "target": "electronics_layout",
       "label": "Wire harnesses",
       "kind": "generated",
-      "shapeHash": "9c515a1b4f95b2895fc821e089592737e1d0311dc835665d485a922b05e24599",
+      "shapeHash": "f0b91fce3351bb6c3cfff1f90a73a8930ed5943bb0b8d32d3c3dc40cf34fd3a3",
       "transform": {
         "positionMm": [
           0,
@@ -493,7 +493,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-14T05:58:49.278Z",
+  "updatedAt": "2026-09-14T07:35:10.446Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -586,7 +586,7 @@
       "rigid_shell_ear_blend_extra": 0.3,
       "rigid_shell_tail_axis_length": 10.4,
       "rigid_shell_tail_out_angle": 25,
-      "rigid_shell_tail_root_y": 37,
+      "rigid_shell_tail_root_y": 33,
       "rigid_shell_tail_root_z": -33,
       "rigid_shell_lower_width": 40,
       "rigid_shell_lower_depth": 32,
@@ -650,7 +650,7 @@
       "rigid_shell_nose_y": -5.2,
       "rigid_shell_nose_z": 27.3,
       "rigid_shell_nose_lower_ratio": 0.55,
-      "rigid_shell_hip_local_radius": 0.6,
+      "rigid_shell_hip_local_radius": 1.75,
       "rigid_shell_hip_local_z": -36,
       "rigid_shell_hind_tip_scale": 0.7,
       "rigid_shell_hind_toe_lift": 4.25,
@@ -742,7 +742,9 @@
       "hip_transition_lower_width": 44,
       "hip_transition_lower_depth": 40,
       "hip_transition_upper_width": 36,
-      "hip_transition_upper_depth": 32
+      "hip_transition_upper_depth": 32,
+      "redline_front_scale": 1,
+      "redline_rear_scale": 1
     },
     "imports": {},
     "fan_mount": {

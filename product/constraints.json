@@ -69,15 +69,25 @@
     "cad_model": "product/references/BSB0205HP-00EFG.STP"
   },
   "battery": {
-    "format": "14500",
-    "max_envelope_mm": {
-      "diameter": 15.6,
-      "length": 55.5
+    "format": "protected_lithium_polymer_pouch_pack",
+    "selected_part": {
+      "supplier": "Adafruit Industries",
+      "supplier_part_number": "3898",
+      "manufacturer": "PKCELL",
+      "mpn": "LIPO 801735"
     },
-    "orientation": "along_upright_body_axis_rotates_with_whole_product",
+    "max_envelope_mm": {
+      "x_thickness": 7.8,
+      "y_width": 17.0,
+      "z_length": 36.0
+    },
+    "orientation": "Build186 center (-7.5,10.5,-11) mm, pitch -20 deg; pouch thin axis left-right",
     "nominal_voltage_v": 3.7,
-    "protection": "control-board overcharge/overdischarge/overcurrent/short-circuit",
-    "envelope_status": "冻结的成品电池包最大采购规格，含绝缘包覆与端部余量；线束和插头另设维修空间",
+    "capacity_mah": 400,
+    "protection": "pack-integrated overcharge, overdischarge, overcurrent and short-circuit protection",
+    "maximum_charge_current_a": 0.4,
+    "maximum_continuous_discharge_a": 0.6,
+    "envelope_status": "Build227 CAD fit verified without changing the Build186 rigid-shell geometry",
     "lead_corridor_mm": {
       "minimum_section": [
         4,
@@ -95,7 +105,8 @@
       "board_header_bom_id": "battery_connector",
       "mating_direction": "toward_rear_service_opening",
       "polarity": "must_match_PCB_silkscreen_and_supplier_pack"
-    }
+    },
+    "service": "battery removable only through rear maintenance cover; no spring holder, spot welding, or direct soldering to a bare cell"
   },
   "control_board": {
     "max_envelope_mm": {
@@ -115,7 +126,7 @@
       },
       "location": "lowest_butt_surface",
       "input": "5V, source capability >=1A",
-      "default_charge_current_a": 0.5
+      "default_charge_current_a": 0.4
     },
     "mechanical_contract": {
       "outline_mm": [
@@ -203,7 +214,7 @@
     },
     {
       "id": "battery_thermal",
-      "mitigation": "0.5 A default charge current and temperature validation inside closed shell"
+      "mitigation": "0.4 A maximum charge current, soft-pouch compression protection, and temperature validation inside closed shell"
     },
     {
       "id": "selected_edge_component_substitution",

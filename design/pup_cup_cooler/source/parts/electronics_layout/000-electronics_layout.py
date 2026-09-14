@@ -1,15 +1,16 @@
 # Evidence-backed electronics envelopes and service-oriented layout.
 from math import sin,cos,radians
 CONTACT_MOUNT=Pos(0,1.4168190507046061,3.131276117980878)*Rot(X=24.857483337642385)
-# 14500 pack is angled gently toward the lower edge of the rear service opening.
+# Compact protected 1S LiPo pack at the frozen Build186 battery center and pitch.
+# Fixed purchased-part envelope: Adafruit 3898 / PKCELL LIPO 801735, 36 x 17 x 7.8 mm.
 battery_x=param('battery_x',-9.5); battery_y=param('battery_y',10.5); battery_z=param('battery_z',-11.0); battery_pitch=param('battery_pitch',-12.0)
-BATTERY_D=15.6; BATTERY_L=55.5
-battery_local=Pos(battery_x,battery_y,battery_z)*Rot(X=battery_pitch)*Cylinder(BATTERY_D/2,BATTERY_L)
+BATTERY_T=7.8; BATTERY_W=17.0; BATTERY_L=36.0
+battery_local=Pos(battery_x,battery_y,battery_z)*Rot(X=battery_pitch)*Box(BATTERY_T,BATTERY_W,BATTERY_L)
 # Main PCB remains inside the torso; external controls use short wired interface boards.
 main_pcb_height=param('main_pcb_height',34.0); main_pcb_depth=param('main_pcb_depth',16.0); main_pcb_thickness=param('main_pcb_thickness',1.6)
 main_pcb_x=param('main_pcb_x',3.0); main_pcb_y=param('main_pcb_y',11.0); main_pcb_z=param('main_pcb_z',-7.5)
 main_pcb=Pos(main_pcb_x,main_pcb_y,main_pcb_z)*Box(main_pcb_thickness,main_pcb_depth,main_pcb_height)
-# Bottom USB-C interface board.
+# Bottom USB-C interface board remains at the Build186 recessed position.
 usb_pcb_width=param('usb_pcb_width',14.0); usb_pcb_height=param('usb_pcb_height',10.0); usb_pcb_thickness=param('usb_pcb_thickness',1.6)
 usb_pcb_x=param('usb_pcb_x',0.0); usb_pcb_y=param('usb_pcb_y',22.0); usb_pcb_z=param('usb_pcb_z',-34.0)
 usb_pcb=Pos(usb_pcb_x,usb_pcb_y,usb_pcb_z)*Box(usb_pcb_width,usb_pcb_thickness,usb_pcb_height)
@@ -29,7 +30,7 @@ JST_NORMAL=5.5; JST_DEPTH=8.6; JST_WIDTH=7.9
 jst_z=param('jst_z',-1.0)
 header_x=main_pcb_x+main_pcb_thickness/2+JST_NORMAL/2
 battery_header=Pos(header_x,main_pcb_y+main_pcb_depth/2-JST_DEPTH/2,jst_z)*Box(JST_NORMAL,JST_DEPTH,JST_WIDTH)
-# Harness service envelopes.
+# Harness service envelopes; selected pack has a short preinstalled lead and JST-PH plug.
 harness_diameter=param('harness_diameter',2.0); wire_r=harness_diameter/2
 pitch_rad=radians(battery_pitch); axis=Vector(0,-sin(pitch_rad),cos(pitch_rad))
 batt_end=Vector(battery_x,battery_y,battery_z)+axis*(BATTERY_L/2)
@@ -43,7 +44,7 @@ fan_path=Bezier((-8.0,18.0,37.0),(-12,12,31),(-12,10,23),(-5,10,12))
 fan_harness=sweep(Plane(origin=fan_path.position_at(0),z_dir=fan_path.tangent_at(0))*Circle(wire_r),path=fan_path)
 wire_harnesses=Compound([battery_harness,usb_harness,switch_harness,fan_harness])
 print('BATTERY_SERVICE_END',round(batt_end.X,3),round(batt_end.Y,3),round(batt_end.Z,3),'BOARD_BATTERY_GAP',round(main_pcb.distance_to(battery_local),4))
-publish('battery_pack',CONTACT_MOUNT*battery_local,'14500 battery')
+publish('battery_pack',CONTACT_MOUNT*battery_local,'400mAh protected LiPo')
 publish('main_pcb',CONTACT_MOUNT*main_pcb,'Main PCB')
 publish('usb_pcb',CONTACT_MOUNT*usb_pcb,'USB PCB')
 publish('usb_connector',CONTACT_MOUNT*usb_connector,'USB-C port')
