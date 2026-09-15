@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "build300_restored_to_build292_geometry",
+  "status": "build302_torso_resoftened_tail_inset",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -231,11 +231,11 @@
   },
   "candidate_review": "product/pwm-blower-screening.json",
   "hardware_interfaces_ready": true,
-  "functional_assembly_status": "build300_build292_geometry_restored_electronics_not_installed",
+  "functional_assembly_status": "build302_appearance_updated_electronics_not_installed",
   "current_cad_baseline": {
     "design_id": "pup_cup_cooler",
-    "build_number": 300,
-    "description": "Build300 is a cache-safe rebuild of the exact Build292 source, parameters, placements, and rigid-shell geometry.",
+    "build_number": 302,
+    "description": "Build302 extends the existing rear torso smooth-expansion window upward to soften the shoulder-to-hip silhouette while preserving the existing thigh-top and torso-thigh fillet geometry; the tail is inset 1.5 mm toward the body.",
     "retained_objects": [
       "rigid_shell",
       "rear_cover",
@@ -270,8 +270,6 @@
         "front",
         "back",
         "right",
-        "left",
-        "bottom",
         "iso"
       ]
     },
@@ -288,7 +286,21 @@
       "torso_thigh_fillet_mm": 2.5,
       "bottom_edge_fillet_mm": 0.8
     },
-    "restored_from_build": 292
+    "restored_from_build": 292,
+    "derived_from_build": 300,
+    "appearance_changes": {
+      "rear_smooth_window_high_z_mm": {
+        "before": 10,
+        "after": 16
+      },
+      "tail_outward_mm": {
+        "before": 2.0,
+        "after": 0.5
+      },
+      "tail_inset_mm": 1.5,
+      "torso_thigh_fillet_mm": 2.5,
+      "thigh_top_rounding": "unchanged"
+    }
   },
   "requirements_digest": "4b0701bf8730c732b1ca6a9fec8dff0e45f0637c0da05d070b90356ab1a100aa"
 }

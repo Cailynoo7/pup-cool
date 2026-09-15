@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 300,
-  "sourceHash": "90e02cc77747d0d7b98c8e6faf49d39d9f75ff18b9a6423c49c96bfe9eefef76",
+  "buildNumber": 302,
+  "sourceHash": "00312308d376988adc22a300b4510c2d7a2ef02574e375b6f4da8f8cbc703202",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -71,19 +71,19 @@
   ],
   "objects": [
     {
-      "id": "fan_axial_stops",
+      "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Fan axial stops",
+      "label": "Redline torso",
       "kind": "generated",
-      "shapeHash": "3bd2dce4f923db2ce8d3b99e2679d165c374ac8aa6c975f85f189c004f89c65f",
+      "shapeHash": "ae36149f0e042c70c8633791b940abcf3b630f323229eef0b9059722de5374c9",
       "transform": {
         "positionMm": [
           0,
-          0,
-          0
+          1.4168190507046061,
+          3.131276117980878
         ],
         "rotationDeg": [
-          0,
+          24.857483337642385,
           0,
           0
         ],
@@ -101,7 +101,7 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "b0c50720247da900bc107cc3f8a42f130402b0d70e299d3425e509f707ea8e91",
+      "shapeHash": "22f176b58a812abcce6d14b64c9ea0958dbe823b1330450950126658658953da",
       "transform": {
         "positionMm": [
           0,
@@ -123,19 +123,19 @@
       "datums": []
     },
     {
-      "id": "rigid_shell",
+      "id": "fan_axial_stops",
       "target": "dog_shell",
-      "label": "Redline torso",
+      "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "d13ef7a44ea68525fd929baa6c8d56e6a2a3f3a421217ef2a92ccf865b679ab1",
+      "shapeHash": "21022b8e376fafbed98caff1edccae006e6753a605f13b9d28e185d3d50b8676",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507046061,
-          3.131276117980878
+          0,
+          0
         ],
         "rotationDeg": [
-          24.857483337642385,
+          0,
           0,
           0
         ],
@@ -245,7 +245,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-15T02:31:56.701Z",
+  "updatedAt": "2026-09-15T02:53:41.121Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -388,7 +388,7 @@
       "rigid_shell_fair_trim_radial_margin": 0.3,
       "rigid_shell_fair_trim_end_margin": 0.5,
       "rigid_shell_bottom_edge_soft": 0.8,
-      "rigid_shell_tail_outward": 2,
+      "rigid_shell_tail_outward": 0.5,
       "rigid_shell_forearm_length_ratio": 0.85,
       "rigid_shell_hook_end_extension": 0.5,
       "rigid_shell_contact_tip_depth": 5.5,
@@ -511,7 +511,7 @@
       "rigid_shell_front_high_z": -8,
       "rigid_shell_rear_low_z": -32,
       "rigid_shell_rear_peak_z": -14,
-      "rigid_shell_rear_high_z": 10,
+      "rigid_shell_rear_high_z": 16,
       "rigid_shell_tail_rear_shift": 4,
       "rigid_shell_redline_hip_blend": 2.5
     },

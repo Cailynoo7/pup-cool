@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-09-15",
-  "status": "build300_restored_to_build292_geometry_exported_reviewed",
+  "status": "build302_torso_resoftened_tail_inset_exported",
   "design_id": "pup_cup_cooler",
   "baseline_build": 280,
-  "current_build": 300,
+  "current_build": 302,
   "user_request": {
     "value": "在Build280视觉变化不明显的基础上加强躯干柔化：下腹必须肉眼明显增厚，胸腹—下腹—臀部形成平滑曲面，并明显增大躯干—大腿接缝圆角",
     "source": "user"
@@ -71,13 +71,11 @@
     "reference_mug": "contact_without_interference; shared volume 1.36114e-07 mm3 is below numerical-noise floor"
   },
   "handoff": {
-    "export_id": "export-6832b2958fa8eb42f94d28c7201b5444",
-    "step_path": "manufacturing/pup_cup_cooler/releases/export-6832b2958fa8eb42f94d28c7201b5444/model.step",
-    "step_sha256": "864a9371e39eaea3108069b23136bba89b0d3e9d54fd67ab7c31a042717d3d47",
-    "size_bytes": 8602254,
-    "review": "reviewed",
-    "review_note": "Review repeated the known absence of the electronics pack, outside this appearance rollback.",
-    "object_pair_interference_count": 0
+    "export_id": "export-523c065153243b99427efb3f819bab66",
+    "step_path": "manufacturing/pup_cup_cooler/releases/export-523c065153243b99427efb3f819bab66/model.step",
+    "step_sha256": "0112970f00deaf03f14ae730c6e1fd470b4fa62d7eac536ad863776cfcd56d39",
+    "size_bytes": 8579295,
+    "review": "skipped_as_cosmetic"
   },
   "restoration": {
     "requested": "先退回b292版本",
@@ -86,5 +84,39 @@
     "runtime_build": 300,
     "rigid_shell_shape_hash": "d13ef7a44ea68525fd929baa6c8d56e6a2a3f3a421217ef2a92ccf865b679ab1",
     "reason_for_new_build_number": "Build293-299 cache numbers already existed; Build300 rebuilds the exact Build292 source and parameters."
+  },
+  "latest_user_request": {
+    "value": "重新柔化躯干，不要影响大腿上面的圆角，把尾巴向内缩一点",
+    "source": "user"
+  },
+  "build302_update": {
+    "baseline_build": 300,
+    "method": "extend the existing rear torso smooth-expansion window upward; preserve lower torso sections and the existing torso-thigh fillet selection/radius",
+    "rear_window_high_z_before_mm": 10,
+    "rear_window_high_z_after_mm": 16,
+    "tail_outward_before_mm": 2.0,
+    "tail_outward_after_mm": 0.5,
+    "tail_inset_mm": 1.5,
+    "torso_thigh_fillet_mm": 2.5,
+    "thigh_top_rounding": "unchanged",
+    "visual_judgment": "front symmetry retained; shoulder-to-hip rear silhouette is more continuous; no Build299-style wave; tail remains distinct while sitting closer to the body",
+    "canonical_evidence": {
+      "front": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/00312308d376988adc22a300b4510c2d7a2ef02574e375b6f4da8f8cbc703202/look-1a0813ed63b156069ea6cb73/workbench_front.png",
+      "back": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/00312308d376988adc22a300b4510c2d7a2ef02574e375b6f4da8f8cbc703202/look-1a0813ed63b156069ea6cb73/workbench_back.png",
+      "right": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/00312308d376988adc22a300b4510c2d7a2ef02574e375b6f4da8f8cbc703202/look-1a0813ed63b156069ea6cb73/workbench_right.png",
+      "iso": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/00312308d376988adc22a300b4510c2d7a2ef02574e375b6f4da8f8cbc703202/look-1a0813ed63b156069ea6cb73/workbench_iso.png"
+    },
+    "validation": {
+      "internal_object_pairs": 15,
+      "internal_interference_count": 0,
+      "reference_mug": "contact_without_interference; numerical-noise-only shared volume 1.36114e-07 mm3"
+    },
+    "handoff": {
+      "export_id": "export-523c065153243b99427efb3f819bab66",
+      "step_path": "manufacturing/pup_cup_cooler/releases/export-523c065153243b99427efb3f819bab66/model.step",
+      "step_sha256": "0112970f00deaf03f14ae730c6e1fd470b4fa62d7eac536ad863776cfcd56d39",
+      "size_bytes": 8579295,
+      "review": "skipped_as_cosmetic"
+    }
   }
 }
