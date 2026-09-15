@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 292,
-  "sourceHash": "a2c16c91f4135030422e07f9e7d9b88b3ef0722088f77eb999349cc1813105ca",
+  "buildNumber": 299,
+  "sourceHash": "30574afdc1652f77e87e6e6696bd6eb857c989013a2dfc01c3da20420ee02f0b",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "070883009a6ec92cd40eb732900ce28a2cf39bee45d4d29ea39936d195da0d49"
+          "sha256": "5ebfca6ea7c371a9e4cffeda71f69f2f419fbfea0957341c0f749af0b5ddaaaa"
         },
         {
           "id": "muzzle_seam_finish",
@@ -73,9 +73,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Redline torso",
+      "label": "Rounded belly torso",
       "kind": "generated",
-      "shapeHash": "d13ef7a44ea68525fd929baa6c8d56e6a2a3f3a421217ef2a92ccf865b679ab1",
+      "shapeHash": "ccdc4429c9593205961f67a7b70e10dc8999bfcc0ef1f85f65cbc66a75428f0f",
       "transform": {
         "positionMm": [
           0,
@@ -101,7 +101,7 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "a7055c65ecfcf9252ab1d00b5473e22cc05c5aa4e8a652f7fece449e0fd31434",
+      "shapeHash": "b0c96ad95207f99fb95222be61ef9e31e0b38d9ccdba5a8d6ff45cec93d3babe",
       "transform": {
         "positionMm": [
           0,
@@ -245,7 +245,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-15T00:45:06.655Z",
+  "updatedAt": "2026-09-15T01:53:07.933Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -513,7 +513,13 @@
       "rigid_shell_rear_peak_z": -14,
       "rigid_shell_rear_high_z": 10,
       "rigid_shell_tail_rear_shift": 4,
-      "rigid_shell_redline_hip_blend": 2.5
+      "rigid_shell_redline_hip_blend": 6,
+      "rigid_shell_belly_side_fullness": 3,
+      "rigid_shell_belly_front_fullness": 1.2,
+      "rigid_shell_belly_round_ratio": 0.495,
+      "rigid_shell_belly_low_z": -37,
+      "rigid_shell_belly_peak_z": -24,
+      "rigid_shell_belly_high_z": 4
     },
     "imports": {},
     "fan_mount": {

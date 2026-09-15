@@ -32,6 +32,12 @@ rigid_shell_redline_front=param('rigid_shell_redline_front',0.0); rigid_shell_re
 rigid_shell_front_low_z=param('rigid_shell_front_low_z',-14.0); rigid_shell_front_peak_z=param('rigid_shell_front_peak_z',0.0); rigid_shell_front_high_z=param('rigid_shell_front_high_z',14.0)
 rigid_shell_rear_low_z=param('rigid_shell_rear_low_z',-32.0); rigid_shell_rear_peak_z=param('rigid_shell_rear_peak_z',-14.0); rigid_shell_rear_high_z=param('rigid_shell_rear_high_z',10.0)
 rigid_shell_tail_rear_shift=param('rigid_shell_tail_rear_shift',4.0); rigid_shell_redline_hip_blend=param('rigid_shell_redline_hip_blend',0.6)
+rigid_shell_belly_side_fullness=param('rigid_shell_belly_side_fullness',3.0)
+rigid_shell_belly_front_fullness=param('rigid_shell_belly_front_fullness',0.6)
+rigid_shell_belly_round_ratio=param('rigid_shell_belly_round_ratio',0.495)
+rigid_shell_belly_low_z=param('rigid_shell_belly_low_z',-37.0)
+rigid_shell_belly_peak_z=param('rigid_shell_belly_peak_z',-24.0)
+rigid_shell_belly_high_z=param('rigid_shell_belly_high_z',4.0)
 def smooth5(t):
  t=max(0,min(1,t)); return t*t*t*(10-15*t+6*t*t)
 def window_weight(z,low,peak,high):
@@ -43,7 +49,13 @@ for dz,w,d,dy in [(1,18,14,3),(3,32,25,3),(8,rigid_shell_lower_width+rigid_shell
  cy=shell_head_y+shell_torso_setback+dy*rigid_shell_hip_rear_offset/2+rigid_shell_hip_setback*min(1,max(0,(-z-8)/12))
  front=rigid_shell_redline_front*window_weight(z,rigid_shell_front_low_z,rigid_shell_front_peak_z,rigid_shell_front_high_z)
  rear=rigid_shell_redline_rear*window_weight(z,rigid_shell_rear_low_z,rigid_shell_rear_peak_z,rigid_shell_rear_high_z)
- hsections.append(Plane(origin=(0,cy+(rear-front)/2,z))*RectangleRounded(w,d+front+rear,min(w,d)*0.43))
+ belly=window_weight(z,rigid_shell_belly_low_z,rigid_shell_belly_peak_z,rigid_shell_belly_high_z)
+ # Reshape the original sections: broad side fullness and shorter flat segments.
+ w=w+2*rigid_shell_belly_side_fullness*belly
+ front=front+rigid_shell_belly_front_fullness*belly
+ section_depth=d+front+rear
+ section_radius=(1-belly)*min(w,d)*0.43+belly*min(w,section_depth)*rigid_shell_belly_round_ratio
+ hsections.append(Plane(origin=(0,cy+(rear-front)/2,z))*RectangleRounded(w,section_depth,section_radius))
 body=loft(hsections)
 rigid_shell_bottom_edge_soft=param('rigid_shell_bottom_edge_soft',0.8)
 bottom_edges=[e for e in body.edges() if abs(e.bounding_box().min.Z-shell_seat_z)<1e-5 and abs(e.bounding_box().max.Z-shell_seat_z)<1e-5]
@@ -174,8 +186,9 @@ for s in (-1,):
  assert foot.is_valid and len(foot.solids())==1 and abs(fore.bounding_box().min.Z-shell_seat_z)<1e-5
  feet.extend([foot,foot.mirror(Plane.YZ)]); shell=shell+foot+foot.mirror(Plane.YZ)
 rigid_shell_hip_local_radius=param('rigid_shell_hip_local_radius',1.2); rigid_shell_hip_local_z=param('rigid_shell_hip_local_z',-36.0)
-local_edges=[e for e in shell.edges() if e.center().Z<rigid_shell_hip_local_z and e.length>10 and on_surface(e,body) and any(on_surface(e,f) for f in feet)]
-assert len(local_edges)==4
+local_edges=[e for e in shell.edges() if e.length>1 and on_surface(e,body) and any(on_surface(e,f) for f in feet)]
+assert len(local_edges)>4 and len(local_edges)%2==0,('hip seam selection',len(local_edges))
+print('FULL_HIP_SEAM_EDGES',len(local_edges))
 shell=fillet(local_edges,rigid_shell_redline_hip_blend)
 assert shell.is_valid and len(shell.solids())==1
 for upper in uppers:
@@ -235,4 +248,4 @@ for name,obj in [('left_paw',uppers[0]),('right_paw',uppers[1]),('left_foot',fee
 for upper in uppers: assert abs((contact_mount*upper).bounding_box().min.Z+rigid_shell_contact_tip_depth)<1e-4
 for foot in feet: assert foot.is_valid and abs(foot.bounding_box().min.Z-shell_seat_z)<1e-5
 print('REDLINE_FRONT_REAR',rigid_shell_redline_front,rigid_shell_redline_rear,'TAIL_SHIFT',rigid_shell_tail_rear_shift)
-publish('rigid_shell',shell,'Redline torso')
+publish('rigid_shell',shell,'Rounded belly torso')
