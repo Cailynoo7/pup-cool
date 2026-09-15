@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-09-15",
-  "status": "build302_torso_resoftened_tail_inset_exported",
+  "status": "build302_torso_resoftened_tail_inset_exported_reviewed",
   "design_id": "pup_cup_cooler",
   "baseline_build": 280,
   "current_build": 302,
@@ -71,11 +71,12 @@
     "reference_mug": "contact_without_interference; shared volume 1.36114e-07 mm3 is below numerical-noise floor"
   },
   "handoff": {
-    "export_id": "export-523c065153243b99427efb3f819bab66",
-    "step_path": "manufacturing/pup_cup_cooler/releases/export-523c065153243b99427efb3f819bab66/model.step",
+    "export_id": "export-7fd2b8dd118b1a0c422274d6d5119738",
+    "step_path": "manufacturing/pup_cup_cooler/releases/export-7fd2b8dd118b1a0c422274d6d5119738/model.step",
     "step_sha256": "0112970f00deaf03f14ae730c6e1fd470b4fa62d7eac536ad863776cfcd56d39",
     "size_bytes": 8579295,
-    "review": "skipped_as_cosmetic"
+    "review": "reviewed",
+    "review_note": "Review repeated the known absence of the electronics pack, which remains outside this appearance-only query."
   },
   "restoration": {
     "requested": "先退回b292版本",
@@ -112,11 +113,12 @@
       "reference_mug": "contact_without_interference; numerical-noise-only shared volume 1.36114e-07 mm3"
     },
     "handoff": {
-      "export_id": "export-523c065153243b99427efb3f819bab66",
-      "step_path": "manufacturing/pup_cup_cooler/releases/export-523c065153243b99427efb3f819bab66/model.step",
+      "export_id": "export-7fd2b8dd118b1a0c422274d6d5119738",
+      "step_path": "manufacturing/pup_cup_cooler/releases/export-7fd2b8dd118b1a0c422274d6d5119738/model.step",
       "step_sha256": "0112970f00deaf03f14ae730c6e1fd470b4fa62d7eac536ad863776cfcd56d39",
       "size_bytes": 8579295,
-      "review": "skipped_as_cosmetic"
+      "review": "reviewed",
+      "review_note": "Review repeated the known absence of the electronics pack, which remains outside this appearance-only query."
     }
   }
 }
