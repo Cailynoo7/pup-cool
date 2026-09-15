@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 299,
-  "sourceHash": "30574afdc1652f77e87e6e6696bd6eb857c989013a2dfc01c3da20420ee02f0b",
+  "buildNumber": 300,
+  "sourceHash": "90e02cc77747d0d7b98c8e6faf49d39d9f75ff18b9a6423c49c96bfe9eefef76",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "5ebfca6ea7c371a9e4cffeda71f69f2f419fbfea0957341c0f749af0b5ddaaaa"
+          "sha256": "070883009a6ec92cd40eb732900ce28a2cf39bee45d4d29ea39936d195da0d49"
         },
         {
           "id": "muzzle_seam_finish",
@@ -71,19 +71,19 @@
   ],
   "objects": [
     {
-      "id": "rigid_shell",
+      "id": "fan_axial_stops",
       "target": "dog_shell",
-      "label": "Rounded belly torso",
+      "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "ccdc4429c9593205961f67a7b70e10dc8999bfcc0ef1f85f65cbc66a75428f0f",
+      "shapeHash": "3bd2dce4f923db2ce8d3b99e2679d165c374ac8aa6c975f85f189c004f89c65f",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507046061,
-          3.131276117980878
+          0,
+          0
         ],
         "rotationDeg": [
-          24.857483337642385,
+          0,
           0,
           0
         ],
@@ -101,7 +101,7 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "b0c96ad95207f99fb95222be61ef9e31e0b38d9ccdba5a8d6ff45cec93d3babe",
+      "shapeHash": "b0c50720247da900bc107cc3f8a42f130402b0d70e299d3425e509f707ea8e91",
       "transform": {
         "positionMm": [
           0,
@@ -123,19 +123,19 @@
       "datums": []
     },
     {
-      "id": "fan_axial_stops",
+      "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Fan axial stops",
+      "label": "Redline torso",
       "kind": "generated",
-      "shapeHash": "21022b8e376fafbed98caff1edccae006e6753a605f13b9d28e185d3d50b8676",
+      "shapeHash": "d13ef7a44ea68525fd929baa6c8d56e6a2a3f3a421217ef2a92ccf865b679ab1",
       "transform": {
         "positionMm": [
           0,
-          0,
-          0
+          1.4168190507046061,
+          3.131276117980878
         ],
         "rotationDeg": [
-          0,
+          24.857483337642385,
           0,
           0
         ],
@@ -245,7 +245,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-15T01:53:07.933Z",
+  "updatedAt": "2026-09-15T02:31:56.701Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -513,13 +513,7 @@
       "rigid_shell_rear_peak_z": -14,
       "rigid_shell_rear_high_z": 10,
       "rigid_shell_tail_rear_shift": 4,
-      "rigid_shell_redline_hip_blend": 6,
-      "rigid_shell_belly_side_fullness": 3,
-      "rigid_shell_belly_front_fullness": 1.2,
-      "rigid_shell_belly_round_ratio": 0.495,
-      "rigid_shell_belly_low_z": -37,
-      "rigid_shell_belly_peak_z": -24,
-      "rigid_shell_belly_high_z": 4
+      "rigid_shell_redline_hip_blend": 2.5
     },
     "imports": {},
     "fan_mount": {

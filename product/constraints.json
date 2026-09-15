@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "build299_appearance_refinement_exported",
+  "status": "build300_restored_to_build292_geometry",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -231,11 +231,11 @@
   },
   "candidate_review": "product/pwm-blower-screening.json",
   "hardware_interfaces_ready": true,
-  "functional_assembly_status": "build299_appearance_only_electronics_not_installed",
+  "functional_assembly_status": "build300_build292_geometry_restored_electronics_not_installed",
   "current_cad_baseline": {
     "design_id": "pup_cup_cooler",
-    "build_number": 299,
-    "description": "Original rounded-rectangle torso sections reshaped with broad lower-belly fullness; full body-thigh intersection selection and R6 blend. Mid-torso retains mild surface undulation; not claimed as perfectly fair.",
+    "build_number": 300,
+    "description": "Build300 is a cache-safe rebuild of the exact Build292 source, parameters, placements, and rigid-shell geometry.",
     "retained_objects": [
       "rigid_shell",
       "rear_cover",
@@ -267,13 +267,13 @@
       "internal_object_interference_count": 0,
       "reference_mug_relation": "contact_without_interference",
       "visual_views": [
-        "right",
         "front",
         "back",
-        "iso",
-        "bottom"
-      ],
-      "visual_note": "Broader lower-belly curves and thigh blend; mild mid-torso undulation remains."
+        "right",
+        "left",
+        "bottom",
+        "iso"
+      ]
     },
     "surface_refinement": {
       "front_window_local_z_mm": [
@@ -285,17 +285,10 @@
       "torso_width_mm": 40,
       "torso_depth_mm": 52,
       "lower_torso_depth_mm": 34,
-      "torso_thigh_fillet_mm": 6,
-      "bottom_edge_fillet_mm": 0.8,
-      "additional_belly_side_fullness_per_side_mm": 3,
-      "additional_belly_front_fullness_mm": 1.2,
-      "belly_round_ratio": 0.495,
-      "belly_window_local_z_mm": [
-        -37,
-        -24,
-        4
-      ]
-    }
+      "torso_thigh_fillet_mm": 2.5,
+      "bottom_edge_fillet_mm": 0.8
+    },
+    "restored_from_build": 292
   },
   "requirements_digest": "4b0701bf8730c732b1ca6a9fec8dff0e45f0637c0da05d070b90356ab1a100aa"
 }
