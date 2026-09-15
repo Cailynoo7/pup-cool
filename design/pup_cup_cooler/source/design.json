@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 305,
-  "sourceHash": "8df2d22bcb38c4755a6002b200c7bf10698596c5c0da88923b52ba2c325f0927",
+  "buildNumber": 306,
+  "sourceHash": "a2cdaf047e5a3b9c743d094e23fd4dbbffbed3fb0e761e528cee89c8184f87aa",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "070883009a6ec92cd40eb732900ce28a2cf39bee45d4d29ea39936d195da0d49"
+          "sha256": "42143176b5ef4fb5aaa215084a8873df4e7b1685c9d0f97ec7dfba72640a200c"
         },
         {
           "id": "muzzle_seam_finish",
@@ -71,19 +71,19 @@
   ],
   "objects": [
     {
-      "id": "rigid_shell",
+      "id": "fan_axial_stops",
       "target": "dog_shell",
-      "label": "Redline torso",
+      "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "fda250b596b1426f9f3d27d49d089b6bfdf9f4d12e6589ba254295ff91bd061f",
+      "shapeHash": "3bd2dce4f923db2ce8d3b99e2679d165c374ac8aa6c975f85f189c004f89c65f",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507046061,
-          3.131276117980878
+          0,
+          0
         ],
         "rotationDeg": [
-          24.857483337642385,
+          0,
           0,
           0
         ],
@@ -101,7 +101,7 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "63df3a5135a10a3b9ab69383ee166f163cb83b6ad8e7147a80173aa386d465a6",
+      "shapeHash": "a9df5b3a68eb520c61022177b67aa6be8b20e2171cb5a63bff7c61ce8b1dc3a9",
       "transform": {
         "positionMm": [
           0,
@@ -123,19 +123,19 @@
       "datums": []
     },
     {
-      "id": "fan_axial_stops",
+      "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Fan axial stops",
+      "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "21022b8e376fafbed98caff1edccae006e6753a605f13b9d28e185d3d50b8676",
+      "shapeHash": "c155547170fcb369e7f79d992978223d360ce502916b45d9f2045b6f7174867c",
       "transform": {
         "positionMm": [
           0,
-          0,
-          0
+          1.4168190507046061,
+          3.131276117980878
         ],
         "rotationDeg": [
-          0,
+          24.857483337642385,
           0,
           0
         ],
@@ -245,7 +245,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-15T12:09:21.754Z",
+  "updatedAt": "2026-09-15T13:27:49.063Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -253,8 +253,8 @@
       "head_width": 46,
       "head_depth": 36,
       "head_height": 40,
-      "torso_width": 40,
-      "torso_depth": 52,
+      "torso_width": 36,
+      "torso_depth": 50,
       "torso_height": 41,
       "shell_head_y": 16,
       "shell_head_z": 29,
@@ -341,7 +341,7 @@
       "rigid_shell_tail_root_y": 33,
       "rigid_shell_tail_root_z": -33,
       "rigid_shell_lower_width": 40,
-      "rigid_shell_lower_depth": 35,
+      "rigid_shell_lower_depth": 32,
       "rigid_shell_lower_height": 24,
       "rigid_shell_lower_round": 11,
       "rigid_shell_lower_join": 2,
@@ -388,7 +388,7 @@
       "rigid_shell_fair_trim_radial_margin": 0.3,
       "rigid_shell_fair_trim_end_margin": 0.5,
       "rigid_shell_bottom_edge_soft": 0.8,
-      "rigid_shell_tail_outward": 0.5,
+      "rigid_shell_tail_outward": 2,
       "rigid_shell_forearm_length_ratio": 0.85,
       "rigid_shell_hook_end_extension": 0.5,
       "rigid_shell_contact_tip_depth": 5.5,
@@ -503,17 +503,7 @@
       "electronics_service_throat_height": 32,
       "usb_service_channel_width": 12,
       "usb_service_channel_depth": 8,
-      "usb_service_channel_height": 18,
-      "rigid_shell_redline_front": 4.2,
-      "rigid_shell_redline_rear": 4,
-      "rigid_shell_front_low_z": -28,
-      "rigid_shell_front_peak_z": -24,
-      "rigid_shell_front_high_z": -8,
-      "rigid_shell_rear_low_z": -32,
-      "rigid_shell_rear_peak_z": -14,
-      "rigid_shell_rear_high_z": 16,
-      "rigid_shell_tail_rear_shift": 4,
-      "rigid_shell_redline_hip_blend": 2.5
+      "usb_service_channel_height": 18
     },
     "imports": {},
     "fan_mount": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "build305_smooth_torso_pronounced_lower_belly",
+  "status": "build306_restored_to_build264_shell",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -231,11 +231,26 @@
   },
   "candidate_review": "product/pwm-blower-screening.json",
   "hardware_interfaces_ready": true,
-  "functional_assembly_status": "build305_appearance_updated_electronics_not_installed",
+  "functional_assembly_status": "build306_build264_shell_restored_electronics_not_installed",
   "current_cad_baseline": {
     "design_id": "pup_cup_cooler",
-    "build_number": 305,
-    "description": "Build305 smooths the torso using the existing quintic front-belly expansion and increases lower-body volume, while preserving the torso-thigh edge selection and 2.5 mm fillet unchanged.",
+    "build_number": 306,
+    "description": "Build306 is a cache-safe rebuild of the exact Build264 dog-shell source, parameters, placements, and published shell geometry.",
+    "restored_from_build": 264,
+    "authoritative_commit": "10fc638def9a34583061d589af1ca150e1241529",
+    "source_hash_build264": "a4e31a9ada801bdd81dd7da25873dbe94283fd0de34db4f8e29b45421e041f30",
+    "shape_hashes": {
+      "rigid_shell": "c155547170fcb369e7f79d992978223d360ce502916b45d9f2045b6f7174867c",
+      "rear_cover": "a9df5b3a68eb520c61022177b67aa6be8b20e2171cb5a63bff7c61ce8b1dc3a9",
+      "fan_axial_stops": "3bd2dce4f923db2ce8d3b99e2679d165c374ac8aa6c975f85f189c004f89c65f"
+    },
+    "shell_parameters": {
+      "torso_width_mm": 36,
+      "torso_depth_mm": 50,
+      "lower_torso_depth_mm": 32,
+      "tail_outward_mm": 2,
+      "post_build264_redline_expansion": "absent"
+    },
     "retained_objects": [
       "rigid_shell",
       "rear_cover",
@@ -250,9 +265,6 @@
         3.6
       ]
     },
-    "closed_interfaces": [
-      "rear_button_opening"
-    ],
     "reference_mug": {
       "design_id": "reference_mug",
       "scene_position_mm": [
@@ -272,40 +284,6 @@
         "right",
         "iso"
       ]
-    },
-    "surface_refinement": {
-      "front_window_local_z_mm": [
-        -28,
-        -24,
-        -8
-      ],
-      "front_peak_mm": 3.5,
-      "torso_width_mm": 40,
-      "torso_depth_mm": 52,
-      "lower_torso_depth_mm": 34,
-      "torso_thigh_fillet_mm": 2.5,
-      "bottom_edge_fillet_mm": 0.8
-    },
-    "restored_from_build": 292,
-    "derived_from_build": 302,
-    "appearance_changes": {
-      "lower_torso_depth_mm": {
-        "before": 34,
-        "after": 35
-      },
-      "front_belly_peak_expansion_mm": {
-        "before": 3.5,
-        "after": 4.2
-      },
-      "front_belly_window_local_z_mm": [
-        -28,
-        -24,
-        -8
-      ],
-      "smoothing": "existing quintic smoothstep window retained",
-      "torso_thigh_fillet_mm": 2.5,
-      "torso_thigh_fillet": "unchanged",
-      "tail_outward_mm": 0.5
     }
   },
   "requirements_digest": "4b0701bf8730c732b1ca6a9fec8dff0e45f0637c0da05d070b90356ab1a100aa"

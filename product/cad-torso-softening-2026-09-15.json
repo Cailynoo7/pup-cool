@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-09-15",
-  "status": "build305_smooth_torso_pronounced_lower_belly_exported_reviewed",
+  "status": "build306_restored_to_build264_shell_exported_reviewed",
   "design_id": "pup_cup_cooler",
   "baseline_build": 280,
-  "current_build": 305,
+  "current_build": 306,
   "user_request": {
     "value": "在Build280视觉变化不明显的基础上加强躯干柔化：下腹必须肉眼明显增厚，胸腹—下腹—臀部形成平滑曲面，并明显增大躯干—大腿接缝圆角",
     "source": "user"
@@ -71,12 +71,12 @@
     "reference_mug": "contact_without_interference; shared volume 1.36114e-07 mm3 is below numerical-noise floor"
   },
   "handoff": {
-    "export_id": "export-c466e1b16557db63516dd27fc83477c6",
-    "step_path": "manufacturing/pup_cup_cooler/releases/export-c466e1b16557db63516dd27fc83477c6/model.step",
-    "step_sha256": "94db87b27cb63e5f5dcecfbd55f5ffa9b494d8cd33934fcbf470a95828abe8c4",
-    "size_bytes": 8906069,
+    "export_id": "export-3ef8ff6801c52978057fb299e3e85786",
+    "step_path": "manufacturing/pup_cup_cooler/releases/export-3ef8ff6801c52978057fb299e3e85786/model.step",
+    "step_sha256": "4569763ff5691a8c8606d3d5e909a8ae55e2a86d3c745fd041dac469f3e001ba",
+    "size_bytes": 8529530,
     "review": "reviewed",
-    "review_note": "Review repeated the known absence of the electronics pack, outside this appearance-only query."
+    "review_note": "Review repeated the known absence of the electronics pack; Build264 is an electronics-absent structural baseline."
   },
   "restoration": {
     "requested": "先退回b292版本",
@@ -87,7 +87,7 @@
     "reason_for_new_build_number": "Build293-299 cache numbers already existed; Build300 rebuilds the exact Build292 source and parameters."
   },
   "latest_user_request": {
-    "value": "继续调整Build302的外形，不要改变腿根和躯干之间的圆角，只调整躯干的平滑度，尽量平滑，下腹突出",
+    "value": "把外壳退回Build264版本",
     "source": "user"
   },
   "build302_update": {
@@ -154,6 +154,57 @@
       "size_bytes": 8906069,
       "review": "reviewed",
       "review_note": "Review repeated the known absence of the electronics pack, outside this appearance-only query."
+    }
+  },
+  "build306_restoration": {
+    "requested_build": 264,
+    "runtime_build": 306,
+    "source": "user",
+    "authoritative_commit": "10fc638def9a34583061d589af1ca150e1241529",
+    "source_hash_build264": "a4e31a9ada801bdd81dd7da25873dbe94283fd0de34db4f8e29b45421e041f30",
+    "reason_for_new_build_number": "Build265-305 numbers already existed; Build306 rebuilds the exact Build264 shell source and parameters.",
+    "restored_cells": [
+      "dog_shell/dog_shell",
+      "dog_shell/muzzle_seam_finish",
+      "dog_shell/outlet_duct",
+      "dog_shell/rear_service"
+    ],
+    "shape_hashes": {
+      "rigid_shell": "c155547170fcb369e7f79d992978223d360ce502916b45d9f2045b6f7174867c",
+      "rear_cover": "a9df5b3a68eb520c61022177b67aa6be8b20e2171cb5a63bff7c61ce8b1dc3a9",
+      "fan_axial_stops": "3bd2dce4f923db2ce8d3b99e2679d165c374ac8aa6c975f85f189c004f89c65f"
+    },
+    "removed_later_geometry": [
+      "Build275-305 redline torso expansion",
+      "later lower-belly thickening and softening",
+      "Build275 tail rear shift",
+      "Build302 tail inset"
+    ],
+    "unchanged": [
+      "fixed hanging pose",
+      "front paws and hind feet",
+      "reference mug scene position [0,0,0.001]",
+      "Delta blower, duct, carrier and isolators"
+    ],
+    "visual_judgment": "Build264 narrow original torso, original tail position, rear cover and bottom USB-C shell opening are restored.",
+    "canonical_evidence": {
+      "front": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/a2cdaf047e5a3b9c743d094e23fd4dbbffbed3fb0e761e528cee89c8184f87aa/look-0b803918dafe9975449fe8e6/workbench_front.png",
+      "back": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/a2cdaf047e5a3b9c743d094e23fd4dbbffbed3fb0e761e528cee89c8184f87aa/look-0b803918dafe9975449fe8e6/workbench_back.png",
+      "right": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/a2cdaf047e5a3b9c743d094e23fd4dbbffbed3fb0e761e528cee89c8184f87aa/look-0b803918dafe9975449fe8e6/workbench_right.png",
+      "iso": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/a2cdaf047e5a3b9c743d094e23fd4dbbffbed3fb0e761e528cee89c8184f87aa/look-0b803918dafe9975449fe8e6/workbench_iso.png"
+    },
+    "validation": {
+      "internal_object_pairs": 15,
+      "internal_interference_count": 0,
+      "reference_mug": "contact_without_interference; shared volume 1.36114e-07 mm3 below numerical-noise floor"
+    },
+    "handoff": {
+      "export_id": "export-3ef8ff6801c52978057fb299e3e85786",
+      "step_path": "manufacturing/pup_cup_cooler/releases/export-3ef8ff6801c52978057fb299e3e85786/model.step",
+      "step_sha256": "4569763ff5691a8c8606d3d5e909a8ae55e2a86d3c745fd041dac469f3e001ba",
+      "size_bytes": 8529530,
+      "review": "reviewed",
+      "review_note": "Review repeated the known absence of the electronics pack; Build264 is an electronics-absent structural baseline."
     }
   }
 }
