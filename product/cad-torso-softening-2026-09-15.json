@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-09-15",
-  "status": "build302_torso_resoftened_tail_inset_exported_reviewed",
+  "status": "build305_smooth_torso_pronounced_lower_belly_exported_reviewed",
   "design_id": "pup_cup_cooler",
   "baseline_build": 280,
-  "current_build": 302,
+  "current_build": 305,
   "user_request": {
     "value": "在Build280视觉变化不明显的基础上加强躯干柔化：下腹必须肉眼明显增厚，胸腹—下腹—臀部形成平滑曲面，并明显增大躯干—大腿接缝圆角",
     "source": "user"
@@ -71,12 +71,12 @@
     "reference_mug": "contact_without_interference; shared volume 1.36114e-07 mm3 is below numerical-noise floor"
   },
   "handoff": {
-    "export_id": "export-7fd2b8dd118b1a0c422274d6d5119738",
-    "step_path": "manufacturing/pup_cup_cooler/releases/export-7fd2b8dd118b1a0c422274d6d5119738/model.step",
-    "step_sha256": "0112970f00deaf03f14ae730c6e1fd470b4fa62d7eac536ad863776cfcd56d39",
-    "size_bytes": 8579295,
+    "export_id": "export-c466e1b16557db63516dd27fc83477c6",
+    "step_path": "manufacturing/pup_cup_cooler/releases/export-c466e1b16557db63516dd27fc83477c6/model.step",
+    "step_sha256": "94db87b27cb63e5f5dcecfbd55f5ffa9b494d8cd33934fcbf470a95828abe8c4",
+    "size_bytes": 8906069,
     "review": "reviewed",
-    "review_note": "Review repeated the known absence of the electronics pack, which remains outside this appearance-only query."
+    "review_note": "Review repeated the known absence of the electronics pack, outside this appearance-only query."
   },
   "restoration": {
     "requested": "先退回b292版本",
@@ -87,7 +87,7 @@
     "reason_for_new_build_number": "Build293-299 cache numbers already existed; Build300 rebuilds the exact Build292 source and parameters."
   },
   "latest_user_request": {
-    "value": "重新柔化躯干，不要影响大腿上面的圆角，把尾巴向内缩一点",
+    "value": "继续调整Build302的外形，不要改变腿根和躯干之间的圆角，只调整躯干的平滑度，尽量平滑，下腹突出",
     "source": "user"
   },
   "build302_update": {
@@ -119,6 +119,41 @@
       "size_bytes": 8579295,
       "review": "reviewed",
       "review_note": "Review repeated the known absence of the electronics pack, which remains outside this appearance-only query."
+    }
+  },
+  "build305_update": {
+    "baseline_build": 302,
+    "method": "retain the original rounded-rectangle torso loft and quintic front expansion; increase lower torso depth and front belly amplitude without changing the torso-thigh fillet code, selection, or radius",
+    "lower_torso_depth_before_mm": 34,
+    "lower_torso_depth_after_mm": 35,
+    "front_peak_expansion_before_mm": 3.5,
+    "front_peak_expansion_after_mm": 4.2,
+    "front_window_local_z_mm": [
+      -28,
+      -24,
+      -8
+    ],
+    "torso_thigh_fillet_mm": 2.5,
+    "torso_thigh_fillet_changed": false,
+    "visual_judgment": "lower belly is visibly fuller; chest-to-belly-to-hip silhouette remains continuous; no Build299-style wave or transverse belt; thigh-root boundaries remain unchanged",
+    "canonical_evidence": {
+      "front": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/8df2d22bcb38c4755a6002b200c7bf10698596c5c0da88923b52ba2c325f0927/look-18f3444c3ddfd9eda7b76f88/workbench_front.png",
+      "back": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/8df2d22bcb38c4755a6002b200c7bf10698596c5c0da88923b52ba2c325f0927/look-18f3444c3ddfd9eda7b76f88/workbench_back.png",
+      "right": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/8df2d22bcb38c4755a6002b200c7bf10698596c5c0da88923b52ba2c325f0927/look-18f3444c3ddfd9eda7b76f88/workbench_right.png",
+      "iso": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/8df2d22bcb38c4755a6002b200c7bf10698596c5c0da88923b52ba2c325f0927/look-18f3444c3ddfd9eda7b76f88/workbench_iso.png"
+    },
+    "validation": {
+      "internal_object_pairs": 15,
+      "internal_interference_count": 0,
+      "reference_mug": "contact_without_interference; shared volume 1.36114e-07 mm3 below numerical-noise floor"
+    },
+    "handoff": {
+      "export_id": "export-c466e1b16557db63516dd27fc83477c6",
+      "step_path": "manufacturing/pup_cup_cooler/releases/export-c466e1b16557db63516dd27fc83477c6/model.step",
+      "step_sha256": "94db87b27cb63e5f5dcecfbd55f5ffa9b494d8cd33934fcbf470a95828abe8c4",
+      "size_bytes": 8906069,
+      "review": "reviewed",
+      "review_note": "Review repeated the known absence of the electronics pack, outside this appearance-only query."
     }
   }
 }

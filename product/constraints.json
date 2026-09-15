@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "build302_torso_resoftened_tail_inset",
+  "status": "build305_smooth_torso_pronounced_lower_belly",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -231,11 +231,11 @@
   },
   "candidate_review": "product/pwm-blower-screening.json",
   "hardware_interfaces_ready": true,
-  "functional_assembly_status": "build302_appearance_updated_electronics_not_installed",
+  "functional_assembly_status": "build305_appearance_updated_electronics_not_installed",
   "current_cad_baseline": {
     "design_id": "pup_cup_cooler",
-    "build_number": 302,
-    "description": "Build302 extends the existing rear torso smooth-expansion window upward to soften the shoulder-to-hip silhouette while preserving the existing thigh-top and torso-thigh fillet geometry; the tail is inset 1.5 mm toward the body.",
+    "build_number": 305,
+    "description": "Build305 smooths the torso using the existing quintic front-belly expansion and increases lower-body volume, while preserving the torso-thigh edge selection and 2.5 mm fillet unchanged.",
     "retained_objects": [
       "rigid_shell",
       "rear_cover",
@@ -287,19 +287,25 @@
       "bottom_edge_fillet_mm": 0.8
     },
     "restored_from_build": 292,
-    "derived_from_build": 300,
+    "derived_from_build": 302,
     "appearance_changes": {
-      "rear_smooth_window_high_z_mm": {
-        "before": 10,
-        "after": 16
+      "lower_torso_depth_mm": {
+        "before": 34,
+        "after": 35
       },
-      "tail_outward_mm": {
-        "before": 2.0,
-        "after": 0.5
+      "front_belly_peak_expansion_mm": {
+        "before": 3.5,
+        "after": 4.2
       },
-      "tail_inset_mm": 1.5,
+      "front_belly_window_local_z_mm": [
+        -28,
+        -24,
+        -8
+      ],
+      "smoothing": "existing quintic smoothstep window retained",
       "torso_thigh_fillet_mm": 2.5,
-      "thigh_top_rounding": "unchanged"
+      "torso_thigh_fillet": "unchanged",
+      "tail_outward_mm": 0.5
     }
   },
   "requirements_digest": "4b0701bf8730c732b1ca6a9fec8dff0e45f0637c0da05d070b90356ab1a100aa"

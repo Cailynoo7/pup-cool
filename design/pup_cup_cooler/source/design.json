@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 302,
-  "sourceHash": "00312308d376988adc22a300b4510c2d7a2ef02574e375b6f4da8f8cbc703202",
+  "buildNumber": 305,
+  "sourceHash": "8df2d22bcb38c4755a6002b200c7bf10698596c5c0da88923b52ba2c325f0927",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -75,7 +75,7 @@
       "target": "dog_shell",
       "label": "Redline torso",
       "kind": "generated",
-      "shapeHash": "ae36149f0e042c70c8633791b940abcf3b630f323229eef0b9059722de5374c9",
+      "shapeHash": "fda250b596b1426f9f3d27d49d089b6bfdf9f4d12e6589ba254295ff91bd061f",
       "transform": {
         "positionMm": [
           0,
@@ -101,7 +101,7 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "22f176b58a812abcce6d14b64c9ea0958dbe823b1330450950126658658953da",
+      "shapeHash": "63df3a5135a10a3b9ab69383ee166f163cb83b6ad8e7147a80173aa386d465a6",
       "transform": {
         "positionMm": [
           0,
@@ -245,7 +245,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-15T02:53:41.121Z",
+  "updatedAt": "2026-09-15T12:09:21.754Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -341,7 +341,7 @@
       "rigid_shell_tail_root_y": 33,
       "rigid_shell_tail_root_z": -33,
       "rigid_shell_lower_width": 40,
-      "rigid_shell_lower_depth": 34,
+      "rigid_shell_lower_depth": 35,
       "rigid_shell_lower_height": 24,
       "rigid_shell_lower_round": 11,
       "rigid_shell_lower_join": 2,
@@ -504,7 +504,7 @@
       "usb_service_channel_width": 12,
       "usb_service_channel_depth": 8,
       "usb_service_channel_height": 18,
-      "rigid_shell_redline_front": 3.5,
+      "rigid_shell_redline_front": 4.2,
       "rigid_shell_redline_rear": 4,
       "rigid_shell_front_low_z": -28,
       "rigid_shell_front_peak_z": -24,
