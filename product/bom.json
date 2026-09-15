@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready_for_cad",
   "bom_ready": true,
-  "requirements_digest": "0ba26bd859731e113fd79e0a0b078dabd7c447ac858a33cc4248ff24602a2020",
+  "requirements_digest": "142c72f282c552d53e1b593f1155344b06797a0840caed62ddc055c757445d0b",
   "items": [
     {
       "id": "fan",
@@ -408,10 +408,10 @@
     "USB-C与JST PH板端座为JLC Extended器件；若为降低装配费而替换，必须重新核对封装和壳体接口。",
     "控制板电路、EMC、实际三档风量及边充边用能力属于PCB与样机验证；验证前默认充电停风。"
   ],
-  "cad_revision_note": "Build275为当前产品CAD结构基线：前腹峰值2.5 mm、后背4 mm、尾巴沿直立本体后方平移4 mm；参考杯和挂杯姿态不动。风机、风道和后维护机械系统保留，电子系统仍未恢复。",
+  "cad_revision_note": "Build280为当前产品CAD结构基线：保留Build275红线外形，将前腹峰值高度从局部Z=-18下移到-24 mm，腿根融合圆角由0.6增至1.0 mm，使下腹更饱满、躯干—大腿过渡更柔和。该外观调整不改变任何电子或采购件的身份、数量、封装及接口；电子系统仍未恢复。",
   "user_choices_resolved": true,
   "make_buy_decision": {
-    "value": "购买完整离心风机及预制带线电池包，DIY风道与托架，定制控制板；采用Build275红线扩壳外形并保留底部USB-C位置",
+    "value": "购买完整离心风机及预制带线电池包，DIY风道与托架，定制控制板；采用Build280柔化躯干外形并保留底部USB-C位置",
     "source": "user"
   },
   "candidate_review": "product/pwm-blower-screening.json",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 275,
-  "sourceHash": "1f8c12378235d2a93cc7ba47e30424a5951ded838cb98a637aeea3e4ab1e2272",
+  "buildNumber": 280,
+  "sourceHash": "e802e6a66141321b0c169f4eaff0c56a3a6ffc02768fba82b0e35a2a3a969b2b",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -75,7 +75,7 @@
       "target": "dog_shell",
       "label": "Redline torso",
       "kind": "generated",
-      "shapeHash": "1d0814525d7e1017f0b4df8c6046ce2f7d5b11832ce76dc695d68d8ef6c2ce9c",
+      "shapeHash": "abe89e3905b417d8a0fcc8fcf224f04afb72740c76f498f20a86df54595a89ce",
       "transform": {
         "positionMm": [
           0,
@@ -101,7 +101,7 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "c26b55e15ac1260cd26b496ec0b1f508c069a9233ae6db0b74051f73a263b8d3",
+      "shapeHash": "b6f3613c23cf09d3839964d4f47e2ce5fac309c865e1b2fef9f54102aafe2baf",
       "transform": {
         "positionMm": [
           0,
@@ -245,7 +245,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-14T14:16:34.491Z",
+  "updatedAt": "2026-09-15T00:05:56.872Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -507,13 +507,13 @@
       "rigid_shell_redline_front": 2.5,
       "rigid_shell_redline_rear": 4,
       "rigid_shell_front_low_z": -28,
-      "rigid_shell_front_peak_z": -18,
+      "rigid_shell_front_peak_z": -24,
       "rigid_shell_front_high_z": -8,
       "rigid_shell_rear_low_z": -32,
       "rigid_shell_rear_peak_z": -14,
       "rigid_shell_rear_high_z": 10,
       "rigid_shell_tail_rear_shift": 4,
-      "rigid_shell_redline_hip_blend": 0.6
+      "rigid_shell_redline_hip_blend": 1
     },
     "imports": {},
     "fan_mount": {

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-15",
+  "status": "build280_handoff_exported_reviewed",
+  "design_id": "pup_cup_cooler",
+  "baseline_build": 275,
+  "current_build": 280,
+  "user_request": {
+    "value": "柔化小狗躯干和平滑曲面，增大躯干与大腿接缝圆角，让下腹更饱满并消除视觉凹块",
+    "source": "user"
+  },
+  "implementation": {
+    "method": "modify original torso loft weighting and existing local hip fillet; no exterior patch",
+    "front_window_local_z_mm": [
+      -28,
+      -24,
+      -8
+    ],
+    "front_peak_expansion_mm": 2.5,
+    "torso_thigh_fillet_before_mm": 0.6,
+    "torso_thigh_fillet_after_mm": 1.0,
+    "bottom_edge_fillet_mm": 0.8,
+    "source": "default"
+  },
+  "rejected_candidates": [
+    {
+      "build": 276,
+      "change": "front window low Z -28 to -34 mm",
+      "reason": "visible ring seam appeared at front-paw root"
+    },
+    {
+      "from_build": 280,
+      "change": "bottom edge fillet 0.8 to 1.2 mm",
+      "reason": "existing shoulder R1.5 fillet failed; candidate not committed"
+    }
+  ],
+  "unchanged": [
+    "reference mug geometry and scene position",
+    "fixed hanging pose",
+    "front paws and hind feet placement",
+    "tail position",
+    "bottom USB-C opening",
+    "fan mechanical system"
+  ],
+  "validation": {
+    "visual": "right/left/front/bottom passed",
+    "internal_object_pairs": 15,
+    "internal_interference_count": 0,
+    "reference_mug": "contact_without_interference"
+  },
+  "handoff": {
+    "export_id": "export-ff0945d24f9b7fd8f87c967e63a61128",
+    "step_path": "manufacturing/pup_cup_cooler/releases/export-ff0945d24f9b7fd8f87c967e63a61128/model.step",
+    "step_sha256": "16e908f0f110ec33e37ddc7454dd67343da6e6dfb0c55abc4346c67c1996ecab",
+    "size_bytes": 8499852,
+    "review": "reviewed",
+    "review_note": "Reviewer only repeated the known electronics-pack absence, which remains explicitly outside this torso-softening query.",
+    "object_pair_interference_count": 0
+  }
+}

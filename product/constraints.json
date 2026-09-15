@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "build275_redline_shell_baseline_ready",
+  "status": "build280_softened_torso_baseline_ready",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -231,11 +231,11 @@
   },
   "candidate_review": "product/pwm-blower-screening.json",
   "hardware_interfaces_ready": true,
-  "functional_assembly_status": "build275_redline_structural_baseline_electronics_not_installed",
+  "functional_assembly_status": "build280_softened_torso_structural_baseline_electronics_not_installed",
   "current_cad_baseline": {
     "design_id": "pup_cup_cooler",
-    "build_number": 275,
-    "description": "User redline torso loft: front peak 2.5 mm (stable approximation to about 3 mm), rear peak 4 mm, tail translated +4 mm in upright local +Y. Reference mug and fixed hanging pose unchanged.",
+    "build_number": 280,
+    "description": "Build275 redline torso retained; lower-belly quintic front peak moved from local Z=-18 to -24 mm and torso-thigh local fillet increased from 0.6 to 1.0 mm for a fuller, smoother lower abdomen.",
     "retained_objects": [
       "rigid_shell",
       "rear_cover",
@@ -264,8 +264,24 @@
     },
     "validation": {
       "internal_object_interference_count": 0,
-      "reference_mug_relation": "contact_without_interference"
+      "reference_mug_relation": "contact_without_interference",
+      "visual_views": [
+        "right",
+        "left",
+        "front",
+        "bottom"
+      ]
+    },
+    "surface_refinement": {
+      "front_window_local_z_mm": [
+        -28,
+        -24,
+        -8
+      ],
+      "front_peak_mm": 2.5,
+      "torso_thigh_fillet_mm": 1.0,
+      "bottom_edge_fillet_mm": 0.8
     }
   },
-  "requirements_digest": "0ba26bd859731e113fd79e0a0b078dabd7c447ac858a33cc4248ff24602a2020"
+  "requirements_digest": "142c72f282c552d53e1b593f1155344b06797a0840caed62ddc055c757445d0b"
 }

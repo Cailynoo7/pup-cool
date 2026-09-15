@@ -340,6 +340,14 @@
         ]
       },
       "source": "user"
+    },
+    "torso_surface_softening": {
+      "value": {
+        "torso_surface": "柔化并形成平滑连续曲面",
+        "torso_thigh_joint": "增大躯干与大腿接缝圆角",
+        "lower_belly": "增加饱满度，消除视觉上的平整凹块"
+      },
+      "source": "user"
     }
   },
   "open_questions": []
