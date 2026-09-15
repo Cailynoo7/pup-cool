@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "build280_softened_torso_baseline_ready",
+  "status": "build292_strengthened_softened_torso_baseline_ready",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -231,11 +231,11 @@
   },
   "candidate_review": "product/pwm-blower-screening.json",
   "hardware_interfaces_ready": true,
-  "functional_assembly_status": "build280_softened_torso_structural_baseline_electronics_not_installed",
+  "functional_assembly_status": "build292_strengthened_softened_torso_structural_baseline_electronics_not_installed",
   "current_cad_baseline": {
     "design_id": "pup_cup_cooler",
-    "build_number": 280,
-    "description": "Build275 redline torso retained; lower-belly quintic front peak moved from local Z=-18 to -24 mm and torso-thigh local fillet increased from 0.6 to 1.0 mm for a fuller, smoother lower abdomen.",
+    "build_number": 292,
+    "description": "Build275 redline rear and tail directions retained; original torso loft sections strengthened for visible lower-belly volume, smooth front/back continuity, and a wider torso-thigh blend without exterior patches.",
     "retained_objects": [
       "rigid_shell",
       "rear_cover",
@@ -263,13 +263,16 @@
       "included_in_product_step": false
     },
     "validation": {
+      "internal_object_pairs": 15,
       "internal_object_interference_count": 0,
       "reference_mug_relation": "contact_without_interference",
       "visual_views": [
+        "front",
+        "back",
         "right",
         "left",
-        "front",
-        "bottom"
+        "bottom",
+        "iso"
       ]
     },
     "surface_refinement": {
@@ -278,10 +281,13 @@
         -24,
         -8
       ],
-      "front_peak_mm": 2.5,
-      "torso_thigh_fillet_mm": 1.0,
+      "front_peak_mm": 3.5,
+      "torso_width_mm": 40,
+      "torso_depth_mm": 52,
+      "lower_torso_depth_mm": 34,
+      "torso_thigh_fillet_mm": 2.5,
       "bottom_edge_fillet_mm": 0.8
     }
   },
-  "requirements_digest": "142c72f282c552d53e1b593f1155344b06797a0840caed62ddc055c757445d0b"
+  "requirements_digest": "4b0701bf8730c732b1ca6a9fec8dff0e45f0637c0da05d070b90356ab1a100aa"
 }

@@ -343,9 +343,10 @@
     },
     "torso_surface_softening": {
       "value": {
-        "torso_surface": "柔化并形成平滑连续曲面",
-        "torso_thigh_joint": "增大躯干与大腿接缝圆角",
-        "lower_belly": "增加饱满度，消除视觉上的平整凹块"
+        "torso_surface": "加强柔化并形成肉眼明显的平滑连续曲面，不得只改变高光",
+        "torso_thigh_joint": "明显增大躯干与大腿接缝圆角，同时保留可辨识的腿部边界",
+        "lower_belly": "明显增加下腹厚度和饱满度，消除视觉上的平整凹块",
+        "acceptance": "正背面无横向腰带折痕，左右侧胸腹—下腹—臀部连续，无环缝、硬折线或夸张圆臀"
       },
       "source": "user"
     }

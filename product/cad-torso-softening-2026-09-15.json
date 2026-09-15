@@ -1,60 +1,78 @@
 {
   "schema_version": 1,
   "date": "2026-09-15",
-  "status": "build280_handoff_exported_reviewed",
+  "status": "build292_handoff_exported_reviewed",
   "design_id": "pup_cup_cooler",
-  "baseline_build": 275,
-  "current_build": 280,
+  "baseline_build": 280,
+  "current_build": 292,
   "user_request": {
-    "value": "柔化小狗躯干和平滑曲面，增大躯干与大腿接缝圆角，让下腹更饱满并消除视觉凹块",
+    "value": "在Build280视觉变化不明显的基础上加强躯干柔化：下腹必须肉眼明显增厚，胸腹—下腹—臀部形成平滑曲面，并明显增大躯干—大腿接缝圆角",
     "source": "user"
   },
   "implementation": {
-    "method": "modify original torso loft weighting and existing local hip fillet; no exterior patch",
-    "front_window_local_z_mm": [
-      -28,
-      -24,
-      -8
-    ],
-    "front_peak_expansion_mm": 2.5,
-    "torso_thigh_fillet_before_mm": 0.6,
-    "torso_thigh_fillet_after_mm": 1.0,
+    "method": "modify original rounded-rectangle torso loft sections and existing local hip fillet; no exterior patch",
+    "front_window_local_z_mm": [-28, -24, -8],
+    "front_peak_expansion_mm": 3.5,
+    "torso_width_before_mm": 36,
+    "torso_width_after_mm": 40,
+    "torso_depth_before_mm": 50,
+    "torso_depth_after_mm": 52,
+    "lower_torso_depth_before_mm": 32,
+    "lower_torso_depth_after_mm": 34,
+    "torso_thigh_fillet_before_mm": 1.0,
+    "torso_thigh_fillet_after_mm": 2.5,
     "bottom_edge_fillet_mm": 0.8,
     "source": "default"
   },
   "rejected_candidates": [
     {
-      "build": 276,
-      "change": "front window low Z -28 to -34 mm",
-      "reason": "visible ring seam appeared at front-paw root"
+      "build": 287,
+      "change": "lower torso depth 38 mm with torso depth 52 mm and hip blend 1.75 mm",
+      "reason": "side view was fuller but front/back showed a horizontal belt-like crease"
     },
     {
-      "from_build": 280,
-      "change": "bottom edge fillet 0.8 to 1.2 mm",
-      "reason": "existing shoulder R1.5 fillet failed; candidate not committed"
+      "build": 289,
+      "change": "torso width 40 mm while lower torso depth remained 36 mm",
+      "reason": "width transition improved but the remaining depth step still produced a horizontal highlight band"
+    },
+    {
+      "from_build": 291,
+      "change": "torso-thigh fillet 2.8 mm",
+      "reason": "geometry kernel rejected the fillet; candidate was not committed"
     }
   ],
   "unchanged": [
-    "reference mug geometry and scene position",
+    "reference mug geometry and scene position [0,0,0.001]",
     "fixed hanging pose",
     "front paws and hind feet placement",
-    "tail position",
-    "bottom USB-C opening",
-    "fan mechanical system"
+    "tail rear shift from Build275",
+    "bottom 9.2 x 3.6 mm USB-C shell opening",
+    "Delta blower, duct, carrier, isolators, axial stops and rear cover",
+    "electronics pack remains intentionally absent in this appearance-only query"
   ],
   "validation": {
-    "visual": "right/left/front/bottom passed",
+    "visual": {
+      "result": "passed",
+      "judgment": "lower belly is visibly thicker than Build280; chest-belly-hip surfaces are continuous; front/back belt crease is removed; thigh boundaries remain legible",
+      "canonical_evidence": {
+        "front": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/a2c16c91f4135030422e07f9e7d9b88b3ef0722088f77eb999349cc1813105ca/look-43cb77dd1cbcbc45cf53c618/workbench_front.png",
+        "back": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/a2c16c91f4135030422e07f9e7d9b88b3ef0722088f77eb999349cc1813105ca/look-43cb77dd1cbcbc45cf53c618/workbench_back.png",
+        "left": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/a2c16c91f4135030422e07f9e7d9b88b3ef0722088f77eb999349cc1813105ca/look-43cb77dd1cbcbc45cf53c618/workbench_left.png",
+        "right": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/b14943a9c994effe4fd8d0a07d7bd325af1cbfccce4362f516dc2af1ddce83a6/look-8d31d6488d342cbf1e5cbf53/workbench_right.png",
+        "bottom": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/a2c16c91f4135030422e07f9e7d9b88b3ef0722088f77eb999349cc1813105ca/look-43cb77dd1cbcbc45cf53c618/workbench_bottom.png"
+      }
+    },
     "internal_object_pairs": 15,
     "internal_interference_count": 0,
-    "reference_mug": "contact_without_interference"
+    "reference_mug": "contact_without_interference; shared volume 1.36114e-07 mm3 is below numerical-noise floor"
   },
   "handoff": {
-    "export_id": "export-ff0945d24f9b7fd8f87c967e63a61128",
-    "step_path": "manufacturing/pup_cup_cooler/releases/export-ff0945d24f9b7fd8f87c967e63a61128/model.step",
-    "step_sha256": "16e908f0f110ec33e37ddc7454dd67343da6e6dfb0c55abc4346c67c1996ecab",
-    "size_bytes": 8499852,
+    "export_id": "export-9b03b88a7f0f33a21302b68e0f1d607f",
+    "step_path": "manufacturing/pup_cup_cooler/releases/export-9b03b88a7f0f33a21302b68e0f1d607f/model.step",
+    "step_sha256": "0521e9996022497445e4839470486f52558c94e418f19f79ec37539b4d656440",
+    "size_bytes": 8599034,
     "review": "reviewed",
-    "review_note": "Reviewer only repeated the known electronics-pack absence, which remains explicitly outside this torso-softening query.",
+    "review_note": "Review repeated two known product-level gaps outside this appearance-only query: full 60-100 mm cup-range validation and the intentionally absent electronics pack. Build292 torso geometry itself required no repair.",
     "object_pair_interference_count": 0
   }
 }

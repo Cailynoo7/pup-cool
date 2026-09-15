@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 280,
-  "sourceHash": "e802e6a66141321b0c169f4eaff0c56a3a6ffc02768fba82b0e35a2a3a969b2b",
+  "buildNumber": 292,
+  "sourceHash": "a2c16c91f4135030422e07f9e7d9b88b3ef0722088f77eb999349cc1813105ca",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -75,7 +75,7 @@
       "target": "dog_shell",
       "label": "Redline torso",
       "kind": "generated",
-      "shapeHash": "abe89e3905b417d8a0fcc8fcf224f04afb72740c76f498f20a86df54595a89ce",
+      "shapeHash": "d13ef7a44ea68525fd929baa6c8d56e6a2a3f3a421217ef2a92ccf865b679ab1",
       "transform": {
         "positionMm": [
           0,
@@ -101,7 +101,7 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "b6f3613c23cf09d3839964d4f47e2ce5fac309c865e1b2fef9f54102aafe2baf",
+      "shapeHash": "a7055c65ecfcf9252ab1d00b5473e22cc05c5aa4e8a652f7fece449e0fd31434",
       "transform": {
         "positionMm": [
           0,
@@ -245,7 +245,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-15T00:05:56.872Z",
+  "updatedAt": "2026-09-15T00:45:06.655Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -253,8 +253,8 @@
       "head_width": 46,
       "head_depth": 36,
       "head_height": 40,
-      "torso_width": 36,
-      "torso_depth": 50,
+      "torso_width": 40,
+      "torso_depth": 52,
       "torso_height": 41,
       "shell_head_y": 16,
       "shell_head_z": 29,
@@ -341,7 +341,7 @@
       "rigid_shell_tail_root_y": 33,
       "rigid_shell_tail_root_z": -33,
       "rigid_shell_lower_width": 40,
-      "rigid_shell_lower_depth": 32,
+      "rigid_shell_lower_depth": 34,
       "rigid_shell_lower_height": 24,
       "rigid_shell_lower_round": 11,
       "rigid_shell_lower_join": 2,
@@ -504,7 +504,7 @@
       "usb_service_channel_width": 12,
       "usb_service_channel_depth": 8,
       "usb_service_channel_height": 18,
-      "rigid_shell_redline_front": 2.5,
+      "rigid_shell_redline_front": 3.5,
       "rigid_shell_redline_rear": 4,
       "rigid_shell_front_low_z": -28,
       "rigid_shell_front_peak_z": -24,
@@ -513,7 +513,7 @@
       "rigid_shell_rear_peak_z": -14,
       "rigid_shell_rear_high_z": 10,
       "rigid_shell_tail_rear_shift": 4,
-      "rigid_shell_redline_hip_blend": 1
+      "rigid_shell_redline_hip_blend": 2.5
     },
     "imports": {},
     "fan_mount": {
