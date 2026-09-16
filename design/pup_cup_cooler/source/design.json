@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 396,
-  "sourceHash": "3b8b756fd8d8fefeec03e23132d5e46b7b0867ec291cba1d61217792e8511ae1",
+  "buildNumber": 453,
+  "sourceHash": "17dfb555d9e48cf173b39874e4681f15de05aa93c8cf44df0a7a5f6c8549a16c",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -49,7 +49,7 @@
           "target": "dog_shell",
           "order": 5,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/005-lower_back_service.py",
-          "sha256": "da6c1073d18c6016b69e16d42b20a21312c407e52e5c11c13b0c6cf100186100"
+          "sha256": "03676abd896b4ada87cf844be4af76b316a00a9590a31237d71979aaf7b29a3c"
         }
       ],
       "dependencies": []
@@ -91,7 +91,7 @@
           "target": "button_cartridge",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/button_cartridge/000-button_cartridge.py",
-          "sha256": "6f76a59e2cdbdbca51678bf7459e6e5378ef7070c861dab6ad2ef52e30d6d5f8"
+          "sha256": "ac588a6b040b30a0665553719682f2d247212fb3a77e343083665e55cbf7ea93"
         }
       ],
       "dependencies": []
@@ -143,7 +143,7 @@
       "target": "dog_shell",
       "label": "Lower back cover",
       "kind": "generated",
-      "shapeHash": "7a42094da538eed0910bcbd5ad3c65c2a63374080446d45efc9e3183eb3f5d2f",
+      "shapeHash": "d82d3332aa83b855686adb6da31c1be6f3a9ada9ac95f8ea061da2bf2b600a24",
       "transform": {
         "positionMm": [
           0,
@@ -297,14 +297,14 @@
     {
       "id": "back_button",
       "target": "button_cartridge",
-      "label": "Back button",
+      "label": "Centered back button",
       "kind": "generated",
-      "shapeHash": "81519f9f90770d8538c02f2ba49d58a2e1ca16251ec809f59729238b6aea34f8",
+      "shapeHash": "534b475aba70741b356150b01f5baaf5805693cfc78265d100df425e45add40c",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507046061,
-          3.131276117980878
+          1.4168190507048,
+          3.13127611798063
         ],
         "rotationDeg": [
           24.857483337642385,
@@ -323,9 +323,9 @@
     {
       "id": "button_guide",
       "target": "button_cartridge",
-      "label": "Button guide",
+      "label": "Keyed button guide",
       "kind": "generated",
-      "shapeHash": "ba426d36f2299078dfc94f9424bf4ceb14b7d07480afd2e4e337fe1c4a840824",
+      "shapeHash": "2a2f15459e3bd24b22b0233d24b8b40c1056957ba209e6b5f2bf9ac123869151",
       "transform": {
         "positionMm": [
           0,
@@ -349,14 +349,14 @@
     {
       "id": "button_retainer",
       "target": "button_cartridge",
-      "label": "Drive retainer",
+      "label": "T-drive clip",
       "kind": "generated",
-      "shapeHash": "6270b7e3eb013020189fc0ef3423be5d89cd442ed8a4b3b8315009d293e34545",
+      "shapeHash": "4a43e7d2bde23e66f4f394bbccd2a795f0948e09d835b5db5b5095b74feef49d",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507046061,
-          3.131276117980878
+          1.4168190507048,
+          3.13127611798063
         ],
         "rotationDeg": [
           24.857483337642385,
@@ -403,12 +403,12 @@
       "target": "control_board_assembly",
       "label": "Switch actuator",
       "kind": "generated",
-      "shapeHash": "112df7ba78dbbd1338c67ba7f854ecfdc782397f0bb70fca917a3d1ac8fbbc6d",
+      "shapeHash": "6fa72fe18c444f4b6344293f72ebdebc9010a4d94dcb173a60bd6ab4b1af334a",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507046061,
-          3.131276117980878
+          1.4168190507048,
+          3.13127611798063
         ],
         "rotationDeg": [
           24.857483337642385,
@@ -469,7 +469,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-16T13:08:59.264Z",
+  "updatedAt": "2026-09-16T14:16:42.713Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -787,7 +787,7 @@
       "button_cartridge_window_width": 9,
       "button_cartridge_window_height": 9,
       "button_cartridge_corner_radius": 1.5,
-      "button_cartridge_x": 2.65,
+      "button_cartridge_x": 0,
       "button_cartridge_z": -4.5,
       "button_cartridge_recess_width": 11.8,
       "button_cartridge_recess_height": 11.8,
@@ -815,7 +815,7 @@
       "fan_isolator_top_x_min": -4.5
     },
     "button_cartridge": {
-      "cartridge_x": 2.65,
+      "cartridge_x": 0,
       "cartridge_z": -4.5,
       "cartridge_flange_width": 11.4,
       "cartridge_flange_height": 11.4,
@@ -823,7 +823,7 @@
       "cartridge_flange_corner_radius": 2,
       "cartridge_sleeve_outer_diameter": 5.6,
       "cartridge_sleeve_bore_diameter": 3.2,
-      "cartridge_sleeve_length": 3.2,
+      "cartridge_sleeve_length": 3.4,
       "cartridge_clip_arm_thickness": 0.7,
       "cartridge_clip_arm_length": 4.5,
       "cartridge_clip_arm_width": 2.4,
@@ -840,7 +840,27 @@
       "cartridge_surface_y": 29.5,
       "button_cap_surface_gap": 0.5,
       "button_retainer_groove_diameter": 2.5,
-      "button_switch_face_y": 24.6
+      "button_switch_face_y": 24.6,
+      "cartridge_guide_outer_width": 6.4,
+      "cartridge_guide_outer_height": 5.8,
+      "cartridge_guide_bore_width": 4,
+      "cartridge_guide_bore_height": 3.4,
+      "button_slider_width": 3.6,
+      "button_slider_height": 3,
+      "button_slider_neck_width": 3.1,
+      "button_slider_neck_height": 2.5,
+      "drive_clip_outer_width": 5.2,
+      "drive_clip_outer_height": 4.6,
+      "drive_clip_inner_width": 3.2,
+      "drive_clip_inner_height": 2.6,
+      "drive_clip_thickness": 0.8,
+      "drive_arm_thickness": 1,
+      "drive_arm_root_height": 3,
+      "drive_arm_tip_height": 1.7,
+      "drive_arm_root_start_x": 1.2,
+      "drive_arm_tip_start_x": 3.75,
+      "drive_arm_tip_end_x": 4.55,
+      "drive_arm_root_clear_x": 1.9
     },
     "control_board_assembly": {
       "control_board_center_x": 2.65,

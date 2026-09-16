@@ -1,15 +1,10 @@
 {
   "schema_version": 1,
-  "status": "selected_and_cad_verified",
+  "status": "selected_and_centered_t_drive_cad_verified",
   "date": "2026-09-16",
   "design_id": "pup_cup_cooler",
-  "cad_build": 396,
+  "cad_build": 453,
   "mechanical_interface": {
-    "axis_dog_local": {
-      "x": 2.65,
-      "y": 24.6,
-      "z": -4.5
-    },
     "pcb_center_dog_local": [
       2.65,
       18,
@@ -19,7 +14,17 @@
     "pcb_max_outline_mm": [
       36,
       16
-    ]
+    ],
+    "button_axis_dog_local": {
+      "x": 0.0,
+      "y": 24.6,
+      "z": -4.5
+    },
+    "switch_axis_dog_local": {
+      "x": 2.65,
+      "y": 24.6,
+      "z": -4.5
+    }
   },
   "selected": {
     "manufacturer": "Panasonic Industry",
@@ -45,12 +50,33 @@
     "datasheet_path": "references/suppliers/c79167/c79167-datasheet.pdf"
   },
   "drive_strategy": {
-    "type": "coaxial_stepped_bore_split_ring_drive_collar",
+    "type": "centered_keyed_linear_slider_with_positive_x_t_drive_clip",
+    "slider_section_mm": [
+      3.6,
+      3.0
+    ],
+    "guide_bore_mm": [
+      4.0,
+      3.4
+    ],
+    "guide_outer_envelope_mm": [
+      6.4,
+      5.8
+    ],
+    "t_arm_root_section_mm": [
+      1.0,
+      3.0
+    ],
+    "t_arm_tip_height_mm": 1.7,
+    "t_arm_tip_x_range_mm": [
+      3.75,
+      4.55
+    ],
     "pretravel_mm": 0.15,
     "switch_travel_mm": 0.2,
     "effective_button_travel_mm": 0.35,
     "cap_mechanical_clearance_mm": 0.4,
-    "reason": "keeps the frozen PCB center and straight 2.8 mm plunger while reaching the switch mounted on the +X board face"
+    "reason": "centers the exterior button at X=0 while keeping the frozen PCB and switch at X=2.65; the rectangular slider prevents rotation under the offset load"
   },
   "pcb_outline_features": {
     "button_edge_notch": {
@@ -63,16 +89,25 @@
     }
   },
   "validation": {
-    "released_build": 396,
-    "pressed_build": 369,
+    "released_build": 453,
+    "pressed_build": 406,
+    "released_interference_pairs": 0,
     "pressed_interference_pairs": 0,
     "pressed_actuator_pocket_remaining_mm": 0.05,
+    "pressed_t_drive_to_pcb_clearance_mm": 0.6,
+    "pressed_t_drive_to_switch_body_clearance_mm": 0.45,
+    "cover_extraction_samples_mm": [
+      0,
+      40
+    ],
+    "cover_extraction_interference_pairs": 0,
+    "service_sequence": "remove lower back cover and button cartridge first; then extract the board along its local +Y guide axis",
     "extraction_builds": [
-      372,
-      380,
-      383,
-      386,
-      389
+      428,
+      437,
+      440,
+      443,
+      446
     ],
     "extraction_samples_mm": [
       0,
@@ -102,15 +137,15 @@
     "Verify JLC orientation/polarity marking and side-actuation direction in the assembly drawing."
   ],
   "handoff": {
-    "export_id": "export-61cf973a28c60c972857d62b1885f6dc",
-    "step_path": "manufacturing/pup_cup_cooler/releases/export-61cf973a28c60c972857d62b1885f6dc/model.step",
-    "step_sha256": "263076243fc53bae6a014b9419f715c99e05f721613b8b25415646f17c1baca6",
-    "size_bytes": 10851408,
+    "export_id": "export-4cb8eeff5ac5dad7ede304af646d4e8f",
+    "step_path": "manufacturing/pup_cup_cooler/releases/export-4cb8eeff5ac5dad7ede304af646d4e8f/model.step",
+    "step_sha256": "7171ee234b8436bcb34b91151b7094de409e3c29c2d8b04449f7fcdd9270658d",
+    "size_bytes": 10913464,
     "review_status": "reviewed",
     "interference_pairs": 0
   },
   "review_note": {
-    "side_switch_scope": "no P0/P1 reported for the selected switch, drive collar, PCB cutouts, stroke, or extraction path",
-    "pre_existing_product_p0": "battery body and USB-C connector body are not yet present in the product assembly STEP; their cavities/opening remain. This is outside the side-switch query scope and must be completed before full-electronics manufacturing handoff."
+    "side_switch_scope": "No P0/P1 was reported for the centered button, keyed slider, T-drive, stroke, PCB clearance, cover extraction, or board extraction path.",
+    "pre_existing_product_p0": "The fixed cup interface is not yet verified across the full 60–100 mm requirement, and the battery and USB-C connector bodies remain absent from the product STEP. Both are outside this centered-button query scope."
   }
 }

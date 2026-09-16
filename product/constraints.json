@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "build396_evqp7a01p_side_switch_placed_and_verified",
+  "status": "build453_centered_button_keyed_t_drive_verified",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -118,7 +118,7 @@
     "button": {
       "cap_diameter_mm": 8,
       "travel_clearance_mm": 0.4,
-      "current_cad_status": "Build396 Panasonic EVQP7A01P/C79167 installed; released and 0.35 mm effective pressed state verified",
+      "current_cad_status": "Build453 centered X=0 button with keyed rectangular slider and +X T-drive clip; released and 0.35 mm effective pressed state verified",
       "cad_interface": {
         "cover_window_mm": [
           9.0,
@@ -134,16 +134,38 @@
           1.2
         ],
         "cap_diameter_mm": 8.0,
-        "stem_diameter_mm": 2.8,
-        "guide_bore_diameter_mm": 3.2,
-        "radial_clearance_per_side_mm": 0.2,
         "nominal_travel_mm": 0.35,
         "pretravel_gap_mm": 0.15,
         "switch_actuator_face_dog_local_y_mm": 24.6,
-        "retention": "two clip-in cantilever arms plus removable stepped-bore split C-ring/drive collar",
+        "retention": "top/bottom clip-in cantilever arms plus removable U-clip/T-drive collar",
         "mechanical_clearance_mm": 0.4,
         "switch_travel_mm": 0.2,
-        "switch_drive": "coaxial stepped-bore drive collar; no PCB shift and no offset plunger"
+        "switch_drive": "centered keyed linear slider with +X T-arm to the fixed switch; PCB and switch remain at X=2.65",
+        "button_center_dog_local_x_mm": 0.0,
+        "button_center_dog_local_z_mm": -4.5,
+        "switch_center_dog_local_x_mm": 2.65,
+        "slider_section_mm": [
+          3.6,
+          3.0
+        ],
+        "guide_bore_mm": [
+          4.0,
+          3.4
+        ],
+        "guide_outer_envelope_mm": [
+          6.4,
+          5.8
+        ],
+        "linear_clearance_per_side_mm": 0.2,
+        "t_drive_root_section_mm": [
+          1.0,
+          3.0
+        ],
+        "t_drive_tip_height_mm": 1.7,
+        "t_drive_tip_x_range_mm": [
+          3.75,
+          4.55
+        ]
       },
       "effective_actuation_travel_mm": 0.35
     },
@@ -218,7 +240,7 @@
       "wiring_keepouts": {
         "fan_leads": "沿侧壁走线，避开风机两侧进气静压区",
         "battery_leads": "4×4 mm最小通道，25 mm维修余量",
-        "service_extraction": "取下下背盖及随盖按钮卡匣后，控制板、EVQP7A01P和JST PH插头可沿+Y直线抽出；Build396在0/8/16/24/32 mm位置验证无干涉"
+        "service_extraction": "先沿世界+Y取下下背盖及随盖按钮卡匣，再将控制板、EVQP7A01P和JST PH插头沿24.857°导轨局部+Y抽出；Build453流程在0/8/16/24/32 mm位置验证无干涉"
       },
       "outline_features": {
         "button_edge_notch": {
@@ -245,7 +267,7 @@
     "production_pads": "cleanable silicone"
   },
   "manufacturing": {
-    "prototype": "完整连续脸部与胸部前壳，独立后脑风机维护盖和独立下背电子维护盖；下背盖集成原尾巴、隐藏双舌加悬臂卡扣，以及可从内侧释放的独立卡入式按钮导向盒。",
+    "prototype": "完整连续脸部与胸部前壳，独立后脑风机维护盖和独立下背电子维护盖；下背盖集成原尾巴、隐藏双舌加悬臂卡扣，以及X=0居中的独立卡入式矩形防转按钮卡匣和可拆T形横移驱动夹。",
     "production": "injection molded two-part rigid shell with separate soft pads and maintenance cover",
     "minimum_rigid_wall_mm": 2.0,
     "shell_fit_clearance_per_side_mm": 0.25
@@ -694,5 +716,90 @@
       "reviewed": true
     },
     "review_boundary": "Side-switch scope passed. Product-level review still requires battery and USB-C connector solids before declaring the complete electronics assembly finished."
+  },
+  "centered_button_build453": {
+    "date": "2026-09-16",
+    "source": "user",
+    "design_id": "pup_cup_cooler",
+    "build_number": 453,
+    "exterior_expansion_required": false,
+    "button_center_dog_local_mm": [
+      0.0,
+      24.6,
+      -4.5
+    ],
+    "switch_center_x_mm": 2.65,
+    "cover_window_mm": [
+      9.0,
+      9.0
+    ],
+    "cover_recess_mm": [
+      11.8,
+      11.8
+    ],
+    "cartridge_flange_mm": [
+      11.4,
+      11.4,
+      1.2
+    ],
+    "slider_section_mm": [
+      3.6,
+      3.0
+    ],
+    "guide_bore_mm": [
+      4.0,
+      3.4
+    ],
+    "guide_outer_envelope_mm": [
+      6.4,
+      5.8
+    ],
+    "t_drive": {
+      "root_y_thickness_mm": 1.0,
+      "root_z_height_mm": 3.0,
+      "tip_z_height_mm": 1.7,
+      "tip_x_range_mm": [
+        3.75,
+        4.55
+      ]
+    },
+    "travel": {
+      "pretravel_mm": 0.15,
+      "switch_travel_mm": 0.2,
+      "effective_mm": 0.35,
+      "cap_mechanical_clearance_mm": 0.4,
+      "switch_internal_remaining_mm": 0.05
+    },
+    "validation": {
+      "released_related_objects": 8,
+      "released_pairs": 28,
+      "released_interference_pairs": 0,
+      "pressed_build": 406,
+      "pressed_interference_pairs": 0,
+      "pressed_t_drive_to_pcb_clearance_mm": 0.6,
+      "pressed_t_drive_to_switch_body_clearance_mm": 0.45,
+      "cover_extraction_mm": [
+        0,
+        40
+      ],
+      "cover_extraction_interference_pairs": 0,
+      "service_sequence": "remove lower back cover and button cartridge first, then extract PCB along local +Y",
+      "pcb_extraction_samples_mm": [
+        0,
+        8,
+        16,
+        24,
+        32
+      ],
+      "pcb_extraction_interference_pairs": 0
+    },
+    "handoff": {
+      "export_id": "export-4cb8eeff5ac5dad7ede304af646d4e8f",
+      "step_path": "manufacturing/pup_cup_cooler/releases/export-4cb8eeff5ac5dad7ede304af646d4e8f/model.step",
+      "step_sha256": "7171ee234b8436bcb34b91151b7094de409e3c29c2d8b04449f7fcdd9270658d",
+      "size_bytes": 10913464,
+      "review": "reviewed",
+      "full_assembly_interference_pairs": 0
+    }
   }
 }

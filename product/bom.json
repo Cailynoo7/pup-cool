@@ -158,7 +158,7 @@
       "id": "control_board",
       "role": "control_and_power",
       "name": "定制控制板包络",
-      "description": "定制36×16×1.6 mm控制板机械包络；板上集成MCU、风机驱动、单节锂电充电/保护，并采用已选USB-C卧贴母座、Panasonic EVQP7A01P侧向轻触开关和JST PH卧贴电池座。按钮区域设6.5 mm宽板边缺口，下后角设局部避让，最大外接矩形仍为36×16 mm。",
+      "description": "定制36×16×1.6 mm控制板机械包络；板上集成MCU、风机驱动、单节锂电充电/保护，并采用已选USB-C卧贴母座、Panasonic EVQP7A01P侧向轻触开关和JST PH卧贴电池座。外部按钮位于X=0，通过矩形防转滑块和+X T形横臂驱动保留在X=2.65的开关；按钮区域保留6.5 mm板边缺口。",
       "designators": [],
       "quantity": 1,
       "supplier": "Custom PCB / PCBA",
@@ -196,14 +196,14 @@
             5.5
           ],
           "retention": "两条长边各留1.5 mm无器件压持带，由可拆内托架边缘压持；不预设安装孔",
-          "ports": "USB-C C165948固定在臀底板边；Panasonic EVQP7A01P/C79167固定在后侧+X板面，静止执行面为小狗局部Y=24.6 mm；JST PH C295747朝后盖维修区水平拔插",
-          "status": "mechanical_contract_resolved_with_evqp7a01p_and_cad_verified_button_interface",
+          "ports": "USB-C C165948固定在臀底板边；Panasonic EVQP7A01P/C79167固定在后侧+X板面且保持X=2.65，X=0中央按钮经防转T形滑块驱动；JST PH C295747朝后盖维修区水平拔插",
+          "status": "mechanical_contract_resolved_with_build453_centered_keyed_t_drive",
           "charging_operation_note": "PCB阶段验证边充边用；在验证前原型默认充电时风机停止",
           "edge_retention": "长边压持仅用于无器件区；USB-C、侧按开关和JST PH插座所在板边设局部中断，不跨器件施压",
           "button_edge_notch_mm": {
             "width": 6.5,
             "inner_y": 23.9,
-            "source": "Build396 CAD"
+            "source": "Build453 CAD"
           },
           "lower_rear_corner_relief_mm": {
             "inner_y": 18.8,
@@ -270,7 +270,7 @@
       "id": "user_switch",
       "role": "speed_power_input",
       "name": "Panasonic EVQP7A01P低矮侧向轻触开关",
-      "description": "背部单键的真侧按SMD开关；SPST，厂家外形3.5×3.55×1.35 mm，2.2 N，0.2 mm行程。安装在控制板+X面，静止推板执行面精确位于小狗局部Y=24.6 mm；按钮驱动环提供0.15 mm预行程后直线压入。",
+      "description": "背部单键的真侧按SMD开关；SPST，厂家外形3.5×3.55×1.35 mm，2.2 N，0.2 mm行程。开关保持安装在控制板+X面和X=2.65，外部按钮改为X=0中央布置，由矩形防转滑块与+X T形横臂在0.15 mm预行程后驱动。",
       "designators": [
         "SW1"
       ],
@@ -297,7 +297,7 @@
       },
       "required_user_evidence": [],
       "supply_risk": "JLC Extended器件，会产生扩展库装配费；无防水等级。PCB封装必须按Panasonic推荐焊盘和禁布区建立，不能用旧TS-1088封装替代。",
-      "selection_reason": "Panasonic厂家图确认其为低矮真侧按件；3.5×3.55×1.35 mm本体可在冻结PCB中心和导轨不动的条件下安装，由同轴驱动环覆盖推板。Build396验证释放、0.35 mm有效按压和拆盖后0–32 mm抽板路径。Basic库候选C720477经图纸证明为顶部按压，不能沿Y轴工作；SKRTLAE010执行头中心与固定板位错位约0.9 mm。",
+      "selection_reason": "Panasonic厂家图确认其为低矮真侧按件；Build453在PCB/开关不移动的条件下，以X=0中央矩形防转滑块和T形横臂驱动X=2.65开关，并验证释放、0.35 mm有效按压、拆盖和拆盖后0–32 mm抽板路径。",
       "cad_relevance": {
         "body_envelope_mm": [
           3.5,
@@ -323,7 +323,18 @@
           "inner_y": 23.9
         },
         "datasheet_path": "references/suppliers/c79167/c79167-datasheet.pdf",
-        "cad_build": 396
+        "cad_build": 453,
+        "external_button_center_x_mm": 0.0,
+        "switch_center_x_mm": 2.65,
+        "drive_type": "keyed_rectangular_slider_with_t_arm",
+        "slider_section_mm": [
+          3.6,
+          3.0
+        ],
+        "guide_bore_mm": [
+          4.0,
+          3.4
+        ]
       },
       "part_identity": "442ad96deffdebb4"
     },
@@ -402,7 +413,7 @@
       "id": "button_cap",
       "role": "user_control",
       "name": "背部按键帽",
-      "description": "约Ø8 mm外露按键帽，壳体径向间隙0.2 mm/侧",
+      "description": "Ø8 mm外露中央按键帽，中心X=0、Z=-4.5 mm；壳体机械净空0.4 mm，与3.6×3.0 mm矩形防转滑块一体。",
       "designators": [],
       "quantity": 1,
       "supplier": "Custom molded/printed part",
@@ -420,7 +431,19 @@
       "selection_reason": "单键支持长按电源和短按三档，保持造型简洁",
       "cad_relevance": {
         "cap_diameter_mm": 8,
-        "clearance_mm": 0.4
+        "clearance_mm": 0.4,
+        "center_x_mm": 0.0,
+        "center_z_mm": -4.5,
+        "slider_section_mm": [
+          3.6,
+          3.0
+        ],
+        "guide_bore_mm": [
+          4.0,
+          3.4
+        ],
+        "t_drive_to_switch_x_mm": 2.65,
+        "cad_build": 453
       },
       "part_identity": "ae9c90ec8983faae"
     }
@@ -445,7 +468,7 @@
     "USB-C与JST PH板端座为JLC Extended器件；若为降低装配费而替换，必须重新核对封装和壳体接口。",
     "控制板电路、EMC、实际三档风量及边充边用能力属于PCB与样机验证；验证前默认充电停风。"
   ],
-  "cad_revision_note": "Build396在Build353外观和固定挂杯姿态不变的前提下，选择并布置Panasonic EVQP7A01P/C79167侧向开关。控制板保持中心[2.65,18,-7.5] mm、36×16×1.6 mm最大包络与既有导轨；新增6.5 mm按钮板边缺口及下后角局部避让。静止推板面位于局部Y=24.6 mm，0.15 mm预行程加0.2 mm开关行程形成0.35 mm有效按压，按钮帽保留0.4 mm机械净空。释放和压下状态均无实体干涉；拆盖后控制板组件沿+Y在0/8/16/24/32 mm位置均无干涉。",
+  "cad_revision_note": "Build453在外观和挂杯姿态不变的前提下，将背部按钮帽、9×9 mm窗口、11.8×11.8 mm沉台和11.4×11.4 mm卡匣全部移到X=0。PCB和EVQP7A01P保持X=2.65；3.6×3.0 mm矩形防转滑块在4.0×3.4 mm导向孔内运动，并通过可拆T形横臂驱动开关。释放和0.35 mm压下状态均无实体干涉；维护顺序为先拆下背盖/按钮总成，再沿局部+Y抽板，0/8/16/24/32 mm均无干涉。器件身份和数量不变。",
   "user_choices_resolved": true,
   "make_buy_decision": {
     "value": "完整风机与受保护带线电池包保留为采购候选；参考图外观、圆嘴风道、背部格栅和腹前夹片为自定义结构，控制板仍需设计。",

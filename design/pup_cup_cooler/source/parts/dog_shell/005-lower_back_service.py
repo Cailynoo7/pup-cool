@@ -1,4 +1,4 @@
-# Lower-back removable electronics cover with a recessed cartridge seat.
+# Lower-back removable electronics cover with a centered recessed cartridge seat.
 lower_cover_width=param('lower_cover_width',27.0)
 lower_cover_height=param('lower_cover_height',42.0)
 lower_cover_center_z=param('lower_cover_center_z',-7.5)
@@ -18,7 +18,7 @@ lower_cover_latch_clearance=param('lower_cover_latch_clearance',0.25)
 button_cartridge_window_width=param('button_cartridge_window_width',9.0)
 button_cartridge_window_height=param('button_cartridge_window_height',9.0)
 button_cartridge_corner_radius=param('button_cartridge_corner_radius',1.5)
-button_cartridge_x=param('button_cartridge_x',2.65)
+button_cartridge_x=param('button_cartridge_x',0.0)
 button_cartridge_z=param('button_cartridge_z',-4.5)
 button_cartridge_recess_width=param('button_cartridge_recess_width',11.8)
 button_cartridge_recess_height=param('button_cartridge_recess_height',11.8)
@@ -52,7 +52,6 @@ assert lower_cover_latch_arm_length/lower_cover_latch_arm_thickness>=6
 battery_loading_void=battery_frame*Box(BATTERY_T+0.6,BATTERY_W+0.6,BATTERY_L+0.6)
 pcb_loading_void=pcb_frame*Box(PCB_STOCK+0.4,PCB_W+0.6,PCB_L+0.6)
 lower_service_shell=lower_service_shell-battery_loading_void-pcb_loading_void
-# Shallow rigid flange seat plus the smaller full-through cartridge window.
 seat_plane=Plane(origin=(button_cartridge_x,52.0,button_cartridge_z),x_dir=(1,0,0),z_dir=(0,-1,0))
 seat_profile=RectangleRounded(button_cartridge_recess_width,button_cartridge_recess_height,button_cartridge_recess_radius)
 seat_cut=extrude(seat_plane*seat_profile,amount=52.0-button_cartridge_recess_floor_y)
@@ -68,7 +67,7 @@ def straight_path_max_hit(part):
  return max(hits),hits
 battery_path_max,battery_path_hits=straight_path_max_hit(battery_part)
 pcb_path_max,pcb_path_hits=straight_path_max_hit(pcb_part)
-print('BUTTON_CARTRIDGE_SEAT','WINDOW',button_cartridge_window_width,button_cartridge_window_height,'RECESS',button_cartridge_recess_width,button_cartridge_recess_height,'FLOOR_Y',button_cartridge_recess_floor_y)
+print('BUTTON_CARTRIDGE_SEAT','X',button_cartridge_x,'WINDOW',button_cartridge_window_width,button_cartridge_window_height,'RECESS',button_cartridge_recess_width,button_cartridge_recess_height,'FLOOR_Y',button_cartridge_recess_floor_y)
 print('LOWER_BACK_PATH','BATTERY',battery_path_hits,'PCB',pcb_path_hits)
 retained_shell=lower_service_shell
 service_shell.wrapped=lower_service_shell.wrapped
