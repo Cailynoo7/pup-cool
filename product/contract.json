@@ -2,19 +2,19 @@
   "version": 2,
   "artifact_level": "assembly",
   "deliverable_intent": "manufacturing_package",
-  "summary": "Q版小狗造型的杯缘热饮冷却风扇结构方案，包含双爪夹持、嘴部斜向风道、后脑进风、背部按钮和底部USB-C接口。",
+  "summary": "参考用户上传图片的小狗杯缘吹风机：圆嘴孔、背部竖向格栅、腹前夹片和短胖前爪，重设计风道与夹持结构。",
   "required_interfaces": [
     {
       "id": "cup_rim_fit",
       "kind": "internal_fit",
-      "description": "适配60-100 mm杯口及2.5-5.0 mm杯沿，双爪稳定支撑且杯内侵入不超过12 mm",
+      "description": "腹前夹片配合前爪，适配60–100 mm杯口及2.5–5.0 mm杯沿；杯内侵入不超过12 mm，稳定性需测试",
       "source": "user_requested",
       "required": true
     },
     {
       "id": "air_path",
       "kind": "airflow",
-      "description": "Delta BSB0205HP-00EFG最大20.2×20.2×5.38 mm包络，由后脑进风并经嘴部风道向下25度出风",
+      "description": "以Delta BSB0205HP-00EFG最大20.2×20.2×5.38 mm包络为候选，背部竖向格栅进气，经新风道从圆形嘴孔朝杯中液面送风",
       "source": "contract_interface",
       "required": true
     },
@@ -41,12 +41,12 @@
     {
       "id": "uploaded_puppy_style",
       "source": "user_requested",
-      "description": "用户指定的新造型参考；功能开口及夹持结构的采用范围待确认，不从渲染图推断尺寸。",
+      "description": "用户确认整体小狗造型、圆嘴孔、背部竖排格栅和腹前夹片均采用；允许重设计风道及夹持结构。图片不提供精确尺寸。",
       "path": "product/references/uploads/20260915T151937199Z-1-exec-9e7f27cc-754e-400e-a5d5-46f8420d4319.png"
     }
   ],
   "assembly_story": {
-    "installation": "Q版小狗在平台上呈身体直立的坐姿；两条后腿自然前伸且后脚保持完整光滑凸曲面，不按杯壁布尔切削；挂杯时同一本体整体前倾，前爪搭沿、后脚抵壁，使脸部风口朝向杯中；前爪无装饰槽，以连续向下弯曲爪尖勾沿，不用爪底挖槽。",
+    "installation": "小狗前爪搭在杯沿，腹前夹片夹持杯壁，身体在杯外，圆形嘴孔朝杯内；夹片行程、防滑面和拆装方式在硬件阶段定义。",
     "maintenance": "保持完整前壳，拆开背面维护盖，从背部无损装入和取出风机、电池与控制板；正脸及胸腹不设中分缝。",
     "user_access": [
       "背部多功能按钮",

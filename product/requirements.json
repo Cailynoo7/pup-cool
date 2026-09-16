@@ -9,7 +9,7 @@
       "source": "user"
     },
     "character_form": {
-      "value": "Q版小狗在水平平台上身体直立坐姿；后脚底板竖直朝前，正面可见两脚底，脚尖略高于腿；挂杯时同一本体整体前倾，前爪搭沿、后脚尖抵壁。",
+      "value": "采用上传参考图的小狗造型：大而圆的头、长垂耳、短胖前爪、饱满连续的胸腹与臀部、短后腿和短尾；挂杯时前爪搭沿，身体悬在杯外。",
       "source": "user"
     },
     "reference_concept": {
@@ -36,11 +36,11 @@
       "source": "default"
     },
     "air_outlet": {
-      "value": "嘴部出风，中心气流相对水平向下25度，指向液面",
+      "value": "嘴部采用参考图的圆形出风孔，朝向杯中液面；允许重新设计风道。",
       "source": "user"
     },
     "air_inlet": {
-      "value": "头部正后方共8个胶囊型进风口，以后脑中心放射状排列，等角间隔45°；手持和杯壁均不应遮挡。",
+      "value": "采用参考图背部并排竖向长圆格栅，不再采用后脑八孔放射排列；允许为风机重新设计内部进气通道。",
       "source": "user"
     },
     "charging_port": {
@@ -56,12 +56,12 @@
       "source": "research"
     },
     "fan_system": {
-      "value": "头部内置Delta BSB0205HP-00EFG四线PWM微型离心风机；本体名义20×20×5.28 mm、最大包络20.2×20.2×5.38 mm，后脑双侧进气并经冻结风机腔和嘴部风道出风",
+      "value": "沿用Delta BSB0205HP-00EFG四线PWM微型离心风机作为候选；最大包络20.2×20.2×5.38 mm。新造型采用背部格栅进气并经重设计风道从圆形嘴孔出风，原风机腔不再冻结，新布局尚未验证。",
       "source": "research"
     },
     "stability": {
-      "value": "双爪独立支撑并带柔性防滑垫，运行振动下不得滑落；产品重心位于杯壁外侧",
-      "source": "user"
+      "value": "新夹片与前爪配合柔性防滑接触面；运行时不得滑落，需在目标杯口范围内验证静态接触与最高档运行稳定性。",
+      "source": "default"
     },
     "surface_temperature": {
       "value": "正常运行时用户可触外壳目标不高于45°C",
@@ -93,7 +93,7 @@
       "source": "default"
     },
     "serviceability": {
-      "value": "以B103外形为基础采用完整前壳加背面维护盖，开展风机、电池、控制板内腔与装配设计；从背面无损拆装，不沿正脸或胸腹中线分割。",
+      "value": "完整前壳加背面维护盖，从背面无损拆装风机、电池与控制板；正脸及胸腹不设中分缝。新外观不再以旧B103外形冻结。",
       "source": "user"
     },
     "prototype_envelope_mm": {
@@ -106,7 +106,7 @@
       "source": "default"
     },
     "acceptance_fit": {
-      "value": "在60、80、100 mm杯口直径且杯沿厚2.5-5.0 mm的刚性马克杯上可安装；双爪均接触，主体不进入杯内超过12 mm",
+      "value": "在60、80、100 mm杯口直径且杯沿厚2.5–5.0 mm的刚性马克杯上可安装；夹片与前爪可靠接触，主体不进入杯内超过12 mm。",
       "source": "default"
     },
     "acceptance_airflow": {
@@ -117,237 +117,12 @@
       "value": "长按1.5秒开关机；开机后短按依次低/中/高/低循环",
       "source": "default"
     },
-    "hind_leg_support": {
-      "value": "保持现有挂杯位置和整体姿势不动，只重构两只后脚末端，使新脚尖恰好与参考杯外壁接触，无穿插。",
-      "source": "user"
-    },
     "platform_pose": {
       "value": "放置在水平平台上时屁股承托，身体直立，不前倾；挂杯与平台状态为同一刚性造型的不同摆放姿态",
       "source": "user"
     },
-    "front_paw_form": {
-      "value": "保留已确认整体姿势；取消两个前爪的装饰槽，不挖爪底槽挂杯，改用前爪向下弯曲形成勾住杯沿的姿势，考虑挂杯稳定性",
-      "source": "user"
-    },
-    "body_connection_refinement": {
-      "value": "保留短前爪和坐姿，删除头部下方两侧圆角矩形模块，前爪根部上移到肩膀处，优化全身肢体衔接，减少僵硬感",
-      "source": "user"
-    },
     "model_face_multiplier": {
       "value": 4,
-      "source": "user"
-    },
-    "forearm_extension": {
-      "value": "右臂根部再提高且不能碰头；左臂及左爪完整并与右侧严格镜像对称；两段手臂保持直线、前爪内凹",
-      "source": "user"
-    },
-    "limb_thickening_factor": {
-      "value": 1.3,
-      "source": "user"
-    },
-    "ear_arm_refinement": {
-      "value": "保留抬高耳根和略离头耳末；耳根再稍加厚，正前方可见一点耳根厚度；躯干与四肢、下肢与屁股衔接处柔化",
-      "source": "user"
-    },
-    "ear_arm_alignment_interpretation": {
-      "value": "两前肢完整镜像，上臂保持。下臂直线段9.35 mm，钩端切线段0.5 mm，弯曲有效半径8 mm，顶沿接触与爪尖沿下5.5 mm。整体X=24.857483337642385°。尾巴本体起点(0,35,-33)、轴长10.4、外弯6.5、根半径4.55、尖半径0.585 mm保持。",
-      "source": "default"
-    },
-    "tail_refinement": {
-      "value": "保留沿臀部移低后的尾巴高度和放大30%的大小，尾巴向屁股外伸出一点，避免陷入臀部。",
-      "source": "user"
-    },
-    "muzzle_refinement": {
-      "value": {
-        "depth_reduction_percent": 20,
-        "width_reduction_percent": 10
-      },
-      "source": "user"
-    },
-    "lower_torso_refinement": {
-      "value": "下躯干增加饱满度，与腿部肌肉和屁股更好衔接",
-      "source": "user"
-    },
-    "sculpture_interpretation": {
-      "value": "上臂主体放样由五次改为三次，保持六个截面位置与臂根Y/Z因子1.56；根部细碎分片仍存在，不宣称完成整体重新布线。臀底仅柔化原底面边缘R0.8 mm，原腰臀主曲面与后脚保持。尾根本体Y方向外移2 mm，尾巴大小及Z位置保持。",
-      "source": "default"
-    },
-    "mouth_only_refinement": {
-      "value": "在原嘴部外尺寸及位置基础上增大正面圆角，保留B86外观；允许布尔交界分片变化。",
-      "source": "user"
-    },
-    "outlet_width_refinement": {
-      "value": {
-        "target_mm": 12.24,
-        "height_mm": 6,
-        "interpretation": "B83的15.3×5 mm按横向0.8、纵向1.2调整；中心、方向及切深不变。"
-      },
-      "source": "default"
-    },
-    "mouth_rounding_implementation": {
-      "value": "B86嘴部25.2×14.4×18 mm，中心(0,0.8,23)，正面XZ轮廓圆角R8.5 mm，深度向保持7.1 mm过渡跨度。基础26面48边保持；布尔交界分片允许改变。鼻子不变。",
-      "source": "default"
-    },
-    "ear_lower_extension": {
-      "value": {
-        "extension_mm": 3,
-        "root_raise_mm": 2,
-        "root_local_z_mm": 45,
-        "tip_local_z_mm": 17,
-        "thickness_factor": 1.08,
-        "tip_outward_shift_mm": 1
-      },
-      "source": "default"
-    },
-    "limb_join_softening": {
-      "value": "当前手臂根部与躯干的衔接造型可以，在此造型基础上优化上臂和根部衔接处的布线；不重复根部整圈倒圆，不采用圆柱窗口修剪，保留坐姿和挂杯位置。",
-      "source": "user"
-    },
-    "hind_foot_refinement": {
-      "value": "扩大后脚掌，保持脚尖抵杯壁；直立水平坐姿时脚掌下沿与大腿底部齐平并触及水平面；柔化脚底板外周和脚踝过渡，其他部位和整体姿势不动。",
-      "source": "user"
-    },
-    "arm_root_yz_thickening": {
-      "value": "以B40为基础手臂根部沿Y、Z方向再各加厚20%，X方向宽度不放大；继续柔化臂根与躯干及头部与躯干的过渡",
-      "source": "user"
-    },
-    "tail_scale_factor": {
-      "value": 1.3,
-      "source": "user"
-    },
-    "tail_root_position_mm": {
-      "value": [
-        0,
-        35,
-        -33
-      ],
-      "source": "default"
-    },
-    "tail_outward_shift_mm": {
-      "value": 2,
-      "source": "default"
-    },
-    "hip_bottom_surface_refinement": {
-      "value": "保留臀底和腿根当前造型，本轮仅改后脚末端。",
-      "source": "user"
-    },
-    "lower_arm_shortening": {
-      "value": {
-        "both_sides_percent": 15
-      },
-      "source": "user"
-    },
-    "lower_arm_length_definition": {
-      "value": "下臂直线中心线11→9.35 mm，缩短15%保持；上臂与腕端位置保留。弯钩中心线有效半径8 mm，弧长7.193 mm，末端切线段0.5 mm，弯钩总中心线长度7.693 mm（不含圆头半径）。",
-      "source": "default"
-    },
-    "mount_rotation_revision": {
-      "value": "缩短下臂后，小狗整体沿X轴逆向旋转，角度由模型和双脚抵杯壁、双爪勾杯沿的状态计算；目标为提高挂杯稳定性。",
-      "source": "user"
-    },
-    "mount_pose_priority": {
-      "value": "保留逆向旋转，允许修改爪钩；下臂仍缩短15%，通过重设计爪钩保持较深勾入，新的角度与接触需验证。",
-      "source": "user"
-    },
-    "short_arm_contact_solution": {
-      "value": {
-        "build": 83,
-        "rotation_x_deg": 24.857483337642385,
-        "rotation_delta_deg": -0.14251666235761462,
-        "position_mm": [
-          0,
-          1.4168190507046061,
-          3.131276117980878
-        ],
-        "hook_tip_depth_mm": 5.5,
-        "hook_end_extension_mm": 0.5,
-        "hook_centerline_radius_mm": 8,
-        "hook_bent_centerline_length_mm": 7.693000298709361,
-        "scope": "80 mm内径、3.5 mm壁厚参考杯；双前肢接触Z=0顶沿，双脚贴壁，无穿插；未验证动态稳定性"
-      },
-      "source": "default"
-    },
-    "arm_top_rim_support": {
-      "value": "小狗整体下移，让手臂正好抵在杯子最上沿；重新调整爪钩长度，保持爪钩伸入深度5.5 mm。",
-      "source": "user"
-    },
-    "mouth_topology_preservation": {
-      "value": "增大嘴部圆角使正面更圆润，保留嘴部基础分片方式，允许与头部、鼻子和切口布尔相交后的边界分片变化。保留B86外观。",
-      "source": "user"
-    },
-    "outlet_resize_percent": {
-      "value": {
-        "width_change_percent": -20,
-        "height_change_percent": 20
-      },
-      "source": "user"
-    },
-    "nose_taper": {
-      "value": "优化鼻子，下部略窄，呈圆润倒三角。",
-      "source": "user"
-    },
-    "hip_thigh_transition_rebuild": {
-      "value": "臀腿接缝柔化要求保留；本轮不改腿根，仅重构缩小的后脚末端、脚底板及脚尖。",
-      "source": "user"
-    },
-    "nose_implementation": {
-      "value": "B90六截面放样，名义宽8、深5、高5.5 mm，中心(0,-5.2,27.3)，下部截面宽比例0.55，底端圆收。",
-      "source": "default"
-    },
-    "hind_foot_implementation": {
-      "value": {
-        "build": 97,
-        "nominal_sole_width_mm": 14,
-        "nominal_sole_height_mm": 19,
-        "perimeter_round_mm": 1,
-        "local_bottom_z_mm": -40,
-        "front_reach_mm": 9.697185516357422,
-        "transition": "七截面按五次平滑函数渐变；各截面底部固定Z=-40；外周圆角后重新求解脚尖贴壁。",
-        "limits": "平整脚底面下沿Z约-39，包围它的圆角外轮廓最低Z=-40，与腿底齐平。仍可辨认曲面分界，不宣称G2连续。"
-      },
-      "source": "default"
-    },
-    "air_inlet_geometry": {
-      "value": {
-        "capsule_length_mm": 7,
-        "capsule_width_mm": 2,
-        "center_circle_radius_mm": 8.5,
-        "center_local_xz_mm": [
-          0,
-          29
-        ],
-        "phase_deg": 0,
-        "tool_depth_mm": 7,
-        "scope": "外观凹口；尚未连接风道。"
-      },
-      "source": "default"
-    },
-    "redline_torso_expansion": {
-      "value": {
-        "reference_image": "product/references/uploads/20260914T131644927Z-1-20260914133702-377-3.png",
-        "upright_body_directions": {
-          "front": "-Y",
-          "rear": "+Y"
-        },
-        "front_target_mm_approx": 3,
-        "rear_target_mm_approx": 4,
-        "tail_action": "沿小狗竖直坐姿本体向后平移",
-        "transition": "严格遵循侧视红线走向，前后均平滑过渡",
-        "constraints": [
-          "参考杯保持显示且位置不动",
-          "挂杯姿态不动",
-          "不得把参考杯合入产品STEP"
-        ]
-      },
-      "source": "user"
-    },
-    "torso_surface_softening": {
-      "value": {
-        "torso_surface": "加强柔化并形成肉眼明显的平滑连续曲面，不得只改变高光",
-        "torso_thigh_joint": "明显增大躯干与大腿接缝圆角，同时保留可辨识的腿部边界",
-        "lower_belly": "明显增加下腹厚度和饱满度，消除视觉上的平整凹块",
-        "acceptance": "正背面无横向腰带折痕，左右侧胸腹—下腹—臀部连续，无环缝、硬折线或夸张圆臀"
-      },
       "source": "user"
     },
     "uploaded_style_reference": {
@@ -358,18 +133,21 @@
       "source": "user"
     },
     "uploaded_style_interpretation": {
-      "value": "参考图可见：奶油色大圆头与身体、棕色长垂耳和短尾、黑色小圆眼、深棕色圆鼻、浅色凸起口鼻区、短胖前爪搭沿、胸腹至臀部饱满连续。先以这些视觉特征作为造型草案；不从图片推断精确尺寸或内部可行性，不自动替换既有功能接口与挂杯结构。",
+      "value": "奶油色头身、棕色长垂耳和短尾、黑色小圆眼、深棕色圆鼻、凸起口鼻区；以正面和侧后方视图对照参考图，检查大头短肢比例、短胖前爪和胸腹臀部连续饱满轮廓。图片无比例尺，不据此推断精确尺寸；格栅数量、孔径与夹片尺寸由硬件及CAD阶段确定。",
       "source": "default"
     },
     "electronics_cavity_containment": {
       "value": "在当前Build306外壳造型内优先完成电池、控制板和USB-C维修通道空腔；所有器件主空腔不得穿出外壳，FDM外壁目标至少2.0 mm。仅当内部布局无法满足时，才允许在原连续放样截面上做最小平滑扩壳，禁止外部补片。",
       "source": "user"
+    },
+    "reference_interface_scope": {
+      "value": "小狗整体造型以及圆形嘴孔、背部竖排格栅、腹前夹片均按上传参考图设计；允许重新设计内部风道和夹持结构。",
+      "source": "user"
+    },
+    "cup_mount_structure": {
+      "value": "采用参考图腹前夹片配合短胖搭沿前爪的挂杯方式，允许重新设计夹持结构。",
+      "source": "user"
     }
   },
-  "open_questions": [
-    {
-      "id": "reference_interface_scope",
-      "question": "参考图中的圆形嘴孔、背部竖排格栅和腹前夹片是否也采用，还是仅采用小狗外形并保留现有风口及夹持结构？"
-    }
-  ]
+  "open_questions": []
 }

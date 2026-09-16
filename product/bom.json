@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "status": "ready_for_cad",
-  "bom_ready": true,
-  "requirements_digest": "9f664b8e635c00e6b67c4c5466a08200ec7460346e56b945c104b0bde18f9a23",
+  "status": "draft",
+  "bom_ready": false,
+  "requirements_digest": "a901a252a2635aea3c060d3ae5c0d9ab492bf86d66cb563d8efceb9932aa89a4",
   "items": [
     {
       "id": "fan",
@@ -45,11 +45,11 @@
           ],
           "pitch_tolerance_mm": 0.1
         },
-        "location": "rear_head",
+        "location": "新大圆头内，安装位置待重排",
         "broad_face_keepout": "两侧大面开口均保留至少3 mm自由进气空间，不以托架封堵",
         "outlet": "图纸底部窄边出口；以官方STEP实际轮廓制作密封转接，不从名义方盒推断开口尺寸",
         "wire_exit": "标签面左上角四线出线；预留50±3 mm、32 AWG线束及维修余量",
-        "assembly_interface_status": "resolved_for_cad_from_official_step_and_drawing",
+        "assembly_interface_status": "revalidation_required_for_uploaded_reference",
         "cad_model": {
           "format": "step",
           "path": "product/references/BSB0205HP-00EFG.STP",
@@ -352,7 +352,7 @@
       "id": "grip_pads",
       "role": "cup_grip",
       "name": "双爪柔性防滑垫",
-      "description": "双前爪未来防滑层：左右镜像，直径10.4 mm，整体抬转21度，勾弯中心半径5.6 mm、内弯半径0.4 mm、爪尖沿下5.5 mm。柔性层未建模，需匹配当前爪面。",
+      "description": "参考图腹前夹片与短胖前爪的柔性防滑接触层；数量2为暂定，轮廓和安装接口待新夹持方案确定。",
       "designators": [],
       "quantity": 2,
       "supplier": "Custom molded/printed part",
@@ -367,10 +367,10 @@
       },
       "required_user_evidence": [],
       "supply_risk": "食品接触与耐清洁材料需量产认证",
-      "selection_reason": "下弯爪形成内侧脱出限位，柔性层仍用于减小侧滑和振动；不把刚性接触视为稳定性验证",
+      "selection_reason": "为新夹片与杯壁接触提供防滑和缓冲；旧爪钩尺寸不再适用。",
       "cad_relevance": {
-        "travel_mm": 2.0,
-        "paw_center_spacing_mm": 27
+        "assembly_interface_status": "unresolved_for_reference_clip",
+        "quantity_basis": "provisional_two_contact_pads"
       },
       "part_identity": "cef296e7e72ee944"
     },
@@ -401,7 +401,20 @@
       "part_identity": "ae9c90ec8983faae"
     }
   ],
-  "unresolved_items": [],
+  "unresolved_items": [
+    {
+      "id": "reference_clip_interface",
+      "role": "cup_grip",
+      "owner": "hardware",
+      "description": "确定腹前夹片类型、包络、行程、接触垫和与新前爪的连接方式；满足既有杯口范围。"
+    },
+    {
+      "id": "reference_air_path_interface",
+      "role": "air_mover",
+      "owner": "hardware",
+      "description": "确定圆嘴孔有效开口、背部格栅进气面积与新风道包络，复核候选Delta风机安装及维护空间。"
+    }
+  ],
   "supply_risks": [
     "Delta风机官方STEP不含完整导线；CAD须为标签面左上角出线和维修余量建线束走廊。",
     "电池由最大采购规格解决机械接口；下单时必须筛掉超过Ø15.6×55.5 mm、无JST PH兼容插头或极性不明确的电池包。",
@@ -411,16 +424,16 @@
   "cad_revision_note": "Build313在Build306/Build264外观不变的前提下恢复躯干电子空腔：电池包络36×17×7.8 mm加0.5 mm间隙，中心[-5,16.5,-8] mm、pitch -5°；控制板包络36×16×5.5 mm加0.5 mm间隙，中心[2.65,18,-7.5] mm。两空腔互不重叠，完整2.0 mm外壁保护包络均位于原外壳内；连接后盖维修喉道及底部USB-C通道，不需要扩壳。电子器件实体、安装卡扣、按钮及线束尚未恢复。",
   "user_choices_resolved": true,
   "make_buy_decision": {
-    "value": "购买完整离心风机及预制带线电池包，DIY风道与托架，定制控制板；外观采用恢复后的Build292几何并保留底部USB-C位置",
-    "source": "user"
+    "value": "完整风机与受保护带线电池包保留为采购候选；参考图外观、圆嘴风道、背部格栅和腹前夹片为自定义结构，控制板仍需设计。",
+    "source": "default"
   },
   "candidate_review": "product/pwm-blower-screening.json",
-  "hardware_interfaces_ready": true,
+  "hardware_interfaces_ready": false,
   "reference_style_review": {
-    "status": "pending_product_scope",
+    "status": "scope_confirmed_interfaces_pending",
     "reference": "product/references/uploads/20260915T151937199Z-1-exec-9e7f27cc-754e-400e-a5d5-46f8420d4319.png",
     "baseline_build": 306,
-    "parts_impact": "当前不更换任何采购件或修改其尺寸与数量；圆嘴孔、背部格栅及新增夹片的采用范围尚待用户确定。原BOM就绪状态仅适用于现有接口，不证明新参考造型已适配内部硬件。",
+    "parts_impact": "用户已确认圆嘴孔、背部格栅及腹前夹片均采用；现有采购件保留为候选，不更改身份与数量，新造型接口和适配空间须重做。",
     "affected_roles_if_interfaces_change": [
       "air_mover",
       "cup_grip",
