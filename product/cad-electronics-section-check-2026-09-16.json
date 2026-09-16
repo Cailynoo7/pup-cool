@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "status": "inspection_complete_path_blocked",
+  "date": "2026-09-16",
+  "design_id": "pup_cup_cooler",
+  "inspection_build": 320,
+  "baseline_build": 319,
+  "scope": "internal section review of battery guides, PCB guides, cavities, and rear-cover insertion path",
+  "visual_findings": [
+    "Battery and PCB guides are positioned along component edge zones rather than across broad component faces.",
+    "The service throat rises toward the rear cover but is not a component-envelope-sized continuous passage.",
+    "Both straight rearward and rearward-then-upward samples visibly enter the neck/head shell."
+  ],
+  "geometry_findings": {
+    "battery_installed": {
+      "interference_mm3": 4.381002,
+      "max_depth_mm": 0.6186,
+      "verdict": "maximum rectangular battery envelope does not fully fit; guide-overlap assertion is zero, so the conflict is with the rounded cavity/shell"
+    },
+    "pcb_installed": {
+      "interference_mm3": 0,
+      "minimum_clearance_mm": 0.0858,
+      "verdict": "geometrically contained but the minimum shell clearance is tight for FDM"
+    },
+    "battery_direct_rear_samples": {
+      "interference_mm3": 1932.718115,
+      "max_depth_mm": 6.2895,
+      "verdict": "blocked"
+    },
+    "battery_rear_then_up_samples": {
+      "interference_mm3": 5526.867789,
+      "max_depth_mm": 6.2895,
+      "verdict": "blocked"
+    },
+    "pcb_direct_rear_samples": {
+      "interference_mm3": 377.655263,
+      "max_depth_mm": 4.9163,
+      "verdict": "blocked"
+    },
+    "pcb_rear_then_up_samples": {
+      "interference_mm3": 996.895673,
+      "max_depth_mm": 4.9163,
+      "verdict": "blocked"
+    }
+  },
+  "conclusion": "The current rear maintenance cover and 22 x 8 x 32 mm service throat support wiring/service access only. Neither the 36 mm battery nor the 36 mm PCB can be installed or removed as a complete part through the current rear-cover path without changing the enclosure architecture or using a subassembly inserted before shell closure.",
+  "design_implication": "Do not add rear withdrawal latches to Build319 yet; there is no valid withdrawal path to lock. Resolve the assembly architecture first.",
+  "candidate_next_directions": [
+    "enlarge the lower rear service opening with a continuous removable lower-back panel while preserving the face/chest seam rule",
+    "make a removable internal electronics cassette loaded from a new bottom opening around the existing USB-C region",
+    "split the electronics into smaller wired boards and select a smaller battery that fits the existing throat",
+    "define factory-only trapped electronics before shell closure, accepting that battery replacement is not serviceable"
+  ],
+  "canonical_visual_evidence": {
+    "battery_installed_right": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/fae402d2dd7788442df86995a98a620593a0bd8a27fa0bb18915f5b13ad36a8d/look-8207d52a975236049a4c0052/workbench_right.png",
+    "battery_installed_iso": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/fae402d2dd7788442df86995a98a620593a0bd8a27fa0bb18915f5b13ad36a8d/look-8207d52a975236049a4c0052/workbench_iso_back.png",
+    "battery_path_right": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/fae402d2dd7788442df86995a98a620593a0bd8a27fa0bb18915f5b13ad36a8d/look-d43be35f124de2285ed1163c/workbench_right.png",
+    "pcb_installed_left": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/fae402d2dd7788442df86995a98a620593a0bd8a27fa0bb18915f5b13ad36a8d/look-f140e5393865ec068ed1feea/workbench_left.png",
+    "pcb_installed_iso": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/fae402d2dd7788442df86995a98a620593a0bd8a27fa0bb18915f5b13ad36a8d/look-f140e5393865ec068ed1feea/workbench_iso_back.png",
+    "pcb_path_left": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/fae402d2dd7788442df86995a98a620593a0bd8a27fa0bb18915f5b13ad36a8d/look-706ccfcc02e5374e25ed539e/workbench_left.png"
+  },
+  "restored_handoff": {
+    "export_id": "export-6a0292779bfeaedc96ecb4cddace60d2",
+    "restored_build": 321,
+    "step_path": "manufacturing/pup_cup_cooler/releases/export-6a0292779bfeaedc96ecb4cddace60d2/model.step",
+    "step_sha256": "2376003c320f026e5512684a05f0b98e4d5882468347bd8b96d508d0045a1350",
+    "size_bytes": 9693888,
+    "review": "not rerun; final geometry matches reviewed Build319"
+  }
+}
