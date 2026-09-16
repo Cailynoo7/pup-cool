@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "build353_clip_in_rear_button_verified_electronics_retention_pending",
+  "status": "build396_evqp7a01p_side_switch_placed_and_verified",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -118,20 +118,34 @@
     "button": {
       "cap_diameter_mm": 8,
       "travel_clearance_mm": 0.4,
-      "current_cad_status": "Build353 independent clip-in guide cartridge, button cap, plunger and C-ring verified through 0.4 mm travel",
+      "current_cad_status": "Build396 Panasonic EVQP7A01P/C79167 installed; released and 0.35 mm effective pressed state verified",
       "cad_interface": {
-        "cover_window_mm": [9.0, 9.0],
-        "cover_recess_mm": [11.8, 11.8],
-        "guide_flange_mm": [11.4, 11.4, 1.2],
+        "cover_window_mm": [
+          9.0,
+          9.0
+        ],
+        "cover_recess_mm": [
+          11.8,
+          11.8
+        ],
+        "guide_flange_mm": [
+          11.4,
+          11.4,
+          1.2
+        ],
         "cap_diameter_mm": 8.0,
         "stem_diameter_mm": 2.8,
         "guide_bore_diameter_mm": 3.2,
         "radial_clearance_per_side_mm": 0.2,
-        "nominal_travel_mm": 0.4,
+        "nominal_travel_mm": 0.35,
         "pretravel_gap_mm": 0.15,
         "switch_actuator_face_dog_local_y_mm": 24.6,
-        "retention": "two clip-in cantilever arms plus removable split C-ring"
-      }
+        "retention": "two clip-in cantilever arms plus removable stepped-bore split C-ring/drive collar",
+        "mechanical_clearance_mm": 0.4,
+        "switch_travel_mm": 0.2,
+        "switch_drive": "coaxial stepped-bore drive collar; no PCB shift and no offset plunger"
+      },
+      "effective_actuation_travel_mm": 0.35
     },
     "usb_c": {
       "cutout_mm": {
@@ -172,14 +186,21 @@
         },
         "button_switch": {
           "bom_id": "user_switch",
-          "mpn": "TS-1088-AR02016",
+          "mpn": "EVQP7A01P",
+          "lcsc_code": "C79167",
           "body_envelope_mm": [
-            3.9,
-            3.0,
-            2.0
+            3.5,
+            3.55,
+            1.35
           ],
+          "body_without_push_plate_depth_mm": 2.9,
+          "push_plate_projection_mm": 0.65,
           "face": "rear_surface",
-          "actuation": "parallel_to_pcb_outward"
+          "mounting_side": "pcb_plus_x_face",
+          "actuation": "parallel_to_pcb_outward",
+          "actuator_face_dog_local_y_mm": 24.6,
+          "stroke_mm": 0.2,
+          "operating_force_n": 2.2
         },
         "battery_connector": {
           "bom_id": "battery_connector",
@@ -197,7 +218,22 @@
       "wiring_keepouts": {
         "fan_leads": "沿侧壁走线，避开风机两侧进气静压区",
         "battery_leads": "4×4 mm最小通道，25 mm维修余量",
-        "service_extraction": "电池、控制板与JST PH插头可从下背维护盖沿+Y方向直线抽出，不穿越头部风机中央进气"
+        "service_extraction": "取下下背盖及随盖按钮卡匣后，控制板、EVQP7A01P和JST PH插头可沿+Y直线抽出；Build396在0/8/16/24/32 mm位置验证无干涉"
+      },
+      "outline_features": {
+        "button_edge_notch": {
+          "width_mm": 6.5,
+          "inner_y_dog_local_mm": 23.9
+        },
+        "lower_rear_corner_relief": {
+          "inner_y_dog_local_mm": 18.8,
+          "top_z_dog_local_mm": -19.0
+        },
+        "maximum_outline_mm": [
+          36,
+          16
+        ],
+        "note": "local cutouts preserve the frozen PCB center, thickness and guide interfaces"
       }
     },
     "charging_operation": "PCB阶段验证边充边用；验证前原型默认充电时风机停止"
@@ -233,7 +269,7 @@
     },
     {
       "id": "selected_edge_component_substitution",
-      "mitigation": "USB-C C165948、侧按C720477或JST PH C295747任一替换都必须重新核对封装、板边和壳体接口；不得仅按功能等价替换。"
+      "mitigation": "USB-C C165948、侧按C79167或JST PH C295747任一替换都必须重新核对封装、板边、焊盘和壳体接口；不得仅按功能等价替换。"
     }
   ],
   "assembly_interface_draft": "product/assembly-interface-draft.json",
@@ -592,5 +628,71 @@
         "eyes": "not accepted because the explicit user requirement is no eyes"
       }
     }
+  },
+  "side_switch_build396": {
+    "date": "2026-09-16",
+    "source": "research",
+    "design_id": "pup_cup_cooler",
+    "build_number": 396,
+    "selected_part": {
+      "manufacturer": "Panasonic Industry",
+      "mpn": "EVQP7A01P",
+      "lcsc_code": "C79167",
+      "jlc_smt_library": "extended",
+      "stock_observed": 9438,
+      "unit_price_cny_from": 1.2
+    },
+    "rejected_parts": [
+      {
+        "mpn": "TS-1088-AR02016",
+        "lcsc_code": "C720477",
+        "reason": "datasheet drawing proves top actuation, not Y-axis side actuation"
+      },
+      {
+        "mpn": "SKRTLAE010",
+        "lcsc_code": "C110293",
+        "reason": "true side actuation but actuator center is about 0.9 mm off the frozen PCB/button centerline"
+      }
+    ],
+    "mechanical": {
+      "pcb_center_dog_local_mm": [
+        2.65,
+        18,
+        -7.5
+      ],
+      "pcb_max_outline_mm": [
+        36,
+        16
+      ],
+      "pcb_thickness_mm": 1.6,
+      "switch_face_y_mm": 24.6,
+      "pretravel_mm": 0.15,
+      "switch_travel_mm": 0.2,
+      "effective_button_travel_mm": 0.35,
+      "cap_clearance_mm": 0.4,
+      "button_notch_width_mm": 6.5
+    },
+    "validation": {
+      "released_state_interference_count": 0,
+      "pressed_state_interference_count": 0,
+      "pressed_switch_pocket_remaining_mm": 0.05,
+      "service_extraction_samples_mm": [
+        0,
+        8,
+        16,
+        24,
+        32
+      ],
+      "service_extraction_interference_count": 0,
+      "exterior_changed": false
+    },
+    "datasheet_path": "references/suppliers/c79167/c79167-datasheet.pdf",
+    "handoff": {
+      "export_id": "export-61cf973a28c60c972857d62b1885f6dc",
+      "step_path": "manufacturing/pup_cup_cooler/releases/export-61cf973a28c60c972857d62b1885f6dc/model.step",
+      "step_sha256": "263076243fc53bae6a014b9419f715c99e05f721613b8b25415646f17c1baca6",
+      "reviewed": true
+    },
+    "review_boundary": "Side-switch scope passed. Product-level review still requires battery and USB-C connector solids before declaring the complete electronics assembly finished."
   }
 }

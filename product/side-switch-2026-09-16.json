@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "status": "selected_and_cad_verified",
+  "date": "2026-09-16",
+  "design_id": "pup_cup_cooler",
+  "cad_build": 396,
+  "mechanical_interface": {
+    "axis_dog_local": {
+      "x": 2.65,
+      "y": 24.6,
+      "z": -4.5
+    },
+    "pcb_center_dog_local": [
+      2.65,
+      18,
+      -7.5
+    ],
+    "pcb_thickness_mm": 1.6,
+    "pcb_max_outline_mm": [
+      36,
+      16
+    ]
+  },
+  "selected": {
+    "manufacturer": "Panasonic Industry",
+    "mpn": "EVQP7A01P",
+    "lcsc_code": "C79167",
+    "jlc_smt_library": "extended",
+    "stock": 9438,
+    "unit_price_cny_from": 1.2,
+    "body_mm": [
+      3.5,
+      3.55,
+      1.35
+    ],
+    "body_without_push_plate_depth_mm": 2.9,
+    "push_plate_projection_mm": 0.65,
+    "travel_mm": 0.2,
+    "operating_force_n": 2.2,
+    "rated": "50 mA at 12 V DC",
+    "life_cycles": 100000,
+    "product_url": "https://item.szlcsc.com/80304.html",
+    "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20160718/1468827518725.pdf",
+    "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221231/39047D216C91325E43B2E266B0BD6EEE.jpg",
+    "datasheet_path": "references/suppliers/c79167/c79167-datasheet.pdf"
+  },
+  "drive_strategy": {
+    "type": "coaxial_stepped_bore_split_ring_drive_collar",
+    "pretravel_mm": 0.15,
+    "switch_travel_mm": 0.2,
+    "effective_button_travel_mm": 0.35,
+    "cap_mechanical_clearance_mm": 0.4,
+    "reason": "keeps the frozen PCB center and straight 2.8 mm plunger while reaching the switch mounted on the +X board face"
+  },
+  "pcb_outline_features": {
+    "button_edge_notch": {
+      "width_mm": 6.5,
+      "inner_y_mm": 23.9
+    },
+    "lower_rear_corner_relief": {
+      "inner_y_mm": 18.8,
+      "top_z_mm": -19.0
+    }
+  },
+  "validation": {
+    "released_build": 396,
+    "pressed_build": 369,
+    "pressed_interference_pairs": 0,
+    "pressed_actuator_pocket_remaining_mm": 0.05,
+    "extraction_builds": [
+      372,
+      380,
+      383,
+      386,
+      389
+    ],
+    "extraction_samples_mm": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "extraction_interference_pairs": 0,
+    "final_released_interference_pairs": 0
+  },
+  "rejected_candidates": [
+    {
+      "mpn": "TS-1088-AR02016",
+      "lcsc_code": "C720477",
+      "reason": "top-actuated despite prior BOM side-actuated label"
+    },
+    {
+      "mpn": "SKRTLAE010",
+      "lcsc_code": "C110293",
+      "reason": "actuator center 1.7 mm above board surface mismatches frozen centerline by about 0.9 mm"
+    }
+  ],
+  "pcb_handoff": [
+    "Create the footprint from the Panasonic recommended land pattern, not from the old C720477 package.",
+    "Keep copper and components out of the 6.5 mm button-drive notch and the lower-rear corner relief.",
+    "Verify JLC orientation/polarity marking and side-actuation direction in the assembly drawing."
+  ],
+  "handoff": {
+    "export_id": "export-61cf973a28c60c972857d62b1885f6dc",
+    "step_path": "manufacturing/pup_cup_cooler/releases/export-61cf973a28c60c972857d62b1885f6dc/model.step",
+    "step_sha256": "263076243fc53bae6a014b9419f715c99e05f721613b8b25415646f17c1baca6",
+    "size_bytes": 10851408,
+    "review_status": "reviewed",
+    "interference_pairs": 0
+  },
+  "review_note": {
+    "side_switch_scope": "no P0/P1 reported for the selected switch, drive collar, PCB cutouts, stroke, or extraction path",
+    "pre_existing_product_p0": "battery body and USB-C connector body are not yet present in the product assembly STEP; their cavities/opening remain. This is outside the side-switch query scope and must be completed before full-electronics manufacturing handoff."
+  }
+}

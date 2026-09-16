@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 353,
-  "sourceHash": "dbc57833b4b17e18056358d7d2e0e1968563ac0d8e40859e91a34d577178920a",
+  "buildNumber": 396,
+  "sourceHash": "3b8b756fd8d8fefeec03e23132d5e46b7b0867ec291cba1d61217792e8511ae1",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -91,7 +91,21 @@
           "target": "button_cartridge",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/button_cartridge/000-button_cartridge.py",
-          "sha256": "95ec4c170d54c030feb0f09e34c585da12930a38bb90422de791edc2236f4300"
+          "sha256": "6f76a59e2cdbdbca51678bf7459e6e5378ef7070c861dab6ad2ef52e30d6d5f8"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "control_board_assembly",
+      "label": "control_board_assembly",
+      "cells": [
+        {
+          "id": "control_board_assembly",
+          "target": "control_board_assembly",
+          "order": 0,
+          "path": "design/pup_cup_cooler/source/parts/control_board_assembly/000-control_board_assembly.py",
+          "sha256": "2064acedbf2bc53dd8c701edcf6394fce914f88d837225a368b9b21a5f3cfac9"
         }
       ],
       "dependencies": []
@@ -335,9 +349,87 @@
     {
       "id": "button_retainer",
       "target": "button_cartridge",
-      "label": "Button retainer",
+      "label": "Drive retainer",
       "kind": "generated",
-      "shapeHash": "b64de44efecb4f48308c46ff03a5b089172d320fd0d607631bffd30ce4569d30",
+      "shapeHash": "6270b7e3eb013020189fc0ef3423be5d89cd442ed8a4b3b8315009d293e34545",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "control_board",
+      "target": "control_board_assembly",
+      "label": "Control board",
+      "kind": "generated",
+      "shapeHash": "987215f8e2272b1c642e31113867693a9465830e52018c4ad03c3ed9cbc0e5ab",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "tactile_switch_actuator",
+      "target": "control_board_assembly",
+      "label": "Switch actuator",
+      "kind": "generated",
+      "shapeHash": "112df7ba78dbbd1338c67ba7f854ecfdc782397f0bb70fca917a3d1ac8fbbc6d",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "tactile_switch_body",
+      "target": "control_board_assembly",
+      "label": "Switch body",
+      "kind": "generated",
+      "shapeHash": "07fa9463c23a773dbfffe2ba0d923be77219e7be23ccf07dd299b5b855e7f3e0",
       "transform": {
         "positionMm": [
           0,
@@ -377,7 +469,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-16T12:22:11.211Z",
+  "updatedAt": "2026-09-16T13:08:59.264Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -749,6 +841,17 @@
       "button_cap_surface_gap": 0.5,
       "button_retainer_groove_diameter": 2.5,
       "button_switch_face_y": 24.6
+    },
+    "control_board_assembly": {
+      "control_board_center_x": 2.65,
+      "control_board_center_y": 18,
+      "control_board_center_z": -7.5,
+      "control_board_button_z": -4.5,
+      "control_board_switch_face_y": 24.6,
+      "control_board_notch_width": 6.5,
+      "control_board_notch_inner_y": 23.9,
+      "control_board_lower_rear_relief_inner_y": 18.8,
+      "control_board_lower_rear_relief_top_z": -19
     }
   }
 }
