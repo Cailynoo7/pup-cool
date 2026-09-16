@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready_for_cad",
   "bom_ready": true,
-  "requirements_digest": "4cf8e5d6140b3df934fda7581707665d4a5e50645e3587ee19df0e563147e6c6",
+  "requirements_digest": "9f664b8e635c00e6b67c4c5466a08200ec7460346e56b945c104b0bde18f9a23",
   "items": [
     {
       "id": "fan",
@@ -408,7 +408,7 @@
     "USB-C与JST PH板端座为JLC Extended器件；若为降低装配费而替换，必须重新核对封装和壳体接口。",
     "控制板电路、EMC、实际三档风量及边充边用能力属于PCB与样机验证；验证前默认充电停风。"
   ],
-  "cad_revision_note": "Build306按用户要求恢复Build264外壳：采用Build264的dog_shell源、参数和形状；撤销Build275–305的红线扩壳、下腹加厚与尾巴位移。Delta风机、风道、托架和隔振件保持；电子或采购件身份、数量、封装和接口未改变，电子系统仍未恢复。",
+  "cad_revision_note": "Build313在Build306/Build264外观不变的前提下恢复躯干电子空腔：电池包络36×17×7.8 mm加0.5 mm间隙，中心[-5,16.5,-8] mm、pitch -5°；控制板包络36×16×5.5 mm加0.5 mm间隙，中心[2.65,18,-7.5] mm。两空腔互不重叠，完整2.0 mm外壁保护包络均位于原外壳内；连接后盖维修喉道及底部USB-C通道，不需要扩壳。电子器件实体、安装卡扣、按钮及线束尚未恢复。",
   "user_choices_resolved": true,
   "make_buy_decision": {
     "value": "购买完整离心风机及预制带线电池包，DIY风道与托架，定制控制板；外观采用恢复后的Build292几何并保留底部USB-C位置",

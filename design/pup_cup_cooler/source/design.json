@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 306,
-  "sourceHash": "a2cdaf047e5a3b9c743d094e23fd4dbbffbed3fb0e761e528cee89c8184f87aa",
+  "buildNumber": 313,
+  "sourceHash": "11415900cc13e337d5edfb31cedb738d4bd7bdfb9c37dc2a1bda7ddfc2090cbe",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -35,7 +35,7 @@
           "target": "dog_shell",
           "order": 3,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/003-rear_service.py",
-          "sha256": "f303c25bc97f816a121eefff41164cc6b0a5261ed8d904368312869e0c16ea92"
+          "sha256": "7ad253595dde35ff2c728d320431f038097c16b45fc087775137d6f1f9fa9844"
         }
       ],
       "dependencies": []
@@ -71,19 +71,19 @@
   ],
   "objects": [
     {
-      "id": "fan_axial_stops",
+      "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Fan axial stops",
+      "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "3bd2dce4f923db2ce8d3b99e2679d165c374ac8aa6c975f85f189c004f89c65f",
+      "shapeHash": "1362f63d01228c7b856acfd62dc607d584a424fa8ab0775fabbde047aa449e14",
       "transform": {
         "positionMm": [
           0,
-          0,
-          0
+          1.4168190507046061,
+          3.131276117980878
         ],
         "rotationDeg": [
-          0,
+          24.857483337642385,
           0,
           0
         ],
@@ -101,7 +101,7 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "a9df5b3a68eb520c61022177b67aa6be8b20e2171cb5a63bff7c61ce8b1dc3a9",
+      "shapeHash": "af83dc6421640fafc2a28b98467c7291855946735c24f5888decfefb1eee1fad",
       "transform": {
         "positionMm": [
           0,
@@ -123,19 +123,19 @@
       "datums": []
     },
     {
-      "id": "rigid_shell",
+      "id": "fan_axial_stops",
       "target": "dog_shell",
-      "label": "Reshaped shoulder roots",
+      "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "c155547170fcb369e7f79d992978223d360ce502916b45d9f2045b6f7174867c",
+      "shapeHash": "21022b8e376fafbed98caff1edccae006e6753a605f13b9d28e185d3d50b8676",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507046061,
-          3.131276117980878
+          0,
+          0
         ],
         "rotationDeg": [
-          24.857483337642385,
+          0,
           0,
           0
         ],
@@ -245,7 +245,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-15T13:27:49.063Z",
+  "updatedAt": "2026-09-16T07:05:02.887Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -503,7 +503,14 @@
       "electronics_service_throat_height": 32,
       "usb_service_channel_width": 12,
       "usb_service_channel_depth": 8,
-      "usb_service_channel_height": 18
+      "usb_service_channel_height": 18,
+      "electronics_cavity_battery_x": -5,
+      "electronics_cavity_battery_y": 16.5,
+      "electronics_cavity_battery_z": -8,
+      "electronics_cavity_battery_pitch": -5,
+      "electronics_cavity_pcb_x": 2.65,
+      "electronics_cavity_pcb_y": 18,
+      "electronics_cavity_pcb_z": -7.5
     },
     "imports": {},
     "fan_mount": {

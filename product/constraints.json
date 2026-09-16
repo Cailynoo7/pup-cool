@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "build306_restored_to_build264_shell",
+  "status": "build313_contained_electronics_cavity_complete",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -286,5 +286,77 @@
       ]
     }
   },
-  "requirements_digest": "4b0701bf8730c732b1ca6a9fec8dff0e45f0637c0da05d070b90356ab1a100aa"
+  "requirements_digest": "9f664b8e635c00e6b67c4c5466a08200ec7460346e56b945c104b0bde18f9a23",
+  "electronics_cavity_build313": {
+    "source": "user",
+    "design_id": "pup_cup_cooler",
+    "build_number": 313,
+    "exterior_baseline_build": 306,
+    "exterior_expansion_required": false,
+    "design_rule": "place cavities fully within the existing shell first; expand the continuous loft only if containment cannot be achieved",
+    "minimum_outer_wall_mm": 2.0,
+    "component_clearance_per_side_mm": 0.5,
+    "battery": {
+      "envelope_mm": [
+        7.8,
+        17,
+        36
+      ],
+      "cavity_center_dog_local_mm": [
+        -5,
+        16.5,
+        -8
+      ],
+      "pitch_deg": -5,
+      "cavity_outside_shell_mm3": 0,
+      "two_mm_guard_outside_shell_mm3": "<0.000003 numerical noise"
+    },
+    "control_board": {
+      "envelope_mm": [
+        5.5,
+        16,
+        36
+      ],
+      "cavity_center_dog_local_mm": [
+        2.65,
+        18,
+        -7.5
+      ],
+      "cavity_outside_shell_mm3": 0,
+      "two_mm_guard_outside_shell_mm3": "<0.000004 numerical noise"
+    },
+    "cavity_overlap_mm3": 0,
+    "service_access": "both cavities connect to the existing rear service throat; USB cavity connects to the existing bottom USB-C channel",
+    "retained_interfaces": [
+      "rear maintenance cover",
+      "bottom 9.2×3.6 mm USB-C shell opening",
+      "Delta blower cavity and mouth duct",
+      "fixed cup-hanging pose"
+    ],
+    "validation": {
+      "internal_object_pairs": 15,
+      "internal_interference_count": 0,
+      "reference_mug_relation": "contact_without_interference",
+      "visual_views": [
+        "front",
+        "back",
+        "right",
+        "iso"
+      ]
+    },
+    "handoff": {
+      "export_id": "export-34328ad2ca8f8713efcb84c1f31c21d4",
+      "step_path": "manufacturing/pup_cup_cooler/releases/export-34328ad2ca8f8713efcb84c1f31c21d4/model.step",
+      "step_sha256": "3a12b523fefedfd59e277c3ee63e1a51521375d715b5a3dbf23cad64ed8bab1e",
+      "size_bytes": 9128334,
+      "review": "reviewed"
+    },
+    "remaining_work": [
+      "battery retention without pouch compression",
+      "control-board mounting",
+      "rear button interface",
+      "JST disconnect pocket and wire routing",
+      "USB-C connector/PCB mounting"
+    ]
+  }
 }

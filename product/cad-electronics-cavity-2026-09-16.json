@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "status": "build313_contained_cavity_complete",
+  "date": "2026-09-16",
+  "design_id": "pup_cup_cooler",
+  "build_number": 313,
+  "user_requirement": {
+    "value": "在现在的模型造型基础上设计空腔，不能露出壳外；无法满足时再寻求扩壳方法。",
+    "source": "user"
+  },
+  "result": {
+    "exterior_changed": false,
+    "shell_expansion_used": false,
+    "battery_and_pcb_cavities_contained": true,
+    "minimum_outer_wall_guard_mm": 2.0,
+    "cavity_overlap_mm3": 0
+  },
+  "layout": {
+    "source": "user",
+    "design_id": "pup_cup_cooler",
+    "build_number": 313,
+    "exterior_baseline_build": 306,
+    "exterior_expansion_required": false,
+    "design_rule": "place cavities fully within the existing shell first; expand the continuous loft only if containment cannot be achieved",
+    "minimum_outer_wall_mm": 2.0,
+    "component_clearance_per_side_mm": 0.5,
+    "battery": {
+      "envelope_mm": [
+        7.8,
+        17,
+        36
+      ],
+      "cavity_center_dog_local_mm": [
+        -5,
+        16.5,
+        -8
+      ],
+      "pitch_deg": -5,
+      "cavity_outside_shell_mm3": 0,
+      "two_mm_guard_outside_shell_mm3": "<0.000003 numerical noise"
+    },
+    "control_board": {
+      "envelope_mm": [
+        5.5,
+        16,
+        36
+      ],
+      "cavity_center_dog_local_mm": [
+        2.65,
+        18,
+        -7.5
+      ],
+      "cavity_outside_shell_mm3": 0,
+      "two_mm_guard_outside_shell_mm3": "<0.000004 numerical noise"
+    },
+    "cavity_overlap_mm3": 0,
+    "service_access": "both cavities connect to the existing rear service throat; USB cavity connects to the existing bottom USB-C channel",
+    "retained_interfaces": [
+      "rear maintenance cover",
+      "bottom 9.2×3.6 mm USB-C shell opening",
+      "Delta blower cavity and mouth duct",
+      "fixed cup-hanging pose"
+    ],
+    "validation": {
+      "internal_object_pairs": 15,
+      "internal_interference_count": 0,
+      "reference_mug_relation": "contact_without_interference",
+      "visual_views": [
+        "front",
+        "back",
+        "right",
+        "iso"
+      ]
+    }
+  },
+  "failed_trials": [
+    {
+      "trial": "Build229 legacy cavity coordinates",
+      "battery_cavity_outside_mm3": 589.7115,
+      "decision": "rejected"
+    },
+    {
+      "trial": "Build307 first contained cavities",
+      "cavities_outside_mm3": 0,
+      "two_mm_guard_status": "local shortfall",
+      "decision": "relayout without expanding shell"
+    },
+    {
+      "trial": "global torso width increase",
+      "result": "hip/shoulder fillet failures and would alter protected leg-root geometry",
+      "decision": "rejected"
+    }
+  ],
+  "canonical_visual_evidence": {
+    "front": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/11415900cc13e337d5edfb31cedb738d4bd7bdfb9c37dc2a1bda7ddfc2090cbe/look-b1648fb0cb21e272003a18e7/workbench_front.png",
+    "back": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/11415900cc13e337d5edfb31cedb738d4bd7bdfb9c37dc2a1bda7ddfc2090cbe/look-b1648fb0cb21e272003a18e7/workbench_back.png",
+    "right": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/11415900cc13e337d5edfb31cedb738d4bd7bdfb9c37dc2a1bda7ddfc2090cbe/look-b1648fb0cb21e272003a18e7/workbench_right.png",
+    "iso": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/11415900cc13e337d5edfb31cedb738d4bd7bdfb9c37dc2a1bda7ddfc2090cbe/look-b1648fb0cb21e272003a18e7/workbench_iso.png"
+  },
+  "handoff": {
+    "export_id": "export-34328ad2ca8f8713efcb84c1f31c21d4",
+    "step_path": "manufacturing/pup_cup_cooler/releases/export-34328ad2ca8f8713efcb84c1f31c21d4/model.step",
+    "step_sha256": "3a12b523fefedfd59e277c3ee63e1a51521375d715b5a3dbf23cad64ed8bab1e",
+    "size_bytes": 9128334,
+    "review": "reviewed"
+  },
+  "review_notes": {
+    "rear_button": "not yet modeled; remains a later internal mounting and control-interface task after cavity definition",
+    "eyes": "reviewer suggested eyes, but the user requirement explicitly specifies no eyes; no change made"
+  }
+}
