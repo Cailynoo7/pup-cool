@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 313,
-  "sourceHash": "11415900cc13e337d5edfb31cedb738d4bd7bdfb9c37dc2a1bda7ddfc2090cbe",
+  "buildNumber": 319,
+  "sourceHash": "8cdb5c6fd51e5e2cc860694f48dfadcdeba2f7f3d7f8ddb6aff3a7597d86cc0d",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -36,6 +36,13 @@
           "order": 3,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/003-rear_service.py",
           "sha256": "7ad253595dde35ff2c728d320431f038097c16b45fc087775137d6f1f9fa9844"
+        },
+        {
+          "id": "electronics_retention",
+          "target": "dog_shell",
+          "order": 4,
+          "path": "design/pup_cup_cooler/source/parts/dog_shell/004-electronics_retention.py",
+          "sha256": "6fc2e9db962ad5b815fa0cf58142c3e3ba5fe661599ad83992a7a0438bd5ba2e"
         }
       ],
       "dependencies": []
@@ -71,19 +78,19 @@
   ],
   "objects": [
     {
-      "id": "rigid_shell",
+      "id": "fan_axial_stops",
       "target": "dog_shell",
-      "label": "Reshaped shoulder roots",
+      "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "1362f63d01228c7b856acfd62dc607d584a424fa8ab0775fabbde047aa449e14",
+      "shapeHash": "3bd2dce4f923db2ce8d3b99e2679d165c374ac8aa6c975f85f189c004f89c65f",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507046061,
-          3.131276117980878
+          0,
+          0
         ],
         "rotationDeg": [
-          24.857483337642385,
+          0,
           0,
           0
         ],
@@ -101,7 +108,7 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "af83dc6421640fafc2a28b98467c7291855946735c24f5888decfefb1eee1fad",
+      "shapeHash": "a9df5b3a68eb520c61022177b67aa6be8b20e2171cb5a63bff7c61ce8b1dc3a9",
       "transform": {
         "positionMm": [
           0,
@@ -123,19 +130,19 @@
       "datums": []
     },
     {
-      "id": "fan_axial_stops",
+      "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Fan axial stops",
+      "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "21022b8e376fafbed98caff1edccae006e6753a605f13b9d28e185d3d50b8676",
+      "shapeHash": "2bc6cd71171481df4d9c22ddf9286fa458c38b38e9e6ec74104cd7677946a1a4",
       "transform": {
         "positionMm": [
           0,
-          0,
-          0
+          1.4168190507046061,
+          3.131276117980878
         ],
         "rotationDeg": [
-          0,
+          24.857483337642385,
           0,
           0
         ],
@@ -245,7 +252,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-16T07:05:02.887Z",
+  "updatedAt": "2026-09-16T08:27:32.973Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -510,7 +517,20 @@
       "electronics_cavity_battery_pitch": -5,
       "electronics_cavity_pcb_x": 2.65,
       "electronics_cavity_pcb_y": 18,
-      "electronics_cavity_pcb_z": -7.5
+      "electronics_cavity_pcb_z": -7.5,
+      "battery_guide_length": 11,
+      "battery_guide_width": 1.2,
+      "battery_guide_height": 5,
+      "battery_edge_clearance": 0.2,
+      "battery_end_stop_depth": 1.2,
+      "pcb_guide_length": 11,
+      "pcb_guide_wall": 1.2,
+      "pcb_slot_clearance": 0.3,
+      "pcb_edge_strip": 1.5,
+      "electronics_rear_stop_depth": 4,
+      "electronics_rear_stop_height": 9,
+      "retainer_pocket_clearance": 0.25,
+      "retainer_pocket_z": 6
     },
     "imports": {},
     "fan_mount": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "build313_contained_electronics_cavity_complete",
+  "status": "build319_electronics_guides_partial",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -358,5 +358,54 @@
       "JST disconnect pocket and wire routing",
       "USB-C connector/PCB mounting"
     ]
+  },
+  "electronics_retention_build319": {
+    "date": "2026-09-16",
+    "source": "default",
+    "design_id": "pup_cup_cooler",
+    "build_number": 319,
+    "exterior_changed": false,
+    "completed": {
+      "battery": [
+        "four short edge-zone guide rails",
+        "two forward end stops",
+        "0.2 mm nominal clearance from protected pouch envelope",
+        "guides constrained to the previously verified 2 mm wall guard"
+      ],
+      "control_board": [
+        "1.9 mm sliding slot for 1.6 mm PCB stock",
+        "top and bottom edge rails in the specified 1.5 mm component-free strips",
+        "forward end stops",
+        "guides constrained to the previously verified 2 mm wall guard"
+      ]
+    },
+    "validation": {
+      "nominal_battery_intersection_mm3": 0,
+      "nominal_pcb_intersection_mm3": 0,
+      "published_internal_interference_pairs": 0,
+      "reference_mug_relation": "contact_without_interference",
+      "visual_views": [
+        "front",
+        "back",
+        "right",
+        "iso"
+      ]
+    },
+    "unresolved": {
+      "service_direction_retention": "A removable rear yoke was attempted but rejected: first version intersected rigid shell by 2.2287 mm; protected pocket reduced this to 0.8626 mm; lower-yoke variants remained three disconnected solids in the CAD boolean kernel. The intersecting part was deleted before Build319.",
+      "effect": "Battery and PCB are located laterally, vertically and at the forward insertion depth, but are not yet positively locked against withdrawal toward the rear service path.",
+      "next_safe_options": [
+        "integrated compliant edge latch with release access",
+        "retainer redesigned as a library-backed clip or multi-piece pad set",
+        "rear-cover-linked stop after the button and wiring interfaces are defined"
+      ]
+    },
+    "handoff": {
+      "export_id": "export-90c2d02f9c4bd9cef86b545988a71835",
+      "step_path": "manufacturing/pup_cup_cooler/releases/export-90c2d02f9c4bd9cef86b545988a71835/model.step",
+      "step_sha256": "8cb8500778b2ef78240077a61d8779276b16cc645722d0f9e81eb0cda0286241",
+      "size_bytes": 9694885,
+      "review": "reviewed"
+    }
   }
 }
