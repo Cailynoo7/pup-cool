@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "build330_lower_back_service_cover_path_verified_retention_pending",
+  "status": "build353_clip_in_rear_button_verified_electronics_retention_pending",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -118,7 +118,20 @@
     "button": {
       "cap_diameter_mm": 8,
       "travel_clearance_mm": 0.4,
-      "current_cad_status": "rear shell opening closed; switch remains a future hardware requirement"
+      "current_cad_status": "Build353 independent clip-in guide cartridge, button cap, plunger and C-ring verified through 0.4 mm travel",
+      "cad_interface": {
+        "cover_window_mm": [9.0, 9.0],
+        "cover_recess_mm": [11.8, 11.8],
+        "guide_flange_mm": [11.4, 11.4, 1.2],
+        "cap_diameter_mm": 8.0,
+        "stem_diameter_mm": 2.8,
+        "guide_bore_diameter_mm": 3.2,
+        "radial_clearance_per_side_mm": 0.2,
+        "nominal_travel_mm": 0.4,
+        "pretravel_gap_mm": 0.15,
+        "switch_actuator_face_dog_local_y_mm": 24.6,
+        "retention": "two clip-in cantilever arms plus removable split C-ring"
+      }
     },
     "usb_c": {
       "cutout_mm": {
@@ -196,7 +209,7 @@
     "production_pads": "cleanable silicone"
   },
   "manufacturing": {
-    "prototype": "完整连续脸部与胸部前壳，独立后脑风机维护盖和独立下背电子维护盖；下背盖集成原尾巴并使用隐藏双舌加悬臂卡扣。",
+    "prototype": "完整连续脸部与胸部前壳，独立后脑风机维护盖和独立下背电子维护盖；下背盖集成原尾巴、隐藏双舌加悬臂卡扣，以及可从内侧释放的独立卡入式按钮导向盒。",
     "production": "injection molded two-part rigid shell with separate soft pads and maintenance cover",
     "minimum_rigid_wall_mm": 2.0,
     "shell_fit_clearance_per_side_mm": 0.25

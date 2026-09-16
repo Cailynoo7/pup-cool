@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "status": "clip_in_rear_button_cad_verified_switch_placement_pending",
+  "date": "2026-09-16",
+  "design_id": "pup_cup_cooler",
+  "build_number": 353,
+  "baseline_build": 334,
+  "user_request": "继续设计独立卡入式按钮导向盒，避免与曲面盖体布尔融合",
+  "architecture": {
+    "method": "independent clip-in guide cartridge installed through a recessed lower-back-cover window",
+    "fused_to_curved_cover": false,
+    "screws": false,
+    "permanent_adhesive": false,
+    "service_removal": "remove lower-back cover, compress twin cartridge clips from inside, and push cartridge outward"
+  },
+  "cover_interface": {
+    "through_window_mm": [9.0, 9.0],
+    "through_window_corner_radius_mm": 1.5,
+    "recess_mm": [11.8, 11.8],
+    "recess_corner_radius_mm": 2.2,
+    "recess_floor_dog_local_y_mm": 28.0,
+    "cartridge_to_cover_minimum_clearance_mm": 0.2
+  },
+  "guide_cartridge": {
+    "object_id": "button_guide",
+    "flange_mm": [11.4, 11.4, 1.2],
+    "flange_corner_radius_mm": 2.0,
+    "sleeve_outer_diameter_mm": 5.6,
+    "sleeve_bore_diameter_mm": 3.2,
+    "sleeve_length_mm": 3.2,
+    "clip_count": 2,
+    "clip_arm_mm": [0.7, 4.5, 2.4],
+    "clip_length_thickness_ratio": 6.4286,
+    "clip_hook_overhang_mm": 0.45
+  },
+  "button": {
+    "object_id": "back_button",
+    "cap_diameter_mm": 8.0,
+    "cap_thickness_mm": 1.0,
+    "stem_diameter_mm": 2.8,
+    "radial_clearance_per_side_mm": 0.2,
+    "nominal_travel_mm": 0.4,
+    "pretravel_gap_mm": 0.15,
+    "switch_actuator_face_dog_local_y_mm": 24.6,
+    "return_method": "tactile switch spring"
+  },
+  "retainer": {
+    "object_id": "button_retainer",
+    "method": "removable split C-ring in shaft groove",
+    "groove_diameter_mm": 2.5,
+    "outer_diameter_mm": 4.6,
+    "thickness_mm": 0.8,
+    "moves_with_button": true
+  },
+  "released_state_validation": {
+    "build": 353,
+    "formal_objects": 10,
+    "object_pairs": 45,
+    "interference_pairs": 0,
+    "button_to_guide_clearance_mm": 0.2,
+    "guide_to_cover_clearance_mm": 0.2,
+    "guide_to_rigid_shell_clearance_mm": 4.65,
+    "button_to_rigid_shell_clearance_mm": 6.4897,
+    "retainer_to_guide_clearance_mm": 0.35
+  },
+  "pressed_state_validation": {
+    "build": 351,
+    "travel_mm": 0.4,
+    "moved_objects": ["back_button", "button_retainer"],
+    "related_objects": 5,
+    "object_pairs": 10,
+    "interference_pairs": 0,
+    "button_to_guide_minimum_clearance_mm": 0.1,
+    "button_to_retainer": "nominal contact",
+    "result": "button remained centered and cleared the recessed flange throughout the nominal stroke"
+  },
+  "preserved": [
+    "no eyes",
+    "continuous face and chest shell",
+    "front paws",
+    "hind feet",
+    "fixed cup-hanging pose",
+    "reference mug position [0,0,0.001]",
+    "tail shape and position",
+    "head rear cover",
+    "Delta blower, duct, carrier and isolators",
+    "bottom 9.2 x 3.6 mm USB-C shell opening",
+    "battery and control-board lower-back removal path"
+  ],
+  "remaining_work": [
+    "select and place the real side-actuated tactile switch so its actuator face matches dog-local Y=24.6 mm",
+    "verify switch body, solder pads, actuation force and electrical travel on the final control board",
+    "positive rearward retention for battery and PCB against drop and impact",
+    "physical FDM tests for cartridge insertion force, clip-cycle life, button return, side play and C-ring retention",
+    "JST disconnect, wire routing and USB-C connector implementation"
+  ],
+  "canonical_visual_evidence": {
+    "final_front": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/1a416e2e548abff526c582f12cef89d98ab37a92c991965fa3dfcd93283e66e1/look-99aa27817776b2b88a3c1b39/workbench_front.png",
+    "final_back": ".work/cache/cad-workbench/designs/pup_cup_cooler/builds/dbc57833b4b17e18056358d7d2e0e1968563ac0d8e40859e91a34d577178920a/validated/previews/workbench_back.png",
+    "final_right": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/1a416e2e548abff526c582f12cef89d98ab37a92c991965fa3dfcd93283e66e1/look-99aa27817776b2b88a3c1b39/workbench_right.png",
+    "final_iso_back": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/1a416e2e548abff526c582f12cef89d98ab37a92c991965fa3dfcd93283e66e1/look-99aa27817776b2b88a3c1b39/workbench_iso_back.png",
+    "pressed_back": ".work/cache/cad-workbench/designs/pup_cup_cooler/builds/1d663d2aac46ee87d335bf849969219e9b53574c06f239b7650a7ea12aa71503/validated/previews/workbench_back.png"
+  },
+  "handoff": {
+    "export_id": "export-6062d735a65469b1d50e77de72303291",
+    "build_number": 353,
+    "step_path": "manufacturing/pup_cup_cooler/releases/export-6062d735a65469b1d50e77de72303291/model.step",
+    "step_sha256": "39d7daf32c4bf5c5c598b544b695adc206626e5ae8c2317fbe1ad1284bd62873",
+    "size_bytes": 10742698,
+    "review": "reviewed",
+    "review_findings": {
+      "rear_button": "no P0 or P1 finding",
+      "cup_diameter_range": "existing product-level P0: fixed mounting geometry is only validated against one reference cup; not introduced by this button change and not modified because paw, foot, cup and pose locations are frozen in this scope"
+    }
+  }
+}

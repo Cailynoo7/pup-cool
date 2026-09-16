@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 330,
-  "sourceHash": "c800ca4f54d501da1116592f0b62ea3f85c67189c117a27998cc10e24f43d67e",
+  "buildNumber": 353,
+  "sourceHash": "dbc57833b4b17e18056358d7d2e0e1968563ac0d8e40859e91a34d577178920a",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -49,7 +49,7 @@
           "target": "dog_shell",
           "order": 5,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/005-lower_back_service.py",
-          "sha256": "301e03a0927efcd21c65377b5b7366dc4a994307e4d0ba26305904104660402d"
+          "sha256": "da6c1073d18c6016b69e16d42b20a21312c407e52e5c11c13b0c6cf100186100"
         }
       ],
       "dependencies": []
@@ -81,67 +81,29 @@
         }
       ],
       "dependencies": []
+    },
+    {
+      "id": "button_cartridge",
+      "label": "button_cartridge",
+      "cells": [
+        {
+          "id": "button_cartridge",
+          "target": "button_cartridge",
+          "order": 0,
+          "path": "design/pup_cup_cooler/source/parts/button_cartridge/000-button_cartridge.py",
+          "sha256": "95ec4c170d54c030feb0f09e34c585da12930a38bb90422de791edc2236f4300"
+        }
+      ],
+      "dependencies": []
     }
   ],
   "objects": [
-    {
-      "id": "rigid_shell",
-      "target": "dog_shell",
-      "label": "Reshaped shoulder roots",
-      "kind": "generated",
-      "shapeHash": "e19607fdad1a264abd717808fe13134da0a822fcba1ed614d043cc0d7dc423b9",
-      "transform": {
-        "positionMm": [
-          0,
-          1.4168190507046061,
-          3.131276117980878
-        ],
-        "rotationDeg": [
-          24.857483337642385,
-          0,
-          0
-        ],
-        "rotationOrder": "XYZ",
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "datums": []
-    },
-    {
-      "id": "rear_cover",
-      "target": "dog_shell",
-      "label": "Rear cover",
-      "kind": "generated",
-      "shapeHash": "5c56598ceaef87582177564f2ba7cbe6ccd66ee7d4dd984d54ac161452422456",
-      "transform": {
-        "positionMm": [
-          0,
-          0,
-          0
-        ],
-        "rotationDeg": [
-          0,
-          0,
-          0
-        ],
-        "rotationOrder": "XYZ",
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "datums": []
-    },
     {
       "id": "fan_axial_stops",
       "target": "dog_shell",
       "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "382239e97bd8d3feab4f3165e73c569f089151e21a5147f5424611e4bda8333d",
+      "shapeHash": "3bd2dce4f923db2ce8d3b99e2679d165c374ac8aa6c975f85f189c004f89c65f",
       "transform": {
         "positionMm": [
           0,
@@ -167,7 +129,7 @@
       "target": "dog_shell",
       "label": "Lower back cover",
       "kind": "generated",
-      "shapeHash": "d5c7db90668d39677eda9783b45d8b8c541e418e2d6f1c59c92743463ccccc43",
+      "shapeHash": "7a42094da538eed0910bcbd5ad3c65c2a63374080446d45efc9e3183eb3f5d2f",
       "transform": {
         "positionMm": [
           0,
@@ -176,6 +138,58 @@
         ],
         "rotationDeg": [
           0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "rear_cover",
+      "target": "dog_shell",
+      "label": "Rear cover",
+      "kind": "generated",
+      "shapeHash": "a9df5b3a68eb520c61022177b67aa6be8b20e2171cb5a63bff7c61ce8b1dc3a9",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "rigid_shell",
+      "target": "dog_shell",
+      "label": "Reshaped shoulder roots",
+      "kind": "generated",
+      "shapeHash": "e19607fdad1a264abd717808fe13134da0a822fcba1ed614d043cc0d7dc423b9",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
           0,
           0
         ],
@@ -265,6 +279,84 @@
         ]
       },
       "datums": []
+    },
+    {
+      "id": "back_button",
+      "target": "button_cartridge",
+      "label": "Back button",
+      "kind": "generated",
+      "shapeHash": "81519f9f90770d8538c02f2ba49d58a2e1ca16251ec809f59729238b6aea34f8",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "button_guide",
+      "target": "button_cartridge",
+      "label": "Button guide",
+      "kind": "generated",
+      "shapeHash": "ba426d36f2299078dfc94f9424bf4ceb14b7d07480afd2e4e337fe1c4a840824",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "button_retainer",
+      "target": "button_cartridge",
+      "label": "Button retainer",
+      "kind": "generated",
+      "shapeHash": "b64de44efecb4f48308c46ff03a5b089172d320fd0d607631bffd30ce4569d30",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
     }
   ],
   "assets": [
@@ -285,7 +377,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-16T10:29:20.386Z",
+  "updatedAt": "2026-09-16T12:22:11.211Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -585,7 +677,30 @@
       "lower_cover_latch_arm_thickness": 0.9,
       "lower_cover_latch_undercut": 0.45,
       "lower_cover_latch_clearance": 0.25,
-      "path_check_step": 2
+      "path_check_step": 2,
+      "back_button_cap_diameter": 8,
+      "back_button_cap_thickness": 1,
+      "back_button_surface_gap": 0.5,
+      "back_button_x": 2.65,
+      "back_button_z": -4.5,
+      "back_button_stem_diameter": 2.8,
+      "back_button_guide_clearance": 0.2,
+      "back_button_travel": 0.4,
+      "back_button_pretravel_gap": 0.15,
+      "back_button_guide_outer_diameter": 5.6,
+      "back_button_guide_base_diameter": 10.4,
+      "back_button_guide_base_thickness": 1.5,
+      "back_button_retainer_outer_diameter": 4.6,
+      "back_button_retainer_thickness": 0.8,
+      "button_cartridge_window_width": 9,
+      "button_cartridge_window_height": 9,
+      "button_cartridge_corner_radius": 1.5,
+      "button_cartridge_x": 2.65,
+      "button_cartridge_z": -4.5,
+      "button_cartridge_recess_width": 11.8,
+      "button_cartridge_recess_height": 11.8,
+      "button_cartridge_recess_radius": 2.2,
+      "button_cartridge_recess_floor_y": 28
     },
     "imports": {},
     "fan_mount": {
@@ -606,6 +721,34 @@
       "fan_isolator_depth": 5,
       "fan_isolator_right_z_min": -10.2,
       "fan_isolator_top_x_min": -4.5
+    },
+    "button_cartridge": {
+      "cartridge_x": 2.65,
+      "cartridge_z": -4.5,
+      "cartridge_flange_width": 11.4,
+      "cartridge_flange_height": 11.4,
+      "cartridge_flange_thickness": 1.2,
+      "cartridge_flange_corner_radius": 2,
+      "cartridge_sleeve_outer_diameter": 5.6,
+      "cartridge_sleeve_bore_diameter": 3.2,
+      "cartridge_sleeve_length": 3.2,
+      "cartridge_clip_arm_thickness": 0.7,
+      "cartridge_clip_arm_length": 4.5,
+      "cartridge_clip_arm_width": 2.4,
+      "cartridge_clip_spacing": 7,
+      "cartridge_clip_hook_overhang": 0.45,
+      "cartridge_clip_hook_depth": 1.2,
+      "button_cap_diameter": 8,
+      "button_cap_thickness": 1,
+      "button_stem_diameter": 2.8,
+      "button_pretravel_gap": 0.15,
+      "button_travel": 0.4,
+      "button_retainer_outer_diameter": 4.6,
+      "button_retainer_thickness": 0.8,
+      "cartridge_surface_y": 29.5,
+      "button_cap_surface_gap": 0.5,
+      "button_retainer_groove_diameter": 2.5,
+      "button_switch_face_y": 24.6
     }
   }
 }
