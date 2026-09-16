@@ -462,12 +462,13 @@
       "define factory-only trapped electronics before shell closure, accepting that battery replacement is not serviceable"
     ],
     "restored_handoff": {
-      "export_id": "export-6a0292779bfeaedc96ecb4cddace60d2",
+      "export_id": "export-72914d1b8b4a2892df004231ab9d04bc",
       "restored_build": 321,
-      "step_path": "manufacturing/pup_cup_cooler/releases/export-6a0292779bfeaedc96ecb4cddace60d2/model.step",
+      "step_path": "manufacturing/pup_cup_cooler/releases/export-72914d1b8b4a2892df004231ab9d04bc/model.step",
       "step_sha256": "2376003c320f026e5512684a05f0b98e4d5882468347bd8b96d508d0045a1350",
       "size_bytes": 9693888,
-      "review": "not rerun; final geometry matches reviewed Build319"
+      "review": "reviewed",
+      "review_note": "rear control-button interface remains a documented later task"
     }
   }
 }
