@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "status": "lower_back_cover_path_verified_retention_pending",
+  "date": "2026-09-16",
+  "design_id": "pup_cup_cooler",
+  "build_number": 330,
+  "baseline_build": 321,
+  "user_constraint": "下背维护盖不得沿脸和胸分缝",
+  "cover": {
+    "object_id": "lower_back_cover",
+    "nominal_width_mm": 25.5,
+    "nominal_height_mm": 40.0,
+    "corner_radius_mm": 3.5,
+    "perimeter_clearance_per_side_mm": 0.25,
+    "cut_depth_mm": 38.0,
+    "tail_integrated_as_pull_handle": true,
+    "seam_location": "lower back only; excludes face, chest, front abdomen, paws and hind feet"
+  },
+  "retention": {
+    "method": "two concealed upper tongues plus one concealed lower cantilever latch",
+    "upper_tongues_mm": [
+      5.0,
+      3.0,
+      1.2
+    ],
+    "tongue_center_spacing_mm": 13.0,
+    "latch_width_mm": 5.0,
+    "latch_arm_length_mm": 8.0,
+    "latch_arm_thickness_mm": 0.9,
+    "latch_length_thickness_ratio": 8.8889,
+    "undercut_mm": 0.45,
+    "screws": false,
+    "permanent_adhesive": false
+  },
+  "path_validation": {
+    "validation_build": 329,
+    "temporary_objects_removed_in_build": 330,
+    "direction": "+Y straight rearward with cover removed",
+    "sample_step_mm": 2.0,
+    "sample_offsets_mm": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32
+    ],
+    "battery_max_intersection_mm3": "<0.001",
+    "control_board_max_intersection_mm3": "<0.001",
+    "result": "verified for nominal battery and PCB envelopes without rotation"
+  },
+  "assembly_validation": {
+    "formal_objects": 7,
+    "object_pairs": 21,
+    "interference_pairs": 0,
+    "cover_to_shell_clearance_mm": 0.25,
+    "cover_to_head_rear_cover_clearance_mm": 2.5
+  },
+  "preserved": [
+    "no eyes",
+    "continuous face and chest shell",
+    "front paws",
+    "hind feet",
+    "fixed cup-hanging pose",
+    "reference mug position [0,0,0.001]",
+    "Delta blower and duct",
+    "fan carrier and isolators",
+    "head rear cover",
+    "bottom 9.2 x 3.6 mm USB-C shell opening"
+  ],
+  "remaining_work": [
+    "positive rearward retention for battery and PCB against drop/impact",
+    "rear control-button interface",
+    "JST disconnect and wire routing",
+    "USB-C connector and PCB mounting",
+    "physical latch-cycle, tail pull-strength, splash and drop testing"
+  ],
+  "canonical_visual_evidence": {
+    "final_front": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/c800ca4f54d501da1116592f0b62ea3f85c67189c117a27998cc10e24f43d67e/look-1730c4ec1ad33a28f1a5cfb0/workbench_front.png",
+    "final_back": ".work/cache/cad-workbench/designs/pup_cup_cooler/builds/c800ca4f54d501da1116592f0b62ea3f85c67189c117a27998cc10e24f43d67e/validated/previews/workbench_back.png",
+    "final_right": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/c800ca4f54d501da1116592f0b62ea3f85c67189c117a27998cc10e24f43d67e/look-1730c4ec1ad33a28f1a5cfb0/workbench_right.png",
+    "final_iso_back": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/c800ca4f54d501da1116592f0b62ea3f85c67189c117a27998cc10e24f43d67e/look-1730c4ec1ad33a28f1a5cfb0/workbench_iso_back.png",
+    "open_back": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/e305c1b10fd6bc9ec010ac649bffd61d3782dd3cffb16c245542834a7ddb2372/look-24e2caa1b4752cf006e62a4f/workbench_back.png",
+    "cover_inside": ".work/cache/cad-workbench/designs/pup_cup_cooler/observations/e305c1b10fd6bc9ec010ac649bffd61d3782dd3cffb16c245542834a7ddb2372/look-75d521c3adc8d0a3a519238d/workbench_front.png"
+  },
+  "handoff": {
+    "export_id": "export-6ab92c2065d4bd3d4862826c5646b7b7",
+    "build_number": 330,
+    "step_path": "manufacturing/pup_cup_cooler/releases/export-6ab92c2065d4bd3d4862826c5646b7b7/model.step",
+    "step_sha256": "e03772545c5ab729a191f733e0cef0d77b025c3e32a9225f14875e6b1fa871bc",
+    "size_bytes": 10306985,
+    "review": "reviewed",
+    "review_disposition": {
+      "rear_button": "valid later task; outside lower-back-cover scope",
+      "eyes": "not accepted because the explicit user requirement is no eyes"
+    }
+  }
+}

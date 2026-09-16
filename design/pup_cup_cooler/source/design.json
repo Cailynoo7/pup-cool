@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 321,
-  "sourceHash": "b85b9662a9d8d25f2e22cf5fbdb78d855865d0ab410e54fe5a37c7c14f10ffcf",
+  "buildNumber": 330,
+  "sourceHash": "c800ca4f54d501da1116592f0b62ea3f85c67189c117a27998cc10e24f43d67e",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -43,6 +43,13 @@
           "order": 4,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/004-electronics_retention.py",
           "sha256": "6fc2e9db962ad5b815fa0cf58142c3e3ba5fe661599ad83992a7a0438bd5ba2e"
+        },
+        {
+          "id": "lower_back_service",
+          "target": "dog_shell",
+          "order": 5,
+          "path": "design/pup_cup_cooler/source/parts/dog_shell/005-lower_back_service.py",
+          "sha256": "301e03a0927efcd21c65377b5b7366dc4a994307e4d0ba26305904104660402d"
         }
       ],
       "dependencies": []
@@ -82,7 +89,7 @@
       "target": "dog_shell",
       "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "2bc6cd71171481df4d9c22ddf9286fa458c38b38e9e6ec74104cd7677946a1a4",
+      "shapeHash": "e19607fdad1a264abd717808fe13134da0a822fcba1ed614d043cc0d7dc423b9",
       "transform": {
         "positionMm": [
           0,
@@ -108,7 +115,7 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "af83dc6421640fafc2a28b98467c7291855946735c24f5888decfefb1eee1fad",
+      "shapeHash": "5c56598ceaef87582177564f2ba7cbe6ccd66ee7d4dd984d54ac161452422456",
       "transform": {
         "positionMm": [
           0,
@@ -134,7 +141,33 @@
       "target": "dog_shell",
       "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "21022b8e376fafbed98caff1edccae006e6753a605f13b9d28e185d3d50b8676",
+      "shapeHash": "382239e97bd8d3feab4f3165e73c569f089151e21a5147f5424611e4bda8333d",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lower_back_cover",
+      "target": "dog_shell",
+      "label": "Lower back cover",
+      "kind": "generated",
+      "shapeHash": "d5c7db90668d39677eda9783b45d8b8c541e418e2d6f1c59c92743463ccccc43",
       "transform": {
         "positionMm": [
           0,
@@ -252,7 +285,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-16T09:51:04.347Z",
+  "updatedAt": "2026-09-16T10:29:20.386Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -535,7 +568,24 @@
       "section_depth": 100,
       "section_height": 120,
       "section_path_rear_step": 8,
-      "section_path_lift": 8
+      "section_path_lift": 8,
+      "lower_cover_width": 25.5,
+      "lower_cover_height": 40,
+      "lower_cover_center_z": -9.5,
+      "lower_cover_corner_radius": 3.5,
+      "lower_cover_perimeter_gap": 0.25,
+      "lower_cover_capture_depth": 28,
+      "lower_cover_cut_depth": 38,
+      "lower_cover_tongue_width": 5,
+      "lower_cover_tongue_depth": 3,
+      "lower_cover_tongue_height": 1.2,
+      "lower_cover_tongue_spacing": 13,
+      "lower_cover_latch_width": 5,
+      "lower_cover_latch_arm_length": 8,
+      "lower_cover_latch_arm_thickness": 0.9,
+      "lower_cover_latch_undercut": 0.45,
+      "lower_cover_latch_clearance": 0.25,
+      "path_check_step": 2
     },
     "imports": {},
     "fan_mount": {
