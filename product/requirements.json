@@ -349,7 +349,23 @@
         "acceptance": "正背面无横向腰带折痕，左右侧胸腹—下腹—臀部连续，无环缝、硬折线或夸张圆臀"
       },
       "source": "user"
+    },
+    "uploaded_style_reference": {
+      "value": {
+        "image": "product/references/uploads/20260915T151937199Z-1-exec-9e7f27cc-754e-400e-a5d5-46f8420d4319.png",
+        "intent": "采用用户上传图片中的小狗造型作为新的外观参考"
+      },
+      "source": "user"
+    },
+    "uploaded_style_interpretation": {
+      "value": "参考图可见：奶油色大圆头与身体、棕色长垂耳和短尾、黑色小圆眼、深棕色圆鼻、浅色凸起口鼻区、短胖前爪搭沿、胸腹至臀部饱满连续。先以这些视觉特征作为造型草案；不从图片推断精确尺寸或内部可行性，不自动替换既有功能接口与挂杯结构。",
+      "source": "default"
     }
   },
-  "open_questions": []
+  "open_questions": [
+    {
+      "id": "reference_interface_scope",
+      "question": "参考图中的圆形嘴孔、背部竖排格栅和腹前夹片是否也采用，还是仅采用小狗外形并保留现有风口及夹持结构？"
+    }
+  ]
 }

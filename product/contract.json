@@ -37,6 +37,12 @@
       "source": "existing_workspace",
       "description": "80 mm标称马克杯场景基准，用于观察小狗相对杯沿的位置；不承担产品夹持功能，也不进入产品制造STEP",
       "path": "design/reference_mug"
+    },
+    {
+      "id": "uploaded_puppy_style",
+      "source": "user_requested",
+      "description": "用户指定的新造型参考；功能开口及夹持结构的采用范围待确认，不从渲染图推断尺寸。",
+      "path": "product/references/uploads/20260915T151937199Z-1-exec-9e7f27cc-754e-400e-a5d5-46f8420d4319.png"
     }
   ],
   "assembly_story": {
@@ -65,7 +71,8 @@
           "electronics_pack"
         ],
         "reference_ids": [
-          "nekojita_fufu"
+          "nekojita_fufu",
+          "uploaded_puppy_style"
         ]
       },
       {

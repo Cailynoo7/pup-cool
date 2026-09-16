@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "ready_for_cad",
   "bom_ready": true,
-  "requirements_digest": "4b0701bf8730c732b1ca6a9fec8dff0e45f0637c0da05d070b90356ab1a100aa",
+  "requirements_digest": "4cf8e5d6140b3df934fda7581707665d4a5e50645e3587ee19df0e563147e6c6",
   "items": [
     {
       "id": "fan",
@@ -415,5 +415,17 @@
     "source": "user"
   },
   "candidate_review": "product/pwm-blower-screening.json",
-  "hardware_interfaces_ready": true
+  "hardware_interfaces_ready": true,
+  "reference_style_review": {
+    "status": "pending_product_scope",
+    "reference": "product/references/uploads/20260915T151937199Z-1-exec-9e7f27cc-754e-400e-a5d5-46f8420d4319.png",
+    "baseline_build": 306,
+    "parts_impact": "当前不更换任何采购件或修改其尺寸与数量；圆嘴孔、背部格栅及新增夹片的采用范围尚待用户确定。原BOM就绪状态仅适用于现有接口，不证明新参考造型已适配内部硬件。",
+    "affected_roles_if_interfaces_change": [
+      "air_mover",
+      "cup_grip",
+      "user_control"
+    ],
+    "unverified": "新造型下的风道、壳体壁厚、夹持接触和装配空间尚未验证。"
+  }
 }
