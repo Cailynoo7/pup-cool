@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 495,
-  "sourceHash": "90e163de045b9e8471dd1fcbd10976f6e0d863be99d1ae383f4d5b904d05de3d",
+  "buildNumber": 496,
+  "sourceHash": "0d5d18d7fc698aa8a5a2d233ac447fb45fe8d363ec8ab7293b0c6b90127ccdd8",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -49,7 +49,7 @@
           "target": "dog_shell",
           "order": 5,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/005-lower_back_service.py",
-          "sha256": "26491258bbe6ad6cc56ad79276e28aeb907f70a038cbb74b28e8943d667e6dcc"
+          "sha256": "bf4c342603ac7a3afa2bd2e4b7a42457237b465a426fcd6cafd99c952d6adfa9"
         }
       ],
       "dependencies": []
@@ -131,7 +131,7 @@
       "target": "dog_shell",
       "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "8db1ac602f0e300a0fadc32fc8862db93b80b986bc52471202528d06ba397852",
+      "shapeHash": "65323701fd70260d13ff12af3b86561f9b2a7bf3883ab2e456781b1c28e1b316",
       "transform": {
         "positionMm": [
           0,
@@ -207,9 +207,9 @@
     {
       "id": "lower_back_cover",
       "target": "dog_shell",
-      "label": "Lower back cover",
+      "label": "Lower back cover with tail",
       "kind": "generated",
-      "shapeHash": "30ee843759f192eb4b9e0fd198772eb0e888dcf5fa699fee616f0c2218a914f5",
+      "shapeHash": "d9907d5b3513122cc1494562b5ce9308616b978839be46e9f3fa1c591f436f4a",
       "transform": {
         "positionMm": [
           0,
@@ -535,7 +535,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-17T08:46:29.834Z",
+  "updatedAt": "2026-09-17T09:11:38.782Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,

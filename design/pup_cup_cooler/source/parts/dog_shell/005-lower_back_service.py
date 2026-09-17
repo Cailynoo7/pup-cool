@@ -1,4 +1,4 @@
-# Lower-back removable electronics cover with a centered recessed cartridge seat.
+# Lower-back removable electronics cover with the complete original tail.
 lower_cover_width=param('lower_cover_width',27.0)
 lower_cover_height=param('lower_cover_height',42.0)
 lower_cover_center_z=param('lower_cover_center_z',-7.5)
@@ -35,6 +35,10 @@ lower_cover_capture=extrude(lower_plane*lower_cover_profile,amount=lower_cover_c
 lower_opening_tool=extrude(lower_plane*lower_open_profile,amount=lower_cover_cut_depth)
 lower_back_cover=retained_shell.intersect(lower_cover_capture)
 lower_service_shell=retained_shell-lower_opening_tool
+# The perimeter gap crossed the fused tail root and visually removed a slice.
+# Assign the complete original tail to the removable cover and remove that same volume from the fixed shell.
+lower_back_cover=lower_back_cover+tail
+lower_service_shell=lower_service_shell-tail
 assert lower_back_cover and lower_back_cover.is_valid and len(lower_back_cover.solids())==1
 assert lower_service_shell.is_valid and len(lower_service_shell.solids())==1
 lower_inner_y=LOWER_REAR_TOOL_Y-lower_cover_capture_depth
@@ -89,4 +93,4 @@ print('LOWER_BACK_PATH','BATTERY',battery_path_hits,'PCB',pcb_path_hits,'USB',us
 retained_shell=lower_service_shell
 service_shell.wrapped=lower_service_shell.wrapped
 shell.wrapped=lower_service_shell.wrapped
-publish('lower_back_cover',contact_mount*lower_back_cover,'Lower back cover')
+publish('lower_back_cover',contact_mount*lower_back_cover,'Lower back cover with tail')
