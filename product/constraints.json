@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "build494_60_to_100mm_cup_rim_fit_verified",
+  "status": "build495_hands_feet_restored_cup_fit_pending",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -20,31 +20,23 @@
     ],
     "max_intrusion_mm": 12,
     "paw_center_spacing_mm": 27,
-    "compliant_pad_travel_mm": 0.8,
+    "compliant_pad_travel_mm": 2.0,
     "cad_validation": {
-      "build": 494,
-      "tested_inner_diameters_mm": [
+      "status": "superseded",
+      "current_build": 495,
+      "reason": "Build494 cup-fit geometry changed frozen forepaw and hind-foot solids; user required the original hand and foot geometry restored.",
+      "hands_feet_geometry_unchanged": true,
+      "diameter_range_pending_revalidation_mm": [
         60,
-        70,
-        80,
-        90,
         100
       ],
-      "tested_rim_thicknesses_mm": [
+      "rim_thickness_pending_revalidation_mm": [
         2.5,
         5.0
       ],
-      "rigid_overlap_mm3": 0,
-      "maximum_intrusion_mm": 10.911598,
-      "grip_geometry": "central TPU inverted-U saddle plus two conformal paw pads; hidden analytic forepaw and hind-foot reliefs",
-      "reference_mug_unchanged": true,
-      "validation_report": "product/cup-rim-fit-validation-build494.json",
-      "grip_shell_overlap_mm3": 0,
-      "grip_position_offset_mm": [
-        0,
-        0,
-        1.5
-      ]
+      "max_intrusion_requirement_mm": 12,
+      "prior_report": "product/cup-rim-fit-validation-build494.json",
+      "prior_report_applicability": "historical_only_not_valid_for_build495"
     },
     "hind_support": {
       "source": "user",

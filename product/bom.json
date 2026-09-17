@@ -387,14 +387,14 @@
     {
       "id": "grip_pads",
       "role": "cup_grip",
-      "name": "三件式TPU杯缘夹持套件",
-      "description": "Build494定型的可拆洗柔性接触套件：中央倒U形腹前鞍夹1件和左右贴形爪垫各1件；配合隐藏解析避让面覆盖60–100 mm杯口和2.5–5.0 mm杯沿。",
+      "name": "杯缘柔性接触件（待重新定型）",
+      "description": "Build494三件式套件已从Build495移除，因为其避让结构改变了冻结的前爪和后脚几何。后续接触件必须独立安装且不得在手脚上增加槽、台阶、垫片或分件细节。",
       "designators": [],
       "quantity": 1,
       "supplier": "Custom molded/printed part",
       "manufacturer": "Custom design",
       "part_number": "PUP-RIM-GRIP-3PC",
-      "procurement_status": "external_procurement_required",
+      "procurement_status": "unresolved",
       "stock": "n/a",
       "source": "default",
       "assembly": {
@@ -403,34 +403,20 @@
       },
       "required_user_evidence": [],
       "supply_risk": "食品接触与耐清洁材料需量产认证",
-      "selection_reason": "在不移动前爪、后脚、参考杯或挂杯姿态的前提下，以中央柔性鞍夹和双爪垫吸收杯沿厚度与曲率变化；Build494十组边界STEP验证全部通过。",
+      "selection_reason": "保留杯缘柔性接触材料角色，但具体结构需在手脚几何完全不变的条件下重新设计并验证。",
       "cad_relevance": {
-        "assembly_interface_status": "resolved_and_verified_in_build494",
-        "set_contents": [
-          "central_inverted_u_saddle",
-          "left_conformal_paw_pad",
-          "right_conformal_paw_pad"
-        ],
-        "slot_capacity_mm": 5.2,
-        "tested_inner_diameters_mm": [
+        "assembly_interface_status": "unresolved_after_build495_visual_restore",
+        "hands_feet_geometry_unchanged_required": true,
+        "target_diameter_range_mm": [
           60,
-          70,
-          80,
-          90,
           100
         ],
-        "tested_rim_thicknesses_mm": [
+        "target_rim_thickness_range_mm": [
           2.5,
           5.0
         ],
-        "maximum_intrusion_mm": 10.911598,
-        "validation_report": "product/cup-rim-fit-validation-build494.json",
-        "shell_overlap_mm3": 0,
-        "position_offset_mm": [
-          0,
-          0,
-          1.5
-        ]
+        "maximum_intrusion_mm": 12,
+        "prior_build494_validation": "superseded"
       },
       "part_identity": "cef296e7e72ee944"
     },
@@ -474,6 +460,12 @@
     }
   ],
   "unresolved_items": [
+    {
+      "id": "reference_clip_interface",
+      "role": "cup_grip",
+      "owner": "hardware",
+      "description": "在前爪、后脚、参考杯和挂杯姿态完全不变的条件下，重新确定60–100 mm杯径及2.5–5.0 mm杯沿的独立夹持接口。"
+    },
     {
       "id": "reference_air_path_interface",
       "role": "air_mover",

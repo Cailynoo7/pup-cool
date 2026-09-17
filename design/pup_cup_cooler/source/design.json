@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 494,
-  "sourceHash": "5e2fe4ce52638b292cacb371b7aa99fe79d52ac7c96d515c14ba53d402b653af",
+  "buildNumber": 495,
+  "sourceHash": "90e163de045b9e8471dd1fcbd10976f6e0d863be99d1ae383f4d5b904d05de3d",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -50,13 +50,6 @@
           "order": 5,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/005-lower_back_service.py",
           "sha256": "26491258bbe6ad6cc56ad79276e28aeb907f70a038cbb74b28e8943d667e6dcc"
-        },
-        {
-          "id": "cup_rim_fit",
-          "target": "dog_shell",
-          "order": 6,
-          "path": "design/pup_cup_cooler/source/parts/dog_shell/006-cup_rim_fit.py",
-          "sha256": "f26680178c6ec07c71523227b3f8f62d38f21d3379bcc0874ac7bfa39eda6eb6"
         }
       ],
       "dependencies": []
@@ -134,16 +127,42 @@
   ],
   "objects": [
     {
-      "id": "cup_rim_grip",
+      "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Compact TPU rim set",
+      "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "51ae6409941f2faf892492e0d5ec5bf0ea7ed2822758c17607d7a5a0a8dd13f7",
+      "shapeHash": "8db1ac602f0e300a0fadc32fc8862db93b80b986bc52471202528d06ba397852",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "rear_cover",
+      "target": "dog_shell",
+      "label": "Rear cover",
+      "kind": "generated",
+      "shapeHash": "5c56598ceaef87582177564f2ba7cbe6ccd66ee7d4dd984d54ac161452422456",
       "transform": {
         "positionMm": [
           0,
           0,
-          1.5
+          0
         ],
         "rotationDeg": [
           0,
@@ -164,7 +183,7 @@
       "target": "dog_shell",
       "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "3bd2dce4f923db2ce8d3b99e2679d165c374ac8aa6c975f85f189c004f89c65f",
+      "shapeHash": "382239e97bd8d3feab4f3165e73c569f089151e21a5147f5424611e4bda8333d",
       "transform": {
         "positionMm": [
           0,
@@ -190,7 +209,7 @@
       "target": "dog_shell",
       "label": "Lower back cover",
       "kind": "generated",
-      "shapeHash": "9642b7aa1bc246df52eb7d86da3753ca536dc3c95852666b90917a1cb8be4270",
+      "shapeHash": "30ee843759f192eb4b9e0fd198772eb0e888dcf5fa699fee616f0c2218a914f5",
       "transform": {
         "positionMm": [
           0,
@@ -199,58 +218,6 @@
         ],
         "rotationDeg": [
           0,
-          0,
-          0
-        ],
-        "rotationOrder": "XYZ",
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "datums": []
-    },
-    {
-      "id": "rear_cover",
-      "target": "dog_shell",
-      "label": "Rear cover",
-      "kind": "generated",
-      "shapeHash": "a9df5b3a68eb520c61022177b67aa6be8b20e2171cb5a63bff7c61ce8b1dc3a9",
-      "transform": {
-        "positionMm": [
-          0,
-          0,
-          0
-        ],
-        "rotationDeg": [
-          0,
-          0,
-          0
-        ],
-        "rotationOrder": "XYZ",
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "datums": []
-    },
-    {
-      "id": "rigid_shell",
-      "target": "dog_shell",
-      "label": "Universal rim-clearance shell",
-      "kind": "generated",
-      "shapeHash": "271eacd58f5a58ed40877b47208946d9a38a28319ea95ab463dcc0561b603a93",
-      "transform": {
-        "positionMm": [
-          0,
-          1.4168190507046061,
-          3.131276117980878
-        ],
-        "rotationDeg": [
-          24.857483337642385,
           0,
           0
         ],
@@ -568,7 +535,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-17T05:59:55.985Z",
+  "updatedAt": "2026-09-17T08:46:29.834Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
