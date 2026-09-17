@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 453,
-  "sourceHash": "17dfb555d9e48cf173b39874e4681f15de05aa93c8cf44df0a7a5f6c8549a16c",
+  "buildNumber": 487,
+  "sourceHash": "18239d36b8411e96ab63535dc186e381f03ffb3366815dd845514b3c15a19107",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -49,7 +49,7 @@
           "target": "dog_shell",
           "order": 5,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/005-lower_back_service.py",
-          "sha256": "03676abd896b4ada87cf844be4af76b316a00a9590a31237d71979aaf7b29a3c"
+          "sha256": "26491258bbe6ad6cc56ad79276e28aeb907f70a038cbb74b28e8943d667e6dcc"
         }
       ],
       "dependencies": []
@@ -91,7 +91,7 @@
           "target": "button_cartridge",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/button_cartridge/000-button_cartridge.py",
-          "sha256": "ac588a6b040b30a0665553719682f2d247212fb3a77e343083665e55cbf7ea93"
+          "sha256": "d46eab4caaa0cb2268db62d9d15a6f044723f256961997bd07b0a28157c12683"
         }
       ],
       "dependencies": []
@@ -105,7 +105,21 @@
           "target": "control_board_assembly",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/control_board_assembly/000-control_board_assembly.py",
-          "sha256": "2064acedbf2bc53dd8c701edcf6394fce914f88d837225a368b9b21a5f3cfac9"
+          "sha256": "50215eb0ff416bcf98fc4d65a973c999900a48c5315a751d3edbc480006adea5"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "battery_pack",
+      "label": "battery_pack",
+      "cells": [
+        {
+          "id": "battery_pack",
+          "target": "battery_pack",
+          "order": 0,
+          "path": "design/pup_cup_cooler/source/parts/battery_pack/000-battery_pack.py",
+          "sha256": "af50cf8db914b2a84d9e120b8b0c87a37641e480a634c1786728ad2733aec6ef"
         }
       ],
       "dependencies": []
@@ -143,7 +157,7 @@
       "target": "dog_shell",
       "label": "Lower back cover",
       "kind": "generated",
-      "shapeHash": "d82d3332aa83b855686adb6da31c1be6f3a9ada9ac95f8ea061da2bf2b600a24",
+      "shapeHash": "9642b7aa1bc246df52eb7d86da3753ca536dc3c95852666b90917a1cb8be4270",
       "transform": {
         "positionMm": [
           0,
@@ -195,7 +209,7 @@
       "target": "dog_shell",
       "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "e19607fdad1a264abd717808fe13134da0a822fcba1ed614d043cc0d7dc423b9",
+      "shapeHash": "8db1ac602f0e300a0fadc32fc8862db93b80b986bc52471202528d06ba397852",
       "transform": {
         "positionMm": [
           0,
@@ -299,12 +313,12 @@
       "target": "button_cartridge",
       "label": "Centered back button",
       "kind": "generated",
-      "shapeHash": "534b475aba70741b356150b01f5baaf5805693cfc78265d100df425e45add40c",
+      "shapeHash": "0cd2ce51393db0b63bf34f58e3fd9fe06b8ce3381987fd79b38f2948d675fa1f",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507048,
-          3.13127611798063
+          1.4168190507046061,
+          3.131276117980878
         ],
         "rotationDeg": [
           24.857483337642385,
@@ -351,12 +365,12 @@
       "target": "button_cartridge",
       "label": "T-drive clip",
       "kind": "generated",
-      "shapeHash": "4a43e7d2bde23e66f4f394bbccd2a795f0948e09d835b5db5b5095b74feef49d",
+      "shapeHash": "279f3493256cfb705ae176ffc8c20c946d40ea8f63f4a4cc2138c80ebc336356",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507048,
-          3.13127611798063
+          1.4168190507046061,
+          3.131276117980878
         ],
         "rotationDeg": [
           24.857483337642385,
@@ -403,12 +417,12 @@
       "target": "control_board_assembly",
       "label": "Switch actuator",
       "kind": "generated",
-      "shapeHash": "6fa72fe18c444f4b6344293f72ebdebc9010a4d94dcb173a60bd6ab4b1af334a",
+      "shapeHash": "112df7ba78dbbd1338c67ba7f854ecfdc782397f0bb70fca917a3d1ac8fbbc6d",
       "transform": {
         "positionMm": [
           0,
-          1.4168190507048,
-          3.13127611798063
+          1.4168190507046061,
+          3.131276117980878
         ],
         "rotationDeg": [
           24.857483337642385,
@@ -449,6 +463,58 @@
         ]
       },
       "datums": []
+    },
+    {
+      "id": "usb_c_receptacle",
+      "target": "control_board_assembly",
+      "label": "TYPE-C-31-M-12 USB-C receptacle",
+      "kind": "generated",
+      "shapeHash": "02c1a6d0eb789268c62e7c68262dde4b7de9fe827dd422c2578ca661f19861a0",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "battery_pack",
+      "target": "battery_pack",
+      "label": "Battery pack",
+      "kind": "generated",
+      "shapeHash": "d50e1621dd366e721a44c8514be30773a5863c2a19f2faee8c043633dfc1b4ad",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
     }
   ],
   "assets": [
@@ -469,7 +535,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-16T14:16:42.713Z",
+  "updatedAt": "2026-09-17T03:30:24.173Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -792,7 +858,10 @@
       "button_cartridge_recess_width": 11.8,
       "button_cartridge_recess_height": 11.8,
       "button_cartridge_recess_radius": 2.2,
-      "button_cartridge_recess_floor_y": 28
+      "button_cartridge_recess_floor_y": 28,
+      "lower_cover_latch_x": 8,
+      "usb_extraction_clearance": 0.2,
+      "usb_extraction_travel": 24
     },
     "imports": {},
     "fan_mount": {
@@ -860,7 +929,8 @@
       "drive_arm_root_start_x": 1.2,
       "drive_arm_tip_start_x": 3.75,
       "drive_arm_tip_end_x": 4.55,
-      "drive_arm_root_clear_x": 1.9
+      "drive_arm_root_clear_x": 1.9,
+      "drive_clip_battery_relief_x": -0.75
     },
     "control_board_assembly": {
       "control_board_center_x": 2.65,
@@ -871,7 +941,17 @@
       "control_board_notch_width": 6.5,
       "control_board_notch_inner_y": 23.9,
       "control_board_lower_rear_relief_inner_y": 18.8,
-      "control_board_lower_rear_relief_top_z": -19
+      "control_board_lower_rear_relief_top_z": -19,
+      "usb_c_center_x": 0,
+      "usb_c_center_y": 20.2,
+      "usb_c_board_edge_gap": 1.55
+    },
+    "battery_pack": {
+      "battery_pack_center_x": -5,
+      "battery_pack_center_y": 16.5,
+      "battery_pack_center_z": -8,
+      "battery_pack_pitch_deg": -5,
+      "battery_pack_edge_radius": 3
     }
   }
 }

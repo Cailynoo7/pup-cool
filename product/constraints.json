@@ -81,13 +81,13 @@
       "y_width": 17.0,
       "z_length": 36.0
     },
-    "orientation": "Build186 center (-7.5,10.5,-11) mm, pitch -20 deg; pouch thin axis left-right",
+    "orientation": "Build486 center (-5,16.5,-8) mm, pitch -5 deg; pouch thin axis left-right",
     "nominal_voltage_v": 3.7,
     "capacity_mah": 400,
     "protection": "pack-integrated overcharge, overdischarge, overcurrent and short-circuit protection",
     "maximum_charge_current_a": 0.4,
     "maximum_continuous_discharge_a": 0.6,
-    "envelope_status": "Build227 CAD fit verified without changing the Build186 rigid-shell geometry",
+    "envelope_status": "Build486 frozen 7.8×17×36 mm battery entity installed and 0/8/16/24/32 mm extraction path verified without exterior shell growth",
     "lead_corridor_mm": {
       "minimum_section": [
         4,
@@ -177,7 +177,7 @@
       "location": "lowest_butt_surface",
       "input": "5V, source capability >=1A",
       "default_charge_current_a": 0.4,
-      "current_cad_status": "shell cutout retained; connector body and PCB not modeled in Build262"
+      "current_cad_status": "Build486 TYPE-C-31-M-12 body, dielectric insert and tongue modeled; original 9.2×3.6 mm cutout retained; static fit and 0/8/16/24/32 mm board-assembly extraction verified"
     },
     "mechanical_contract": {
       "outline_mm": [
@@ -240,7 +240,7 @@
       "wiring_keepouts": {
         "fan_leads": "沿侧壁走线，避开风机两侧进气静压区",
         "battery_leads": "4×4 mm最小通道，25 mm维修余量",
-        "service_extraction": "先沿世界+Y取下下背盖及随盖按钮卡匣，再将控制板、EVQP7A01P和JST PH插头沿24.857°导轨局部+Y抽出；Build453流程在0/8/16/24/32 mm位置验证无干涉"
+        "service_extraction": "先沿世界+Y取下下背盖及随盖按钮卡匣，再沿24.857°导轨局部+Y抽出电池或控制板、EVQP7A01P、TYPE-C-31-M-12和JST PH总成；Build486电池与PCB+USB真实实体在0/8/16/24/32 mm位置验证无干涉"
       },
       "outline_features": {
         "button_edge_notch": {

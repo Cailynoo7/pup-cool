@@ -32,6 +32,7 @@ drive_clip_outer_height=param('drive_clip_outer_height',4.6)
 drive_clip_inner_width=param('drive_clip_inner_width',3.2)
 drive_clip_inner_height=param('drive_clip_inner_height',2.6)
 drive_clip_thickness=param('drive_clip_thickness',0.8)
+drive_clip_battery_relief_x=param('drive_clip_battery_relief_x',-0.75)
 drive_arm_thickness=param('drive_arm_thickness',1.0)
 drive_arm_root_height=param('drive_arm_root_height',3.0)
 drive_arm_tip_height=param('drive_arm_tip_height',1.7)
@@ -49,7 +50,6 @@ guide_outer=Pos(cartridge_x,flange_inner_y-cartridge_sleeve_length/2,cartridge_z
 guide_inner=Pos(cartridge_x,flange_inner_y-cartridge_sleeve_length/2,cartridge_z)*Box(cartridge_guide_bore_width,cartridge_sleeve_length+0.4,cartridge_guide_bore_height)
 keyed_guide=guide_outer-guide_inner
 button_guide=flange+keyed_guide
-# Top/bottom cantilever clips leave the +X side clear for the T-drive arm.
 arm_center_y=flange_inner_y-cartridge_clip_arm_length/2
 for sz in (-1,1):
  arm_z=cartridge_z+sz*cartridge_clip_spacing/2
@@ -76,9 +76,9 @@ clip_center_y=stem_tip_y+drive_clip_thickness/2
 clip_outer=Pos(cartridge_x,clip_center_y,cartridge_z)*Box(drive_clip_outer_width,drive_clip_thickness,drive_clip_outer_height)
 clip_inner=Pos(cartridge_x,clip_center_y,cartridge_z)*Box(drive_clip_inner_width,drive_clip_thickness+0.2,drive_clip_inner_height)
 button_retainer=clip_outer-clip_inner
+# Full-height -X service opening clears the frozen battery envelope.
 clip_left_edge=cartridge_x-drive_clip_outer_width/2
-clip_inner_left=cartridge_x-drive_clip_inner_width/2
-entry_slot=Pos((clip_left_edge+clip_inner_left)/2,clip_center_y,cartridge_z)*Box(clip_inner_left-clip_left_edge+0.1,drive_clip_thickness+0.3,drive_clip_inner_height)
+entry_slot=Pos((clip_left_edge+drive_clip_battery_relief_x)/2,clip_center_y,cartridge_z)*Box(drive_clip_battery_relief_x-clip_left_edge+0.1,drive_clip_thickness+0.3,drive_clip_outer_height+0.2)
 button_retainer=button_retainer-entry_slot
 arm_center_y=stem_tip_y+drive_arm_thickness/2
 root_arm=Pos((drive_arm_root_clear_x+drive_arm_tip_start_x)/2,arm_center_y,cartridge_z)*Box(drive_arm_tip_start_x-drive_arm_root_clear_x,drive_arm_thickness,drive_arm_root_height)
@@ -89,11 +89,12 @@ assert button_slider_width+0.4<=cartridge_guide_bore_width
 assert button_slider_height+0.4<=cartridge_guide_bore_height
 assert button_slider_neck_width<drive_clip_inner_width
 assert button_slider_neck_height<drive_clip_inner_height
+assert drive_clip_battery_relief_x<0
 assert drive_arm_root_clear_x>button_slider_width/2-0.15
 assert button_pretravel_gap<button_travel
 assert button_cap_surface_gap>button_travel
 print('CENTERED_BUTTON','X',cartridge_x,'CAP',button_cap_diameter,'SLIDER',button_slider_width,button_slider_height,'GUIDE_BORE',cartridge_guide_bore_width,cartridge_guide_bore_height)
-print('T_DRIVE','FACE_Y',stem_tip_y,'SWITCH_Y',button_switch_face_y,'PRETRAVEL',button_pretravel_gap,'TIP_X',drive_arm_tip_start_x,drive_arm_tip_end_x,'TIP_Z',drive_arm_tip_height,'TRAVEL',button_travel)
+print('T_DRIVE','FACE_Y',stem_tip_y,'SWITCH_Y',button_switch_face_y,'PRETRAVEL',button_pretravel_gap,'TIP_X',drive_arm_tip_start_x,drive_arm_tip_end_x,'TIP_Z',drive_arm_tip_height,'TRAVEL',button_travel,'BATTERY_RELIEF_X',drive_clip_battery_relief_x)
 publish('button_guide',button_guide,'Keyed button guide')
 publish('back_button',back_button,'Centered back button')
 publish('button_retainer',button_retainer,'T-drive clip')

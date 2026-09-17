@@ -10,6 +10,7 @@ lower_cover_tongue_width=param('lower_cover_tongue_width',5.0)
 lower_cover_tongue_depth=param('lower_cover_tongue_depth',3.0)
 lower_cover_tongue_height=param('lower_cover_tongue_height',1.2)
 lower_cover_tongue_spacing=param('lower_cover_tongue_spacing',14.0)
+lower_cover_latch_x=param('lower_cover_latch_x',8.0)
 lower_cover_latch_width=param('lower_cover_latch_width',5.0)
 lower_cover_latch_arm_length=param('lower_cover_latch_arm_length',8.0)
 lower_cover_latch_arm_thickness=param('lower_cover_latch_arm_thickness',0.9)
@@ -24,6 +25,8 @@ button_cartridge_recess_width=param('button_cartridge_recess_width',11.8)
 button_cartridge_recess_height=param('button_cartridge_recess_height',11.8)
 button_cartridge_recess_radius=param('button_cartridge_recess_radius',2.2)
 button_cartridge_recess_floor_y=param('button_cartridge_recess_floor_y',28.0)
+usb_extraction_clearance=param('usb_extraction_clearance',0.2)
+usb_extraction_travel=param('usb_extraction_travel',24.0)
 LOWER_REAR_TOOL_Y=50.0
 lower_plane=Plane(origin=(0,LOWER_REAR_TOOL_Y,lower_cover_center_z),x_dir=(1,0,0),z_dir=(0,-1,0))
 lower_cover_profile=RectangleRounded(lower_cover_width,lower_cover_height,lower_cover_corner_radius)
@@ -42,16 +45,26 @@ for x in (-lower_cover_tongue_spacing/2,lower_cover_tongue_spacing/2):
  lower_back_cover=lower_back_cover+tongue
  lower_service_shell=lower_service_shell-pocket
 lower_bottom_z=lower_cover_center_z-lower_cover_height/2+1.8
-latch_root=Pos(0,lower_inner_y+0.5,lower_bottom_z+6.8)*Box(lower_cover_latch_width,1.2,1.4)
-latch_arm=Pos(0,lower_inner_y-0.15,lower_bottom_z+3.4)*Box(lower_cover_latch_width,lower_cover_latch_arm_thickness,lower_cover_latch_arm_length)
-latch_hook=Pos(0,lower_inner_y-0.80,lower_bottom_z)*Box(lower_cover_latch_width,lower_cover_latch_undercut,1.2)
+latch_root=Pos(lower_cover_latch_x,lower_inner_y+0.5,lower_bottom_z+6.8)*Box(lower_cover_latch_width,1.2,1.4)
+latch_arm=Pos(lower_cover_latch_x,lower_inner_y-0.15,lower_bottom_z+3.4)*Box(lower_cover_latch_width,lower_cover_latch_arm_thickness,lower_cover_latch_arm_length)
+latch_hook=Pos(lower_cover_latch_x,lower_inner_y-0.80,lower_bottom_z)*Box(lower_cover_latch_width,lower_cover_latch_undercut,1.2)
 lower_back_cover=lower_back_cover+latch_root+latch_arm+latch_hook
-lower_latch_pocket=Pos(0,lower_inner_y-0.80,lower_bottom_z)*Box(lower_cover_latch_width+2*lower_cover_latch_clearance,lower_cover_latch_undercut+2*lower_cover_latch_clearance,1.2+2*lower_cover_latch_clearance)
+lower_latch_pocket=Pos(lower_cover_latch_x,lower_inner_y-0.80,lower_bottom_z)*Box(lower_cover_latch_width+2*lower_cover_latch_clearance,lower_cover_latch_undercut+2*lower_cover_latch_clearance,1.2+2*lower_cover_latch_clearance)
 lower_service_shell=lower_service_shell-lower_latch_pocket
 assert lower_cover_latch_arm_length/lower_cover_latch_arm_thickness>=6
+assert lower_cover_latch_x+lower_cover_latch_width/2<lower_cover_width/2
 battery_loading_void=battery_frame*Box(BATTERY_T+0.6,BATTERY_W+0.6,BATTERY_L+0.6)
 pcb_loading_void=pcb_frame*Box(PCB_STOCK+0.4,PCB_W+0.6,PCB_L+0.6)
-lower_service_shell=lower_service_shell-battery_loading_void-pcb_loading_void
+cover_loading_relief=battery_loading_void+pcb_loading_void
+cover_relief_removed=volume_of(lower_back_cover.intersect(cover_loading_relief))
+lower_back_cover=lower_back_cover-cover_loading_relief
+lower_service_shell=lower_service_shell-cover_loading_relief
+# TYPE-C-31-M-12 extraction corridor: purchased envelope swept along PCB local +Y.
+USB_BODY_X=9.0; USB_BODY_Y=3.2; USB_BODY_Z=7.35
+USB_CENTER_X=0.0; USB_CENTER_Y=20.2; USB_CENTER_Z=-30.725
+usb_extraction_void=Pos(USB_CENTER_X,USB_CENTER_Y+usb_extraction_travel/2,USB_CENTER_Z)*rounded(USB_BODY_X+2*usb_extraction_clearance,USB_BODY_Y+usb_extraction_travel+2*usb_extraction_clearance,USB_BODY_Z+2*usb_extraction_clearance,0.8)
+usb_sweep_removed=volume_of(lower_service_shell.intersect(usb_extraction_void))
+lower_service_shell=lower_service_shell-usb_extraction_void
 seat_plane=Plane(origin=(button_cartridge_x,52.0,button_cartridge_z),x_dir=(1,0,0),z_dir=(0,-1,0))
 seat_profile=RectangleRounded(button_cartridge_recess_width,button_cartridge_recess_height,button_cartridge_recess_radius)
 seat_cut=extrude(seat_plane*seat_profile,amount=52.0-button_cartridge_recess_floor_y)
@@ -67,8 +80,12 @@ def straight_path_max_hit(part):
  return max(hits),hits
 battery_path_max,battery_path_hits=straight_path_max_hit(battery_part)
 pcb_path_max,pcb_path_hits=straight_path_max_hit(pcb_part)
+usb_proxy=Pos(USB_CENTER_X,USB_CENTER_Y,USB_CENTER_Z)*rounded(USB_BODY_X,USB_BODY_Y,USB_BODY_Z,0.55)
+usb_path_max,usb_path_hits=straight_path_max_hit(usb_proxy)
+assert usb_path_max<0.001,('USB extraction path blocked',usb_path_hits)
 print('BUTTON_CARTRIDGE_SEAT','X',button_cartridge_x,'WINDOW',button_cartridge_window_width,button_cartridge_window_height,'RECESS',button_cartridge_recess_width,button_cartridge_recess_height,'FLOOR_Y',button_cartridge_recess_floor_y)
-print('LOWER_BACK_PATH','BATTERY',battery_path_hits,'PCB',pcb_path_hits)
+print('LOWER_BACK_LATCH','X',lower_cover_latch_x,'WIDTH',lower_cover_latch_width)
+print('LOWER_BACK_PATH','BATTERY',battery_path_hits,'PCB',pcb_path_hits,'USB',usb_path_hits,'USB_SWEEP_REMOVED_MM3',usb_sweep_removed,'COVER_RELIEF_MM3',cover_relief_removed)
 retained_shell=lower_service_shell
 service_shell.wrapped=lower_service_shell.wrapped
 shell.wrapped=lower_service_shell.wrapped

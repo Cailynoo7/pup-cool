@@ -91,7 +91,7 @@
       },
       "required_user_evidence": [],
       "supply_risk": "JST-PH插头极性必须在接入定制PCB前与板端丝印逐线核对；软包不得受尖角、螺钉或刚性卡扣挤压。供应商数据表允许最大400 mA充电和600 mA连续放电，因此控制板默认充电电流需由0.5 A降至不超过0.4 A。",
-      "selection_reason": "该电池曾在Build227的Build186外形内完成包络试装；Build275后续按用户侧视红线扩大外部躯干，但本轮未恢复电子腔，电池身份、尺寸、数量和接口不变。",
+      "selection_reason": "成品受保护软包满足冻结7.8×17×36 mm产品级机械包络；Build487已完成正式实体安装、静态间隙和0/8/16/24/32 mm维护抽出验证。",
       "cad_relevance": {
         "envelope_mm": {
           "x_thickness": 7.8,
@@ -99,8 +99,8 @@
           "z_length": 36.0
         },
         "location": "torso",
-        "orientation": "保持Build186电池中心(-7.5,10.5,-11) mm和X轴-20°姿态；薄面沿左右方向，长边沿躯干轴线",
-        "assembly_interface_status": "identity_and_envelope_unchanged; prior_build227_fit_evidence retained; electronics absent from build275",
+        "orientation": "Build486电池中心(-5,16.5,-8) mm和X轴-5°姿态；薄面沿左右方向，长边沿躯干轴线",
+        "assembly_interface_status": "Build486实体已安装；静态装配零干涉，沿24.857°导轨局部+Y的0/8/16/24/32 mm抽出路径已验证",
         "interface_draft": "product/assembly-interface-draft.json",
         "assembly_variant": {
           "value": "protected_pouch_pack_with_preinstalled_leads_and_disconnectable_jst_ph_plug",
@@ -125,9 +125,9 @@
         ],
         "mating_connector": "2-pin JST-PH plug; mates with BOM battery_connector C295747 after polarity verification",
         "fit_evidence": {
-          "cad_build": 227,
-          "main_pcb_clearance_mm": 5.8,
-          "rear_cover_clearance_mm": 7.3584,
+          "cad_build": 487,
+          "main_pcb_clearance_mm": 2.95,
+          "rear_cover_clearance_mm": 0.3,
           "rigid_shell_shape_hash": "bdd4be6d1cacf0992d4e308ab5291ba0bf1cb5aeff72e38be3384e871c81edd7"
         },
         "electrical_limits": {
@@ -143,12 +143,12 @@
         "source": "user"
       },
       "sourcing_report": "product/battery-pack-selection-2026-09-14.json",
-      "selection_status": "selected_and_cad_fit_verified_in_build227",
+      "selection_status": "selected_and_product_assembly_verified_in_build487",
       "mpn": "LIPO 801735",
       "supplier_part_number": "3898",
       "product_url": "https://www.adafruit.com/product/3898",
       "source_url": "https://www.adafruit.com/product/3898",
-      "datasheet_url": "https://cdn-shop.adafruit.com/product-files/3898/3898_datasheet.pdf",
+      "datasheet_url": "https://cdn-shop.adafruit.com/product-files/3898/3898_specsheet_LP801735_400mAh_3.7V_20161129.pdf",
       "alternatives": [
         "Adafruit 4237 350 mAh短线JST-PH软包，约32.5×25×5 mm；更薄但容量和允许充电电流更低",
         "SparkFun PRT-13851 400 mAh JST-PH软包；仅作第二采购来源，订购前复核尺寸与极性"
@@ -180,7 +180,7 @@
           "d": 16,
           "h": 5.5
         },
-        "location": "直立本体背部；Build275外轮廓已按红线扩张，但电子腔尚未恢复，板卡与底部端口安装仍待后续验证",
+        "location": "直立本体背部；Build486控制板、EVQP7A01P、TYPE-C-31-M-12和电池已完成静态装配及维护抽出验证",
         "assembly_interface_status": "resolved_for_cad_mechanical_reservation",
         "interface_draft": "product/assembly-interface-draft.json",
         "mechanical_contract": {
@@ -197,7 +197,7 @@
           ],
           "retention": "两条长边各留1.5 mm无器件压持带，由可拆内托架边缘压持；不预设安装孔",
           "ports": "USB-C C165948固定在臀底板边；Panasonic EVQP7A01P/C79167固定在后侧+X板面且保持X=2.65，X=0中央按钮经防转T形滑块驱动；JST PH C295747朝后盖维修区水平拔插",
-          "status": "mechanical_contract_resolved_with_build453_centered_keyed_t_drive",
+          "status": "mechanical_contract_resolved_with_build486_battery_usb_and_service_extraction",
           "charging_operation_note": "PCB阶段验证边充边用；在验证前原型默认充电时风机停止",
           "edge_retention": "长边压持仅用于无器件区；USB-C、侧按开关和JST PH插座所在板边设局部中断，不跨器件施压",
           "button_edge_notch_mm": {
@@ -262,7 +262,8 @@
           3.6
         ],
         "board_edge_projection_mm": 1.55,
-        "datasheet_path": "references/suppliers/c165948/c165948-datasheet.pdf"
+        "datasheet_path": "references/suppliers/c165948/c165948-datasheet.pdf",
+        "cad_status": "Build486 detailed mechanical body modeled; aligned to unchanged 9.2×3.6 mm shell cutout; 1.0 mm cover and 1.4 mm fixed-shell clearance; 0/8/16/24/32 mm extraction sweep verified"
       },
       "part_identity": "27ad0faa804fee10"
     },
