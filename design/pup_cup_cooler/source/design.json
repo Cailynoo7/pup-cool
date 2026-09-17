@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 496,
-  "sourceHash": "0d5d18d7fc698aa8a5a2d233ac447fb45fe8d363ec8ab7293b0c6b90127ccdd8",
+  "buildNumber": 498,
+  "sourceHash": "c2bffd27be8a60aa4658a6744d6de175f144b0ede2014167fdf12a68e8882bab",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -49,7 +49,7 @@
           "target": "dog_shell",
           "order": 5,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/005-lower_back_service.py",
-          "sha256": "bf4c342603ac7a3afa2bd2e4b7a42457237b465a426fcd6cafd99c952d6adfa9"
+          "sha256": "6bfbeaf3af4858259b1a8bf9622179ca0e6f4ee8fc39fc90dd88550a0dea2423"
         }
       ],
       "dependencies": []
@@ -207,9 +207,9 @@
     {
       "id": "lower_back_cover",
       "target": "dog_shell",
-      "label": "Lower back cover with tail",
+      "label": "Lower back cover with USB-C retainer",
       "kind": "generated",
-      "shapeHash": "d9907d5b3513122cc1494562b5ce9308616b978839be46e9f3fa1c591f436f4a",
+      "shapeHash": "e0dba80262f589c7352bd2d81b98c766ef17fa4d71a35cfb0c6850134a58e5ec",
       "transform": {
         "positionMm": [
           0,
@@ -417,7 +417,7 @@
       "target": "control_board_assembly",
       "label": "Switch actuator",
       "kind": "generated",
-      "shapeHash": "112df7ba78dbbd1338c67ba7f854ecfdc782397f0bb70fca917a3d1ac8fbbc6d",
+      "shapeHash": "964829eb059603e2758aa59232cc246ed6c9e733d51dadfc2323867225fea40f",
       "transform": {
         "positionMm": [
           0,
@@ -495,7 +495,7 @@
       "target": "battery_pack",
       "label": "Battery pack",
       "kind": "generated",
-      "shapeHash": "f8ca27e9c103b0eca18f675d24cc083090714e35c5c540f0d31f281bcfce2d12",
+      "shapeHash": "5c1f7474f6d54ed85e9417a8b553620f689392765feee1100d73296e5284052c",
       "transform": {
         "positionMm": [
           0,
@@ -535,7 +535,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-17T09:11:38.782Z",
+  "updatedAt": "2026-09-17T14:09:50.516Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -895,7 +895,12 @@
       "rim_grip_backing_depth": 5.5,
       "rim_grip_backing_height": 8,
       "rim_grip_lip_depth": 2.2,
-      "rim_grip_lip_height": 2.4
+      "rim_grip_lip_height": 2.4,
+      "usb_retainer_clearance": 0.2,
+      "usb_retainer_wall": 1.2,
+      "usb_retainer_width": 3.8,
+      "usb_retainer_back_depth": 1.6,
+      "usb_retainer_stop_depth": 3.8
     },
     "imports": {},
     "fan_mount": {

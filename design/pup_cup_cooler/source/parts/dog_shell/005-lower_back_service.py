@@ -27,6 +27,11 @@ button_cartridge_recess_radius=param('button_cartridge_recess_radius',2.2)
 button_cartridge_recess_floor_y=param('button_cartridge_recess_floor_y',28.0)
 usb_extraction_clearance=param('usb_extraction_clearance',0.2)
 usb_extraction_travel=param('usb_extraction_travel',24.0)
+usb_retainer_clearance=param('usb_retainer_clearance',0.2)
+usb_retainer_wall=param('usb_retainer_wall',1.2)
+usb_retainer_width=param('usb_retainer_width',3.8)
+usb_retainer_back_depth=param('usb_retainer_back_depth',1.6)
+usb_retainer_stop_depth=param('usb_retainer_stop_depth',3.8)
 LOWER_REAR_TOOL_Y=50.0
 lower_plane=Plane(origin=(0,LOWER_REAR_TOOL_Y,lower_cover_center_z),x_dir=(1,0,0),z_dir=(0,-1,0))
 lower_cover_profile=RectangleRounded(lower_cover_width,lower_cover_height,lower_cover_corner_radius)
@@ -69,6 +74,23 @@ USB_CENTER_X=0.0; USB_CENTER_Y=20.2; USB_CENTER_Z=-30.725
 usb_extraction_void=Pos(USB_CENTER_X,USB_CENTER_Y+usb_extraction_travel/2,USB_CENTER_Z)*rounded(USB_BODY_X+2*usb_extraction_clearance,USB_BODY_Y+usb_extraction_travel+2*usb_extraction_clearance,USB_BODY_Z+2*usb_extraction_clearance,0.8)
 usb_sweep_removed=volume_of(lower_service_shell.intersect(usb_extraction_void))
 lower_service_shell=lower_service_shell-usb_extraction_void
+# Cover-mounted L saddle: rear pad controls plug torque and the cap carries insertion load.
+# It occupies only the connector right half to preserve the 0.63 mm battery keepout on the left.
+usb_right_edge=USB_CENTER_X+USB_BODY_X/2
+usb_retainer_x=usb_right_edge-usb_retainer_clearance-usb_retainer_width/2
+usb_rear_y=USB_CENTER_Y+USB_BODY_Y/2
+usb_rear_z=USB_CENTER_Z+USB_BODY_Z/2
+usb_back_inner_y=usb_rear_y+usb_retainer_clearance
+usb_back_pad=Pos(usb_retainer_x,usb_back_inner_y+usb_retainer_back_depth/2,USB_CENTER_Z)*Box(usb_retainer_width,usb_retainer_back_depth,USB_BODY_Z-0.6)
+usb_stop_inner_z=usb_rear_z+usb_retainer_clearance
+usb_axial_stop=Pos(usb_retainer_x,usb_back_inner_y+usb_retainer_back_depth/2-usb_retainer_stop_depth/2,usb_stop_inner_z+usb_retainer_wall/2)*Box(usb_retainer_width,usb_retainer_stop_depth,usb_retainer_wall)
+usb_retainer=usb_back_pad+usb_axial_stop
+usb_proxy=Pos(USB_CENTER_X,USB_CENTER_Y,USB_CENTER_Z)*rounded(USB_BODY_X,USB_BODY_Y,USB_BODY_Z,0.55)
+assert volume_of(usb_retainer.intersect(usb_proxy))<0.001
+assert volume_of(usb_retainer.intersect(battery_part))<0.001
+assert volume_of(usb_retainer.intersect(pcb_part))<0.001
+lower_back_cover=lower_back_cover+usb_retainer
+assert lower_back_cover.is_valid and len(lower_back_cover.solids())==1
 seat_plane=Plane(origin=(button_cartridge_x,52.0,button_cartridge_z),x_dir=(1,0,0),z_dir=(0,-1,0))
 seat_profile=RectangleRounded(button_cartridge_recess_width,button_cartridge_recess_height,button_cartridge_recess_radius)
 seat_cut=extrude(seat_plane*seat_profile,amount=52.0-button_cartridge_recess_floor_y)
@@ -84,13 +106,13 @@ def straight_path_max_hit(part):
  return max(hits),hits
 battery_path_max,battery_path_hits=straight_path_max_hit(battery_part)
 pcb_path_max,pcb_path_hits=straight_path_max_hit(pcb_part)
-usb_proxy=Pos(USB_CENTER_X,USB_CENTER_Y,USB_CENTER_Z)*rounded(USB_BODY_X,USB_BODY_Y,USB_BODY_Z,0.55)
 usb_path_max,usb_path_hits=straight_path_max_hit(usb_proxy)
 assert usb_path_max<0.001,('USB extraction path blocked',usb_path_hits)
 print('BUTTON_CARTRIDGE_SEAT','X',button_cartridge_x,'WINDOW',button_cartridge_window_width,button_cartridge_window_height,'RECESS',button_cartridge_recess_width,button_cartridge_recess_height,'FLOOR_Y',button_cartridge_recess_floor_y)
 print('LOWER_BACK_LATCH','X',lower_cover_latch_x,'WIDTH',lower_cover_latch_width)
+print('USB_C_RETAINER','X',usb_retainer_x,'WIDTH',usb_retainer_width,'CLEARANCE',usb_retainer_clearance,'WALL',usb_retainer_wall,'BACK_DEPTH',usb_retainer_back_depth,'STOP_DEPTH',usb_retainer_stop_depth)
 print('LOWER_BACK_PATH','BATTERY',battery_path_hits,'PCB',pcb_path_hits,'USB',usb_path_hits,'USB_SWEEP_REMOVED_MM3',usb_sweep_removed,'COVER_RELIEF_MM3',cover_relief_removed)
 retained_shell=lower_service_shell
 service_shell.wrapped=lower_service_shell.wrapped
 shell.wrapped=lower_service_shell.wrapped
-publish('lower_back_cover',contact_mount*lower_back_cover,'Lower back cover with tail')
+publish('lower_back_cover',contact_mount*lower_back_cover,'Lower back cover with USB-C retainer')
