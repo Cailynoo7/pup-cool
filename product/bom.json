@@ -387,13 +387,13 @@
     {
       "id": "grip_pads",
       "role": "cup_grip",
-      "name": "双爪柔性防滑垫",
-      "description": "参考图腹前夹片与短胖前爪的柔性防滑接触层；数量2为暂定，轮廓和安装接口待新夹持方案确定。",
+      "name": "三件式TPU杯缘夹持套件",
+      "description": "Build494定型的可拆洗柔性接触套件：中央倒U形腹前鞍夹1件和左右贴形爪垫各1件；配合隐藏解析避让面覆盖60–100 mm杯口和2.5–5.0 mm杯沿。",
       "designators": [],
-      "quantity": 2,
+      "quantity": 1,
       "supplier": "Custom molded/printed part",
       "manufacturer": "Custom design",
-      "part_number": "PUP-PAW-PAD-2MM",
+      "part_number": "PUP-RIM-GRIP-3PC",
       "procurement_status": "external_procurement_required",
       "stock": "n/a",
       "source": "default",
@@ -403,10 +403,34 @@
       },
       "required_user_evidence": [],
       "supply_risk": "食品接触与耐清洁材料需量产认证",
-      "selection_reason": "为新夹片与杯壁接触提供防滑和缓冲；旧爪钩尺寸不再适用。",
+      "selection_reason": "在不移动前爪、后脚、参考杯或挂杯姿态的前提下，以中央柔性鞍夹和双爪垫吸收杯沿厚度与曲率变化；Build494十组边界STEP验证全部通过。",
       "cad_relevance": {
-        "assembly_interface_status": "unresolved_for_reference_clip",
-        "quantity_basis": "provisional_two_contact_pads"
+        "assembly_interface_status": "resolved_and_verified_in_build494",
+        "set_contents": [
+          "central_inverted_u_saddle",
+          "left_conformal_paw_pad",
+          "right_conformal_paw_pad"
+        ],
+        "slot_capacity_mm": 5.2,
+        "tested_inner_diameters_mm": [
+          60,
+          70,
+          80,
+          90,
+          100
+        ],
+        "tested_rim_thicknesses_mm": [
+          2.5,
+          5.0
+        ],
+        "maximum_intrusion_mm": 10.911598,
+        "validation_report": "product/cup-rim-fit-validation-build494.json",
+        "shell_overlap_mm3": 0,
+        "position_offset_mm": [
+          0,
+          0,
+          1.5
+        ]
       },
       "part_identity": "cef296e7e72ee944"
     },
@@ -450,12 +474,6 @@
     }
   ],
   "unresolved_items": [
-    {
-      "id": "reference_clip_interface",
-      "role": "cup_grip",
-      "owner": "hardware",
-      "description": "确定腹前夹片类型、包络、行程、接触垫和与新前爪的连接方式；满足既有杯口范围。"
-    },
     {
       "id": "reference_air_path_interface",
       "role": "air_mover",

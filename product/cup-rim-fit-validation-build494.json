@@ -1,0 +1,97 @@
+{
+  "build": 494,
+  "grip_solids": 3,
+  "cases": [
+    {
+      "inner_diameter_mm": 60,
+      "rim_thickness_mm": 2.5,
+      "rigid_overlap_mm3": 0,
+      "central_tpu_contact_mm3": 44.630072,
+      "paw_tpu_contact_mm3": 43.47343,
+      "max_intrusion_mm": 10.911598,
+      "pass": true
+    },
+    {
+      "inner_diameter_mm": 60,
+      "rim_thickness_mm": 5.0,
+      "rigid_overlap_mm3": 0,
+      "central_tpu_contact_mm3": 235.964744,
+      "paw_tpu_contact_mm3": 91.10221,
+      "max_intrusion_mm": 8.411598,
+      "pass": true
+    },
+    {
+      "inner_diameter_mm": 70,
+      "rim_thickness_mm": 2.5,
+      "rigid_overlap_mm3": 0,
+      "central_tpu_contact_mm3": 42.417227,
+      "paw_tpu_contact_mm3": 36.459593,
+      "max_intrusion_mm": 10.911598,
+      "pass": true
+    },
+    {
+      "inner_diameter_mm": 70,
+      "rim_thickness_mm": 5.0,
+      "rigid_overlap_mm3": 0,
+      "central_tpu_contact_mm3": 233.960788,
+      "paw_tpu_contact_mm3": 89.549107,
+      "max_intrusion_mm": 8.411598,
+      "pass": true
+    },
+    {
+      "inner_diameter_mm": 80,
+      "rim_thickness_mm": 2.5,
+      "rigid_overlap_mm3": 0,
+      "central_tpu_contact_mm3": 40.784003,
+      "paw_tpu_contact_mm3": 29.271433,
+      "max_intrusion_mm": 10.911598,
+      "pass": true
+    },
+    {
+      "inner_diameter_mm": 80,
+      "rim_thickness_mm": 5.0,
+      "rigid_overlap_mm3": 0,
+      "central_tpu_contact_mm3": 232.452218,
+      "paw_tpu_contact_mm3": 85.861897,
+      "max_intrusion_mm": 8.411598,
+      "pass": true
+    },
+    {
+      "inner_diameter_mm": 90,
+      "rim_thickness_mm": 2.5,
+      "rigid_overlap_mm3": 0,
+      "central_tpu_contact_mm3": 39.531617,
+      "paw_tpu_contact_mm3": 22.750742,
+      "max_intrusion_mm": 10.911598,
+      "pass": true
+    },
+    {
+      "inner_diameter_mm": 90,
+      "rim_thickness_mm": 5.0,
+      "rigid_overlap_mm3": 0,
+      "central_tpu_contact_mm3": 231.277645,
+      "paw_tpu_contact_mm3": 81.398022,
+      "max_intrusion_mm": 8.411598,
+      "pass": true
+    },
+    {
+      "inner_diameter_mm": 100,
+      "rim_thickness_mm": 2.5,
+      "rigid_overlap_mm3": 0,
+      "central_tpu_contact_mm3": 38.541381,
+      "paw_tpu_contact_mm3": 17.625997,
+      "max_intrusion_mm": 10.911598,
+      "pass": true
+    },
+    {
+      "inner_diameter_mm": 100,
+      "rim_thickness_mm": 5.0,
+      "rigid_overlap_mm3": 0,
+      "central_tpu_contact_mm3": 230.337713,
+      "paw_tpu_contact_mm3": 77.263964,
+      "max_intrusion_mm": 8.411598,
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}

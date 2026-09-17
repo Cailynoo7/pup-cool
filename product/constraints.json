@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "build453_centered_button_keyed_t_drive_verified",
+  "status": "build494_60_to_100mm_cup_rim_fit_verified",
   "units": "mm",
   "enclosure_outer_mm": {
     "width": 54,
@@ -20,7 +20,32 @@
     ],
     "max_intrusion_mm": 12,
     "paw_center_spacing_mm": 27,
-    "compliant_pad_travel_mm": 2.0,
+    "compliant_pad_travel_mm": 0.8,
+    "cad_validation": {
+      "build": 494,
+      "tested_inner_diameters_mm": [
+        60,
+        70,
+        80,
+        90,
+        100
+      ],
+      "tested_rim_thicknesses_mm": [
+        2.5,
+        5.0
+      ],
+      "rigid_overlap_mm3": 0,
+      "maximum_intrusion_mm": 10.911598,
+      "grip_geometry": "central TPU inverted-U saddle plus two conformal paw pads; hidden analytic forepaw and hind-foot reliefs",
+      "reference_mug_unchanged": true,
+      "validation_report": "product/cup-rim-fit-validation-build494.json",
+      "grip_shell_overlap_mm3": 0,
+      "grip_position_offset_mm": [
+        0,
+        0,
+        1.5
+      ]
+    },
     "hind_support": {
       "source": "user",
       "description": "圆润完整的两个后脚与杯壁相切支撑，通过前爪搭沿和后脚抵壁共同确定整体前倾的挂杯姿态，本体不预制前倾"
@@ -275,7 +300,7 @@
   "risks": [
     {
       "id": "cup_geometry_variation",
-      "mitigation": "two independent paws plus 2 mm compliant pads; validate on straight and flared mugs"
+      "mitigation": "Build492 uses a central TPU saddle, two independent paw pads, and hidden analytic rigid clearances; 60/70/80/90/100 mm straight cylindrical proxy rims at 2.5 and 5.0 mm thickness pass CAD fit, while flared/tapered mugs and real anti-slip performance remain prototype tests"
     },
     {
       "id": "condensation_splash",

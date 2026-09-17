@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 487,
-  "sourceHash": "18239d36b8411e96ab63535dc186e381f03ffb3366815dd845514b3c15a19107",
+  "buildNumber": 494,
+  "sourceHash": "5e2fe4ce52638b292cacb371b7aa99fe79d52ac7c96d515c14ba53d402b653af",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -50,6 +50,13 @@
           "order": 5,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/005-lower_back_service.py",
           "sha256": "26491258bbe6ad6cc56ad79276e28aeb907f70a038cbb74b28e8943d667e6dcc"
+        },
+        {
+          "id": "cup_rim_fit",
+          "target": "dog_shell",
+          "order": 6,
+          "path": "design/pup_cup_cooler/source/parts/dog_shell/006-cup_rim_fit.py",
+          "sha256": "f26680178c6ec07c71523227b3f8f62d38f21d3379bcc0874ac7bfa39eda6eb6"
         }
       ],
       "dependencies": []
@@ -126,6 +133,32 @@
     }
   ],
   "objects": [
+    {
+      "id": "cup_rim_grip",
+      "target": "dog_shell",
+      "label": "Compact TPU rim set",
+      "kind": "generated",
+      "shapeHash": "51ae6409941f2faf892492e0d5ec5bf0ea7ed2822758c17607d7a5a0a8dd13f7",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          1.5
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
     {
       "id": "fan_axial_stops",
       "target": "dog_shell",
@@ -207,9 +240,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Reshaped shoulder roots",
+      "label": "Universal rim-clearance shell",
       "kind": "generated",
-      "shapeHash": "8db1ac602f0e300a0fadc32fc8862db93b80b986bc52471202528d06ba397852",
+      "shapeHash": "271eacd58f5a58ed40877b47208946d9a38a28319ea95ab463dcc0561b603a93",
       "transform": {
         "positionMm": [
           0,
@@ -495,7 +528,7 @@
       "target": "battery_pack",
       "label": "Battery pack",
       "kind": "generated",
-      "shapeHash": "d50e1621dd366e721a44c8514be30773a5863c2a19f2faee8c043633dfc1b4ad",
+      "shapeHash": "f8ca27e9c103b0eca18f675d24cc083090714e35c5c540f0d31f281bcfce2d12",
       "transform": {
         "positionMm": [
           0,
@@ -535,7 +568,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-17T03:30:24.173Z",
+  "updatedAt": "2026-09-17T05:59:55.985Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -861,7 +894,41 @@
       "button_cartridge_recess_floor_y": 28,
       "lower_cover_latch_x": 8,
       "usb_extraction_clearance": 0.2,
-      "usb_extraction_travel": 24
+      "usb_extraction_travel": 24,
+      "rim_grip_width": 12,
+      "rim_grip_bridge_depth": 10,
+      "rim_grip_bridge_thickness": 1.8,
+      "rim_grip_outer_leg_thickness": 2,
+      "rim_grip_inner_leg_thickness": 1.6,
+      "rim_grip_leg_depth": 10.5,
+      "rim_grip_slot_max": 5.2,
+      "rim_grip_finger_reach": 2.9,
+      "rim_grip_finger_thickness": 0.8,
+      "rim_grip_paw_pad_width": 10,
+      "rim_grip_paw_pad_depth": 6.2,
+      "rim_grip_paw_pad_thickness": 1.2,
+      "rim_grip_paw_pad_spacing": 27,
+      "rim_grip_outer_tangent_y": 3.5,
+      "rim_grip_paw_span": 37,
+      "rim_fore_relief_width": 8.8,
+      "rim_fore_relief_depth": 6,
+      "rim_fore_relief_height": 5.4,
+      "rim_fore_relief_x": 13.5,
+      "rim_fore_relief_y": -4,
+      "rim_fore_relief_z": -2,
+      "rim_center_relief_width": 20,
+      "rim_center_relief_depth": 1.2,
+      "rim_center_relief_height": 1.2,
+      "rim_hind_relief_width": 8,
+      "rim_hind_relief_depth": 3,
+      "rim_hind_relief_height": 5.4,
+      "rim_hind_relief_x": 13.2,
+      "rim_hind_relief_y": 2.25,
+      "rim_hind_relief_z": -21.25,
+      "rim_grip_backing_depth": 5.5,
+      "rim_grip_backing_height": 8,
+      "rim_grip_lip_depth": 2.2,
+      "rim_grip_lip_height": 2.4
     },
     "imports": {},
     "fan_mount": {
