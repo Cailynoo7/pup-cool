@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 498,
-  "sourceHash": "c2bffd27be8a60aa4658a6744d6de175f144b0ede2014167fdf12a68e8882bab",
+  "buildNumber": 503,
+  "sourceHash": "c1c8df2db8cd05bb0614a0d59bc51de433acafd15b75b408c41a0585078ef040",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -49,7 +49,7 @@
           "target": "dog_shell",
           "order": 5,
           "path": "design/pup_cup_cooler/source/parts/dog_shell/005-lower_back_service.py",
-          "sha256": "6bfbeaf3af4858259b1a8bf9622179ca0e6f4ee8fc39fc90dd88550a0dea2423"
+          "sha256": "8e22ab56d7883925c59472582a0817840f17ec641d312112568832571332b2b2"
         }
       ],
       "dependencies": []
@@ -91,7 +91,7 @@
           "target": "button_cartridge",
           "order": 0,
           "path": "design/pup_cup_cooler/source/parts/button_cartridge/000-button_cartridge.py",
-          "sha256": "d46eab4caaa0cb2268db62d9d15a6f044723f256961997bd07b0a28157c12683"
+          "sha256": "9eff5c3d0a62de4db58137ec078a99b28e5c58e0d9281f1a56a4bbcc4b6eb9c8"
         }
       ],
       "dependencies": []
@@ -207,9 +207,9 @@
     {
       "id": "lower_back_cover",
       "target": "dog_shell",
-      "label": "Lower back cover with USB-C retainer",
+      "label": "Lower back cover with flush button and USB-C retainer",
       "kind": "generated",
-      "shapeHash": "e0dba80262f589c7352bd2d81b98c766ef17fa4d71a35cfb0c6850134a58e5ec",
+      "shapeHash": "db05be7ecbd5f888ac68c7eda55996d7a54ec3c1b6d83dba1a7f952157e92b37",
       "transform": {
         "positionMm": [
           0,
@@ -311,9 +311,9 @@
     {
       "id": "back_button",
       "target": "button_cartridge",
-      "label": "Centered back button",
+      "label": "Flush curved back button",
       "kind": "generated",
-      "shapeHash": "0cd2ce51393db0b63bf34f58e3fd9fe06b8ce3381987fd79b38f2948d675fa1f",
+      "shapeHash": "cf31a32415c4166d2a144aecf02ca58134a659dd6e28b6241a5f86caf39abdba",
       "transform": {
         "positionMm": [
           0,
@@ -535,7 +535,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-17T14:09:50.516Z",
+  "updatedAt": "2026-09-19T04:51:16.304Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,
@@ -858,7 +858,7 @@
       "button_cartridge_recess_width": 11.8,
       "button_cartridge_recess_height": 11.8,
       "button_cartridge_recess_radius": 2.2,
-      "button_cartridge_recess_floor_y": 28,
+      "button_cartridge_recess_floor_y": 24,
       "lower_cover_latch_x": 8,
       "usb_extraction_clearance": 0.2,
       "usb_extraction_travel": 24,
@@ -900,7 +900,9 @@
       "usb_retainer_wall": 1.2,
       "usb_retainer_width": 3.8,
       "usb_retainer_back_depth": 1.6,
-      "usb_retainer_stop_depth": 3.8
+      "usb_retainer_stop_depth": 3.8,
+      "button_cartridge_recess_outer_y": 31.5,
+      "button_cartridge_aperture_diameter": 9
     },
     "imports": {},
     "fan_mount": {
@@ -969,7 +971,9 @@
       "drive_arm_tip_start_x": 3.75,
       "drive_arm_tip_end_x": 4.55,
       "drive_arm_root_clear_x": 1.9,
-      "drive_clip_battery_relief_x": -0.75
+      "drive_clip_battery_relief_x": -0.75,
+      "button_cap_flush_extension": 1.6,
+      "button_cap_dome_height": 0.2
     },
     "control_board_assembly": {
       "control_board_center_x": 2.65,

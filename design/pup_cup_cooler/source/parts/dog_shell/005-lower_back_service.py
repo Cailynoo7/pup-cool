@@ -25,6 +25,8 @@ button_cartridge_recess_width=param('button_cartridge_recess_width',11.8)
 button_cartridge_recess_height=param('button_cartridge_recess_height',11.8)
 button_cartridge_recess_radius=param('button_cartridge_recess_radius',2.2)
 button_cartridge_recess_floor_y=param('button_cartridge_recess_floor_y',28.0)
+button_cartridge_recess_outer_y=param('button_cartridge_recess_outer_y',30.0)
+button_cartridge_aperture_diameter=param('button_cartridge_aperture_diameter',8.4)
 usb_extraction_clearance=param('usb_extraction_clearance',0.2)
 usb_extraction_travel=param('usb_extraction_travel',24.0)
 usb_retainer_clearance=param('usb_retainer_clearance',0.2)
@@ -91,11 +93,13 @@ assert volume_of(usb_retainer.intersect(battery_part))<0.001
 assert volume_of(usb_retainer.intersect(pcb_part))<0.001
 lower_back_cover=lower_back_cover+usb_retainer
 assert lower_back_cover.is_valid and len(lower_back_cover.solids())==1
-seat_plane=Plane(origin=(button_cartridge_x,52.0,button_cartridge_z),x_dir=(1,0,0),z_dir=(0,-1,0))
+# The rectangular cartridge pocket stops behind the outer skin; only the circular button aperture reaches the exterior.
+seat_plane=Plane(origin=(button_cartridge_x,button_cartridge_recess_outer_y,button_cartridge_z),x_dir=(1,0,0),z_dir=(0,-1,0))
 seat_profile=RectangleRounded(button_cartridge_recess_width,button_cartridge_recess_height,button_cartridge_recess_radius)
-seat_cut=extrude(seat_plane*seat_profile,amount=52.0-button_cartridge_recess_floor_y)
-window_profile=RectangleRounded(button_cartridge_window_width,button_cartridge_window_height,button_cartridge_corner_radius)
-window_cut=extrude(seat_plane*window_profile,amount=35.0)
+seat_cut=extrude(seat_plane*seat_profile,amount=button_cartridge_recess_outer_y-button_cartridge_recess_floor_y)
+window_plane=Plane(origin=(button_cartridge_x,52.0,button_cartridge_z),x_dir=(1,0,0),z_dir=(0,-1,0))
+window_profile=Circle(button_cartridge_aperture_diameter/2)
+window_cut=extrude(window_plane*window_profile,amount=52.0-button_cartridge_recess_outer_y+0.3)
 lower_back_cover=lower_back_cover-seat_cut-window_cut
 assert lower_back_cover.is_valid and len(lower_back_cover.solids())==1
 assert lower_service_shell.is_valid and len(lower_service_shell.solids())==1
@@ -108,11 +112,11 @@ battery_path_max,battery_path_hits=straight_path_max_hit(battery_part)
 pcb_path_max,pcb_path_hits=straight_path_max_hit(pcb_part)
 usb_path_max,usb_path_hits=straight_path_max_hit(usb_proxy)
 assert usb_path_max<0.001,('USB extraction path blocked',usb_path_hits)
-print('BUTTON_CARTRIDGE_SEAT','X',button_cartridge_x,'WINDOW',button_cartridge_window_width,button_cartridge_window_height,'RECESS',button_cartridge_recess_width,button_cartridge_recess_height,'FLOOR_Y',button_cartridge_recess_floor_y)
+print('FLUSH_BUTTON_SEAT','X',button_cartridge_x,'APERTURE',button_cartridge_aperture_diameter,'INTERNAL_RECESS',button_cartridge_recess_width,button_cartridge_recess_height,'FLOOR_Y',button_cartridge_recess_floor_y,'OUTER_Y',button_cartridge_recess_outer_y)
 print('LOWER_BACK_LATCH','X',lower_cover_latch_x,'WIDTH',lower_cover_latch_width)
 print('USB_C_RETAINER','X',usb_retainer_x,'WIDTH',usb_retainer_width,'CLEARANCE',usb_retainer_clearance,'WALL',usb_retainer_wall,'BACK_DEPTH',usb_retainer_back_depth,'STOP_DEPTH',usb_retainer_stop_depth)
 print('LOWER_BACK_PATH','BATTERY',battery_path_hits,'PCB',pcb_path_hits,'USB',usb_path_hits,'USB_SWEEP_REMOVED_MM3',usb_sweep_removed,'COVER_RELIEF_MM3',cover_relief_removed)
 retained_shell=lower_service_shell
 service_shell.wrapped=lower_service_shell.wrapped
 shell.wrapped=lower_service_shell.wrapped
-publish('lower_back_cover',contact_mount*lower_back_cover,'Lower back cover with USB-C retainer')
+publish('lower_back_cover',contact_mount*lower_back_cover,'Lower back cover with flush button and USB-C retainer')

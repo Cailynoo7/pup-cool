@@ -20,6 +20,8 @@ cartridge_clip_hook_depth=param('cartridge_clip_hook_depth',1.2)
 button_cap_diameter=param('button_cap_diameter',8.0)
 button_cap_thickness=param('button_cap_thickness',1.0)
 button_cap_surface_gap=param('button_cap_surface_gap',0.5)
+button_cap_flush_extension=param('button_cap_flush_extension',1.6)
+button_cap_dome_height=param('button_cap_dome_height',0.2)
 button_slider_width=param('button_slider_width',3.6)
 button_slider_height=param('button_slider_height',3.0)
 button_slider_neck_width=param('button_slider_neck_width',3.1)
@@ -62,10 +64,19 @@ for sz in (-1,1):
 assert cartridge_clip_arm_length/cartridge_clip_arm_thickness>=6
 assert button_guide.is_valid and len(button_guide.solids())==1
 flange_outer_y=flange_inner_y+cartridge_flange_thickness
-cap_inner_y=flange_outer_y+button_cap_surface_gap
+cap_inner_y=flange_outer_y+button_cap_surface_gap+button_cap_flush_extension
 cap_plane=Plane(origin=(cartridge_x,cap_inner_y,cartridge_z),x_dir=(1,0,0),z_dir=(0,-1,0))
 button_cap=extrude(cap_plane*Circle(button_cap_diameter/2),amount=-button_cap_thickness)
 button_cap=fillet(button_cap.edges(),0.3)
+# Shallow spherical crown follows the rounded back instead of presenting a flat recessed disk.
+cap_outer_y=cap_inner_y+button_cap_thickness
+cap_radius=button_cap_diameter/2
+crown_radius=(cap_radius*cap_radius+button_cap_dome_height*button_cap_dome_height)/(2*button_cap_dome_height)
+crown_center_y=cap_outer_y-(crown_radius-button_cap_dome_height)
+crown_sphere=Pos(cartridge_x,crown_center_y,cartridge_z)*Sphere(crown_radius)
+crown_plane=Plane(origin=(cartridge_x,cap_outer_y-0.05,cartridge_z),x_dir=(1,0,0),z_dir=(0,-1,0))
+crown_clip=extrude(crown_plane*Circle(cap_radius),amount=-(button_cap_dome_height+0.1))
+button_cap=button_cap+(crown_sphere.intersect(crown_clip))
 clip_rear_y=stem_tip_y+drive_clip_thickness
 stem_rear_y=cap_inner_y+0.2
 slider_main=Pos(cartridge_x,(stem_rear_y+clip_rear_y)/2,cartridge_z)*Box(button_slider_width,stem_rear_y-clip_rear_y,button_slider_height)
@@ -93,8 +104,9 @@ assert drive_clip_battery_relief_x<0
 assert drive_arm_root_clear_x>button_slider_width/2-0.15
 assert button_pretravel_gap<button_travel
 assert button_cap_surface_gap>button_travel
-print('CENTERED_BUTTON','X',cartridge_x,'CAP',button_cap_diameter,'SLIDER',button_slider_width,button_slider_height,'GUIDE_BORE',cartridge_guide_bore_width,cartridge_guide_bore_height)
+assert button_cap_dome_height>0 and button_cap_dome_height<0.5
+print('FLUSH_BUTTON','X',cartridge_x,'CAP',button_cap_diameter,'EXTENSION',button_cap_flush_extension,'DOME',button_cap_dome_height,'SLIDER',button_slider_width,button_slider_height,'GUIDE_BORE',cartridge_guide_bore_width,cartridge_guide_bore_height)
 print('T_DRIVE','FACE_Y',stem_tip_y,'SWITCH_Y',button_switch_face_y,'PRETRAVEL',button_pretravel_gap,'TIP_X',drive_arm_tip_start_x,drive_arm_tip_end_x,'TIP_Z',drive_arm_tip_height,'TRAVEL',button_travel,'BATTERY_RELIEF_X',drive_clip_battery_relief_x)
 publish('button_guide',button_guide,'Keyed button guide')
-publish('back_button',back_button,'Centered back button')
+publish('back_button',back_button,'Flush curved back button')
 publish('button_retainer',button_retainer,'T-drive clip')
