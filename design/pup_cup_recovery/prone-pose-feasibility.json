@@ -1,0 +1,131 @@
+{
+  "status": "blocked_geometry_constraint",
+  "baseline_design": "pup_cup_recovery",
+  "baseline_build": 41,
+  "geometry_changed": false,
+  "method": "read-only committed STEP geometry, sagittal rigid pose family constrained by both R2 feet and both forepaws against fixed nominal cup; circular forearm centerline from source",
+  "cup_inner_diameter_mm": 80,
+  "cup_wall_mm": 3.5,
+  "source_step": "manufacturing/pup_cup_recovery/releases/export-ad5b26e367105bce522dfe2b7c00728a/model.step",
+  "rotation_direction": "more prone, increasing software Rx; user left-side counterclockwise convention",
+  "samples": [
+    {
+      "label": "last_nonintersecting_prone_pose",
+      "angle_deg": 27.3641357421875,
+      "delta_from_build41_deg": 3.365153554068783,
+      "position_mm": [
+        0,
+        0.31952956691384315,
+        2.8808291927031418
+      ],
+      "contact_segment": "paw_bend",
+      "forearm_centerline_distance_minus_radius_mm": 0.13842700709980438,
+      "tip_depth_mm": 5.787485036006341,
+      "chest_cup_overlap_mm3": 0,
+      "overlap_bbox_mm": null,
+      "exact_cylindrical_face_distances": [
+        {
+          "face_area_mm2": 189.3718446870392,
+          "local_center_mm": [
+            9.159529828467074,
+            3.065611014728567,
+            2.9072699197767844
+          ],
+          "gap_mm": 0.3633885086262477
+        },
+        {
+          "face_area_mm2": 189.3655819047163,
+          "local_center_mm": [
+            -9.159529828464006,
+            3.0656110147286357,
+            2.907269919777404
+          ],
+          "gap_mm": 0.3633885086262477
+        },
+        {
+          "face_area_mm2": 16.33628179872677,
+          "local_center_mm": [
+            6.32481578728515,
+            -7.33143936990629,
+            0.23992315660252495
+          ],
+          "gap_mm": 0.9818200811902145
+        },
+        {
+          "face_area_mm2": 16.33628179872733,
+          "local_center_mm": [
+            -6.324815787275953,
+            -7.331439369906754,
+            0.23992315660289865
+          ],
+          "gap_mm": 0.9818200811931916
+        }
+      ]
+    },
+    {
+      "label": "straight_forearm_first_contact",
+      "angle_deg": 29.038952036567927,
+      "delta_from_build41_deg": 5.039969848449211,
+      "position_mm": [
+        0,
+        -0.4083476960659027,
+        2.575294694853623
+      ],
+      "contact_segment": "straight_forearm_bend_junction",
+      "forearm_centerline_distance_minus_radius_mm": 2.5941027104181558e-11,
+      "tip_depth_mm": 6.335949349553528,
+      "chest_cup_overlap_mm3": 4.3862565574518095,
+      "overlap_bbox_mm": {
+        "min": [
+          -6.623935432381314,
+          2.741782708608001,
+          -1.415849367466817
+        ],
+        "max": [
+          6.623935432380962,
+          3.5000001,
+          0.0010001000000066267
+        ]
+      },
+      "exact_cylindrical_face_distances": [
+        {
+          "face_area_mm2": 189.3718446870392,
+          "local_center_mm": [
+            9.159529828467074,
+            3.065611014728567,
+            2.9072699197767844
+          ],
+          "gap_mm": 2.7164620243307204e-11
+        },
+        {
+          "face_area_mm2": 189.3655819047163,
+          "local_center_mm": [
+            -9.159529828464006,
+            3.0656110147286357,
+            2.907269919777404
+          ],
+          "gap_mm": 2.8302997967936616e-11
+        },
+        {
+          "face_area_mm2": 16.33628179872677,
+          "local_center_mm": [
+            6.32481578728515,
+            -7.33143936990629,
+            0.23992315660252495
+          ],
+          "gap_mm": 1.5465916866933398
+        },
+        {
+          "face_area_mm2": 16.33628179872733,
+          "local_center_mm": [
+            -6.324815787275953,
+            -7.331439369906754,
+            0.23992315660289865
+          ],
+          "gap_mm": 1.5465916866963667
+        }
+      ]
+    }
+  ],
+  "conclusion": "In the tested contiguous hanging pose family, central chest contacts the cup before the straight forearm can contact the rim. Achieving straight forearm rim support requires changing geometry or releasing hind-foot contact; no failing pose was applied."
+}
