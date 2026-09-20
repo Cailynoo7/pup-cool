@@ -1,0 +1,16 @@
+{
+  "build": 56,
+  "shell_cup_overlap_mm3": 0,
+  "chest_outer_rim_gap_mm": 5.924770175664081e-06,
+  "feet_gap_mm": [
+    2.082759821237015e-06,
+    2.08276087798388e-06
+  ],
+  "straight_forearm_inner_rim_gap_mm": [
+    0.7144972339747165,
+    0.7144972339724439
+  ],
+  "geometry_source_parameters_assets_unchanged": true,
+  "common_rigid_transform_max_error_mm": 1.7763568394002505e-15,
+  "all_15_objects_verified": true
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 41,
-  "sourceHash": "ecaa12d9888c174a9964ecbfde271663c98b1ef2c7c0c452c9b9769f93198760",
+  "buildNumber": 56,
+  "sourceHash": "427c128846ba240837d49d405bc4946c6ae9e0778ee2a413465b83824b5b1807",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -131,15 +131,15 @@
       "target": "dog_shell",
       "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "a67616beb404add9a9879521b88824da95a51d3c2262ac379c17065d63ca2383",
+      "shapeHash": "2e2dda847fc4f511fc5cb5a58c13bf551fff728f272a02910611a73143748135",
       "transform": {
         "positionMm": [
           0,
-          0.3310257945791678,
-          1.5617646003959345
+          -0.9589862409244959,
+          -0.3094158885695151
         ],
         "rotationDeg": [
-          -0.8585011495236685,
+          2.506652404545116,
           0,
           0
         ],
@@ -157,15 +157,15 @@
       "target": "dog_shell",
       "label": "Lower back cover with flush button and USB-C retainer",
       "kind": "generated",
-      "shapeHash": "d5dd42628c35c2e821bbb7cd9b442b9b0c1353c59c7ff717acbf2255e8b8b355",
+      "shapeHash": "fa6f24e70accbaa51eb5d40af636bc84c1885de415fd600a4f9c1783fbe95409",
       "transform": {
         "positionMm": [
           0,
-          0.3310257945791678,
-          1.5617646003959345
+          -0.9589862409244959,
+          -0.3094158885695151
         ],
         "rotationDeg": [
-          -0.8585011495236685,
+          2.506652404545116,
           0,
           0
         ],
@@ -183,15 +183,15 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "abbe4f29d99e2c0c30461284f495138f9d2595c8362f8b0fa3705516089d9d85",
+      "shapeHash": "6c21da1d7c2e916303d490a91c0376d661d579b3ff6e65e5083f322534d2327c",
       "transform": {
         "positionMm": [
           0,
-          0.3310257945791678,
-          1.5617646003959345
+          -0.9589862409244959,
+          -0.3094158885695151
         ],
         "rotationDeg": [
-          -0.8585011495236685,
+          2.506652404545116,
           0,
           0
         ],
@@ -209,15 +209,15 @@
       "target": "dog_shell",
       "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "04fda5471b6fd4e666a63471a330e32a2b420655b08432bc16b86f433d16b299",
+      "shapeHash": "7ff730b089bc86ab7c7770ba8ae11d94f4611efc3c765f42245d39e399ed7c54",
       "transform": {
         "positionMm": [
           0,
-          1.7946020606905222,
-          4.671460865749264
+          0.31952956691384315,
+          2.8808291927031418
         ],
         "rotationDeg": [
-          23.998982188118717,
+          27.3641357421875,
           0,
           0
         ],
@@ -235,15 +235,15 @@
       "target": "imports",
       "label": "Delta blower",
       "kind": "imported",
-      "shapeHash": "43e7ac3ae882b0f0fee7152daaf251975b3a66b3e03d23d1b09d3f23748a4a50",
+      "shapeHash": "d8f4302795ac6ab0abb88d2c80bb339b7f668db138d724430445335890c1de30",
       "transform": {
         "positionMm": [
           -23.115288,
-          2.3313943768721015,
-          37.74237035982554
+          -1.0858412171961398,
+          35.92622423823507
         ],
         "rotationDeg": [
-          -11.001017811881283,
+          -7.635864257812498,
           0,
           0
         ],
@@ -261,15 +261,15 @@
       "target": "fan_mount",
       "label": "Fan carrier",
       "kind": "generated",
-      "shapeHash": "0b7a307618b237d0bd9f4ec3994a8b1149b32e41ec8a6e4fe8db949a0d4d901c",
+      "shapeHash": "902a22468e4e2c363cdd47e99fe16846520fd40721904bb236b3a3dafba0b7e2",
       "transform": {
         "positionMm": [
           0,
-          1.7946020606905222,
-          4.671460865749264
+          0.31952956691384315,
+          2.8808291927031418
         ],
         "rotationDeg": [
-          23.998982188118717,
+          27.3641357421875,
           0,
           0
         ],
@@ -287,15 +287,15 @@
       "target": "fan_mount",
       "label": "TPU L-liner",
       "kind": "generated",
-      "shapeHash": "18069e4ba7342cf82b466a3835ba86e4f79ca59ff48c6e6e98cba3b80e7f93f6",
+      "shapeHash": "403490cab93647df0522a83fc69c446b8d686fb10a4e1491c04c7afc9399c776",
       "transform": {
         "positionMm": [
           0,
-          1.7946020606905222,
-          4.671460865749264
+          0.31952956691384315,
+          2.8808291927031418
         ],
         "rotationDeg": [
-          23.998982188118717,
+          27.3641357421875,
           0,
           0
         ],
@@ -313,15 +313,15 @@
       "target": "button_cartridge",
       "label": "Flush curved back button",
       "kind": "generated",
-      "shapeHash": "57a2883978238690250a02fd8b636e0bf213fcefcce9d5e9432e793ee1ddf7f9",
+      "shapeHash": "eb5a722c53b88bb496b085f6d90411a52de99504fec09de0fef974acadea53cd",
       "transform": {
         "positionMm": [
           0,
-          1.7946020606905222,
-          4.671460865749264
+          0.31952956691384315,
+          2.8808291927031418
         ],
         "rotationDeg": [
-          23.998982188118717,
+          27.3641357421875,
           0,
           0
         ],
@@ -339,15 +339,15 @@
       "target": "button_cartridge",
       "label": "Keyed button guide",
       "kind": "generated",
-      "shapeHash": "f181ca911de32241a50a2facf4f5bb57040fb1b8073722876bdb6aadc6fd587f",
+      "shapeHash": "b0e4c5a0c3943857ceef9de43bafcbf18902119e382f2fa599caabf8c9ad4eb4",
       "transform": {
         "positionMm": [
           0,
-          1.7946020606905222,
-          4.671460865749264
+          0.31952956691384315,
+          2.8808291927031418
         ],
         "rotationDeg": [
-          23.998982188118717,
+          27.3641357421875,
           0,
           0
         ],
@@ -365,15 +365,15 @@
       "target": "button_cartridge",
       "label": "T-drive clip",
       "kind": "generated",
-      "shapeHash": "626a7e7ac0117920a0c56240e3b6ac584e929df5ce8a6d727e3e1bdee10e15ec",
+      "shapeHash": "0e9300ce6506ece55388d5fc2132e0355730c368c0e92d92bcbfcc40f9e0e89e",
       "transform": {
         "positionMm": [
           0,
-          1.7946020606905222,
-          4.671460865749264
+          0.31952956691384315,
+          2.8808291927031418
         ],
         "rotationDeg": [
-          23.998982188118717,
+          27.3641357421875,
           0,
           0
         ],
@@ -391,15 +391,15 @@
       "target": "battery_pack",
       "label": "Battery pack",
       "kind": "generated",
-      "shapeHash": "619cfbd2f3ad58490896d09f924ba9fb6368058baa8dfa95d5fff4c5ad8622b0",
+      "shapeHash": "ddf9bf496eafda5fe72ecbaebf2bfb6cbdeb90bfc3e1ccd4f1dd70c870a83d99",
       "transform": {
         "positionMm": [
           0,
-          1.7946020606905222,
-          4.671460865749264
+          0.31952956691384315,
+          2.8808291927031418
         ],
         "rotationDeg": [
-          23.998982188118717,
+          27.3641357421875,
           0,
           0
         ],
@@ -417,15 +417,15 @@
       "target": "control_board_assembly",
       "label": "Control board",
       "kind": "generated",
-      "shapeHash": "6d358e31d1f58063df3f65e7c59cb70d7f36d5a30d023ccff26943354eb5ed63",
+      "shapeHash": "ee79da989f4be648daf196adb61750e9475a28cec7fc4f7c3a0159b0346ef3ad",
       "transform": {
         "positionMm": [
           0,
-          1.7946020606905222,
-          4.671460865749264
+          0.31952956691384315,
+          2.8808291927031418
         ],
         "rotationDeg": [
-          23.998982188118717,
+          27.3641357421875,
           0,
           0
         ],
@@ -443,15 +443,15 @@
       "target": "control_board_assembly",
       "label": "Switch actuator",
       "kind": "generated",
-      "shapeHash": "0fb1dc3a50482cb9f06f7d989feb7dc68ca6d20df72b2c7e632283d22b875ada",
+      "shapeHash": "570fa5d4cdae085339f8999d15bcb796bbbd82597ff6040fbf7e06aee798b386",
       "transform": {
         "positionMm": [
           0,
-          1.7946020606905222,
-          4.671460865749264
+          0.31952956691384315,
+          2.8808291927031418
         ],
         "rotationDeg": [
-          23.998982188118717,
+          27.3641357421875,
           0,
           0
         ],
@@ -469,15 +469,15 @@
       "target": "control_board_assembly",
       "label": "Switch body",
       "kind": "generated",
-      "shapeHash": "56a33484d7711e4e9ede854f3cde133e35df0ccbef38ba4f1a3e38983c94388c",
+      "shapeHash": "8a5bb884145a984bf46ca79e397887b69ea1d4b6d90ffd55a8b3bf67bdb1c08c",
       "transform": {
         "positionMm": [
           0,
-          1.7946020606905222,
-          4.671460865749264
+          0.31952956691384315,
+          2.8808291927031418
         ],
         "rotationDeg": [
-          23.998982188118717,
+          27.3641357421875,
           0,
           0
         ],
@@ -495,15 +495,15 @@
       "target": "control_board_assembly",
       "label": "TYPE-C-31-M-12 USB-C receptacle",
       "kind": "generated",
-      "shapeHash": "db42a9bfc0072799eff6e4ff6ba81f03ce641dfd5902ad3a45bf3b7c5f43454e",
+      "shapeHash": "a59e4faa285f87a2c4143e63461673cf51d9bf0c7fc3fbc04b365fe8c23c9e78",
       "transform": {
         "positionMm": [
           0,
-          1.7946020606905222,
-          4.671460865749264
+          0.31952956691384315,
+          2.8808291927031418
         ],
         "rotationDeg": [
-          23.998982188118717,
+          27.3641357421875,
           0,
           0
         ],
@@ -534,7 +534,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-20T09:39:08.255Z",
+  "updatedAt": "2026-09-20T12:02:05.995Z",
   "parameters": {
     "dog_shell": {
       "head_width": 46,
