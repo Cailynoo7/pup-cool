@@ -1,0 +1,79 @@
+{
+  "baseline_build": 56,
+  "restored_build": 63,
+  "baseline_commit": "657ee96",
+  "all_source_cells_byte_identical": true,
+  "all_baseline_parameters_identical": true,
+  "all_object_placements_identical": true,
+  "extra_unused_parameters": [
+    "rigid_shell_paw_thickness_scale",
+    "rigid_shell_paw_transition_start",
+    "rigid_shell_paw_transition_end",
+    "rigid_shell_paw_tip_elongation"
+  ],
+  "new_step_sha256": "0063e2c1439b5453c58f81ef9d7ce359bed8e0db48bdc2a37770a36221992578",
+  "object_differences_mm3": {
+    "fan_axial_stops": [
+      0,
+      0
+    ],
+    "lower_back_cover": [
+      0,
+      0
+    ],
+    "rear_cover": [
+      0,
+      0
+    ],
+    "delta_blower": [
+      0,
+      0
+    ],
+    "fan_carrier": [
+      0,
+      0
+    ],
+    "fan_isolators": [
+      0,
+      0
+    ],
+    "back_button": [
+      0,
+      0
+    ],
+    "button_guide": [
+      0,
+      0
+    ],
+    "button_retainer": [
+      0,
+      0
+    ],
+    "battery_pack": [
+      0,
+      0
+    ],
+    "control_board": [
+      0,
+      0
+    ],
+    "tactile_switch_actuator": [
+      0,
+      0
+    ],
+    "tactile_switch_body": [
+      0,
+      0
+    ],
+    "usb_c_receptacle": [
+      0,
+      0
+    ]
+  },
+  "shell_verification": {
+    "method": "identical build shape fingerprint, source bytes, parameters and placement",
+    "shape_hash": "7ff730b089bc86ab7c7770ba8ae11d94f4611efc3c765f42245d39e399ed7c54",
+    "boolean_note": "STEP boolean difference returned full shell volume in both directions despite identical fingerprint; not used as equivalence evidence."
+  },
+  "result": "Build56 restored: shell exact shape fingerprint matches; other 14 objects have bidirectional STEP difference below 1e-5 mm3; all baseline sources, parameters and placements match."
+}

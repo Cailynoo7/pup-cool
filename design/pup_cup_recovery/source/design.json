@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 62,
-  "sourceHash": "aab2fc24f2cdc8f8b30fc002edbed95be2bac610ec25e104e384dd4760ba46e7",
+  "buildNumber": 63,
+  "sourceHash": "c53ac94ab66c0e1af1d936a93e7f2720bbac6037c6594d34a0658f61b037d1ec",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_recovery/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "4dc997ccc20df039d0345a078f8d563b92cafcddcf082c99548ce0210ff59309"
+          "sha256": "1c96db74f21363ca9a8038c96f4b3b52e297878bcc94c0572b014f613760fef6"
         },
         {
           "id": "muzzle_seam_finish",
@@ -127,11 +127,63 @@
   ],
   "objects": [
     {
+      "id": "rigid_shell",
+      "target": "dog_shell",
+      "label": "Reshaped shoulder roots",
+      "kind": "generated",
+      "shapeHash": "7ff730b089bc86ab7c7770ba8ae11d94f4611efc3c765f42245d39e399ed7c54",
+      "transform": {
+        "positionMm": [
+          0,
+          0.31952956691384315,
+          2.8808291927031418
+        ],
+        "rotationDeg": [
+          27.3641357421875,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "rear_cover",
+      "target": "dog_shell",
+      "label": "Rear cover",
+      "kind": "generated",
+      "shapeHash": "b191f4e45601e9eb9a529449aa2de2da3bf0678f6aa9e3871e20792a44430c0c",
+      "transform": {
+        "positionMm": [
+          0,
+          -0.9589862409244959,
+          -0.3094158885695151
+        ],
+        "rotationDeg": [
+          2.506652404545116,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
       "id": "fan_axial_stops",
       "target": "dog_shell",
       "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "2e2dda847fc4f511fc5cb5a58c13bf551fff728f272a02910611a73143748135",
+      "shapeHash": "d51d514b8b91bbc27fd90a8c867b6afad46e3840782966a7ae73252d10a51aa7",
       "transform": {
         "positionMm": [
           0,
@@ -157,7 +209,7 @@
       "target": "dog_shell",
       "label": "Lower back cover with flush button and USB-C retainer",
       "kind": "generated",
-      "shapeHash": "fa6f24e70accbaa51eb5d40af636bc84c1885de415fd600a4f9c1783fbe95409",
+      "shapeHash": "d228b959b96ba55438531eabdbba7a0b5bb54541b4d190c13f795868d9876e71",
       "transform": {
         "positionMm": [
           0,
@@ -166,58 +218,6 @@
         ],
         "rotationDeg": [
           2.506652404545116,
-          0,
-          0
-        ],
-        "rotationOrder": "XYZ",
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "datums": []
-    },
-    {
-      "id": "rear_cover",
-      "target": "dog_shell",
-      "label": "Rear cover",
-      "kind": "generated",
-      "shapeHash": "6c21da1d7c2e916303d490a91c0376d661d579b3ff6e65e5083f322534d2327c",
-      "transform": {
-        "positionMm": [
-          0,
-          -0.9589862409244959,
-          -0.3094158885695151
-        ],
-        "rotationDeg": [
-          2.506652404545116,
-          0,
-          0
-        ],
-        "rotationOrder": "XYZ",
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "datums": []
-    },
-    {
-      "id": "rigid_shell",
-      "target": "dog_shell",
-      "label": "Flattened rounded paws",
-      "kind": "generated",
-      "shapeHash": "c1b412178f6078deb007171278f4ec059543f7e27e8cb6e9bcd05e31dff9d559",
-      "transform": {
-        "positionMm": [
-          0,
-          0.31952956691384315,
-          2.8808291927031418
-        ],
-        "rotationDeg": [
-          27.3641357421875,
           0,
           0
         ],
@@ -534,7 +534,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-20T12:35:46.530Z",
+  "updatedAt": "2026-09-20T12:52:35.594Z",
   "parameters": {
     "dog_shell": {
       "head_width": 46,
