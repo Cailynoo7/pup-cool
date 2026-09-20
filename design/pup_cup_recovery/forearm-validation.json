@@ -1,0 +1,123 @@
+{
+  "build": 41,
+  "pose": {
+    "angle_deg": 23.998982188118717,
+    "delta_deg": -0.8585011495236685,
+    "position_mm": [
+      0,
+      1.7946020606905222,
+      4.671460865749264
+    ],
+    "forearm_before_mm": 9.35,
+    "forearm_after_mm": 8.415,
+    "bend_deflection_deg": 51.516069894048385,
+    "foot_gap_mm": 2.026618426715075e-06
+  },
+  "other_14_objects_in_body_frame": [
+    {
+      "object": "rear_cover",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    },
+    {
+      "object": "fan_axial_stops",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    },
+    {
+      "object": "lower_back_cover",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    },
+    {
+      "object": "delta_blower",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    },
+    {
+      "object": "fan_carrier",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    },
+    {
+      "object": "fan_isolators",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    },
+    {
+      "object": "back_button",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    },
+    {
+      "object": "button_guide",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    },
+    {
+      "object": "button_retainer",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    },
+    {
+      "object": "battery_pack",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    },
+    {
+      "object": "control_board",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    },
+    {
+      "object": "tactile_switch_actuator",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    },
+    {
+      "object": "tactile_switch_body",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    },
+    {
+      "object": "usb_c_receptacle",
+      "removed_mm3": 0,
+      "added_mm3": 0
+    }
+  ],
+  "body_y_ge_15_difference_mm3": [
+    0,
+    0
+  ],
+  "contacts": [
+    {
+      "part": "foot",
+      "side": -1,
+      "gap_mm": 2.026624720324964e-06,
+      "overlap_mm3": 0,
+      "min_z_mm": -35.38583367911937
+    },
+    {
+      "part": "paw",
+      "side": -1,
+      "gap_mm": 2.072677102421341e-14,
+      "overlap_mm3": 0,
+      "min_z_mm": -3.4989999999974617
+    },
+    {
+      "part": "foot",
+      "side": 1,
+      "gap_mm": 2.0266258164296213e-06,
+      "overlap_mm3": 0,
+      "min_z_mm": -35.38583367911937
+    },
+    {
+      "part": "paw",
+      "side": 1,
+      "gap_mm": 2.1367297026908048e-14,
+      "overlap_mm3": 0,
+      "min_z_mm": -3.4989999999974617
+    }
+  ],
+  "passed": true
+}

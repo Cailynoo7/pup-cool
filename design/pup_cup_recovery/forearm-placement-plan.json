@@ -1,0 +1,228 @@
+{
+  "baseline_build": 25,
+  "solved_pose": {
+    "angle_deg": 23.998982188118717,
+    "delta_deg": -0.8585011495236685,
+    "position_mm": [
+      0,
+      1.7946020606905222,
+      4.671460865749264
+    ],
+    "forearm_before_mm": 9.35,
+    "forearm_after_mm": 8.415,
+    "bend_deflection_deg": 51.516069894048385,
+    "foot_gap_mm": 2.026618426715075e-06
+  },
+  "operations": [
+    {
+      "action": "place",
+      "object_id": "rigid_shell",
+      "position_mm": [
+        0,
+        1.7946020606905222,
+        4.671460865749264
+      ],
+      "rotation_deg": [
+        23.998982188118717,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "rear_cover",
+      "position_mm": [
+        0,
+        0.3310257945791678,
+        1.5617646003959345
+      ],
+      "rotation_deg": [
+        -0.8585011495236685,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "fan_axial_stops",
+      "position_mm": [
+        0,
+        0.3310257945791678,
+        1.5617646003959345
+      ],
+      "rotation_deg": [
+        -0.8585011495236685,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "lower_back_cover",
+      "position_mm": [
+        0,
+        0.3310257945791678,
+        1.5617646003959345
+      ],
+      "rotation_deg": [
+        -0.8585011495236685,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "delta_blower",
+      "position_mm": [
+        -23.115288,
+        2.3313943768721015,
+        37.74237035982554
+      ],
+      "rotation_deg": [
+        -11.001017811881283,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "fan_carrier",
+      "position_mm": [
+        0,
+        1.7946020606905222,
+        4.671460865749264
+      ],
+      "rotation_deg": [
+        23.998982188118717,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "fan_isolators",
+      "position_mm": [
+        0,
+        1.7946020606905222,
+        4.671460865749264
+      ],
+      "rotation_deg": [
+        23.998982188118717,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "back_button",
+      "position_mm": [
+        0,
+        1.7946020606905222,
+        4.671460865749264
+      ],
+      "rotation_deg": [
+        23.998982188118717,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "button_guide",
+      "position_mm": [
+        0,
+        1.7946020606905222,
+        4.671460865749264
+      ],
+      "rotation_deg": [
+        23.998982188118717,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "button_retainer",
+      "position_mm": [
+        0,
+        1.7946020606905222,
+        4.671460865749264
+      ],
+      "rotation_deg": [
+        23.998982188118717,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "battery_pack",
+      "position_mm": [
+        0,
+        1.7946020606905222,
+        4.671460865749264
+      ],
+      "rotation_deg": [
+        23.998982188118717,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "control_board",
+      "position_mm": [
+        0,
+        1.7946020606905222,
+        4.671460865749264
+      ],
+      "rotation_deg": [
+        23.998982188118717,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "tactile_switch_actuator",
+      "position_mm": [
+        0,
+        1.7946020606905222,
+        4.671460865749264
+      ],
+      "rotation_deg": [
+        23.998982188118717,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "tactile_switch_body",
+      "position_mm": [
+        0,
+        1.7946020606905222,
+        4.671460865749264
+      ],
+      "rotation_deg": [
+        23.998982188118717,
+        0,
+        0
+      ]
+    },
+    {
+      "action": "place",
+      "object_id": "usb_c_receptacle",
+      "position_mm": [
+        0,
+        1.7946020606905222,
+        4.671460865749264
+      ],
+      "rotation_deg": [
+        23.998982188118717,
+        0,
+        0
+      ]
+    }
+  ]
+}

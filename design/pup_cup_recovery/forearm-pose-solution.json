@@ -1,0 +1,13 @@
+{
+  "angle_deg": 23.998982188118717,
+  "delta_deg": -0.8585011495236685,
+  "position_mm": [
+    0,
+    1.7946020606905222,
+    4.671460865749264
+  ],
+  "forearm_before_mm": 9.35,
+  "forearm_after_mm": 8.415,
+  "bend_deflection_deg": 51.516069894048385,
+  "foot_gap_mm": 2.026618426715075e-06
+}

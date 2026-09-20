@@ -60,7 +60,7 @@
       {
         "role": "recovery_variant",
         "design_id": "pup_cup_recovery",
-        "description": "用户授权的Build503独立参数化恢复版：先核对原几何，再仅将后脚脚底圆角R1改为R2，保持当前参考杯接触、空腔与器件位置；本次不完成广杯径适配或电子设计。",
+        "description": "独立可编辑恢复版：保留Build25后脚R2；按用户要求双侧下臂各缩短10%，保持前爪折角，求解负X轴整体转动及接触定位，使双脚抵当前80 mm参考杯壁、双爪勾沿，内部相对布局不变；仅几何贴合检查，不代表防滑脱或广杯径适配已验证。",
         "delivery_target": "fit_check",
         "required_formats": [
           "step"
