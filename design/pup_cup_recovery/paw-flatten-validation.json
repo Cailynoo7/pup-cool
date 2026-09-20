@@ -66,11 +66,11 @@
   "paw_contacts": [
     {
       "gap_mm": 0.12697148066462205,
-      "tip_depth_mm": 12.501000099999999
+      "tip_depth_mm": 6.016793575606325
     },
     {
       "gap_mm": 0.1269714806636344,
-      "tip_depth_mm": 12.501000099999999
+      "tip_depth_mm": 6.016793575606325
     }
   ],
   "thickness_mm": {
@@ -83,5 +83,6 @@
       0.9
     ]
   },
-  "all_placements_unchanged": true
+  "all_placements_unchanged": true,
+  "measurement_note": "Cup gap uses isolated world-space paw region; tip depth uses separate local-space distal paw mask to exclude torso below the paw."
 }
