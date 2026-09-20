@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 56,
-  "sourceHash": "427c128846ba240837d49d405bc4946c6ae9e0778ee2a413465b83824b5b1807",
+  "buildNumber": 62,
+  "sourceHash": "aab2fc24f2cdc8f8b30fc002edbed95be2bac610ec25e104e384dd4760ba46e7",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_recovery/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "1c96db74f21363ca9a8038c96f4b3b52e297878bcc94c0572b014f613760fef6"
+          "sha256": "4dc997ccc20df039d0345a078f8d563b92cafcddcf082c99548ce0210ff59309"
         },
         {
           "id": "muzzle_seam_finish",
@@ -207,9 +207,9 @@
     {
       "id": "rigid_shell",
       "target": "dog_shell",
-      "label": "Reshaped shoulder roots",
+      "label": "Flattened rounded paws",
       "kind": "generated",
-      "shapeHash": "7ff730b089bc86ab7c7770ba8ae11d94f4611efc3c765f42245d39e399ed7c54",
+      "shapeHash": "c1b412178f6078deb007171278f4ec059543f7e27e8cb6e9bcd05e31dff9d559",
       "transform": {
         "positionMm": [
           0,
@@ -534,7 +534,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-20T12:02:05.995Z",
+  "updatedAt": "2026-09-20T12:35:46.530Z",
   "parameters": {
     "dog_shell": {
       "head_width": 46,
@@ -781,7 +781,11 @@
       "usb_retainer_back_depth": 1.6,
       "usb_retainer_stop_depth": 3.8,
       "rigid_shell_forearm_scale": 0.9,
-      "rigid_shell_hook_engagement_min": 3.5
+      "rigid_shell_hook_engagement_min": 3.5,
+      "rigid_shell_paw_thickness_scale": 0.8,
+      "rigid_shell_paw_transition_start": 0.35,
+      "rigid_shell_paw_transition_end": 0.9,
+      "rigid_shell_paw_tip_elongation": 1.06
     },
     "imports": {},
     "fan_mount": {

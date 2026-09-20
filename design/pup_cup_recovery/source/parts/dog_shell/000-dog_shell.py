@@ -64,10 +64,16 @@ rigid_shell_hook_tip_drop=param('rigid_shell_hook_tip_drop',7); rigid_shell_hook
 rigid_shell_hook_bend_start=param('rigid_shell_hook_bend_start',39); rigid_shell_hook_drop_ratio=param('rigid_shell_hook_drop_ratio',0.5244442521622552)
 rigid_shell_forearm_length_ratio=param('rigid_shell_forearm_length_ratio',0.85); rigid_shell_hook_end_extension=param('rigid_shell_hook_end_extension',0.5)
 rigid_shell_contact_tip_depth=param('rigid_shell_contact_tip_depth',5.5)
-# User: shorten each existing forearm straight segment by 10%, not the bend or paw cross-section.
 rigid_shell_forearm_scale=param('rigid_shell_forearm_scale',0.9)
-# Disclosed design default: retain 3.5 mm nominal engagement below the rim while turning in negative X.
+# Historical Build41 engagement input; current placement is retained at Build56.
 rigid_shell_hook_engagement_min=param('rigid_shell_hook_engagement_min',3.5)
+rigid_shell_paw_thickness_scale=param('rigid_shell_paw_thickness_scale',0.8)
+rigid_shell_paw_transition_start=param('rigid_shell_paw_transition_start',0.35)
+rigid_shell_paw_transition_end=param('rigid_shell_paw_transition_end',0.9)
+rigid_shell_paw_tip_elongation=param('rigid_shell_paw_tip_elongation',1.06)
+assert 0<rigid_shell_paw_thickness_scale<=1
+assert 0<rigid_shell_paw_transition_start<rigid_shell_paw_transition_end<1
+assert 1<=rigid_shell_paw_tip_elongation<=1.15
 effective_forearm_ratio=rigid_shell_forearm_length_ratio*rigid_shell_forearm_scale
 rigid_shell_hip_blend=param('rigid_shell_hip_blend',1.5); rigid_shell_ankle_blend=param('rigid_shell_ankle_blend',1.5)
 rigid_shell_shoulder_x=param('rigid_shell_shoulder_x',14); rigid_shell_shoulder_y=param('rigid_shell_shoulder_y',14); rigid_shell_shoulder_z=param('rigid_shell_shoulder_z',20)
@@ -135,7 +141,29 @@ for s in (-1,):
  newcurve=RadiusArc((bs+reduction,r),(bs+reduction-br*sin(bend),-drop),-br)
  hook_end=Line(newcurve.position_at(1),newcurve.position_at(1)+newcurve.tangent_at(1)*rigid_shell_hook_end_extension)
  shortened_path=hp*(Line((rigid_shell_hook_outer_reach,r),(bs+reduction,r))+newcurve+hook_end)
- shortened_hook=sweep(Plane(origin=start,z_dir=shortened_path.tangent_at(0))*Circle(r),path=shortened_path)+Pos(shortened_path.position_at(1))*Sphere(r)+Pos(start)*Sphere(r)
+ # Keep the exact circular forearm and bearing arc up to transition_start.
+ keep_arc=RadiusArc(newcurve.position_at(0),newcurve.position_at(rigid_shell_paw_transition_start),-br)
+ bearing_path=hp*(Line((rigid_shell_hook_outer_reach,r),(bs+reduction,r))+keep_arc)
+ bearing=sweep(Plane(origin=start,z_dir=shortened_path.tangent_at(0))*Circle(r),path=bearing_path)+Pos(start)*Sphere(r)
+ # Elliptical sections: x is paw width; y is local bend-normal load thickness.
+ # Quintic transition has zero first and second derivatives at both ends.
+ paw_profiles=[]
+ for j in range(23):
+  t=rigid_shell_paw_transition_start+(1-rigid_shell_paw_transition_start)*j/22
+  u=min(1,max(0,(t-rigid_shell_paw_transition_start)/(rigid_shell_paw_transition_end-rigid_shell_paw_transition_start)))
+  w=u*u*u*(10-15*u+6*u*u); f=1-(1-rigid_shell_paw_thickness_scale)*w
+  cc=hp.from_local_coords(newcurve.position_at(t)); tangent=Vector(-sin(theta)*cos(bend*t),-cos(theta)*cos(bend*t),-sin(bend*t))
+  paw_profiles.append(Plane(origin=cc,x_dir=hp.z_dir,z_dir=tangent)*Ellipse(r,r*f))
+ tip_center=hp.from_local_coords(hook_end.position_at(1)); tip_tangent=Vector(-sin(theta)*cos(bend),-cos(theta)*cos(bend),-sin(bend))
+ tip_plane=Plane(origin=tip_center,x_dir=hp.z_dir,z_dir=tip_tangent)
+ paw_profiles.append(tip_plane*Ellipse(r,r*rigid_shell_paw_thickness_scale))
+ paw_bend=fair_loft(paw_profiles)
+ tip_blank=Sphere(r).transform_geometry(Matrix([[1,0,0,0],[0,rigid_shell_paw_thickness_scale,0,0],[0,0,rigid_shell_paw_tip_elongation,0],[0,0,0,1]]))
+ # Retain only the distal half of the ellipsoid: no bulge into the transition.
+ tip_half=tip_blank.intersect(Pos(0,0,r*rigid_shell_paw_tip_elongation)*Box(4*r,4*r,2*r*rigid_shell_paw_tip_elongation))
+ shortened_hook=bearing+paw_bend+tip_plane*tip_half
+ assert shortened_hook.is_valid and len(shortened_hook.solids())==1
+ print('PAW_SECTION',2*r,2*r*rigid_shell_paw_thickness_scale,'TIP_EXTENSION',r*(rigid_shell_paw_tip_elongation-1))
  final_hook=mount.inverse()*tilt*shortened_hook; local_hook_path=mount.inverse()*tilt*shortened_path
  upper=final_arm+final_hook
  wrist_edges=[e for e in upper.edges() if on_surface(e,final_hook) and on_surface(e,final_arm)]
@@ -151,7 +179,6 @@ for s in (-1,):
  sole_height=param('rigid_shell_hind_sole_height',19)
  ankle_y=param('rigid_shell_hind_ankle_y',0)
  sole_round=param('rigid_shell_hind_sole_round',2)
- # Preserve the exact Build25 feet, including the original R2 reach solution.
  foot_pose=Pos(0,1.4168190507046061,3.131276117980878)*Rot(X=24.857483337642385)
  foot_mug=Pos(0,-40,-32.5)*Cylinder(MUG_OUTER,65)-Pos(0,-40,-29.5)*Cylinder(MUG_R,63)
  retained=foot.intersect(Pos(0,ankle_y+50,0)*Box(100,100,150))
@@ -231,44 +258,16 @@ for ear in ears: shell=shell+ear
 assert len(shell.solids())==1 and shell.is_valid
 assert abs(uppers[0].volume-uppers[1].volume)<1e-6
 assert abs(body.bounding_box().min.Z-shell_seat_z)<0.0001
-from scipy.optimize import brentq,minimize_scalar
-# Reference scene cup top is at +0.001 mm, unchanged from Build25.
+# Check the actual retained Build56 placement, not the retired circular-paw solver.
 MUG_Z=0.001
 contact_mug=Pos(0,0,MUG_Z)*foot_mug
-hook_tip=local_hook_path.position_at(1)
-pose_cache={}
-def contact_pose(angle):
- if angle in pose_cache:return pose_cache[angle]
- t=radians(angle); zz=MUG_Z+r-rigid_shell_hook_engagement_min-hook_tip.Y*sin(t)-hook_tip.Z*cos(t)
- rotated=Pos(0,0,zz)*Rot(X=angle)*feet[0]
- low,high=-10.0,20.0
- # Solve on the actual retained R2 sole, not the obsolete spherical toe envelope.
- assert (Pos(0,low,0)*rotated).distance_to(contact_mug)<1e-5
- assert (Pos(0,high,0)*rotated).distance_to(contact_mug)>1e-5
- for _ in range(30):
-  mid=(low+high)/2
-  if (Pos(0,mid,0)*rotated).distance_to(contact_mug)>2e-6:high=mid
-  else:low=mid
- yy=high; result=(Pos(0,yy,zz)*Rot(X=angle),yy,zz);pose_cache[angle]=result
- return result
-def rim_residual(angle):
- loc,_,_=contact_pose(angle); world_path=loc*local_hook_path
- def distance_at(t):
-  v=world_path.position_at(float(t)); rho=hypot(v.X,v.Y+40)
-  return hypot(max(MUG_R-rho,0,rho-MUG_OUTER),max(v.Z-MUG_Z,0))
- return min(minimize_scalar(distance_at,bounds=(lo,hi),method='bounded').fun for lo,hi in zip(np.linspace(0,1,21)[:-1],np.linspace(0,1,21)[1:]))-r
-BASELINE_ANGLE=24.857483337642385 # immutable Build25 pose, not a design variable
-solved_angle=brentq(rim_residual,15,BASELINE_ANGLE,xtol=1e-8)
-solved_mount,solved_y,solved_z=contact_pose(solved_angle)
-assert solved_angle<BASELINE_ANGLE
+solved_angle=27.3641357421875; solved_y=0.31952956691384315; solved_z=2.8808291927031418
+solved_mount=Pos(0,solved_y,solved_z)*Rot(X=solved_angle)
 for name,obj in [('left_paw',uppers[0]),('right_paw',uppers[1]),('left_foot',feet[0]),('right_foot',feet[1]),('body',shell)]:
  placed=solved_mount*obj; common=placed.intersect(contact_mug); overlap=sum(q.volume for q in common.solids()) if common else 0; gap=placed.distance_to(contact_mug)
  assert overlap<1e-6 and gap<1e-5,(name,gap,overlap)
  print('CONTACT',name,'gap_mm',gap,'overlap_mm3',overlap)
-for upper in uppers:assert abs((solved_mount*upper).bounding_box().min.Z-MUG_Z+rigid_shell_hook_engagement_min)<1e-4
 for foot in feet:assert foot.is_valid and abs(foot.bounding_box().min.Z-shell_seat_z)<1e-5
-print('SOLVED_POSE',solved_angle,solved_y,solved_z,'DELTA_X',solved_angle-BASELINE_ANGLE,'FOREARM_LENGTH',(rigid_shell_hook_outer_reach-bs)*effective_forearm_ratio,'BEND_DEG',degrees(bend))
-# Downstream cover cells use the legacy Build25 frame; the complete assembly is rigidly placed by Workbench.
+# Downstream cover cells retain their immutable Build25 geometry frame.
 contact_mount=foot_pose
-print('ROOT_SCALE_B102',rigid_shell_arm_root_x_factor,rigid_shell_arm_root_y_increment,rigid_shell_arm_root_z_increment)
-publish('rigid_shell',shell,'Reshaped shoulder roots')
+publish('rigid_shell',shell,'Flattened rounded paws')

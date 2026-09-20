@@ -1,0 +1,87 @@
+{
+  "build": 62,
+  "unchanged_objects": {
+    "fan_axial_stops": [
+      0,
+      0
+    ],
+    "lower_back_cover": [
+      0,
+      0
+    ],
+    "rear_cover": [
+      0,
+      0
+    ],
+    "delta_blower": [
+      0,
+      0
+    ],
+    "fan_carrier": [
+      0,
+      0
+    ],
+    "fan_isolators": [
+      0,
+      0
+    ],
+    "back_button": [
+      0,
+      0
+    ],
+    "button_guide": [
+      0,
+      0
+    ],
+    "button_retainer": [
+      0,
+      0
+    ],
+    "battery_pack": [
+      0,
+      0
+    ],
+    "control_board": [
+      0,
+      0
+    ],
+    "tactile_switch_actuator": [
+      0,
+      0
+    ],
+    "tactile_switch_body": [
+      0,
+      0
+    ],
+    "usb_c_receptacle": [
+      0,
+      0
+    ]
+  },
+  "outside_paw_region_difference_mm3": [
+    0,
+    0
+  ],
+  "shell_cup_overlap_mm3": 0,
+  "paw_contacts": [
+    {
+      "gap_mm": 0.12697148066462205,
+      "tip_depth_mm": 12.501000099999999
+    },
+    {
+      "gap_mm": 0.1269714806636344,
+      "tip_depth_mm": 12.501000099999999
+    }
+  ],
+  "thickness_mm": {
+    "original": 10.4,
+    "compressed": 8.32,
+    "unchanged_width": 10.4,
+    "tip_axial_extension": 0.312,
+    "transition_arc_fractions": [
+      0.35,
+      0.9
+    ]
+  },
+  "all_placements_unchanged": true
+}
