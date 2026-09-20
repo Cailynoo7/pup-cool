@@ -1,0 +1,126 @@
+{
+  "designId": "pup_cup_recovery",
+  "buildNumber": 64,
+  "sourceHash": "f7535c849d3611f4a11d0f9b44d5900c37426cfebd56a72dad9402cc4be7976c",
+  "schemaVersion": 2,
+  "exportId": "export-d929d9e7a8dd410b0fc8bd1ee222676e",
+  "generatedAt": "2026-09-20T14:06:01.976Z",
+  "designSha256": "a5caebd47632516c69ad2c0b33b6177a51d9f069fd1a259c8c6ff1d8fd44745a",
+  "role": "recovery_variant",
+  "stateHash": "75c2db575928fe339206f7ff46fc64a4e6f4f91da088ea7f95b7cf4daa79118f",
+  "stateManifest": {
+    "schemaVersion": 2,
+    "designId": "pup_cup_recovery",
+    "role": "recovery_variant",
+    "design": {
+      "buildNumber": 64,
+      "sourceHash": "f7535c849d3611f4a11d0f9b44d5900c37426cfebd56a72dad9402cc4be7976c",
+      "designSha256": "66a0c7ae170df038c972e52872c824fa5b741c477ba3ed0b266f34917c161fd8",
+      "manifestSha256": "583c82a1cc43fbb6a899184cc8509acb5da430b2be809c6289f8a5d58308a682",
+      "stepSha256": "86d2a83a05f656d03d225d0535fe021a58a9264e474fa93fe1cab31b7257f1c1",
+      "pcbReleases": []
+    },
+    "brief": {
+      "path": "design/pup_cup_recovery/README.md",
+      "sha256": "44a3579c9978ded7dbcc0bd630d4cd644bef7f5071b5ca0c56f0bedd2a6db202"
+    },
+    "requirement": {
+      "artifactContractPath": "product/contract.json",
+      "artifactContractSha256": "7d7f8764c850c0e83df02f8dbaea59a59f86945bd97090fea8c340231ab13366",
+      "designRequirementSha256": "f78440771d084beaabded494de58305b7f404e0fe7a408b71bd003a65f8a0802",
+      "inputs": []
+    },
+    "delivery": {
+      "target": "fit_check",
+      "formats": [
+        "step"
+      ]
+    },
+    "stateHash": "75c2db575928fe339206f7ff46fc64a4e6f4f91da088ea7f95b7cf4daa79118f"
+  },
+  "buildArtifacts": {
+    "manifestSha256": "583c82a1cc43fbb6a899184cc8509acb5da430b2be809c6289f8a5d58308a682",
+    "stepSha256": "86d2a83a05f656d03d225d0535fe021a58a9264e474fa93fe1cab31b7257f1c1"
+  },
+  "exportAlgorithm": {
+    "version": 1,
+    "bootstrapSha256": "2bf557334c52ec5d092ce927635d10591a87b85e6c441c3f4aa3411ff2379a39"
+  },
+  "sourceHashes": {
+    "battery_pack/battery_pack": "13a9fdf91e6f4a31e55850c80ec42b7b7289088bc4448c65423f47860ef394b2",
+    "button_cartridge/button_cartridge": "92fa22bd4bf610cf131d56302be06dce4df1f9d1ae7346589902007a3e1424c4",
+    "control_board_assembly/control_board_assembly": "0294162ec80b6de351c5eedb2ec9cc305712c3fbc7d996d9f9a8f77ddc1b3ed1",
+    "dog_shell/dog_shell": "b9577b93f2d066d6673cb2f86399a32d89acfd60d913e1d7d50dd4dba6211d06",
+    "dog_shell/electronics_retention": "e5a1e77b8ec5ee7041f1fcd7cc303861da45287d47a0162913a07ac1c0e61b4a",
+    "dog_shell/lower_back_service": "1afef8e2573c84cd0e324e9c32df6810846c1ce38681fc9e267c19422f3aeb85",
+    "dog_shell/muzzle_seam_finish": "be2a7ac4bf81344805c0b00f716cfeafbec38ac272aa7fb55cf52d9b751cbd63",
+    "dog_shell/outlet_duct": "3462b05840aeeb90ebf1b1d8d6beae0acbfcf293f5721a7d75e55bd01a02458b",
+    "dog_shell/rear_service": "a155a2fa9c052502a754b5c458ec2aa71411be2351d14ed468452973e8b7c1e5",
+    "fan_mount/fan_mount": "719d24015701dc9deb2a35434d35f75a36d1dfed7f324e4585eddb455f6052a8",
+    "imports/delta_blower": "1bc9de4219c752e70709dd3f3b498c8647b6cee3d69dc15668ef36c07810457d"
+  },
+  "assetHashes": {
+    "delta_blower": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a"
+  },
+  "shapeHashes": {
+    "back_button": "eb5a722c53b88bb496b085f6d90411a52de99504fec09de0fef974acadea53cd",
+    "battery_pack": "ddf9bf496eafda5fe72ecbaebf2bfb6cbdeb90bfc3e1ccd4f1dd70c870a83d99",
+    "button_guide": "b0e4c5a0c3943857ceef9de43bafcbf18902119e382f2fa599caabf8c9ad4eb4",
+    "button_retainer": "0e9300ce6506ece55388d5fc2132e0355730c368c0e92d92bcbfcc40f9e0e89e",
+    "control_board": "ee79da989f4be648daf196adb61750e9475a28cec7fc4f7c3a0159b0346ef3ad",
+    "delta_blower": "d8f4302795ac6ab0abb88d2c80bb339b7f668db138d724430445335890c1de30",
+    "fan_axial_stops": "d51d514b8b91bbc27fd90a8c867b6afad46e3840782966a7ae73252d10a51aa7",
+    "fan_carrier": "902a22468e4e2c363cdd47e99fe16846520fd40721904bb236b3a3dafba0b7e2",
+    "fan_isolators": "403490cab93647df0522a83fc69c446b8d686fb10a4e1491c04c7afc9399c776",
+    "lower_back_cover": "d228b959b96ba55438531eabdbba7a0b5bb54541b4d190c13f795868d9876e71",
+    "rear_cover": "b191f4e45601e9eb9a529449aa2de2da3bf0678f6aa9e3871e20792a44430c0c",
+    "rigid_shell": "ac23f82ecf039e338864c08093219cbe31d0a15aeb60b5c601f08a08eef70cc4",
+    "tactile_switch_actuator": "570fa5d4cdae085339f8999d15bcb796bbbd82597ff6040fbf7e06aee798b386",
+    "tactile_switch_body": "8a5bb884145a984bf46ca79e397887b69ea1d4b6d90ffd55a8b3bf67bdb1c08c",
+    "usb_c_receptacle": "a59e4faa285f87a2c4143e63461673cf51d9bf0c7fc3fbc04b365fe8c23c9e78"
+  },
+  "runtime": {
+    "manifestHash": "f9c58100b4c663a62714d22560b6653bdd33f8b154e4d3a9827f111185b6a0e0",
+    "pythonVersion": "3.12.13",
+    "build123dVersion": "0.10.0",
+    "ocpVersion": "7.8.1.1.post1",
+    "cadpyHash": "74f250de9b3dff3b5e0b94523625dd13c3710d3f81c487102225650971b064a6"
+  },
+  "artifacts": [
+    {
+      "path": "manufacturing/pup_cup_recovery/releases/export-d929d9e7a8dd410b0fc8bd1ee222676e/model.step",
+      "role": "model/step",
+      "sha256": "86d2a83a05f656d03d225d0535fe021a58a9264e474fa93fe1cab31b7257f1c1",
+      "sizeBytes": 12815627
+    }
+  ],
+  "interference": {
+    "summary": "No interference across 105 object pairs.",
+    "counts": {
+      "objects": 15,
+      "pairs": 105,
+      "exact": 17,
+      "cached": 36,
+      "interference": 0,
+      "undeclared": 0,
+      "over_budget": 0,
+      "undetermined": 0
+    },
+    "overlaps": []
+  },
+  "authority": {
+    "version": 1,
+    "algorithm": "hmac-sha256",
+    "keyId": "e3feb410afb165b7f160f3031c5c9e97",
+    "projectId": "3e199da3-6b19-4679-9f0d-b040fc192d39",
+    "receiptPath": "manufacturing/pup_cup_recovery/releases/export-d929d9e7a8dd410b0fc8bd1ee222676e/receipt.json",
+    "payloadSha256": "6eb95793c5ef08f3a2ac37f70e0d971d4171efe43f1d0d952b04e8ac776367d8",
+    "mac": "763e11a634167f68d53488be189482434ac5add5f98ad3aadd1025b3377d9d75"
+  },
+  "status": "reviewed",
+  "review": {
+    "reviewId": "review-64-8f8c5584-aa16-4f32-9abe-e619d780cd1c",
+    "path": ".work/builds/cad/pup_cup_recovery/reviews/review-64-8f8c5584-aa16-4f32-9abe-e619d780cd1c/receipt.json",
+    "sha256": "5bd3761e86156c9021deceb8b464f3c6c91cc6c372bf63ed1156f96febfed0f2"
+  }
+}

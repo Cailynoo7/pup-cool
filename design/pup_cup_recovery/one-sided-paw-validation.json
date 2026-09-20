@@ -1,0 +1,89 @@
+{
+  "build": 64,
+  "baseline": 63,
+  "unchanged_objects": {
+    "rear_cover": [
+      0,
+      0
+    ],
+    "fan_axial_stops": [
+      0,
+      0
+    ],
+    "lower_back_cover": [
+      0,
+      0
+    ],
+    "delta_blower": [
+      0,
+      0
+    ],
+    "fan_carrier": [
+      0,
+      0
+    ],
+    "fan_isolators": [
+      0,
+      0
+    ],
+    "back_button": [
+      0,
+      0
+    ],
+    "button_guide": [
+      0,
+      0
+    ],
+    "button_retainer": [
+      0,
+      0
+    ],
+    "battery_pack": [
+      0,
+      0
+    ],
+    "control_board": [
+      0,
+      0
+    ],
+    "tactile_switch_actuator": [
+      0,
+      0
+    ],
+    "tactile_switch_body": [
+      0,
+      0
+    ],
+    "usb_c_receptacle": [
+      0,
+      0
+    ]
+  },
+  "placements_unchanged": true,
+  "inner_surface_sample_count": 60,
+  "inner_surface_max_error_mm": 9.246317613974445e-12,
+  "cup_overlap_mm3": 0,
+  "paw_cup_gaps_mm": [
+    {
+      "before": 0.281615081609271,
+      "after": 1.706840512279776e-11
+    },
+    {
+      "before": 0.2816151316122723,
+      "after": 3.046752687108825e-11
+    }
+  ],
+  "nominal_thickness_mm": {
+    "original": 10.4,
+    "new": 8.32,
+    "outside_inward": 2.08
+  },
+  "baseline_inner_surface_max_error_mm": 2.4996879682811026,
+  "cup_gap_comparison_status": "Inconclusive STEP trimmed-torus distance comparison; raw values retained. No claim of improved contact.",
+  "added_volume_mm3": 0,
+  "inner_preservation_evidence": "Source subtracts only convex-side trim from unchanged original sweep; 60 analytic inner points lie on final shell within 1e-5 mm. Baseline STEP trimmed-face distance anomaly prevents independent full-surface confirmation.",
+  "visual_evidence": [
+    ".work/cache/cad-workbench/designs/pup_cup_recovery/observations/f7535c849d3611f4a11d0f9b44d5900c37426cfebd56a72dad9402cc4be7976c/look-5c7c50785de020510ffc5a51/workbench_right.png",
+    ".work/cache/cad-workbench/designs/pup_cup_recovery/observations/f7535c849d3611f4a11d0f9b44d5900c37426cfebd56a72dad9402cc4be7976c/look-5c7c50785de020510ffc5a51/workbench_front.png"
+  ]
+}
