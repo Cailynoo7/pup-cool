@@ -1,0 +1,348 @@
+{
+  "status": "no_simultaneous_feasible_pose_found_on_current_hanging_branch",
+  "geometry_modified": false,
+  "baseline_build": 41,
+  "method": "For each Rx solve Y for R2 sole tangency, solve Z for first nonpenetrating hook/rim contact, then independently measure both feet at the final Z, actual straight cylindrical faces against inner top edge, and whole-shell solid overlap. Do not treat zero distance alone as valid contact.",
+  "scope": "Current symmetric upright-to-prone continuous hanging branch; tested absolute Rx 24 to 50 degrees with critical onset poses, not a global proof over arbitrary overturned configurations. Y translation was also allowed, so this was not a fixed-height or fixed-Y test.",
+  "foot_numerical_gap_target_mm": 2e-06,
+  "cup_inner_diameter_mm": 80,
+  "cup_wall_mm": 3.5,
+  "samples": [
+    {
+      "angle": 24,
+      "y": 1.7941536009311676,
+      "z": 4.670528649225859,
+      "down": 0.0009322165234051383,
+      "feet": [
+        {
+          "gap": 2.009807748149856e-06,
+          "cup_point": [
+            -10.940772558982369,
+            2.1016566872684805,
+            -20.573643732503324
+          ]
+        },
+        {
+          "gap": 2.0098088333218776e-06,
+          "cup_point": [
+            10.94077242886961,
+            2.1016567210803103,
+            -20.573643818646094
+          ]
+        }
+      ],
+      "forearm_inner_rim_gaps": [
+        2.946235118759934,
+        2.946235118758305
+      ],
+      "chest_outer_rim_gap": 1.8264736752843767,
+      "shell_overlap_mm3": 0
+    },
+    {
+      "angle": 26,
+      "y": 0.915577095001936,
+      "z": 3.2947162966876244,
+      "down": 1.3767445690616396,
+      "feet": [
+        {
+          "gap": 2.0244671756200983e-06,
+          "cup_point": [
+            -11.042394106272434,
+            2.0751177348532224,
+            -21.796865453215137
+          ]
+        },
+        {
+          "gap": 2.0244682529315277e-06,
+          "cup_point": [
+            11.042394117837286,
+            2.0751177318180893,
+            -21.796865449982786
+          ]
+        }
+      ],
+      "forearm_inner_rim_gaps": [
+        1.3929744937633755,
+        1.392974493761269
+      ],
+      "chest_outer_rim_gap": 0.620657937766917,
+      "shell_overlap_mm3": 0
+    },
+    {
+      "angle": 27.3641357421875,
+      "y": 0.31952956691384315,
+      "z": 2.8808291927031418,
+      "down": 1.7906316730461223,
+      "feet": [
+        {
+          "gap": 2.0827497923121128e-06,
+          "cup_point": [
+            -11.105217407288487,
+            2.058579937235841,
+            -22.095856647640314
+          ]
+        },
+        {
+          "gap": 2.0827508504063e-06,
+          "cup_point": [
+            11.10521752310126,
+            2.0585799066564405,
+            -22.09585659122514
+          ]
+        }
+      ],
+      "forearm_inner_rim_gaps": [
+        0.7144972339744992,
+        0.7144972339722273
+      ],
+      "chest_outer_rim_gap": 5.961254224922929e-06,
+      "shell_overlap_mm3": 0
+    },
+    {
+      "angle": 28,
+      "y": 0.042653344571590424,
+      "z": 2.7443262687242918,
+      "down": 1.9271345970249723,
+      "feet": [
+        {
+          "gap": 2.034327560852202e-06,
+          "cup_point": [
+            -11.132882431461198,
+            2.0512654835411936,
+            -22.175561690213815
+          ]
+        },
+        {
+          "gap": 2.034328600700538e-06,
+          "cup_point": [
+            11.132882428571547,
+            2.0512654843062137,
+            -22.17556173025297
+          ]
+        }
+      ],
+      "forearm_inner_rim_gaps": [
+        0.4321092913397361,
+        0.43210929133740134
+      ],
+      "chest_outer_rim_gap": 6.428682108328173e-15,
+      "shell_overlap_mm3": 0.46570873502125304
+    },
+    {
+      "angle": 29.038952036567927,
+      "y": -0.4083476960659027,
+      "z": 2.575294694853623,
+      "down": 2.096166170895641,
+      "feet": [
+        {
+          "gap": 2.0076405823270814e-06,
+          "cup_point": [
+            -11.176033089870838,
+            2.039817844207086,
+            -22.247149310563113
+          ]
+        },
+        {
+          "gap": 2.0076416039943797e-06,
+          "cup_point": [
+            11.176033105914362,
+            2.0398178399420104,
+            -22.247149317295897
+          ]
+        }
+      ],
+      "forearm_inner_rim_gaps": [
+        2.7164620243307204e-11,
+        2.8302997967936616e-11
+      ],
+      "chest_outer_rim_gap": 4.530178544683679e-15,
+      "shell_overlap_mm3": 4.3862565574518095
+    },
+    {
+      "angle": 30,
+      "y": -0.8239125646650791,
+      "z": 2.439305474744298,
+      "down": 2.232155391004966,
+      "feet": [
+        {
+          "gap": 2.0682842127361043e-06,
+          "cup_point": [
+            -11.213823029963232,
+            2.0297534260274546,
+            -22.287707688870253
+          ]
+        },
+        {
+          "gap": 2.06828521691061e-06,
+          "cup_point": [
+            11.213823095493932,
+            2.029753408543421,
+            -22.287707661111096
+          ]
+        }
+      ],
+      "forearm_inner_rim_gaps": [
+        8.162359677044151e-13,
+        1.2612133559741778e-12
+      ],
+      "chest_outer_rim_gap": 1.1712548744744875e-14,
+      "shell_overlap_mm3": 11.968876557315427
+    },
+    {
+      "angle": 32,
+      "y": -1.6833536885678768,
+      "z": 2.1146202250941597,
+      "down": 2.5568406406551043,
+      "feet": [
+        {
+          "gap": 2.0799305426409954e-06,
+          "cup_point": [
+            -11.286513752261722,
+            2.010291683348349,
+            -22.396834385001792
+          ]
+        },
+        {
+          "gap": 2.0799315588199987e-06,
+          "cup_point": [
+            11.286513645099923,
+            2.0102917121385104,
+            -22.396834385476712
+          ]
+        }
+      ],
+      "forearm_inner_rim_gaps": [
+        5.009326287108706e-13,
+        9.867662242868391e-13
+      ],
+      "chest_outer_rim_gap": 2.3731694815597542e-14,
+      "shell_overlap_mm3": 41.951881362969786
+    },
+    {
+      "angle": 35,
+      "y": -2.9573714546859264,
+      "z": 1.5199338954050694,
+      "down": 3.151526970344195,
+      "feet": [
+        {
+          "gap": 2.018667890795061e-06,
+          "cup_point": [
+            -11.382416620469419,
+            1.984408914239367,
+            -22.62336332944164
+          ]
+        },
+        {
+          "gap": 2.018669109450538e-06,
+          "cup_point": [
+            11.38241661432464,
+            1.9844089159052771,
+            -22.623363359061745
+          ]
+        }
+      ],
+      "forearm_inner_rim_gaps": [
+        1.4832579608992091e-13,
+        7.034373084024992e-13
+      ],
+      "chest_outer_rim_gap": 3.9461154713242015e-14,
+      "shell_overlap_mm3": 127.79924527736318
+    },
+    {
+      "angle": 40,
+      "y": -5.033212136477232,
+      "z": 0.23021593961859368,
+      "down": 4.44124492613067,
+      "feet": [
+        {
+          "gap": 2.0299888324924838e-06,
+          "cup_point": [
+            -11.513886063108297,
+            1.9485450012960612,
+            -23.17492533891438
+          ]
+        },
+        {
+          "gap": 2.0299903263566596e-06,
+          "cup_point": [
+            11.513886035530865,
+            1.9485450088654162,
+            -23.17492534634955
+          ]
+        }
+      ],
+      "forearm_inner_rim_gaps": [
+        0.0,
+        1.7319479184152442e-13
+      ],
+      "chest_outer_rim_gap": 1.9089274232012183e-14,
+      "shell_overlap_mm3": 342.9198931751847
+    },
+    {
+      "angle": 45,
+      "y": -7.037708070129156,
+      "z": -1.4573149315614988,
+      "down": 6.128775797310762,
+      "feet": [
+        {
+          "gap": 2.0248067277196053e-06,
+          "cup_point": [
+            -11.617876981723919,
+            1.9198632444993748,
+            -23.965263038470564
+          ]
+        },
+        {
+          "gap": 2.0248083498831294e-06,
+          "cup_point": [
+            11.617877007104441,
+            1.919863237465293,
+            -23.9652630127549
+          ]
+        }
+      ],
+      "forearm_inner_rim_gaps": [
+        0.0,
+        0.0
+      ],
+      "chest_outer_rim_gap": 5.984577827810809e-15,
+      "shell_overlap_mm3": 584.9854607422194
+    },
+    {
+      "angle": 50,
+      "y": -8.956981170922518,
+      "z": -3.8616123153781494,
+      "down": 8.533073181127413,
+      "feet": [
+        {
+          "gap": 2.0901391990771237e-06,
+          "cup_point": [
+            -11.700849344336586,
+            1.8967794063116301,
+            -25.314035803243588
+          ]
+        },
+        {
+          "gap": 2.09014085699352e-06,
+          "cup_point": [
+            11.700849390616638,
+            1.8967793933866304,
+            -25.314035779279155
+          ]
+        }
+      ],
+      "forearm_inner_rim_gaps": [
+        1.3850689864940104,
+        1.3850689864951533
+      ],
+      "chest_outer_rim_gap": 0.0,
+      "shell_overlap_mm3": 805.1703784103604
+    }
+  ],
+  "measurement_correction": "At chest-touch limit, straight forearm to specifically INNER rim edge is 0.714497 mm; previous 0.363389 mm was distance to ANY part of cup, not specifically inner rim.",
+  "conclusion": "Chest meets outer rim before straight forearm reaches inner rim. Further lowering at fixed angle/foot tangency intersects hook and cup; further rotating along nonpenetrating hook contact intersects chest and cup. No solution satisfying all requested contacts in the checked hanging branch.",
+  "source_step": {
+    "path": "manufacturing/pup_cup_recovery/releases/export-ad5b26e367105bce522dfe2b7c00728a/model.step",
+    "sha256": "88efca8bbca18a881d071044e9102ba068c5b32b8369b6c6f2ac1d40659c5cf7"
+  }
+}
