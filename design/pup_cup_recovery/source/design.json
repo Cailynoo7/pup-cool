@@ -1,0 +1,861 @@
+{
+  "schemaVersion": 1,
+  "buildNumber": 25,
+  "sourceHash": "395b59a2c0e01a801c1e9a079779164a09fa0075b57682d80b25e4c59f4eb708",
+  "units": "mm",
+  "coordinateFrame": "replicator-world-z-up",
+  "targets": [
+    {
+      "id": "dog_shell",
+      "label": "dog_shell",
+      "cells": [
+        {
+          "id": "dog_shell",
+          "target": "dog_shell",
+          "order": 0,
+          "path": "design/pup_cup_recovery/source/parts/dog_shell/000-dog_shell.py",
+          "sha256": "9b5098569df5b27dda0e9316840b9c88b23ed138ba4704ffb493410e1d26b75c"
+        },
+        {
+          "id": "muzzle_seam_finish",
+          "target": "dog_shell",
+          "order": 1,
+          "path": "design/pup_cup_recovery/source/parts/dog_shell/001-muzzle_seam_finish.py",
+          "sha256": "be2a7ac4bf81344805c0b00f716cfeafbec38ac272aa7fb55cf52d9b751cbd63"
+        },
+        {
+          "id": "outlet_duct",
+          "target": "dog_shell",
+          "order": 2,
+          "path": "design/pup_cup_recovery/source/parts/dog_shell/002-outlet_duct.py",
+          "sha256": "3462b05840aeeb90ebf1b1d8d6beae0acbfcf293f5721a7d75e55bd01a02458b"
+        },
+        {
+          "id": "rear_service",
+          "target": "dog_shell",
+          "order": 3,
+          "path": "design/pup_cup_recovery/source/parts/dog_shell/003-rear_service.py",
+          "sha256": "a155a2fa9c052502a754b5c458ec2aa71411be2351d14ed468452973e8b7c1e5"
+        },
+        {
+          "id": "electronics_retention",
+          "target": "dog_shell",
+          "order": 4,
+          "path": "design/pup_cup_recovery/source/parts/dog_shell/004-electronics_retention.py",
+          "sha256": "e5a1e77b8ec5ee7041f1fcd7cc303861da45287d47a0162913a07ac1c0e61b4a"
+        },
+        {
+          "id": "lower_back_service",
+          "target": "dog_shell",
+          "order": 5,
+          "path": "design/pup_cup_recovery/source/parts/dog_shell/005-lower_back_service.py",
+          "sha256": "1afef8e2573c84cd0e324e9c32df6810846c1ce38681fc9e267c19422f3aeb85"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "imports",
+      "label": "imports",
+      "cells": [
+        {
+          "id": "delta_blower",
+          "target": "imports",
+          "order": 0,
+          "path": "design/pup_cup_recovery/source/parts/imports/000-delta_blower.py",
+          "sha256": "1bc9de4219c752e70709dd3f3b498c8647b6cee3d69dc15668ef36c07810457d"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "fan_mount",
+      "label": "fan_mount",
+      "cells": [
+        {
+          "id": "fan_mount",
+          "target": "fan_mount",
+          "order": 0,
+          "path": "design/pup_cup_recovery/source/parts/fan_mount/000-fan_mount.py",
+          "sha256": "719d24015701dc9deb2a35434d35f75a36d1dfed7f324e4585eddb455f6052a8"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "button_cartridge",
+      "label": "button_cartridge",
+      "cells": [
+        {
+          "id": "button_cartridge",
+          "target": "button_cartridge",
+          "order": 0,
+          "path": "design/pup_cup_recovery/source/parts/button_cartridge/000-button_cartridge.py",
+          "sha256": "92fa22bd4bf610cf131d56302be06dce4df1f9d1ae7346589902007a3e1424c4"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "battery_pack",
+      "label": "battery_pack",
+      "cells": [
+        {
+          "id": "battery_pack",
+          "target": "battery_pack",
+          "order": 0,
+          "path": "design/pup_cup_recovery/source/parts/battery_pack/000-battery_pack.py",
+          "sha256": "13a9fdf91e6f4a31e55850c80ec42b7b7289088bc4448c65423f47860ef394b2"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "control_board_assembly",
+      "label": "control_board_assembly",
+      "cells": [
+        {
+          "id": "control_board_assembly",
+          "target": "control_board_assembly",
+          "order": 0,
+          "path": "design/pup_cup_recovery/source/parts/control_board_assembly/000-control_board_assembly.py",
+          "sha256": "0294162ec80b6de351c5eedb2ec9cc305712c3fbc7d996d9f9a8f77ddc1b3ed1"
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "rigid_shell",
+      "target": "dog_shell",
+      "label": "Reshaped shoulder roots",
+      "kind": "generated",
+      "shapeHash": "141c1b841fce70682bbdcc5d5bbcdd8b60c7f2880185ad6537ac046143b5311c",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "rear_cover",
+      "target": "dog_shell",
+      "label": "Rear cover",
+      "kind": "generated",
+      "shapeHash": "5c56598ceaef87582177564f2ba7cbe6ccd66ee7d4dd984d54ac161452422456",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "fan_axial_stops",
+      "target": "dog_shell",
+      "label": "Fan axial stops",
+      "kind": "generated",
+      "shapeHash": "382239e97bd8d3feab4f3165e73c569f089151e21a5147f5424611e4bda8333d",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lower_back_cover",
+      "target": "dog_shell",
+      "label": "Lower back cover with flush button and USB-C retainer",
+      "kind": "generated",
+      "shapeHash": "db05be7ecbd5f888ac68c7eda55996d7a54ec3c1b6d83dba1a7f952157e92b37",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "delta_blower",
+      "target": "imports",
+      "label": "Delta blower",
+      "kind": "imported",
+      "shapeHash": "7664e97e4cc7767e451d48e9d721b04c58c2ca05a82427ca59bdef0fc2deec7c",
+      "transform": {
+        "positionMm": [
+          -23.115288,
+          1.4580460013821401,
+          36.206516118540726
+        ],
+        "rotationDeg": [
+          -10.142516662357615,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "fan_carrier",
+      "target": "fan_mount",
+      "label": "Fan carrier",
+      "kind": "generated",
+      "shapeHash": "f888ccfdf8cc896f1cafb1159e9f4bf47295b7728089bde777e75c06acbef10d",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "fan_isolators",
+      "target": "fan_mount",
+      "label": "TPU L-liner",
+      "kind": "generated",
+      "shapeHash": "d0d2f318f7d70b1b1345186d546b61d9d8dea4005ef6d346ba3f31a898e5a16a",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "back_button",
+      "target": "button_cartridge",
+      "label": "Flush curved back button",
+      "kind": "generated",
+      "shapeHash": "cf31a32415c4166d2a144aecf02ca58134a659dd6e28b6241a5f86caf39abdba",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "button_guide",
+      "target": "button_cartridge",
+      "label": "Keyed button guide",
+      "kind": "generated",
+      "shapeHash": "2a2f15459e3bd24b22b0233d24b8b40c1056957ba209e6b5f2bf9ac123869151",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "button_retainer",
+      "target": "button_cartridge",
+      "label": "T-drive clip",
+      "kind": "generated",
+      "shapeHash": "279f3493256cfb705ae176ffc8c20c946d40ea8f63f4a4cc2138c80ebc336356",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "battery_pack",
+      "target": "battery_pack",
+      "label": "Battery pack",
+      "kind": "generated",
+      "shapeHash": "f8ca27e9c103b0eca18f675d24cc083090714e35c5c540f0d31f281bcfce2d12",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "control_board",
+      "target": "control_board_assembly",
+      "label": "Control board",
+      "kind": "generated",
+      "shapeHash": "987215f8e2272b1c642e31113867693a9465830e52018c4ad03c3ed9cbc0e5ab",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "tactile_switch_actuator",
+      "target": "control_board_assembly",
+      "label": "Switch actuator",
+      "kind": "generated",
+      "shapeHash": "112df7ba78dbbd1338c67ba7f854ecfdc782397f0bb70fca917a3d1ac8fbbc6d",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "tactile_switch_body",
+      "target": "control_board_assembly",
+      "label": "Switch body",
+      "kind": "generated",
+      "shapeHash": "07fa9463c23a773dbfffe2ba0d923be77219e7be23ccf07dd299b5b855e7f3e0",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "usb_c_receptacle",
+      "target": "control_board_assembly",
+      "label": "TYPE-C-31-M-12 USB-C receptacle",
+      "kind": "generated",
+      "shapeHash": "02c1a6d0eb789268c62e7c68262dde4b7de9fe827dd422c2578ca661f19861a0",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [
+    {
+      "id": "delta_blower",
+      "kind": "step",
+      "path": "design/pup_cup_recovery/source/assets/de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a.step",
+      "sha256": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a",
+      "label": "Delta blower",
+      "provenance": {
+        "sourcePath": "design/pup_cup_cooler/source/assets/de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a.step",
+        "provider": "Delta Electronics",
+        "sourceUrl": "https://www.delta-fan.com/Download/3D/BSB0205HP-00EFG.STP",
+        "sourceVersion": "Build503 verified official STEP",
+        "declaredSha256": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a"
+      }
+    }
+  ],
+  "fits": [],
+  "updatedAt": "2026-09-20T08:42:01.303Z",
+  "parameters": {
+    "dog_shell": {
+      "head_width": 46,
+      "head_depth": 36,
+      "head_height": 40,
+      "torso_width": 36,
+      "torso_depth": 50,
+      "torso_height": 41,
+      "shell_wall": 2.2,
+      "shell_head_y": 16,
+      "shell_head_z": 29,
+      "shell_body_y": 30,
+      "shell_bottom_drop": 13,
+      "muzzle_width": 28,
+      "muzzle_depth": 18,
+      "muzzle_height": 18,
+      "paw_spacing": 27,
+      "paw_width": 12,
+      "shell_paw_reach": 23,
+      "shell_paw_height": 11,
+      "shell_ear_height": 27,
+      "shell_ear_width": 10,
+      "shell_ear_depth": 15,
+      "shell_ear_x": 23,
+      "outlet_width": 18,
+      "outlet_height": 6,
+      "outlet_angle": 25,
+      "eye_spacing": 17,
+      "eye_width": 5.5,
+      "nose_width": 8,
+      "nose_height": 5.5,
+      "button_hole_diameter": 0.001,
+      "usb_cutout_width": 9.2,
+      "usb_cutout_height": 3.6,
+      "shell_tail_radius": 4.55,
+      "shell_eye_z": 36.5,
+      "shell_mouth_z": 19,
+      "shell_seated_body_z": -10,
+      "shell_seated_height": 55,
+      "shell_seat_z": -40,
+      "shell_hind_spacing": 27,
+      "shell_hind_reach": 32,
+      "shell_hind_width": 15,
+      "shell_hind_height": 16,
+      "shell_hind_y": 14,
+      "shell_hind_toe_extension": 12,
+      "shell_torso_setback": 1.5,
+      "shell_mount_angle": 25,
+      "rigid_shell_lower_width": 40,
+      "rigid_shell_lower_depth": 32,
+      "rigid_shell_lower_height": 24,
+      "rigid_shell_lower_round": 11,
+      "rigid_shell_lower_join": 2,
+      "rigid_shell_hip_bulge": 4,
+      "rigid_shell_hip_rear_offset": 2,
+      "rigid_shell_hip_setback": 1.5,
+      "rigid_shell_hip_bottom_lift": 1,
+      "rigid_shell_bottom_edge_soft": 0.8,
+      "rigid_shell_head_narrowing": 6,
+      "rigid_shell_head_round": 17.8,
+      "rigid_shell_muzzle_depth_factor": 0.8,
+      "rigid_shell_muzzle_width_factor": 0.9,
+      "rigid_shell_outlet_width_factor": 0.68,
+      "rigid_shell_muzzle_front_round": 8.5,
+      "rigid_shell_muzzle_y": 0.8,
+      "rigid_shell_muzzle_z": 23,
+      "rigid_shell_neck_blend": 2,
+      "rigid_shell_hook_radius": 4,
+      "rigid_shell_hook_bend_radius": 8.4,
+      "rigid_shell_hook_tip_drop": 7,
+      "rigid_shell_hook_outer_reach": 50,
+      "rigid_shell_hook_bend_start": 39,
+      "rigid_shell_hook_drop_ratio": 0.5244442521622552,
+      "rigid_shell_forearm_length_ratio": 0.85,
+      "rigid_shell_hook_end_extension": 0.5,
+      "rigid_shell_contact_tip_depth": 5.5,
+      "rigid_shell_hip_blend": 1.5,
+      "rigid_shell_ankle_blend": 1.5,
+      "rigid_shell_shoulder_x": 14,
+      "rigid_shell_shoulder_y": 14,
+      "rigid_shell_shoulder_z": 20,
+      "rigid_shell_shoulder_radius": 7,
+      "rigid_shell_root_dx": 3,
+      "rigid_shell_root_dy": 9,
+      "rigid_shell_root_dz": -12,
+      "rigid_shell_root_radius_reduction": 4,
+      "rigid_shell_limb_thickness_factor": 1.3,
+      "rigid_shell_ear_root_inset": 4,
+      "rigid_shell_ear_tip_outset": 9,
+      "rigid_shell_ear_root_z": 43,
+      "rigid_shell_ear_span": 23,
+      "rigid_shell_ear_root_width": 5,
+      "rigid_shell_ear_root_depth": 7,
+      "rigid_shell_ear_tip_fillet": 1.5,
+      "rigid_shell_arm_head_setdown": 3,
+      "rigid_shell_ear_full_width": 12,
+      "rigid_shell_ear_full_depth": 18,
+      "rigid_shell_ear_close_x": 19,
+      "rigid_shell_ear_center_z": 30,
+      "rigid_shell_ear_inward_angle": 8,
+      "rigid_shell_straight_root_reach": 8,
+      "rigid_shell_ear_cushion_round": 5.8,
+      "rigid_shell_arm_raise_angle": 15,
+      "rigid_shell_hook_curl_reduction": 0.4,
+      "rigid_shell_ear_root_blend": 0.6,
+      "rigid_shell_ear_end_round": 0.8,
+      "rigid_shell_ear_top_x": 16,
+      "rigid_shell_arm_extra_raise": 6,
+      "rigid_shell_ear_lower_scale": 0.9,
+      "rigid_shell_ear_blend_extra": 0.3,
+      "rigid_shell_ear_embed": 4,
+      "rigid_shell_ear_lower_extension": 3,
+      "rigid_shell_ear_root_raise": 2,
+      "rigid_shell_ear_thickening": 1.08,
+      "rigid_shell_ear_tip_out": 1,
+      "rigid_shell_ear_root_extra": 1.2,
+      "rigid_shell_shoulder_soft": 1.5,
+      "rigid_shell_hip_soft_extra": 1,
+      "rigid_shell_arm_root_y_factor": 1.56,
+      "rigid_shell_arm_root_z_factor": 1.56,
+      "rigid_shell_cap_blend": 1,
+      "rigid_shell_wrist_blend": 1,
+      "rigid_shell_arm_root_x_factor": 1,
+      "rigid_shell_arm_root_y_increment": 1.1,
+      "rigid_shell_arm_root_z_increment": 0.85,
+      "rigid_shell_hind_sole_width": 14,
+      "rigid_shell_hind_sole_height": 19,
+      "rigid_shell_hind_ankle_y": 0,
+      "rigid_shell_hind_sole_round": 2,
+      "rigid_shell_hip_local_radius": 1.75,
+      "rigid_shell_hip_local_z": -36,
+      "rigid_shell_tail_axis_length": 10.4,
+      "rigid_shell_tail_out_angle": 25,
+      "rigid_shell_tail_root_y": 33,
+      "rigid_shell_tail_root_z": -33,
+      "rigid_shell_tail_curve": 6.5,
+      "rigid_shell_tail_tip_radius": 0.585,
+      "rigid_shell_tail_outward": 2,
+      "rigid_shell_nose_depth": 5,
+      "rigid_shell_nose_y": -5.2,
+      "rigid_shell_nose_z": 27.3,
+      "rigid_shell_nose_lower_ratio": 0.55,
+      "rigid_shell_intake_count": 8,
+      "rigid_shell_intake_length": 7,
+      "rigid_shell_intake_width": 2,
+      "rigid_shell_intake_radius": 8.5,
+      "rigid_shell_intake_center_x": 0,
+      "rigid_shell_intake_center_z": 29,
+      "rigid_shell_intake_phase": 0,
+      "rigid_shell_intake_depth": 7,
+      "rigid_shell_muzzle_blend": 1.5,
+      "rigid_shell_fan_body_clearance": 0.3,
+      "rigid_shell_fan_inlet_gap": 3,
+      "rigid_shell_fan_rear_overlap": 1,
+      "rigid_shell_fan_perimeter_bypass": 1.5,
+      "rigid_shell_fan_cavity_round": 0.5,
+      "rigid_shell_fan_intake_link_extension": 12,
+      "rigid_shell_duct_entry_width": 12.4,
+      "rigid_shell_duct_entry_height": 6.2,
+      "rigid_shell_duct_mid_width": 12.6,
+      "rigid_shell_duct_mid_height": 6.2,
+      "rigid_shell_duct_entry_overlap": 0.8,
+      "rigid_shell_duct_mouth_overlap": 3,
+      "rear_cover_width": 29,
+      "rear_cover_height": 31,
+      "rear_cover_corner_radius": 6.25,
+      "rear_cover_perimeter_gap": 0.25,
+      "rear_cover_cut_depth": 22,
+      "rear_cover_capture_depth": 20.5,
+      "rear_cover_center_z": 29,
+      "rear_cover_top_tongue_width": 5,
+      "rear_cover_top_tongue_depth": 3,
+      "rear_cover_top_tongue_height": 1.2,
+      "rear_cover_top_tongue_spacing": 14,
+      "rear_cover_latch_width": 5,
+      "rear_cover_latch_arm_length": 8,
+      "rear_cover_latch_arm_thickness": 0.9,
+      "rear_cover_latch_undercut": 0.45,
+      "rear_cover_latch_clearance": 0.25,
+      "fan_axial_stop_width": 3.5,
+      "fan_axial_stop_height": 4,
+      "fan_axial_stop_depth": 4.35,
+      "fan_axial_stop_installed_gap": 0.05,
+      "fan_axial_stop_x": 6,
+      "fan_axial_stop_z": -5,
+      "electronics_cavity_clearance": 0.5,
+      "electronics_cavity_battery_x": -5,
+      "electronics_cavity_battery_y": 16.5,
+      "electronics_cavity_battery_z": -8,
+      "electronics_cavity_battery_pitch": -5,
+      "electronics_cavity_pcb_x": 2.65,
+      "electronics_cavity_pcb_y": 18,
+      "electronics_cavity_pcb_z": -7.5,
+      "electronics_service_throat_width": 22,
+      "electronics_service_throat_depth": 8,
+      "electronics_service_throat_height": 32,
+      "usb_service_channel_width": 12,
+      "usb_service_channel_depth": 8,
+      "usb_service_channel_height": 18,
+      "battery_guide_length": 11,
+      "battery_guide_width": 1.2,
+      "battery_guide_height": 5,
+      "battery_edge_clearance": 0.2,
+      "battery_end_stop_depth": 1.2,
+      "pcb_guide_length": 11,
+      "pcb_guide_wall": 1.2,
+      "pcb_slot_clearance": 0.3,
+      "pcb_edge_strip": 1.5,
+      "retainer_pocket_clearance": 0.25,
+      "retainer_pocket_z": 6,
+      "lower_cover_width": 25.5,
+      "lower_cover_height": 40,
+      "lower_cover_center_z": -9.5,
+      "lower_cover_corner_radius": 3.5,
+      "lower_cover_perimeter_gap": 0.25,
+      "lower_cover_capture_depth": 28,
+      "lower_cover_cut_depth": 38,
+      "lower_cover_tongue_width": 5,
+      "lower_cover_tongue_depth": 3,
+      "lower_cover_tongue_height": 1.2,
+      "lower_cover_tongue_spacing": 13,
+      "lower_cover_latch_x": 8,
+      "lower_cover_latch_width": 5,
+      "lower_cover_latch_arm_length": 8,
+      "lower_cover_latch_arm_thickness": 0.9,
+      "lower_cover_latch_undercut": 0.45,
+      "lower_cover_latch_clearance": 0.25,
+      "button_cartridge_window_width": 9,
+      "button_cartridge_window_height": 9,
+      "button_cartridge_corner_radius": 1.5,
+      "button_cartridge_x": 0,
+      "button_cartridge_z": -4.5,
+      "button_cartridge_recess_width": 11.8,
+      "button_cartridge_recess_height": 11.8,
+      "button_cartridge_recess_radius": 2.2,
+      "button_cartridge_recess_floor_y": 24,
+      "button_cartridge_recess_outer_y": 31.5,
+      "button_cartridge_aperture_diameter": 9,
+      "usb_extraction_clearance": 0.2,
+      "usb_extraction_travel": 24,
+      "usb_retainer_clearance": 0.2,
+      "usb_retainer_wall": 1.2,
+      "usb_retainer_width": 3.8,
+      "usb_retainer_back_depth": 1.6,
+      "usb_retainer_stop_depth": 3.8
+    },
+    "imports": {},
+    "fan_mount": {
+      "fan_carrier_depth": 5.6,
+      "fan_carrier_right_inner_x": 10,
+      "fan_carrier_top_inner_z": 9.9,
+      "fan_carrier_wall_clearance": 0.3,
+      "fan_isolator_installed_gap": 0.03,
+      "fan_isolator_depth": 5,
+      "fan_isolator_right_z_min": -10.2,
+      "fan_isolator_top_x_min": -4.5
+    },
+    "button_cartridge": {
+      "cartridge_x": 0,
+      "cartridge_z": -4.5,
+      "cartridge_surface_y": 29.5,
+      "cartridge_flange_width": 11.4,
+      "cartridge_flange_height": 11.4,
+      "cartridge_flange_thickness": 1.2,
+      "cartridge_flange_corner_radius": 2,
+      "cartridge_guide_outer_width": 6.4,
+      "cartridge_guide_outer_height": 5.8,
+      "cartridge_guide_bore_width": 4,
+      "cartridge_guide_bore_height": 3.4,
+      "cartridge_sleeve_length": 3.4,
+      "cartridge_clip_arm_thickness": 0.7,
+      "cartridge_clip_arm_length": 4.5,
+      "cartridge_clip_arm_width": 2.4,
+      "cartridge_clip_spacing": 7,
+      "cartridge_clip_hook_overhang": 0.45,
+      "cartridge_clip_hook_depth": 1.2,
+      "button_cap_diameter": 8,
+      "button_cap_thickness": 1,
+      "button_cap_surface_gap": 0.5,
+      "button_cap_flush_extension": 1.6,
+      "button_cap_dome_height": 0.2,
+      "button_slider_width": 3.6,
+      "button_slider_height": 3,
+      "button_slider_neck_width": 3.1,
+      "button_slider_neck_height": 2.5,
+      "button_pretravel_gap": 0.15,
+      "button_travel": 0.4,
+      "button_switch_face_y": 24.6,
+      "drive_clip_outer_width": 5.2,
+      "drive_clip_outer_height": 4.6,
+      "drive_clip_inner_width": 3.2,
+      "drive_clip_inner_height": 2.6,
+      "drive_clip_thickness": 0.8,
+      "drive_clip_battery_relief_x": -0.75,
+      "drive_arm_thickness": 1,
+      "drive_arm_root_height": 3,
+      "drive_arm_tip_height": 1.7,
+      "drive_arm_root_clear_x": 1.9,
+      "drive_arm_tip_start_x": 3.75,
+      "drive_arm_tip_end_x": 4.55
+    },
+    "battery_pack": {
+      "battery_pack_center_x": -5,
+      "battery_pack_center_y": 16.5,
+      "battery_pack_center_z": -8,
+      "battery_pack_pitch_deg": -5,
+      "battery_pack_edge_radius": 3
+    },
+    "control_board_assembly": {
+      "control_board_center_x": 2.65,
+      "control_board_center_y": 18,
+      "control_board_center_z": -7.5,
+      "control_board_button_z": -4.5,
+      "control_board_switch_face_y": 24.6,
+      "control_board_notch_width": 6.5,
+      "control_board_notch_inner_y": 23.9,
+      "control_board_lower_rear_relief_inner_y": 18.8,
+      "control_board_lower_rear_relief_top_z": -19,
+      "usb_c_center_x": 0,
+      "usb_c_center_y": 20.2,
+      "usb_c_board_edge_gap": 1.55
+    }
+  }
+}

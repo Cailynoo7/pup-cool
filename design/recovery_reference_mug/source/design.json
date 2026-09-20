@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "buildNumber": 1,
+  "sourceHash": "c52ee08fb1a302065d9958e46cb32de2d518a83f1e6d1fcef8b410614e67899d",
+  "units": "mm",
+  "coordinateFrame": "replicator-world-z-up",
+  "targets": [
+    {
+      "id": "reference_mug",
+      "label": "reference_mug",
+      "cells": [
+        {
+          "id": "reference_mug",
+          "target": "reference_mug",
+          "order": 0,
+          "path": "design/recovery_reference_mug/source/parts/reference_mug/000-reference_mug.py",
+          "sha256": "22d0e465fdb1945e7263ac4b444a148c327784756479436b0fd80634a15263ea"
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "reference_mug",
+      "target": "reference_mug",
+      "label": "80 mm reference mug",
+      "kind": "generated",
+      "shapeHash": "3bc716656bc387f62a731fe41826dfdf5966e6a30390c03c3b69598034716c96",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [],
+  "fits": [],
+  "updatedAt": "2026-09-20T08:45:57.594Z",
+  "parameters": {
+    "reference_mug": {
+      "reference_mug_inner_diameter": 80,
+      "reference_mug_wall": 3.5,
+      "reference_mug_height": 65,
+      "reference_mug_base": 4,
+      "reference_mug_center_y": -40,
+      "reference_mug_handle_width": 24,
+      "reference_mug_handle_height": 36,
+      "reference_mug_handle_thickness": 5,
+      "reference_mug_handle_depth": 8
+    }
+  }
+}

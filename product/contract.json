@@ -76,6 +76,24 @@
         ]
       },
       {
+        "role": "recovery_variant",
+        "design_id": "pup_cup_recovery",
+        "description": "用户授权的Build503独立参数化恢复版：先核对原几何，再仅将后脚脚底圆角R1改为R2，保持当前参考杯接触、空腔与器件位置；本次不完成广杯径适配或电子设计。",
+        "delivery_target": "fit_check",
+        "required_formats": ["step"],
+        "interface_ids": ["electronics_pack"],
+        "reference_ids": ["reference_mug_geometry"]
+      },
+      {
+        "role": "recovery_scene_reference",
+        "design_id": "recovery_reference_mug",
+        "description": "恢复版旁的80 mm参考杯副本，仅用于贴杯检查，不进入产品STEP；与恢复版共同平移130 mm，原设计及原参考杯不动。",
+        "delivery_target": "visual_review",
+        "required_formats": ["step"],
+        "interface_ids": [],
+        "reference_ids": ["reference_mug_geometry"]
+      },
+      {
         "role": "scene_reference",
         "design_id": "reference_mug",
         "description": "80 mm标称参考杯，仅用于共享场景中的挂杯姿态和接口检查，不属于产品制造交付",

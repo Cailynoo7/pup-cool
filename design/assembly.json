@@ -14,8 +14,34 @@
         0
       ],
       "rotationOrder": "XYZ"
+    },
+    "pup_cup_recovery": {
+      "positionMm": [
+        130,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "recovery_reference_mug": {
+      "positionMm": [
+        130,
+        0,
+        0.001
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
     }
   },
   "fits": [],
-  "updatedAt": "2026-09-15T13:28:21.314Z"
+  "updatedAt": "2026-09-20T08:46:17.837Z"
 }

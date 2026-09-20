@@ -1,0 +1,1 @@
+publish("delta_blower", asset("design/pup_cup_recovery/source/assets/de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a.step"), "Delta blower")

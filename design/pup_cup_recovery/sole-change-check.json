@@ -1,0 +1,110 @@
+{
+  "source_build": 503,
+  "recovery_build_after": 25,
+  "sole_radius_before_mm": 1,
+  "sole_radius_after_mm": 2,
+  "other_objects": [
+    {
+      "object": "rear_cover",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    },
+    {
+      "object": "fan_axial_stops",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    },
+    {
+      "object": "lower_back_cover",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    },
+    {
+      "object": "delta_blower",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    },
+    {
+      "object": "fan_carrier",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    },
+    {
+      "object": "fan_isolators",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    },
+    {
+      "object": "back_button",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    },
+    {
+      "object": "button_guide",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    },
+    {
+      "object": "button_retainer",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    },
+    {
+      "object": "control_board",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    },
+    {
+      "object": "tactile_switch_actuator",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    },
+    {
+      "object": "tactile_switch_body",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    },
+    {
+      "object": "usb_c_receptacle",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    },
+    {
+      "object": "battery_pack",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "unchanged": true
+    }
+  ],
+  "body_y_gte_0_difference_mm3": {
+    "removed": 0,
+    "added": 0
+  },
+  "reference_mug_scene_z_mm": 0.001,
+  "foot_contacts": [
+    {
+      "side": "left",
+      "gap_mm": 1.0614027321329509e-07,
+      "overlap_mm3": 0
+    },
+    {
+      "side": "right",
+      "gap_mm": 1.0614136245257516e-07,
+      "overlap_mm3": 0
+    }
+  ],
+  "passed": true
+}

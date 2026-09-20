@@ -1,0 +1,162 @@
+{
+  "source_build": 503,
+  "recovery_build": 24,
+  "method": "bidirectional exact solid boolean difference on committed STEP objects",
+  "tolerance_mm3": 0.001,
+  "source_step_sha256": "153188be251a70def2cf6cb2ee63a9b53c33c553e91d942b3aa0ea221c1563eb",
+  "recovery_step_sha256": "598f654ea7d9869f48bd2b44e7fdf16dfde2ab5268c6be7568bdb5c4a23405f0",
+  "objects": [
+    {
+      "object": "rigid_shell",
+      "removed_mm3": 59530.492084368525,
+      "added_mm3": 59530.492084368525,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": true,
+      "boolean_status": "inconclusive: coincident complex shell cut returned unchanged operands",
+      "equality_basis": "identical Workbench kernel shape fingerprint and rigid transform"
+    },
+    {
+      "object": "rear_cover",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": false,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    },
+    {
+      "object": "fan_axial_stops",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": false,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    },
+    {
+      "object": "lower_back_cover",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": -5.4569682106375694e-12,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": false,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    },
+    {
+      "object": "delta_blower",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": false,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    },
+    {
+      "object": "fan_carrier",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": false,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    },
+    {
+      "object": "fan_isolators",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": false,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    },
+    {
+      "object": "back_button",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": true,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    },
+    {
+      "object": "button_guide",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": true,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    },
+    {
+      "object": "button_retainer",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": true,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    },
+    {
+      "object": "control_board",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": true,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    },
+    {
+      "object": "tactile_switch_actuator",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": false,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    },
+    {
+      "object": "tactile_switch_body",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": true,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    },
+    {
+      "object": "usb_c_receptacle",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": true,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    },
+    {
+      "object": "battery_pack",
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "volume_delta_mm3": 0.0,
+      "pass": true,
+      "placement_equal": true,
+      "kernel_shape_hash_equal": false,
+      "equality_basis": "zero bidirectional STEP solid difference and identical rigid transform"
+    }
+  ],
+  "passed": true
+}
