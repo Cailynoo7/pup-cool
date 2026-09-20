@@ -1,0 +1,134 @@
+{
+  "status": "two_rim_contacts_solved_but_hind_feet_separated",
+  "baseline_build": 41,
+  "applied_to_cad": false,
+  "user_target": "left-side counterclockwise, lower puppy, chest near outer rim and straight forearms just reaching inner rim",
+  "numerical_chest_clearance_mm": {
+    "value": 0.001,
+    "source": "default"
+  },
+  "pose": {
+    "absolute_x_deg": 40.62135524133403,
+    "delta_x_from_build41_deg": 16.622373053215313,
+    "position_mm": [
+      0,
+      -0.9639095349274723,
+      2.928505719839152
+    ],
+    "body_origin_down_mm": 1.7429551459101118,
+    "body_origin_y_shift_mm": -2.7585115956179944,
+    "pivot_definition": "rotate about current body-frame origin then translate origin by reported Y/Z shifts"
+  },
+  "chest_to_outer_rim": {
+    "gap_mm": 0.0009999999917785212,
+    "chest_point_mm": [
+      -7.623506656999783e-15,
+      3.5007684212327135,
+      0.0016399443668571045
+    ],
+    "cup_point_mm": [
+      -6.995333526093369e-15,
+      3.5,
+      0.001
+    ]
+  },
+  "straight_forearms_to_inner_rim": [
+    {
+      "gap_mm": 7.835733023579675e-12,
+      "arm_point_mm": [
+        13.860828354176647,
+        -2.4783071099438914,
+        0.0010000000063667969
+      ],
+      "cup_point_mm": [
+        13.86082835417823,
+        -2.478307109939607,
+        0.001
+      ]
+    },
+    {
+      "gap_mm": 9.45172699592847e-12,
+      "arm_point_mm": [
+        -13.860828354072245,
+        -2.478307109906326,
+        0.0010000000076808568
+      ],
+      "cup_point_mm": [
+        -13.860828354074155,
+        -2.4783071099011593,
+        0.001
+      ]
+    }
+  ],
+  "hind_foot_gaps_mm": [
+    4.179958802458436,
+    4.179958802459979
+  ],
+  "whole_shell_cup_overlap_mm3": 0,
+  "paw_tip_depth_mm": 7.565128593964691,
+  "scope_note": "No shape or internal placement changes. This solves the two newly emphasized rim contacts but does not satisfy earlier hind-foot contact; exact pose requires Y as well as Z translation. Not applied pending user choice.",
+  "all_objects_cup_collision_check": [
+    {
+      "object": "fan_axial_stops",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "lower_back_cover",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "rear_cover",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "rigid_shell",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "delta_blower",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "fan_carrier",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "fan_isolators",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "back_button",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "button_guide",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "button_retainer",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "battery_pack",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "control_board",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "tactile_switch_actuator",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "tactile_switch_body",
+      "cup_overlap_mm3": 0
+    },
+    {
+      "object": "usb_c_receptacle",
+      "cup_overlap_mm3": 0
+    }
+  ],
+  "current_source_unchanged": true,
+  "source_step": "manufacturing/pup_cup_recovery/releases/export-ad5b26e367105bce522dfe2b7c00728a/model.step"
+}
