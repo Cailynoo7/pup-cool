@@ -1,0 +1,263 @@
+{
+  "baseline_build": 72,
+  "accepted": false,
+  "wrist": {
+    "default_valid": true,
+    "exact_valid": false,
+    "new_exact_bad_faces": [],
+    "removed_exact_bad_faces": [
+      132,
+      375
+    ],
+    "boundary_edges_reused": 5,
+    "unchanged_nontarget_face_identities": 469,
+    "counts": {
+      "TopAbs_ShapeEnum.TopAbs_FACE": [
+        473,
+        473
+      ],
+      "TopAbs_ShapeEnum.TopAbs_EDGE": [
+        1273,
+        1273
+      ],
+      "TopAbs_ShapeEnum.TopAbs_VERTEX": [
+        773,
+        773
+      ]
+    },
+    "all_edge_vertex_tolerances_equal": true,
+    "all_face_tolerances_equal": true,
+    "oriented_face_edge_connections_equal": true,
+    "baseline_exact_bad_count": 88,
+    "trial_exact_bad_count": 86,
+    "accepted_full_model": false,
+    "root_parameter_checks": [
+      {
+        "face": 132,
+        "error_mm": 1.0860425216809834e-06,
+        "original_tolerance_mm": 1.132382581580365e-06
+      },
+      {
+        "face": 132,
+        "error_mm": 1.6612249569656018e-12,
+        "original_tolerance_mm": 1e-07
+      },
+      {
+        "face": 132,
+        "error_mm": 9.760133211356622e-11,
+        "original_tolerance_mm": 1e-07
+      },
+      {
+        "face": 132,
+        "error_mm": 3.7994740573057376e-11,
+        "original_tolerance_mm": 1e-07
+      },
+      {
+        "face": 132,
+        "error_mm": 7.831881812407892e-14,
+        "original_tolerance_mm": 1e-07
+      }
+    ]
+  },
+  "thickness": {
+    "rows": 7527,
+    "unknown_poles": 1601,
+    "rank": 390,
+    "constraint_max_mm": 0.002457644999508717,
+    "boundary_max_mm": 0.002457644999508717,
+    "training_thickness_point_error_mm": 0.00025348624824726815,
+    "holdout_outer_intercept_error_mm": 0.0002414088949004601,
+    "excluded_untrimmed_sections": [],
+    "training_count": 322,
+    "boundary_preserving_trial": {
+      "boundary_rank": 246,
+      "null_dimension": 248,
+      "boundary_max_mm": 1.4252120159223515e-09,
+      "training_thickness_error_mm": 2.0799999999987593
+    },
+    "accepted": false
+  },
+  "support_bounds": {
+    "method": "Partial numerical hull bounds for natural per-face side; not whole-domain proof for closest-path field or altered trims.",
+    "rows": [
+      {
+        "face": 132,
+        "active": 32,
+        "certified_outer_supports": 32,
+        "unresolved": []
+      },
+      {
+        "face": 204,
+        "active": 608,
+        "certified_outer_supports": 608,
+        "unresolved": []
+      },
+      {
+        "face": 287,
+        "active": 592,
+        "certified_outer_supports": 592,
+        "unresolved": []
+      },
+      {
+        "face": 375,
+        "active": 369,
+        "certified_outer_supports": 365,
+        "unresolved": [
+          {
+            "pole": [
+              17,
+              30
+            ],
+            "support": [
+              2.443460952792061,
+              2.96705972839036,
+              0.17435352567435647,
+              0.36133386701034786
+            ],
+            "lower_bounds": [
+              -2.148472625846461,
+              -0.02205907371125143,
+              -2.198969589933661
+            ]
+          },
+          {
+            "pole": [
+              18,
+              33
+            ],
+            "support": [
+              2.6179938779914944,
+              3.141592653589793,
+              0.36133386701034786,
+              0.5483142083463393
+            ],
+            "lower_bounds": [
+              -1.3261211481905022,
+              -0.04503112228771708,
+              -1.3778992813702695
+            ]
+          },
+          {
+            "pole": [
+              19,
+              36
+            ],
+            "support": [
+              2.792526803190927,
+              3.316125578789226,
+              0.5483142083463393,
+              0.6729677692370002
+            ],
+            "lower_bounds": [
+              -0.6174447198830304,
+              -0.040406919113870315,
+              -0.6696793902401482
+            ]
+          },
+          {
+            "pole": [
+              34,
+              37
+            ],
+            "support": [
+              5.235987755982989,
+              5.759586531581287,
+              0.61064098879167,
+              0.6729677692370002
+            ],
+            "lower_bounds": [
+              -0.3091235186303445,
+              -0.033850451521653224,
+              -0.35508228866322183
+            ]
+          }
+        ]
+      }
+    ],
+    "all_supports_certified": false,
+    "trim_region_proven": false,
+    "scope": "Natural per-face inner half, not yet proof of equivalence to closest-path field or revised trims"
+  },
+  "sphere_probe": [
+    {
+      "pole": [
+        17,
+        30
+      ],
+      "max_inner_movement_mm": 0.0,
+      "witness": null
+    },
+    {
+      "pole": [
+        18,
+        33
+      ],
+      "max_inner_movement_mm": 0.0,
+      "witness": null
+    },
+    {
+      "pole": [
+        19,
+        36
+      ],
+      "max_inner_movement_mm": 0.0,
+      "witness": null
+    },
+    {
+      "pole": [
+        34,
+        37
+      ],
+      "max_inner_movement_mm": 0.0,
+      "witness": null
+    }
+  ],
+  "sphere_subdivision": [
+    {
+      "pole": [
+        17,
+        30
+      ],
+      "certified": false,
+      "leaves": 63,
+      "unresolved_count": 190,
+      "positive_leaf_margin": 9.511304005812432e-05
+    },
+    {
+      "pole": [
+        18,
+        33
+      ],
+      "certified": false,
+      "leaves": 111,
+      "unresolved_count": 823,
+      "positive_leaf_margin": 3.338168938779584e-05
+    },
+    {
+      "pole": [
+        19,
+        36
+      ],
+      "certified": false,
+      "leaves": 115,
+      "unresolved_count": 1191,
+      "positive_leaf_margin": 4.8772668820307175e-06
+    },
+    {
+      "pole": [
+        34,
+        37
+      ],
+      "certified": false,
+      "leaves": 201,
+      "unresolved_count": 1792,
+      "positive_leaf_margin": 7.12353886450634e-06
+    }
+  ],
+  "source_sha256": {
+    "wrist_canonical_repair.py": "6112fa06d342fd861632a1c203086ac99450ec94b87226f270745fcc969772c5",
+    "thickness_constraints.py": "0fb2213cb7a2d1f5b8aa01b91f6bc48058f4cbfdb56fd077ed45e78bbe3b145b",
+    "support_bounds.py": "f696452ee0d10290a5407ed15a891ddb158a23e23025d202271f121e87f89cec",
+    "sphere_support_probe.py": "8f5388f439a37632cbd6dce2c712b14f2ec111ececc0e9ff5507badf0da1f496"
+  }
+}
