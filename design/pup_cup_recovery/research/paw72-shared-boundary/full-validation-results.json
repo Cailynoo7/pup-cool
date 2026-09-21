@@ -1,0 +1,1609 @@
+{
+  "baseline_build": 72,
+  "accepted": false,
+  "full_shell_initial": {
+    "exact_valid": false,
+    "counts": {
+      "faces": [
+        473,
+        473
+      ],
+      "edges": [
+        1273,
+        1273
+      ],
+      "vertices": [
+        773,
+        773
+      ]
+    },
+    "solids": [
+      1,
+      1
+    ],
+    "issues": [
+      {
+        "face": 0,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 9,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 11,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 13,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 14,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 18,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 19,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 20,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 23,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 25,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 26,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 28,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 30,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 32,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 41,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 43,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 45,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 46,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 48,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 52,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 53,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 62,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 63,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 64,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 65,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 67,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 69,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 73,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 76,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 87,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 90,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 91,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 93,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 95,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 98,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 101,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 104,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 109,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 111,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 114,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 115,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 117,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 122,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 123,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 124,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 125,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 126,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 128,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 131,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 140,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 145,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 148,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 161,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 163,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 168,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 172,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 173,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 175,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 179,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 181,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 182,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 194,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 195,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 196,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 197,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 198,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 199,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 200,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 201,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 202,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 241,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 243,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 266,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 277,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 279,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 386,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 388,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 402,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 404,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 409,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 415,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 420,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 432,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 436,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 438,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 443,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 447,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      }
+    ],
+    "baseline_volume": 59501.96367887592,
+    "trial_volume": 59348.683324891266,
+    "accepted": false,
+    "baseline_exact_valid": false,
+    "baseline_default_valid": true,
+    "trial_default_valid": false,
+    "new_exact_bad_faces": [
+      63
+    ],
+    "removed_exact_bad_faces": [
+      132,
+      375
+    ],
+    "unchanged_face_identity_count": 465,
+    "baseline_exact_bad_faces": [
+      0,
+      9,
+      11,
+      13,
+      14,
+      18,
+      19,
+      20,
+      23,
+      25,
+      26,
+      28,
+      30,
+      32,
+      41,
+      43,
+      45,
+      46,
+      48,
+      52,
+      53,
+      62,
+      64,
+      65,
+      67,
+      69,
+      73,
+      76,
+      87,
+      90,
+      91,
+      93,
+      95,
+      98,
+      101,
+      104,
+      109,
+      111,
+      114,
+      115,
+      117,
+      122,
+      123,
+      124,
+      125,
+      126,
+      128,
+      131,
+      132,
+      140,
+      145,
+      148,
+      161,
+      163,
+      168,
+      172,
+      173,
+      175,
+      179,
+      181,
+      182,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      241,
+      243,
+      266,
+      277,
+      279,
+      375,
+      386,
+      388,
+      402,
+      404,
+      409,
+      415,
+      420,
+      432,
+      436,
+      438,
+      443,
+      447
+    ]
+  },
+  "full_shell_explicit_ranges": {
+    "exact_valid": false,
+    "counts": {
+      "faces": [
+        473,
+        473
+      ],
+      "edges": [
+        1273,
+        1273
+      ],
+      "vertices": [
+        773,
+        773
+      ]
+    },
+    "solids": [
+      1,
+      1
+    ],
+    "issues": [
+      {
+        "face": 0,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 9,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 11,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 13,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 14,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 18,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 19,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 20,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 23,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 25,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 26,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 28,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 30,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 32,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 41,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 43,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 45,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 46,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 48,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 52,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 53,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 62,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 63,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 64,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 65,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 67,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 69,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 73,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 76,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 87,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 90,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 91,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 93,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 95,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 98,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 101,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 104,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 109,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 111,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 114,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 115,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 117,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 122,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 123,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 124,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 125,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 126,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 128,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 131,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 140,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 145,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 148,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 161,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 163,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 168,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 172,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 173,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 175,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 179,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 181,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 182,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 194,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 195,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 196,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 197,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 198,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 199,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 200,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 201,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 202,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 241,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 243,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 266,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 277,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 279,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 386,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 388,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 402,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 404,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 409,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 415,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 420,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 432,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 436,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 438,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 443,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      },
+      {
+        "face": 447,
+        "status": [
+          "BRepCheck_Status.BRepCheck_UnorientableShape"
+        ]
+      }
+    ],
+    "baseline_volume": 59501.96367887592,
+    "trial_volume": 59348.683324891266,
+    "accepted": false,
+    "baseline_exact_valid": false,
+    "baseline_default_valid": true,
+    "trial_default_valid": false,
+    "new_exact_bad_faces": [
+      63
+    ],
+    "removed_exact_bad_faces": [
+      132,
+      375
+    ],
+    "unchanged_face_identity_count": 465,
+    "baseline_exact_bad_faces": [
+      0,
+      9,
+      11,
+      13,
+      14,
+      18,
+      19,
+      20,
+      23,
+      25,
+      26,
+      28,
+      30,
+      32,
+      41,
+      43,
+      45,
+      46,
+      48,
+      52,
+      53,
+      62,
+      64,
+      65,
+      67,
+      69,
+      73,
+      76,
+      87,
+      90,
+      91,
+      93,
+      95,
+      98,
+      101,
+      104,
+      109,
+      111,
+      114,
+      115,
+      117,
+      122,
+      123,
+      124,
+      125,
+      126,
+      128,
+      131,
+      132,
+      140,
+      145,
+      148,
+      161,
+      163,
+      168,
+      172,
+      173,
+      175,
+      179,
+      181,
+      182,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      241,
+      243,
+      266,
+      277,
+      279,
+      375,
+      386,
+      388,
+      402,
+      404,
+      409,
+      415,
+      420,
+      432,
+      436,
+      438,
+      443,
+      447
+    ]
+  },
+  "sections": [
+    {
+      "face": 132,
+      "fraction": 0.25,
+      "before": 10.4,
+      "after": 10.400000000000007,
+      "target": 8.32,
+      "ends": [
+        {
+          "ray": -5.200000000000003,
+          "residual": 3.6637359812630166e-15,
+          "in_trim": true,
+          "inner_point_change": 8.992121150493565e-15
+        },
+        {
+          "ray": 5.200000000000005,
+          "residual": 1.4602703977091186e-15,
+          "in_trim": true,
+          "inner_point_change": 5.776378077438701e-15
+        }
+      ],
+      "ratio": 1.0000000000000007
+    },
+    {
+      "face": 132,
+      "fraction": 0.5,
+      "before": 10.4,
+      "after": 10.400000000000002,
+      "target": 8.32,
+      "ends": [
+        {
+          "ray": -5.200000000000003,
+          "residual": 1.900395703982448e-15,
+          "in_trim": true,
+          "inner_point_change": 1.4245506936157285e-14
+        },
+        {
+          "ray": 5.2,
+          "residual": 4.950150691486844e-15,
+          "in_trim": true,
+          "inner_point_change": 5.102196573270515e-15
+        }
+      ],
+      "ratio": 1.0000000000000002
+    },
+    {
+      "face": 132,
+      "fraction": 0.75,
+      "before": 10.4,
+      "after": 10.400000000000002,
+      "target": 8.32,
+      "ends": [
+        {
+          "ray": -5.200000000000002,
+          "residual": 3.722145839155691e-15,
+          "in_trim": true,
+          "inner_point_change": 7.170238118739739e-15
+        },
+        {
+          "ray": 5.2,
+          "residual": 4.288393621505008e-15,
+          "in_trim": true,
+          "inner_point_change": 4.189529226675416e-15
+        }
+      ],
+      "ratio": 1.0000000000000002
+    },
+    {
+      "face": 132,
+      "fraction": 0.95,
+      "before": 10.4,
+      "after": 10.059957053070603,
+      "target": 8.32,
+      "ends": [
+        {
+          "ray": -5.200000000000002,
+          "residual": 7.215595591812694e-15,
+          "in_trim": true,
+          "inner_point_change": 7.202772415530397e-15
+        },
+        {
+          "ray": 4.859957053070601,
+          "residual": 4.265337574760008e-15,
+          "in_trim": true,
+          "inner_point_change": 0.3309289291136792
+        }
+      ],
+      "ratio": 0.9673035627952502
+    },
+    {
+      "face": 204,
+      "fraction": 0.1,
+      "before": 10.4,
+      "after": 8.328715961500786,
+      "target": 8.32,
+      "ends": [
+        {
+          "ray": -5.200000000000003,
+          "residual": 2.3733857464271978e-15,
+          "in_trim": true,
+          "inner_point_change": 6.6225989941669914e-15
+        },
+        {
+          "ray": 3.1287159615007827,
+          "residual": 9.155133597044475e-16,
+          "in_trim": true,
+          "inner_point_change": 2.0712839599193944
+        }
+      ],
+      "ratio": 0.8008380732212294
+    },
+    {
+      "face": 204,
+      "fraction": 0.3,
+      "before": 10.4,
+      "after": 8.327907973194687,
+      "target": 8.32,
+      "ends": [
+        {
+          "ray": -5.2,
+          "residual": 6.0565693336060345e-15,
+          "in_trim": true,
+          "inner_point_change": 5.6208049536766945e-15
+        },
+        {
+          "ray": 3.1279079731946875,
+          "residual": 5.063396036227354e-15,
+          "in_trim": true,
+          "inner_point_change": 2.0720919122785415
+        }
+      ],
+      "ratio": 0.8007603820379506
+    },
+    {
+      "face": 204,
+      "fraction": 0.5,
+      "before": 10.4,
+      "after": 8.326572903488703,
+      "target": 8.32,
+      "ends": [
+        {
+          "ray": -5.2,
+          "residual": 2.4424906541753444e-15,
+          "in_trim": true,
+          "inner_point_change": 2.2009313928704765e-15
+        },
+        {
+          "ray": 3.1265729034887024,
+          "residual": 3.820199830714189e-15,
+          "in_trim": true,
+          "inner_point_change": 2.073426915644127
+        }
+      ],
+      "ratio": 0.8006320099508368
+    },
+    {
+      "face": 204,
+      "fraction": 0.7,
+      "before": 10.4,
+      "after": 8.324204419392403,
+      "target": 8.32,
+      "ends": [
+        {
+          "ray": -5.200000000000001,
+          "residual": 3.9968028886505635e-15,
+          "in_trim": true,
+          "inner_point_change": 6.081955350368745e-15
+        },
+        {
+          "ray": 3.1242044193924023,
+          "residual": 4.577566798522238e-15,
+          "in_trim": true,
+          "inner_point_change": 2.0757952786222584
+        }
+      ],
+      "ratio": 0.8004042710954233
+    },
+    {
+      "face": 204,
+      "fraction": 0.9,
+      "before": 10.4,
+      "after": 8.320177157069606,
+      "target": 8.32,
+      "ends": [
+        {
+          "ray": -5.200000000000001,
+          "residual": 1.7763568394002505e-15,
+          "in_trim": true,
+          "inner_point_change": 6.217248937900877e-15
+        },
+        {
+          "ray": 3.1201771570696053,
+          "residual": 3.8778423131653425e-15,
+          "in_trim": true,
+          "inner_point_change": 2.079822808639736
+        }
+      ],
+      "ratio": 0.8000170343336159
+    },
+    {
+      "face": 287,
+      "fraction": 0.2,
+      "before": 10.4,
+      "after": 8.324689339669431,
+      "target": 8.32,
+      "ends": [
+        {
+          "ray": -5.2,
+          "residual": 3.210061615366513e-15,
+          "in_trim": true,
+          "inner_point_change": 3.820199830714189e-15
+        },
+        {
+          "ray": 3.1246893396694313,
+          "residual": 3.3083901009314997e-15,
+          "in_trim": true,
+          "inner_point_change": 2.0753106603305667
+        }
+      ],
+      "ratio": 0.8004508980451376
+    },
+    {
+      "face": 287,
+      "fraction": 0.5,
+      "before": 10.4,
+      "after": 8.32468933966943,
+      "target": 8.32,
+      "ends": [
+        {
+          "ray": -5.2,
+          "residual": 1.3322676295501878e-15,
+          "in_trim": true,
+          "inner_point_change": 2.0350724194510405e-15
+        },
+        {
+          "ray": 3.1246893396694286,
+          "residual": 2.9893669801409084e-15,
+          "in_trim": true,
+          "inner_point_change": 2.075310660330572
+        }
+      ],
+      "ratio": 0.8004508980451375
+    },
+    {
+      "face": 287,
+      "fraction": 0.8,
+      "before": 10.4,
+      "after": 8.324689339669433,
+      "target": 8.32,
+      "ends": [
+        {
+          "ray": -5.200000000000001,
+          "residual": 3.0201331455116262e-15,
+          "in_trim": true,
+          "inner_point_change": 2.5989654674417885e-15
+        },
+        {
+          "ray": 3.1246893396694326,
+          "residual": 1.4936523181711914e-15,
+          "in_trim": true,
+          "inner_point_change": 2.0753106603305667
+        }
+      ],
+      "ratio": 0.8004508980451378
+    }
+  ],
+  "inner_region": {
+    "samples": [
+      {
+        "face": 132,
+        "inner_trimmed_samples": 7361,
+        "max_mm": 1.799657482411033e-14,
+        "trim_membership_mismatches": 0
+      },
+      {
+        "face": 204,
+        "inner_trimmed_samples": 10375,
+        "max_mm": 1.5988753456670228e-14,
+        "trim_membership_mismatches": 0
+      },
+      {
+        "face": 287,
+        "inner_trimmed_samples": 10349,
+        "max_mm": 2.877191753025758e-14,
+        "trim_membership_mismatches": 0
+      },
+      {
+        "face": 375,
+        "inner_trimmed_samples": 9517,
+        "max_mm": 1.601802139538882e-14,
+        "trim_membership_mismatches": 0
+      }
+    ],
+    "whole_domain_proven": false,
+    "reason": "Finite sampling cannot prove entire fixed trimmed region. No interval/support exclusion proof for all nonzero basis functions and updated pcurve trims."
+  },
+  "source_sha256": {
+    "full_shell_validation.py": "6512dc1e88292993b7741e852e2064c6a531864294b12571c6fb981faa5237c5",
+    "section_validation.py": "ad4dd4f8ef1d7ef7e44fe30a9ee3ee5a5074108fafa9dcedcf702b69dddaebe1",
+    "inner_region_validation.py": "21713d66838560d04a795790471802600c292d381bd5976b5144dc258b5693fc"
+  },
+  "scope": "One right-paw deformation reattached to unchanged original full shell. No persistent CAD mutation; validation only.",
+  "gates": {
+    "full_shell_valid": false,
+    "inner_whole_domain_proven": false,
+    "exact_80_percent_thickness": false
+  }
+}
