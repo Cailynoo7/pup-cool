@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 65,
-  "sourceHash": "636c99c2eb0db9b5b83cfa05689963e9e1ba64a6c08b2881a6b528ed6641e04a",
+  "buildNumber": 66,
+  "sourceHash": "f73ecaf1e33fa6beddfbda7aa15250d25a497c0cf959450bd772466f75dc5dca",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -14,7 +14,7 @@
           "target": "dog_shell",
           "order": 0,
           "path": "design/pup_cup_recovery/source/parts/dog_shell/000-dog_shell.py",
-          "sha256": "1c96db74f21363ca9a8038c96f4b3b52e297878bcc94c0572b014f613760fef6"
+          "sha256": "60c0aa6898a370ce865a6ee38cd08c6c987365923a3a5bd7f63de25fccc05dfb"
         },
         {
           "id": "muzzle_seam_finish",
@@ -131,7 +131,7 @@
       "target": "dog_shell",
       "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "7ff730b089bc86ab7c7770ba8ae11d94f4611efc3c765f42245d39e399ed7c54",
+      "shapeHash": "1488573dfcea1cd0195cfcddbc5482928ba937cf819071a631e79a2f9fa65182",
       "transform": {
         "positionMm": [
           0,
@@ -534,7 +534,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-21T00:44:08.587Z",
+  "updatedAt": "2026-09-21T01:05:21.858Z",
   "parameters": {
     "dog_shell": {
       "head_width": 46,

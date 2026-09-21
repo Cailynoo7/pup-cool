@@ -1,0 +1,117 @@
+{
+  "baseline_build": 65,
+  "build": 66,
+  "source_commit": "6e4d529",
+  "draft_step": "manufacturing/pup_cup_recovery/releases/export-06f7b811e227578e33fe56c1d48e065c/model.step",
+  "method": "Local subtraction of bounded outer-paw material from existing Build65 geometry. Inner sweep, wrists, shoulders and poses retained. No PCB routing run. Local B-rep topology necessarily changes.",
+  "compression_direction": "Convex-to-concave section normal of the existing hook; not a measured load direction or FEA result.",
+  "unchanged_non_shell_objects": 14,
+  "all_15_placements_unchanged": true,
+  "inner_surface_samples": 1254,
+  "baseline_self_distance_anomaly_mm": 2.7877696192348984,
+  "baseline_sample_membership": "Exact BRepAdaptor_Surface.Value(U,V) on baseline face, with BRepClass_FaceClassifier TopAbs_IN. Baseline nearest-distance query is inconsistent even for its own surface points; not used as membership evidence.",
+  "new_sample_max_error_mm": 8.976796966983167e-12,
+  "thickness_checks": [
+    {
+      "side": "left",
+      "bend_fraction": 0.6,
+      "before_mm": 10.399999999999999,
+      "after_mm": 8.320004604738482,
+      "reduction_fraction": 0.19999955723668428,
+      "fixed_inner_endpoint_error_mm": 0.0
+    },
+    {
+      "side": "right",
+      "bend_fraction": 0.6,
+      "before_mm": 10.400000000000002,
+      "after_mm": 8.32000460473699,
+      "reduction_fraction": 0.19999955723682805,
+      "fixed_inner_endpoint_error_mm": 0.0
+    },
+    {
+      "side": "left",
+      "bend_fraction": 0.8,
+      "before_mm": 10.400000000000006,
+      "after_mm": 8.319998856250503,
+      "reduction_fraction": 0.20000010997591355,
+      "fixed_inner_endpoint_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "side": "right",
+      "bend_fraction": 0.8,
+      "before_mm": 10.400000000000006,
+      "after_mm": 8.319998856250166,
+      "reduction_fraction": 0.20000010997594597,
+      "fixed_inner_endpoint_error_mm": 0.0
+    },
+    {
+      "side": "left",
+      "bend_fraction": 1,
+      "before_mm": 10.400000000000007,
+      "after_mm": 8.319999999995055,
+      "reduction_fraction": 0.20000000000047602,
+      "fixed_inner_endpoint_error_mm": 0.0
+    },
+    {
+      "side": "right",
+      "bend_fraction": 1,
+      "before_mm": 10.400000000000006,
+      "after_mm": 8.31999999999555,
+      "reduction_fraction": 0.20000000000042828,
+      "fixed_inner_endpoint_error_mm": 0.0
+    }
+  ],
+  "added_volume_mm3": 0,
+  "removed_volume_mm3": 369.66855073598526,
+  "removed_regions": [
+    {
+      "min": [
+        6.200381081925653,
+        -13.243008860853536,
+        -5.600455184182423
+      ],
+      "max": [
+        16.08698039426689,
+        -0.48094439742089334,
+        12.236314016541748
+      ],
+      "volume_mm3": 184.83156799762247
+    },
+    {
+      "min": [
+        -16.086980394263797,
+        -13.243008860853536,
+        -5.600455184182425
+      ],
+      "max": [
+        -6.200381081925653,
+        -0.48094439742089334,
+        12.236314016541748
+      ],
+      "volume_mm3": 184.83698273836276
+    }
+  ],
+  "cup_overlap_mm3": 0,
+  "solid_valid": true,
+  "tip_note": "Only the outer tip crown becomes elliptical; the original inner hemisphere is retained. Oval bias 0.04 affects crown only, endpoint unchanged.",
+  "limitations": [
+    "Sampling does not prove every point of the inner surface. Subtractive construction and bounded removed material supplement it.",
+    "Physical retention strength, friction and print results are not validated."
+  ],
+  "visual_evidence": [
+    ".work/cache/cad-workbench/designs/pup_cup_recovery/observations/f73ecaf1e33fa6beddfbda7aa15250d25a497c0cf959450bd772466f75dc5dca/look-7381d66785d2721ef4265fbb/workbench_right.png",
+    ".work/cache/cad-workbench/designs/pup_cup_recovery/observations/f73ecaf1e33fa6beddfbda7aa15250d25a497c0cf959450bd772466f75dc5dca/look-7381d66785d2721ef4265fbb/workbench_iso.png",
+    ".work/cache/cad-workbench/designs/pup_cup_recovery/observations/f73ecaf1e33fa6beddfbda7aa15250d25a497c0cf959450bd772466f75dc5dca/look-bd5b9a5ceab2852b91e7d781/workbench_iso.png",
+    ".work/cache/cad-workbench/designs/pup_cup_recovery/observations/f73ecaf1e33fa6beddfbda7aa15250d25a497c0cf959450bd772466f75dc5dca/look-bd5b9a5ceab2852b91e7d781/workbench_right.png"
+  ],
+  "handoff_step": "manufacturing/pup_cup_recovery/releases/export-d42c629f8b6ae90dea30673ab97ed530/model.step",
+  "step_sha256": "2be41cef1aa1ee263e952dbfaee7b01fac238127b0727a8b44915bccacd72cbd",
+  "handoff_review": "No P0 or P1 findings",
+  "post_export_exact_collision_check": {
+    "build": 66,
+    "pairs": 105,
+    "interference": 0,
+    "undetermined": 0,
+    "method": "cad.inspect analysis collision on all 15 objects after export; resolves seven export-time budget-limited pairs"
+  }
+}
