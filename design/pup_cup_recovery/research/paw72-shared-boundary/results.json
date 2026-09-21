@@ -1,0 +1,180 @@
+{
+  "baseline_build": 72,
+  "baseline_source_hash": "cccd83a2ae46a3344dc22cb203a842b73045483945913d3eca9b83a1259f8e8e",
+  "baseline_step_sha256": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0",
+  "accepted_for_model": false,
+  "scope": "right paw four-face local research only; no committed CAD geometry or brief change",
+  "face_indices_zero_based": [
+    132,
+    204,
+    287,
+    375
+  ],
+  "requirements_relaxed": false,
+  "results": {
+    "paw72_joint_result": {
+      "method": "joint minimal control-displacement correction; unchanged rational weights; active outer poles only",
+      "unknown_poles": 1601,
+      "constraint_rows": 1261,
+      "solver": [
+        {
+          "stop": 3,
+          "iterations": 11616,
+          "residual": 2.6337309607114377e-09
+        },
+        {
+          "stop": 3,
+          "iterations": 11420,
+          "residual": 6.633825341548526e-09
+        },
+        {
+          "stop": 3,
+          "iterations": 11617,
+          "residual": 1.947748195252019e-09
+        }
+      ],
+      "training_max_residual_mm": 4.7613265081704495e-09,
+      "holdout_shared_gap_mm": 0.0014184785022280965,
+      "holdout_root_movement_mm": 0,
+      "holdout_seam_gap_mm": 3.1493602301781177e-16,
+      "sampled_inner_movement_mm": 0,
+      "max_displacement_mm": 2.0751934399736056,
+      "warning": "sampled surface-only experiment; not assembled B-rep, no continuity or topology acceptance"
+    },
+    "paw72_joint_dense_result": {
+      "method": "joint minimal control-displacement correction; unchanged rational weights; active outer poles only",
+      "unknown_poles": 1601,
+      "constraint_rows": 3997,
+      "solver": [
+        {
+          "method": "dense SVD minimum correction",
+          "rank": 179,
+          "active_boundary_columns": 256,
+          "constraint_rows": 855,
+          "smallest_singular": 1.3274536520068206e-16
+        }
+      ],
+      "training_max_residual_mm": 1.909658534198524e-13,
+      "holdout_shared_gap_mm": 4.728057693491834e-12,
+      "holdout_root_movement_mm": 0,
+      "holdout_seam_gap_mm": 4.628687506447026e-16,
+      "sampled_inner_movement_mm": 0,
+      "max_displacement_mm": 2.076803867260233,
+      "baseline_max_normal_angle_deg": 1.4787793334710982e-06,
+      "deformed_max_normal_angle_deg": 89.61656745328277,
+      "worst_normal_pair": [
+        287,
+        375
+      ],
+      "max_shared_edge_displacement_mm": 2.077267163756838,
+      "warning": "sampled surface-only experiment; not assembled B-rep, no continuity or topology acceptance"
+    },
+    "paw72_joint_g1_result": {
+      "method": "joint position and common-physical-direction derivative constraints; unchanged rational weights; active outer poles only",
+      "unknown_poles": 1601,
+      "constraint_rows": 7205,
+      "solver": [
+        {
+          "method": "dense SVD minimum correction",
+          "rank": 246,
+          "active_boundary_columns": 292,
+          "constraint_rows": 2489,
+          "smallest_singular": 1.6911722789993085e-14
+        }
+      ],
+      "training_max_residual_mm": 1.8807156761643294e-12,
+      "holdout_shared_gap_mm": 4.5001692426334604e-12,
+      "holdout_root_movement_mm": 0,
+      "holdout_seam_gap_mm": 6.155513042660455e-13,
+      "sampled_inner_movement_mm": 0,
+      "max_displacement_mm": 2.075574106812397,
+      "baseline_max_normal_angle_deg": 1.4787793334710982e-06,
+      "deformed_max_normal_angle_deg": 1.4787793334710982e-06,
+      "worst_normal_pair": [
+        204,
+        287
+      ],
+      "max_shared_edge_displacement_mm": 2.0757451921659604,
+      "warning": "sampled surface-only experiment; not assembled B-rep, no continuity or topology acceptance"
+    },
+    "paw72_joint_audit_result": {
+      "collapsed_boundaries": [
+        {
+          "face": 375,
+          "axis": 1,
+          "parameter": -1.5707963267948966,
+          "baseline_spread_mm": 4.351167857633658e-15,
+          "deformed_spread_mm": 4.351167857633658e-15
+        }
+      ],
+      "orientation_reversal_sample_counts": {
+        "132": 0,
+        "204": 0,
+        "287": 0,
+        "375": 0
+      },
+      "min_area_scale": {
+        "132": 0.7988081755484409,
+        "204": 0.7186660899850373,
+        "287": 0.5486670062033383,
+        "375": 0.6579393668291552
+      },
+      "denser_inner_max_displacement_mm": 0
+    },
+    "paw72_joint_brep_result": {
+      "before_patch_valid": true,
+      "after_patch_valid": true,
+      "curve_rebuild_ok": false,
+      "before_counts": [
+        4,
+        13,
+        10
+      ],
+      "after_counts": [
+        4,
+        13,
+        10
+      ],
+      "issues": [],
+      "note": "local 4-face patch only, not reattached to full shell; no topology surgery, no tolerance inflation requested"
+    },
+    "paw72_joint_brep_512_result": {
+      "before_patch_valid": true,
+      "after_patch_valid": true,
+      "curve_rebuild_ok": false,
+      "before_counts": [
+        4,
+        13,
+        10
+      ],
+      "after_counts": [
+        4,
+        13,
+        10
+      ],
+      "issues": [],
+      "original_max_edge_tolerance_mm": 1.3908017577756325e-06,
+      "max_edge_tolerance_increase_mm": 0.0,
+      "same_edge_identities": true,
+      "same_face_edge_incidence": true,
+      "missing_3d_curves": [],
+      "edge_to_surface_max_mm": 2.9729207482978835e-07,
+      "max_edge_tolerance_mm": 1.3908017577756325e-06,
+      "note": "local 4-face patch only, not reattached to full shell; no topology surgery, no tolerance inflation requested"
+    }
+  },
+  "remaining_checks": [
+    "Successful 3D edge curve generation without tolerance inflation, followed by full-shell reattachment preserving face-edge-vertex incidence",
+    "Whole-domain fixed inner-region proof rather than sampling only",
+    "20% thickness by matched sections, not maximum pole/surface displacement",
+    "Uniform wrist-to-upper-forearm blend; current conservative fixed-root mask is not final shape acceptance",
+    "Subtle oval tip and full-model visual inspection",
+    "Mirrored other paw, all unaffected surfaces/poses unchanged, exact final-build handoff if accepted"
+  ],
+  "source_files_sha256": {
+    "joint_g1.py": "b259950349e2776c8b2a792b69ca06d5e565aaa1d23286dc63f30b1b04ef3a21",
+    "audit.py": "0be79e3cb7c39169e23e7a1afa7135bab293604770a36fcc97a66644a9b000bc",
+    "surface_setup.py": "6a83df63e989dab8d066adf640cc2b27b71ecd78cf8e14b32e4037baaad9aa73",
+    "brep_probe.py": "fad334bd877d41729df823e1fa57368eebf39187a932f9cb2f66e375ac0ea0ac"
+  }
+}
