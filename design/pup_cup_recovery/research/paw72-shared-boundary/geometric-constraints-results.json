@@ -1,0 +1,762 @@
+{
+  "baseline_build": 72,
+  "accepted_full_model": false,
+  "baseline_step_sha256": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0",
+  "wrist_repair": {
+    "default_valid": true,
+    "exact_valid": false,
+    "new_exact_bad_faces": [],
+    "removed_exact_bad_faces": [
+      132,
+      375
+    ],
+    "boundary_edges_reused": 5,
+    "unchanged_nontarget_face_identities": 469,
+    "counts": {
+      "TopAbs_ShapeEnum.TopAbs_FACE": [
+        473,
+        473
+      ],
+      "TopAbs_ShapeEnum.TopAbs_EDGE": [
+        1273,
+        1273
+      ],
+      "TopAbs_ShapeEnum.TopAbs_VERTEX": [
+        773,
+        773
+      ]
+    },
+    "all_edge_vertex_tolerances_equal": true,
+    "all_face_tolerances_equal": true,
+    "oriented_face_edge_connections_equal": true,
+    "baseline_exact_bad_count": 88,
+    "trial_exact_bad_count": 86,
+    "accepted_full_model": false,
+    "root_parameter_checks": [
+      {
+        "face": 132,
+        "error_mm": 1.0860425216809834e-06,
+        "original_tolerance_mm": 1.132382581580365e-06
+      },
+      {
+        "face": 132,
+        "error_mm": 1.6612249569656018e-12,
+        "original_tolerance_mm": 1e-07
+      },
+      {
+        "face": 132,
+        "error_mm": 9.760133211356622e-11,
+        "original_tolerance_mm": 1e-07
+      },
+      {
+        "face": 132,
+        "error_mm": 3.7994740573057376e-11,
+        "original_tolerance_mm": 1e-07
+      },
+      {
+        "face": 132,
+        "error_mm": 7.831881812407892e-14,
+        "original_tolerance_mm": 1e-07
+      }
+    ]
+  },
+  "frozen_four_poles": [
+    [
+      17,
+      30
+    ],
+    [
+      18,
+      33
+    ],
+    [
+      19,
+      36
+    ],
+    [
+      34,
+      37
+    ]
+  ],
+  "trials": {
+    "free_section_uv": {
+      "method": "Free UV outer intersections plus unit-normal G1, G0/seams retained; four unresolved sphere control displacements fixed zero",
+      "iterations": [
+        {
+          "g0_training_mm": 5.517253320874715e-13,
+          "g1_normal_component": 1.637190383263487e-12,
+          "outer_target_training_mm": 2.080000000000434
+        },
+        {
+          "g0_training_mm": 0.00045714828219599676,
+          "g1_normal_component": 0.12027746955779511,
+          "outer_target_training_mm": 1.842740637206134
+        },
+        {
+          "g0_training_mm": 0.0005012074092484346,
+          "g1_normal_component": 1.564058496223303,
+          "outer_target_training_mm": 0.8646729633109618
+        },
+        {
+          "g0_training_mm": 0.0006524814384939436,
+          "g1_normal_component": 1.53533573019747,
+          "outer_target_training_mm": 0.8487341524846217
+        },
+        {
+          "g0_training_mm": 0.0013758555493003557,
+          "g1_normal_component": 1.5056673170411656,
+          "outer_target_training_mm": 0.8311903060389548
+        },
+        {
+          "g0_training_mm": 0.0015125841730799384,
+          "g1_normal_component": 1.4932662016516502,
+          "outer_target_training_mm": 0.8245596985955423
+        },
+        {
+          "g0_training_mm": 0.0015411390751295933,
+          "g1_normal_component": 1.4899489796025005,
+          "outer_target_training_mm": 0.8227309456599206
+        },
+        {
+          "g0_training_mm": 0.0015469072977572851,
+          "g1_normal_component": 1.4894312481232812,
+          "outer_target_training_mm": 0.8224394768794646
+        },
+        {
+          "g0_training_mm": 0.0015505174246317045,
+          "g1_normal_component": 1.4891384356799917,
+          "outer_target_training_mm": 0.8222740697272112
+        }
+      ],
+      "final": {
+        "g0_training_mm": 0.0015505174246317045,
+        "g1_normal_component": 1.4891384356799917,
+        "outer_target_training_mm": 0.8222740697272112
+      },
+      "frozen_poles": [
+        1541,
+        1549,
+        1554,
+        1556
+      ],
+      "uv_max_shift": 0.026714303507517908,
+      "accepted_full_model": false,
+      "whole_domain_proven": false
+    },
+    "field_seed": {
+      "method": "Free UV outer intersections plus unit-normal G1, G0/seams retained; four unresolved sphere control displacements fixed zero",
+      "iterations": [
+        {
+          "g0_training_mm": 0.026453556457932258,
+          "g1_normal_component": 1.1800753776111557,
+          "outer_target_training_mm": 0.009410734724423242
+        },
+        {
+          "g0_training_mm": 0.02540969200186654,
+          "g1_normal_component": 1.133624229656148,
+          "outer_target_training_mm": 0.009794979962625376
+        },
+        {
+          "g0_training_mm": 0.024353132192973758,
+          "g1_normal_component": 1.0802496000398145,
+          "outer_target_training_mm": 0.011113290216331943
+        },
+        {
+          "g0_training_mm": 0.02327767278817784,
+          "g1_normal_component": 1.0282189024044535,
+          "outer_target_training_mm": 0.015290441723760982
+        },
+        {
+          "g0_training_mm": 0.022184700553926337,
+          "g1_normal_component": 0.9757851939828823,
+          "outer_target_training_mm": 0.020480769306953174
+        },
+        {
+          "g0_training_mm": 0.021077224264922485,
+          "g1_normal_component": 0.9225508782180808,
+          "outer_target_training_mm": 0.02580432932817743
+        },
+        {
+          "g0_training_mm": 0.019956969051442442,
+          "g1_normal_component": 0.8684040372808608,
+          "outer_target_training_mm": 0.030968271779486595
+        },
+        {
+          "g0_training_mm": 0.01882450486759684,
+          "g1_normal_component": 0.8136712155511125,
+          "outer_target_training_mm": 0.035865901403725725
+        },
+        {
+          "g0_training_mm": 0.01767784949419255,
+          "g1_normal_component": 0.7596343506177277,
+          "outer_target_training_mm": 0.0404589756392463
+        },
+        {
+          "g0_training_mm": 0.01651384399478121,
+          "g1_normal_component": 0.7049329488526689,
+          "outer_target_training_mm": 0.04479472687786285
+        },
+        {
+          "g0_training_mm": 0.015327523719882571,
+          "g1_normal_component": 0.6487233772032095,
+          "outer_target_training_mm": 0.04900198088774142
+        },
+        {
+          "g0_training_mm": 0.014107836364891506,
+          "g1_normal_component": 0.5907693702231307,
+          "outer_target_training_mm": 0.05379865669124643
+        },
+        {
+          "g0_training_mm": 0.01345562227699254,
+          "g1_normal_component": 0.5627172233617986,
+          "outer_target_training_mm": 0.05687807192064285
+        },
+        {
+          "g0_training_mm": 0.01281465178189337,
+          "g1_normal_component": 0.5358138682143957,
+          "outer_target_training_mm": 0.05835994235872721
+        },
+        {
+          "g0_training_mm": 0.012493978720336425,
+          "g1_normal_component": 0.522384671689664,
+          "outer_target_training_mm": 0.05894159447530571
+        },
+        {
+          "g0_training_mm": 0.012334092729118272,
+          "g1_normal_component": 0.5156864354357722,
+          "outer_target_training_mm": 0.0592505327358148
+        },
+        {
+          "g0_training_mm": 0.01217436244222331,
+          "g1_normal_component": 0.5089940295701102,
+          "outer_target_training_mm": 0.059608572951005016
+        },
+        {
+          "g0_training_mm": 0.012164439919892883,
+          "g1_normal_component": 0.508578130400179,
+          "outer_target_training_mm": 0.059633250510644574
+        },
+        {
+          "g0_training_mm": 0.012163201957111418,
+          "g1_normal_component": 0.5085262424440881,
+          "outer_target_training_mm": 0.059636325838714574
+        },
+        {
+          "g0_training_mm": 0.012162583483674003,
+          "g1_normal_component": 0.5085003186290382,
+          "outer_target_training_mm": 0.059637845122113765
+        }
+      ],
+      "final": {
+        "g0_training_mm": 0.012162583483674003,
+        "g1_normal_component": 0.5085003186290382,
+        "outer_target_training_mm": 0.059637845122113765
+      },
+      "frozen_poles": [
+        1541,
+        1549,
+        1554,
+        1556
+      ],
+      "uv_max_shift": 0.007862019853721244,
+      "accepted_full_model": false,
+      "whole_domain_proven": false
+    },
+    "compression_continuation": {
+      "method": "Compression continuation with free UV and unit-normal G1; G0 penalty 100; four sphere poles fixed",
+      "alpha_reached": 0.1,
+      "history": [
+        {
+          "alpha": 0.1,
+          "iteration": 0,
+          "g0_training_mm": 0.0,
+          "g1_normal_component": 7.991940442764189e-13,
+          "outer_target_training_mm": 0.2080000000000131
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 1,
+          "g0_training_mm": 6.90478238156279e-06,
+          "g1_normal_component": 0.0031696415066370665,
+          "outer_target_training_mm": 0.1683901009764915
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 2,
+          "g0_training_mm": 1.3722178968621012e-05,
+          "g1_normal_component": 0.008404209888573433,
+          "outer_target_training_mm": 0.12862280781509597
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 3,
+          "g0_training_mm": 1.936473947895484e-05,
+          "g1_normal_component": 0.006443139623861116,
+          "outer_target_training_mm": 0.08791827734690158
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 4,
+          "g0_training_mm": 2.2413392149388354e-05,
+          "g1_normal_component": 0.015951416037792987,
+          "outer_target_training_mm": 0.046348138168424105
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 5,
+          "g0_training_mm": 2.4615629986906464e-05,
+          "g1_normal_component": 0.016675329754584856,
+          "outer_target_training_mm": 0.008675286739127533
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 6,
+          "g0_training_mm": 2.881520886092515e-05,
+          "g1_normal_component": 0.006948917881351879,
+          "outer_target_training_mm": 0.0009053217013515964
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 7,
+          "g0_training_mm": 2.7851505161646026e-05,
+          "g1_normal_component": 0.0031294180878790323,
+          "outer_target_training_mm": 0.0006867604503967731
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 8,
+          "g0_training_mm": 2.5939963128780116e-05,
+          "g1_normal_component": 0.004181890430525248,
+          "outer_target_training_mm": 0.0005532104851307931
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 9,
+          "g0_training_mm": 2.449977209579964e-05,
+          "g1_normal_component": 0.002399279547322497,
+          "outer_target_training_mm": 0.0005026257702738708
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 10,
+          "g0_training_mm": 2.3685347130845893e-05,
+          "g1_normal_component": 0.001133753974366769,
+          "outer_target_training_mm": 0.0004523324120821437
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 11,
+          "g0_training_mm": 2.333906060705024e-05,
+          "g1_normal_component": 0.0011818141306439434,
+          "outer_target_training_mm": 0.0004437505253072879
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 12,
+          "g0_training_mm": 2.3114500539199392e-05,
+          "g1_normal_component": 0.0012320629295701768,
+          "outer_target_training_mm": 0.00043717871942512503
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 13,
+          "g0_training_mm": 2.2925206760052433e-05,
+          "g1_normal_component": 0.001262681799930332,
+          "outer_target_training_mm": 0.000431466929077468
+        }
+      ],
+      "final": {
+        "g0_training_mm": 2.2792992721148186e-05,
+        "g1_normal_component": 0.0012087292267872751,
+        "outer_target_training_mm": 0.0004274049986416965
+      },
+      "accepted_full_model": false,
+      "whole_domain_proven": false
+    },
+    "g0_nullspace": {
+      "method": "Compression continuation with free UV and unit-normal G1; G0 correction projected to numerical nullspace; four sphere poles fixed",
+      "alpha_reached": 0.1,
+      "history": [
+        {
+          "alpha": 0.1,
+          "iteration": 0,
+          "g0_training_mm": 0.0,
+          "g1_normal_component": 7.991940442764189e-13,
+          "outer_target_training_mm": 0.2080000000000131
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 1,
+          "g0_training_mm": 6.976088927044725e-14,
+          "g1_normal_component": 0.005508506217153791,
+          "outer_target_training_mm": 0.20799975213472865
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 2,
+          "g0_training_mm": 8.911526542943449e-14,
+          "g1_normal_component": 0.0052369511742833,
+          "outer_target_training_mm": 0.20799964808700927
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 3,
+          "g0_training_mm": 1.0837853119623546e-13,
+          "g1_normal_component": 0.005132840933469968,
+          "outer_target_training_mm": 0.20799989431178664
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 4,
+          "g0_training_mm": 1.1253300306091096e-13,
+          "g1_normal_component": 0.004937966942647698,
+          "outer_target_training_mm": 0.2080000237535592
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 5,
+          "g0_training_mm": 1.1461711820106403e-13,
+          "g1_normal_component": 0.0048286731169098485,
+          "outer_target_training_mm": 0.20800018887845384
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 6,
+          "g0_training_mm": 1.156620728454492e-13,
+          "g1_normal_component": 0.004771089975813936,
+          "outer_target_training_mm": 0.20800041228847443
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 7,
+          "g0_training_mm": 1.1615676247300274e-13,
+          "g1_normal_component": 0.004741012714542581,
+          "outer_target_training_mm": 0.20800076237072238
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 8,
+          "g0_training_mm": 1.1639702753212846e-13,
+          "g1_normal_component": 0.004726680072360989,
+          "outer_target_training_mm": 0.2080008139851848
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 9,
+          "g0_training_mm": 1.1646739355081196e-13,
+          "g1_normal_component": 0.004723039424911507,
+          "outer_target_training_mm": 0.20800082707567016
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 10,
+          "g0_training_mm": 1.1649317157690835e-13,
+          "g1_normal_component": 0.004721215279464869,
+          "outer_target_training_mm": 0.20800083365359226
+        }
+      ],
+      "final": {
+        "g0_training_mm": 1.1649317157690835e-13,
+        "g1_normal_component": 0.004721215279464869,
+        "outer_target_training_mm": 0.20800083365359226
+      },
+      "accepted_full_model": false,
+      "whole_domain_proven": false
+    },
+    "shared_uv_bounded_run": {
+      "method": "Compression continuation with free UV on both shared surfaces and outer section targets; root/seam penalty 100; unit-normal G1; four sphere poles fixed",
+      "alpha_reached": 0.1,
+      "history": [
+        {
+          "alpha": 0.1,
+          "iteration": 0,
+          "g0_training_mm": 0.0,
+          "g1_normal_component": 7.991940442764189e-13,
+          "shared_position_training_mm": 4.170885858911788e-12,
+          "outer_target_training_mm": 0.2080000000000131
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 1,
+          "g0_training_mm": 2.3207766978101546e-10,
+          "g1_normal_component": 0.011177037006274426,
+          "shared_position_training_mm": 0.009056071282112721,
+          "outer_target_training_mm": 0.16581223043534263
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 2,
+          "g0_training_mm": 3.055425625215262e-10,
+          "g1_normal_component": 0.027582923681020277,
+          "shared_position_training_mm": 0.009637363056729464,
+          "outer_target_training_mm": 0.1445224000575168
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 3,
+          "g0_training_mm": 9.738348155925039e-11,
+          "g1_normal_component": 0.06968370473005678,
+          "shared_position_training_mm": 0.009528335746370464,
+          "outer_target_training_mm": 0.10210104308696617
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 4,
+          "g0_training_mm": 2.3142804030654673e-10,
+          "g1_normal_component": 0.06467607309766815,
+          "shared_position_training_mm": 0.005925662141931132,
+          "outer_target_training_mm": 0.05941843719948435
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 5,
+          "g0_training_mm": 2.3944738041013036e-10,
+          "g1_normal_component": 0.0626245422864683,
+          "shared_position_training_mm": 0.005693740186001106,
+          "outer_target_training_mm": 0.05675743250377519
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 6,
+          "g0_training_mm": 2.4290747403821075e-10,
+          "g1_normal_component": 0.0613810659802726,
+          "shared_position_training_mm": 0.005676571199979663,
+          "outer_target_training_mm": 0.0554263923774108
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 7,
+          "g0_training_mm": 2.4449156297665185e-10,
+          "g1_normal_component": 0.06070053832130384,
+          "shared_position_training_mm": 0.005667857841045509,
+          "outer_target_training_mm": 0.054760782252575996
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 8,
+          "g0_training_mm": 2.451667176696753e-10,
+          "g1_normal_component": 0.06034562290980128,
+          "shared_position_training_mm": 0.00566345723604289,
+          "outer_target_training_mm": 0.05442794227248673
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 9,
+          "g0_training_mm": 2.4548318179825985e-10,
+          "g1_normal_component": 0.06016458572339045,
+          "shared_position_training_mm": 0.005661288556822797,
+          "outer_target_training_mm": 0.054261526079649854
+        }
+      ],
+      "final": {
+        "g0_training_mm": 2.4563385138761295e-10,
+        "g1_normal_component": 0.06007318201070716,
+        "shared_position_training_mm": 0.0056602018968546775,
+        "outer_target_training_mm": 0.05417831584082349
+      },
+      "accepted_full_model": false,
+      "whole_domain_proven": false
+    },
+    "shared_uv_extended_progress": {
+      "history": [
+        {
+          "alpha": 0.1,
+          "iteration": 0,
+          "g0_training_mm": 0.0,
+          "g1_normal_component": 7.991940442764189e-13,
+          "shared_position_training_mm": 4.170885858911788e-12,
+          "outer_target_training_mm": 0.2080000000000131
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 1,
+          "g0_training_mm": 2.3207766978101546e-10,
+          "g1_normal_component": 0.011177037006274426,
+          "shared_position_training_mm": 0.009056071282112721,
+          "outer_target_training_mm": 0.16581223043534263
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 2,
+          "g0_training_mm": 3.055425625215262e-10,
+          "g1_normal_component": 0.027582923681020277,
+          "shared_position_training_mm": 0.009637363056729464,
+          "outer_target_training_mm": 0.1445224000575168
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 3,
+          "g0_training_mm": 9.738348155925039e-11,
+          "g1_normal_component": 0.06968370473005678,
+          "shared_position_training_mm": 0.009528335746370464,
+          "outer_target_training_mm": 0.10210104308696617
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 4,
+          "g0_training_mm": 2.3142804030654673e-10,
+          "g1_normal_component": 0.06467607309766815,
+          "shared_position_training_mm": 0.005925662141931132,
+          "outer_target_training_mm": 0.05941843719948435
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 5,
+          "g0_training_mm": 2.3944738041013036e-10,
+          "g1_normal_component": 0.0626245422864683,
+          "shared_position_training_mm": 0.005693740186001106,
+          "outer_target_training_mm": 0.05675743250377519
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 6,
+          "g0_training_mm": 2.4290747403821075e-10,
+          "g1_normal_component": 0.0613810659802726,
+          "shared_position_training_mm": 0.005676571199979663,
+          "outer_target_training_mm": 0.0554263923774108
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 7,
+          "g0_training_mm": 2.4449156297665185e-10,
+          "g1_normal_component": 0.06070053832130384,
+          "shared_position_training_mm": 0.005667857841045509,
+          "outer_target_training_mm": 0.054760782252575996
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 8,
+          "g0_training_mm": 2.451667176696753e-10,
+          "g1_normal_component": 0.06034562290980128,
+          "shared_position_training_mm": 0.00566345723604289,
+          "outer_target_training_mm": 0.05442794227248673
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 9,
+          "g0_training_mm": 2.4548318179825985e-10,
+          "g1_normal_component": 0.06016458572339045,
+          "shared_position_training_mm": 0.005661288556822797,
+          "outer_target_training_mm": 0.054261526079649854
+        },
+        {
+          "alpha": 0.1,
+          "iteration": 10,
+          "g0_training_mm": 2.4563385138761295e-10,
+          "g1_normal_component": 0.06007318201070716,
+          "shared_position_training_mm": 0.0056602018968546775,
+          "outer_target_training_mm": 0.05417831584082349
+        }
+      ],
+      "accepted_full_model": false
+    }
+  },
+  "extended_run_status": {
+    "attempts": 2,
+    "exit_codes": [
+      124,
+      124
+    ],
+    "timeout_ms": 120000,
+    "last_finished_iteration": 10,
+    "restart_from_beginning": true,
+    "not_converged": true
+  },
+  "trim_support": {
+    "scope": "Prior wrist-repaired trim evaluated, not geometry from failed nonlinear trials",
+    "boxes_are_kernel_numerical_bounds": true,
+    "report": [
+      {
+        "pole": [
+          17,
+          30
+        ],
+        "stats": {
+          "outside_both": 1,
+          "outer": 3,
+          "unresolved": 0
+        },
+        "unresolved_box_example": null,
+        "baseline_displacement_mm": 2.5355913766546573e-14,
+        "trial_frozen_displacement_mm": 0.0
+      },
+      {
+        "pole": [
+          18,
+          33
+        ],
+        "stats": {
+          "outside_both": 1,
+          "outer": 0,
+          "unresolved": 0
+        },
+        "unresolved_box_example": null,
+        "baseline_displacement_mm": 1.8365081430382733e-06,
+        "trial_frozen_displacement_mm": 0.0
+      },
+      {
+        "pole": [
+          19,
+          36
+        ],
+        "stats": {
+          "outside_both": 1,
+          "outer": 0,
+          "unresolved": 0
+        },
+        "unresolved_box_example": null,
+        "baseline_displacement_mm": 9.740890811713876e-05,
+        "trial_frozen_displacement_mm": 0.0
+      },
+      {
+        "pole": [
+          34,
+          37
+        ],
+        "stats": {
+          "outside_both": 1,
+          "outer": 0,
+          "unresolved": 0
+        },
+        "unresolved_box_example": null,
+        "baseline_displacement_mm": 3.928478434706017e-10,
+        "trial_frozen_displacement_mm": 0.0
+      }
+    ],
+    "whole_domain_proven": false,
+    "reason": "Original closest-path inner definition equivalence, trim homotopy and entire accepted candidate still unverified",
+    "frozen_four_basis_contributions_zero_by_construction": true
+  },
+  "jacobian_directional_check": {
+    "seed": 72,
+    "finite_difference_steps": [
+      1e-06,
+      1e-07,
+      1e-08
+    ],
+    "g0_max_errors": [
+      5.084221186418825e-10,
+      3.2506726147657483e-09,
+      3.4438336274714154e-08
+    ],
+    "normal_max_errors": [
+      4.721105387128777e-06,
+      4.7261493879569016e-07,
+      1.1987127402912634e-06
+    ],
+    "target_max_errors": [
+      0.21244025827213817,
+      7.5295122595187e-08,
+      7.033459556923805e-07
+    ],
+    "caveat": "One direction, step-sensitive near spline boundaries, not complete Jacobian certification"
+  },
+  "source_sha256": {
+    "geometric_free_sections.py": "fa017022659d46a1e06518bd6fcbc6c9b02fb51632e21f6fbccbde44cfbc3251",
+    "geometric_field_seed.py": "9287f624908e7c2bc366d931778c9ae13235f7c651d807606e58a1d084bef52e",
+    "geometric_continuation.py": "c1f511cdffbc2837d623739343b2006eb5ca02e9dc2e2df9dbfbe121ee370992",
+    "geometric_nullspace.py": "bab8e604e189839de3d9c5233acd5b8bc35be4c0438769151ba8c0aa02426a47",
+    "geometric_shared_uv.py": "5cad1556dfd7d20d0317b0d1f85db8943cb1f0a6845e473fa8dc789fec0bf35b",
+    "trimmed_support_exclusion.py": "3337362994970f91e8a965a478698a3f051479f023bffecc8e0a0e875aa5a5de"
+  }
+}
