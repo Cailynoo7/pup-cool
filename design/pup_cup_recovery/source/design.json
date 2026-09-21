@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 69,
-  "sourceHash": "190a7281933f7fb069214ca8d5ae9bc7a217896dc9aa1ef0f49d6690bc27907b",
+  "buildNumber": 72,
+  "sourceHash": "cccd83a2ae46a3344dc22cb203a842b73045483945913d3eca9b83a1259f8e8e",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -91,7 +91,7 @@
           "target": "button_cartridge",
           "order": 0,
           "path": "design/pup_cup_recovery/source/parts/button_cartridge/000-button_cartridge.py",
-          "sha256": "aff57dc5ff411bdbd1bfd7c18f18b9bd5e3e7b4e70a60945eca4790638fcea00"
+          "sha256": "92fa22bd4bf610cf131d56302be06dce4df1f9d1ae7346589902007a3e1424c4"
         }
       ],
       "dependencies": []
@@ -127,63 +127,11 @@
   ],
   "objects": [
     {
-      "id": "rigid_shell",
-      "target": "dog_shell",
-      "label": "Softened torso and limb roots",
-      "kind": "generated",
-      "shapeHash": "ee9e57e915967dc647cc4da3bc60aeab6e15b30ad0c1691740f43d1fbc0899a0",
-      "transform": {
-        "positionMm": [
-          0,
-          0.31952956691384315,
-          2.8808291927031418
-        ],
-        "rotationDeg": [
-          27.3641357421875,
-          0,
-          0
-        ],
-        "rotationOrder": "XYZ",
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "datums": []
-    },
-    {
-      "id": "rear_cover",
-      "target": "dog_shell",
-      "label": "Rear cover",
-      "kind": "generated",
-      "shapeHash": "e5f78bf66bd3aa201ede05ad2c69e603937cd147fe59d7473cee24e4ace6d4b0",
-      "transform": {
-        "positionMm": [
-          0,
-          -0.9589862409244959,
-          -0.3094158885695151
-        ],
-        "rotationDeg": [
-          2.506652404545116,
-          0,
-          0
-        ],
-        "rotationOrder": "XYZ",
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "datums": []
-    },
-    {
       "id": "fan_axial_stops",
       "target": "dog_shell",
       "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "d51d514b8b91bbc27fd90a8c867b6afad46e3840782966a7ae73252d10a51aa7",
+      "shapeHash": "2e2dda847fc4f511fc5cb5a58c13bf551fff728f272a02910611a73143748135",
       "transform": {
         "positionMm": [
           0,
@@ -209,7 +157,7 @@
       "target": "dog_shell",
       "label": "Lower back cover with flush button and USB-C retainer",
       "kind": "generated",
-      "shapeHash": "41c369adc103d15bdf2c2b4e92321e6bf0b9703fd6df7f4f626860f74a7646fd",
+      "shapeHash": "fa6f24e70accbaa51eb5d40af636bc84c1885de415fd600a4f9c1783fbe95409",
       "transform": {
         "positionMm": [
           0,
@@ -218,6 +166,58 @@
         ],
         "rotationDeg": [
           2.506652404545116,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "rear_cover",
+      "target": "dog_shell",
+      "label": "Rear cover",
+      "kind": "generated",
+      "shapeHash": "6c21da1d7c2e916303d490a91c0376d661d579b3ff6e65e5083f322534d2327c",
+      "transform": {
+        "positionMm": [
+          0,
+          -0.9589862409244959,
+          -0.3094158885695151
+        ],
+        "rotationDeg": [
+          2.506652404545116,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "rigid_shell",
+      "target": "dog_shell",
+      "label": "Softened torso and limb roots",
+      "kind": "generated",
+      "shapeHash": "7faf512ecde04ba33bc56fae4bf705df31be1c333f2685c96b3186ad4e056fe2",
+      "transform": {
+        "positionMm": [
+          0,
+          0.31952956691384315,
+          2.8808291927031418
+        ],
+        "rotationDeg": [
+          27.3641357421875,
           0,
           0
         ],
@@ -337,9 +337,9 @@
     {
       "id": "back_button",
       "target": "button_cartridge",
-      "label": "Back-skin matched button",
+      "label": "Flush curved back button",
       "kind": "generated",
-      "shapeHash": "c7b6b1b96cc7e65a81a17490368ac9ae1df5b445da896393647b302f80628bfc",
+      "shapeHash": "eb5a722c53b88bb496b085f6d90411a52de99504fec09de0fef974acadea53cd",
       "transform": {
         "positionMm": [
           0,
@@ -534,7 +534,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-21T03:05:48.839Z",
+  "updatedAt": "2026-09-21T03:40:23.158Z",
   "parameters": {
     "dog_shell": {
       "head_width": 46,
@@ -790,8 +790,8 @@
       "rigid_shell_paw_bend_transition_end": 0.55,
       "rigid_shell_paw_outer_edge_round": 0.6,
       "rigid_shell_paw_tip_oval_bias": 0.04,
-      "rigid_shell_torso_section_roundness": 0.455,
-      "rigid_shell_joint_softening": 1.2
+      "rigid_shell_torso_section_roundness": 0.43,
+      "rigid_shell_joint_softening": 1
     },
     "imports": {},
     "fan_mount": {

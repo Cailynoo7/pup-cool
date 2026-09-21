@@ -1,0 +1,39 @@
+{
+  "build": 72,
+  "baseline_build": 67,
+  "baseline_commit": "1ac4bdf",
+  "source_hash": "cccd83a2ae46a3344dc22cb203a842b73045483945913d3eca9b83a1259f8e8e",
+  "placements_equal": true,
+  "identical_shape_hashes": [
+    "fan_axial_stops",
+    "lower_back_cover",
+    "rear_cover",
+    "delta_blower",
+    "fan_carrier",
+    "fan_isolators",
+    "back_button",
+    "button_guide",
+    "button_retainer",
+    "battery_pack",
+    "control_board",
+    "tactile_switch_actuator",
+    "tactile_switch_body",
+    "usb_c_receptacle"
+  ],
+  "shell_topology": [
+    473,
+    1241,
+    773
+  ],
+  "shell_uv_samples": 11825,
+  "shell_max_surface_error_mm": 0,
+  "shell_max_face_area_error_mm2": 0,
+  "shell_max_edge_sample_error_mm": 0.0,
+  "shell_boolean_comparison": "Inconclusive: coincident-shell subtraction returns entire equal volume in both directions. Not used as evidence of zero difference.",
+  "method": "Baseline torso roundness .43 and joint factor 1; exact baseline button cell restored. Surface types, parameter bounds and topology match.",
+  "collision": {
+    "pairs": 105,
+    "interference": 0,
+    "undetermined": 0
+  }
+}
