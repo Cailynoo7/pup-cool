@@ -1,0 +1,180 @@
+{
+  "build": 69,
+  "baseline_build": 67,
+  "source_hash": "190a7281933f7fb069214ca8d5ae9bc7a217896dc9aa1ef0f49d6690bc27907b",
+  "step": "manufacturing/pup_cup_recovery/releases/export-1fb738e5fc5f72732eaa1c897c3a06e8/model.step",
+  "step_sha256": "98937f246835b244259c28f07e891b09245bc14feab4d44cde4ba7c776d54572",
+  "handoff_interference": {"object_pairs": 105, "interference": 0, "undetermined": 0},
+  "independent_review": "No P0 or P1 findings",
+  "placements_unchanged": 15,
+  "fixed_shape_hashes": [
+    "delta_blower",
+    "fan_carrier",
+    "fan_isolators",
+    "button_guide",
+    "button_retainer",
+    "battery_pack",
+    "control_board",
+    "tactile_switch_actuator",
+    "tactile_switch_body",
+    "usb_c_receptacle"
+  ],
+  "fan_stop_bidirectional_difference_mm3": [
+    0,
+    0
+  ],
+  "cover_skin_sample_count": 54,
+  "cover_skin_max_error_mm": 1.9198864720237907e-11,
+  "button_skin_sample_count": 120,
+  "button_skin_max_error_mm": 1.5560885913146194e-12,
+  "button_motion_samples": [
+    {
+      "travel_mm": 0,
+      "pairs": {
+        "lower_back_cover": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.4999919217725116
+        },
+        "rigid_shell": {
+          "overlap_mm3": 0,
+          "distance_mm": 9.266999721633372
+        },
+        "button_guide": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.19999999999999973
+        },
+        "battery_pack": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.4371146511930113
+        },
+        "control_board": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.996242942258563
+        }
+      }
+    },
+    {
+      "travel_mm": 0.1,
+      "pairs": {
+        "lower_back_cover": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.49999192177245194
+        },
+        "rigid_shell": {
+          "overlap_mm3": 0,
+          "distance_mm": 9.24382305285482
+        },
+        "button_guide": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.19999999999998552
+        },
+        "battery_pack": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.3711291610183496
+        },
+        "control_board": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.9013878188659954
+        }
+      }
+    },
+    {
+      "travel_mm": 0.2,
+      "pairs": {
+        "lower_back_cover": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.49999192177239454
+        },
+        "rigid_shell": {
+          "overlap_mm3": 0,
+          "distance_mm": 9.221659400348015
+        },
+        "button_guide": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.1999999999999713
+        },
+        "battery_pack": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.3068284794680608
+        },
+        "control_board": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.8077747210701757
+        }
+      }
+    },
+    {
+      "travel_mm": 0.3,
+      "pairs": {
+        "lower_back_cover": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.4999919217723392
+        },
+        "rigid_shell": {
+          "overlap_mm3": 0,
+          "distance_mm": 9.200515990970109
+        },
+        "button_guide": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.1999999999999571
+        },
+        "battery_pack": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.2443127843202658
+        },
+        "control_board": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.7158910531638164
+        }
+      }
+    },
+    {
+      "travel_mm": 0.4,
+      "pairs": {
+        "lower_back_cover": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.49999192177227814
+        },
+        "rigid_shell": {
+          "overlap_mm3": 0,
+          "distance_mm": 9.180399783113996
+        },
+        "button_guide": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.1999999999999429
+        },
+        "battery_pack": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.18368722865750384
+        },
+        "control_board": {
+          "overlap_mm3": 0,
+          "distance_mm": 0.6264982043070809
+        }
+      }
+    }
+  ],
+  "cup_overlap_mm3": 0,
+  "interior_region": {
+    "center": [
+      0,
+      20,
+      -7.5
+    ],
+    "size": [
+      20,
+      16,
+      35
+    ],
+    "bidirectional_difference_mm3": [
+      0,
+      0
+    ]
+  },
+  "limits": [
+    "skin comparisons exclude button edge round and functional gaps",
+    "motion checked at five positions; not a physical actuation test",
+    "protected interior comparison does not prove global wall minimum",
+    "back-button witness stations are revision-bound and must be resynchronized if shell stations change"
+  ]
+}
