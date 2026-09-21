@@ -1,0 +1,27 @@
+{
+  "baseline_build": 63,
+  "restored_build": 65,
+  "baseline_commit": "12680db",
+  "all_15_shape_hashes_identical": true,
+  "all_source_hashes_identical": true,
+  "all_asset_hashes_identical": true,
+  "all_baseline_parameter_values_identical": true,
+  "all_placements_identical": true,
+  "export_id": "export-7ada6464c46a839041a500c9698368de",
+  "step_sha256": "8387d2724fb2042b315f485a4cbbd22f737688c93348a3a798f96b2cf9bf4023",
+  "interference": {
+    "summary": "No interference across 105 object pairs.",
+    "counts": {
+      "objects": 15,
+      "pairs": 105,
+      "exact": 36,
+      "cached": 17,
+      "interference": 0,
+      "undeclared": 0,
+      "over_budget": 0,
+      "undetermined": 0
+    },
+    "overlaps": []
+  },
+  "note": "Extra historical paw parameters are unused by restored source."
+}

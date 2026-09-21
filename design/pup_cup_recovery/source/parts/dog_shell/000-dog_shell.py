@@ -1,4 +1,4 @@
-from math import sin,cos,radians,sqrt,asin,acos,degrees,hypot,pi
+from math import sin,cos,radians,sqrt,asin,acos,degrees,hypot
 head_width=param('head_width',46); head_depth=param('head_depth',36); head_height=param('head_height',40)
 torso_width=param('torso_width',36); torso_depth=param('torso_depth',50); torso_height=param('torso_height',41)
 shell_wall=param('shell_wall',2.2); shell_head_y=param('shell_head_y',16); shell_head_z=param('shell_head_z',29)
@@ -64,17 +64,10 @@ rigid_shell_hook_tip_drop=param('rigid_shell_hook_tip_drop',7); rigid_shell_hook
 rigid_shell_hook_bend_start=param('rigid_shell_hook_bend_start',39); rigid_shell_hook_drop_ratio=param('rigid_shell_hook_drop_ratio',0.5244442521622552)
 rigid_shell_forearm_length_ratio=param('rigid_shell_forearm_length_ratio',0.85); rigid_shell_hook_end_extension=param('rigid_shell_hook_end_extension',0.5)
 rigid_shell_contact_tip_depth=param('rigid_shell_contact_tip_depth',5.5)
+# User: shorten each existing forearm straight segment by 10%, not the bend or paw cross-section.
 rigid_shell_forearm_scale=param('rigid_shell_forearm_scale',0.9)
+# Disclosed design default: retain 3.5 mm nominal engagement below the rim while turning in negative X.
 rigid_shell_hook_engagement_min=param('rigid_shell_hook_engagement_min',3.5)
-# User: only the convex outside moves inward, not the original concave bearing skin.
-rigid_shell_paw_thickness_scale=param('rigid_shell_paw_thickness_scale',0.8)
-rigid_shell_paw_upper_transition_start=param('rigid_shell_paw_upper_transition_start',0.20)
-rigid_shell_paw_bend_transition_end=param('rigid_shell_paw_bend_transition_end',0.55)
-rigid_shell_paw_outer_edge_round=param('rigid_shell_paw_outer_edge_round',0.6)
-rigid_shell_paw_tip_oval_bias=param('rigid_shell_paw_tip_oval_bias',0.04)
-assert .6<rigid_shell_paw_thickness_scale<1
-assert 0<rigid_shell_paw_upper_transition_start<1 and 0<rigid_shell_paw_bend_transition_end<1
-assert 0<=rigid_shell_paw_tip_oval_bias<=.1
 effective_forearm_ratio=rigid_shell_forearm_length_ratio*rigid_shell_forearm_scale
 rigid_shell_hip_blend=param('rigid_shell_hip_blend',1.5); rigid_shell_ankle_blend=param('rigid_shell_ankle_blend',1.5)
 rigid_shell_shoulder_x=param('rigid_shell_shoulder_x',14); rigid_shell_shoulder_y=param('rigid_shell_shoulder_y',14); rigid_shell_shoulder_z=param('rigid_shell_shoulder_z',20)
@@ -142,41 +135,7 @@ for s in (-1,):
  newcurve=RadiusArc((bs+reduction,r),(bs+reduction-br*sin(bend),-drop),-br)
  hook_end=Line(newcurve.position_at(1),newcurve.position_at(1)+newcurve.tangent_at(1)*rigid_shell_hook_end_extension)
  shortened_path=hp*(Line((rigid_shell_hook_outer_reach,r),(bs+reduction,r))+newcurve+hook_end)
- original_hook=sweep(Plane(origin=start,z_dir=shortened_path.tangent_at(0))*Circle(r),path=shortened_path)+Pos(shortened_path.position_at(1))*Sphere(r)+Pos(start)*Sphere(r)
- # One-sided trim from the original solid: its concave half is never reconstructed.
- L=rigid_shell_hook_outer_reach-bs-reduction; A=newcurve.length
- inward=2*r*(1-rigid_shell_paw_thickness_scale); outer_radius=r-inward
- transition_start=L*rigid_shell_paw_upper_transition_start
- transition_length=L-transition_start+A*rigid_shell_paw_bend_transition_end
- def trim_weight(d):
-  u=max(0,min(1,(d-transition_start)/transition_length));return u*u*u*(10-15*u+6*u*u)
- pts=[]
- for j in range(17):
-  d=L*j/16; w=trim_weight(d)
-  pts.append(Vector(rigid_shell_hook_outer_reach-d,2*r-inward*w+.01*(1-w)))
- for j in range(1,25):
-  t=j/24;w=trim_weight(L+A*t);N=Vector(-sin(bend*t),cos(bend*t))
-  pts.append(newcurve.position_at(t)+N*(r-inward*w))
- E=hook_end.position_at(1);N=Vector(-sin(bend),cos(bend));T=hook_end.tangent_at(1)
- pts.append(E+N*outer_radius)
- for j in range(1,17):
-  q=pi/2*j/16
-  pts.append(E+N*(outer_radius*cos(q))+T*(r*(sin(q)+rigid_shell_paw_tip_oval_bias*sin(q)**2*cos(q)**2)))
- outer_edge=Spline(*pts)
- ca=pts[-1]+T*4*r;cb=ca+N*8*r;cc=pts[0]+Vector(0,8*r)
- trim_face=Face(Wire([outer_edge,Line(pts[-1],ca),Line(ca,cb),Line(cb,cc),Line(cc,pts[0])]))
- outer_trim=extrude(hp*trim_face,amount=3*r,both=True)
- shortened_hook=original_hook-outer_trim
- trim_edges=[e for e in shortened_hook.edges() if e.geom_type==GeomType.BSPLINE and on_surface(e,outer_trim) and e.length>1]
- shortened_hook=fillet(trim_edges,rigid_shell_paw_outer_edge_round)
- assert shortened_hook.is_valid and len(shortened_hook.solids())==1
- inner_points=[]
- for t in [0,.2,.4,.6,.8,1]:
-  C=hp.from_local_coords(newcurve.position_at(t));NN=Vector(-sin(theta)*sin(bend*t),-cos(theta)*sin(bend*t),cos(bend*t));W=hp.z_dir
-  for deg in [-80,-45,0,45,80]:
-   z=radians(deg);v=Vertex(*(C-NN*(r*cos(z))+W*(r*sin(z))))
-   inner_points.append(v);assert min(f.distance_to(v) for f in shortened_hook.faces())<1e-5
- print('ONE_SIDED_PAW','original',2*r,'target',2*r*rigid_shell_paw_thickness_scale,'outer_inward',inward,'inner_samples',len(inner_points))
+ shortened_hook=sweep(Plane(origin=start,z_dir=shortened_path.tangent_at(0))*Circle(r),path=shortened_path)+Pos(shortened_path.position_at(1))*Sphere(r)+Pos(start)*Sphere(r)
  final_hook=mount.inverse()*tilt*shortened_hook; local_hook_path=mount.inverse()*tilt*shortened_path
  upper=final_arm+final_hook
  wrist_edges=[e for e in upper.edges() if on_surface(e,final_hook) and on_surface(e,final_arm)]
@@ -192,6 +151,7 @@ for s in (-1,):
  sole_height=param('rigid_shell_hind_sole_height',19)
  ankle_y=param('rigid_shell_hind_ankle_y',0)
  sole_round=param('rigid_shell_hind_sole_round',2)
+ # Preserve the exact Build25 feet, including the original R2 reach solution.
  foot_pose=Pos(0,1.4168190507046061,3.131276117980878)*Rot(X=24.857483337642385)
  foot_mug=Pos(0,-40,-32.5)*Cylinder(MUG_OUTER,65)-Pos(0,-40,-29.5)*Cylinder(MUG_R,63)
  retained=foot.intersect(Pos(0,ankle_y+50,0)*Box(100,100,150))
@@ -271,6 +231,44 @@ for ear in ears: shell=shell+ear
 assert len(shell.solids())==1 and shell.is_valid
 assert abs(uppers[0].volume-uppers[1].volume)<1e-6
 assert abs(body.bounding_box().min.Z-shell_seat_z)<0.0001
-# Build63 placement is immutable for this edit; no new pose solution.
+from scipy.optimize import brentq,minimize_scalar
+# Reference scene cup top is at +0.001 mm, unchanged from Build25.
+MUG_Z=0.001
+contact_mug=Pos(0,0,MUG_Z)*foot_mug
+hook_tip=local_hook_path.position_at(1)
+pose_cache={}
+def contact_pose(angle):
+ if angle in pose_cache:return pose_cache[angle]
+ t=radians(angle); zz=MUG_Z+r-rigid_shell_hook_engagement_min-hook_tip.Y*sin(t)-hook_tip.Z*cos(t)
+ rotated=Pos(0,0,zz)*Rot(X=angle)*feet[0]
+ low,high=-10.0,20.0
+ # Solve on the actual retained R2 sole, not the obsolete spherical toe envelope.
+ assert (Pos(0,low,0)*rotated).distance_to(contact_mug)<1e-5
+ assert (Pos(0,high,0)*rotated).distance_to(contact_mug)>1e-5
+ for _ in range(30):
+  mid=(low+high)/2
+  if (Pos(0,mid,0)*rotated).distance_to(contact_mug)>2e-6:high=mid
+  else:low=mid
+ yy=high; result=(Pos(0,yy,zz)*Rot(X=angle),yy,zz);pose_cache[angle]=result
+ return result
+def rim_residual(angle):
+ loc,_,_=contact_pose(angle); world_path=loc*local_hook_path
+ def distance_at(t):
+  v=world_path.position_at(float(t)); rho=hypot(v.X,v.Y+40)
+  return hypot(max(MUG_R-rho,0,rho-MUG_OUTER),max(v.Z-MUG_Z,0))
+ return min(minimize_scalar(distance_at,bounds=(lo,hi),method='bounded').fun for lo,hi in zip(np.linspace(0,1,21)[:-1],np.linspace(0,1,21)[1:]))-r
+BASELINE_ANGLE=24.857483337642385 # immutable Build25 pose, not a design variable
+solved_angle=brentq(rim_residual,15,BASELINE_ANGLE,xtol=1e-8)
+solved_mount,solved_y,solved_z=contact_pose(solved_angle)
+assert solved_angle<BASELINE_ANGLE
+for name,obj in [('left_paw',uppers[0]),('right_paw',uppers[1]),('left_foot',feet[0]),('right_foot',feet[1]),('body',shell)]:
+ placed=solved_mount*obj; common=placed.intersect(contact_mug); overlap=sum(q.volume for q in common.solids()) if common else 0; gap=placed.distance_to(contact_mug)
+ assert overlap<1e-6 and gap<1e-5,(name,gap,overlap)
+ print('CONTACT',name,'gap_mm',gap,'overlap_mm3',overlap)
+for upper in uppers:assert abs((solved_mount*upper).bounding_box().min.Z-MUG_Z+rigid_shell_hook_engagement_min)<1e-4
+for foot in feet:assert foot.is_valid and abs(foot.bounding_box().min.Z-shell_seat_z)<1e-5
+print('SOLVED_POSE',solved_angle,solved_y,solved_z,'DELTA_X',solved_angle-BASELINE_ANGLE,'FOREARM_LENGTH',(rigid_shell_hook_outer_reach-bs)*effective_forearm_ratio,'BEND_DEG',degrees(bend))
+# Downstream cover cells use the legacy Build25 frame; the complete assembly is rigidly placed by Workbench.
 contact_mount=foot_pose
-publish('rigid_shell',shell,'One-sided flattened paws')
+print('ROOT_SCALE_B102',rigid_shell_arm_root_x_factor,rigid_shell_arm_root_y_increment,rigid_shell_arm_root_z_increment)
+publish('rigid_shell',shell,'Reshaped shoulder roots')
