@@ -1,0 +1,1020 @@
+{
+  "baseline_build": 72,
+  "strict_gate_passed": false,
+  "baseline_source_hash": "cccd83a2ae46a3344dc22cb203a842b73045483945913d3eca9b83a1259f8e8e",
+  "local_edge_checks": {
+    "edges": [
+      {
+        "edge": 0,
+        "faces": [
+          132
+        ],
+        "max_error": 7.326608420426612e-10,
+        "original_tolerance": 1.3908017577756325e-06,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 7.326608420426612e-10,
+        "pass": true
+      },
+      {
+        "edge": 1,
+        "faces": [
+          132
+        ],
+        "max_error": 1.3548311574451162e-10,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 1.3548311574451162e-10,
+        "pass": true
+      },
+      {
+        "edge": 2,
+        "faces": [
+          132
+        ],
+        "max_error": 1.9396307710228632e-10,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 1.9396307710228632e-10,
+        "pass": true
+      },
+      {
+        "edge": 3,
+        "faces": [
+          132,
+          132
+        ],
+        "max_error": 4.3186022849547425e-12,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 2.167095646008017e-12,
+        "pass": true
+      },
+      {
+        "edge": 4,
+        "faces": [
+          132,
+          204
+        ],
+        "max_error": 8.974357117690774e-10,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 8.97385475782064e-10,
+        "pass": true
+      },
+      {
+        "edge": 5,
+        "faces": [
+          132
+        ],
+        "max_error": 2.879357921048495e-10,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 2.879357921048495e-10,
+        "pass": true
+      },
+      {
+        "edge": 6,
+        "faces": [
+          132
+        ],
+        "max_error": 2.0549318410180167e-11,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 2.0549318410180167e-11,
+        "pass": true
+      },
+      {
+        "edge": 7,
+        "faces": [
+          204,
+          204
+        ],
+        "max_error": 3.195765656724668e-10,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 3.1872871949973707e-10,
+        "pass": true
+      },
+      {
+        "edge": 8,
+        "faces": [
+          204,
+          287
+        ],
+        "max_error": 6.587718146979571e-10,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 6.570954365812107e-10,
+        "pass": true
+      },
+      {
+        "edge": 9,
+        "faces": [
+          287,
+          287
+        ],
+        "max_error": 4.31797831775238e-12,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 2.1667288786386473e-12,
+        "pass": true
+      },
+      {
+        "edge": 10,
+        "faces": [
+          287,
+          375
+        ],
+        "max_error": 4.7320087770897484e-08,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 7.075708893465826e-10,
+        "pass": true
+      },
+      {
+        "edge": 11,
+        "faces": [
+          287,
+          375
+        ],
+        "max_error": 1.714503712011719e-07,
+        "original_tolerance": 3.3165430031765156e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 8.268920269291321e-10,
+        "pass": true
+      },
+      {
+        "edge": 12,
+        "faces": [
+          375,
+          375
+        ],
+        "max_error": 6.630195176072221e-10,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 6.630188078843435e-10,
+        "pass": true
+      }
+    ],
+    "valid": true,
+    "raw_edges": 14,
+    "all_sample_pass": true,
+    "kernel_checks": [
+      {
+        "edge": 0,
+        "face": 132,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 7.359098984586483e-10,
+        "converted_tolerance_mm": 1.3908017577756325e-06,
+        "build72_tolerance_mm": 1.132382581580365e-06,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 1,
+        "face": 132,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 1.3548528444793982e-10,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 2,
+        "face": 132,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 1.9396307786689498e-10,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 3,
+        "face": 132,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 2.876656200481457e-14,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 3,
+        "face": 132,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 4.315996107842888e-12,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 4,
+        "face": 132,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 8.977799360137009e-10,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 4,
+        "face": 204,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 8.976797121294075e-10,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 5,
+        "face": 132,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 2.8794525260282726e-10,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 6,
+        "face": 132,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 2.0551157711162805e-11,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 7,
+        "face": 204,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 3.178811127653759e-10,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 7,
+        "face": 204,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 3.1958076714570407e-10,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 8,
+        "face": 204,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 6.588488314656707e-10,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 8,
+        "face": 287,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 6.554964291103171e-10,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 9,
+        "face": 287,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 2.177063559260524e-14,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 9,
+        "face": 287,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 4.314326115153432e-12,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 10,
+        "face": 287,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 4.8492231477523684e-08,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 10,
+        "face": 375,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 4.785770810216318e-08,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 11,
+        "face": 287,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 1.714433596568805e-07,
+        "converted_tolerance_mm": 3.3165430031765156e-07,
+        "build72_tolerance_mm": 1.0262693281090628e-07,
+        "within_build72_tolerance": false
+      },
+      {
+        "edge": 11,
+        "face": 375,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 1.7145414946255742e-07,
+        "converted_tolerance_mm": 3.3165430031765156e-07,
+        "build72_tolerance_mm": 1.0262693281090628e-07,
+        "within_build72_tolerance": false
+      },
+      {
+        "edge": 12,
+        "face": 375,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 6.630262380429361e-10,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      },
+      {
+        "edge": 12,
+        "face": 375,
+        "done": true,
+        "error_status": 0,
+        "max_distance_mm": 6.630254590333041e-10,
+        "converted_tolerance_mm": 1e-07,
+        "build72_tolerance_mm": 1e-07,
+        "within_build72_tolerance": true
+      }
+    ],
+    "exact_check_valid": true,
+    "edge_identity_unchanged": true,
+    "face_edge_incidence_unchanged": true,
+    "counts_before_after": {
+      "faces": [
+        4,
+        4
+      ],
+      "edges_including_degenerate": [
+        14,
+        14
+      ],
+      "vertices": [
+        10,
+        10
+      ]
+    },
+    "surfaces_and_pcurves_unchanged_during_edge_repair": true,
+    "raw_edge_identities_unchanged": true,
+    "degenerate_edge_checks": [
+      {
+        "raw_edge_zero_based": 13,
+        "face": 375,
+        "has_3d_curve": false,
+        "point_spread_mm": 4.647640783459247e-12
+      }
+    ],
+    "baseline_build": 72,
+    "accepted_for_full_model": false,
+    "scope": "edge representation repair of right paw local 4-face patch only",
+    "conversion_max_edge_tolerance_change_mm": 2.584191761952676e-07,
+    "kernel_all_within_converted_tolerance": true,
+    "kernel_all_within_build72_tolerance": false,
+    "conversion_inflated_tolerances": true,
+    "local_true_tolerance_gate_passed": false
+  },
+  "projection_equal_weight": {
+    "weight": 0.5,
+    "checks": [
+      {
+        "face": 287,
+        "projected": true,
+        "done": true,
+        "max_distance_mm": 1.0432961626865661e-07,
+        "build72_tolerance_mm": 1.0262693281090628e-07,
+        "pass": false
+      },
+      {
+        "face": 375,
+        "projected": true,
+        "done": true,
+        "max_distance_mm": 8.89978485074837e-08,
+        "build72_tolerance_mm": 1.0262693281090628e-07,
+        "pass": true
+      }
+    ],
+    "accepted": false
+  },
+  "projection_weight_0_53": [
+    {
+      "face": 287,
+      "projected": true,
+      "done": true,
+      "max_distance": 1.0436050687756327e-07
+    },
+    {
+      "face": 375,
+      "projected": true,
+      "done": true,
+      "max_distance": 7.273007400039896e-08
+    }
+  ],
+  "initial_per_edge_1e_7": [
+    {
+      "edge": 0,
+      "faces": [
+        132
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1.3908017577756325e-06,
+      "new_tolerance": 1.3908017577756325e-06,
+      "max_sample_error": 9.46609308790604e-08,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 1,
+      "faces": [
+        132
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 1.569456556631684e-08,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 2,
+      "faces": [
+        132
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 3.369059033382663e-08,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 3,
+      "faces": [
+        132
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 4.318685619709836e-12,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 4,
+      "faces": [
+        132,
+        204
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 5.224349951712852e-08,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve",
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 5,
+      "faces": [
+        132
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 3.8710958896819395e-08,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 6,
+      "faces": [
+        132
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 3.0301191474070043e-09,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 7,
+      "faces": [
+        204
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 2.6131777892541636e-08,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 8,
+      "faces": [
+        204,
+        287
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 5.2243511847994635e-08,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve",
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 9,
+      "faces": [
+        287
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 4.316385289138942e-12,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 10,
+      "faces": [
+        287,
+        375
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 1.3140058352431657e-07,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve",
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 11,
+      "faces": [
+        287,
+        375
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 3.3165430031765156e-07,
+      "new_tolerance": 3.3165430031765156e-07,
+      "max_sample_error": 3.0770118861431944e-07,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve",
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 12,
+      "faces": [
+        375
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 2.7939691334390785e-08,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    }
+  ],
+  "initial_per_edge_1e_9": [
+    {
+      "edge": 0,
+      "faces": [
+        132
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1.3908017577756325e-06,
+      "new_tolerance": 1.3908017577756325e-06,
+      "max_sample_error": 7.109924876635838e-10,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 1,
+      "faces": [
+        132
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 1.3548376497560184e-10,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 2,
+      "faces": [
+        132
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 1.9395218988366713e-10,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 3,
+      "faces": [
+        132
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 4.318685619709836e-12,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 4,
+      "faces": [
+        132,
+        204
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 8.975966668167747e-10,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve",
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 5,
+      "faces": [
+        132
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 2.879451470363867e-10,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 6,
+      "faces": [
+        132
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 2.054758526040645e-11,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 7,
+      "faces": [
+        204
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 3.195700222081927e-10,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 8,
+      "faces": [
+        204,
+        287
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 6.579518145488245e-10,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve",
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 9,
+      "faces": [
+        287
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 4.318585114336192e-12,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 10,
+      "faces": [
+        287,
+        375
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 1.205072731966853e-07,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve",
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 11,
+      "faces": [
+        287,
+        375
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 3.3165430031765156e-07,
+      "new_tolerance": 3.3165430031765156e-07,
+      "max_sample_error": 3.4289074324427055e-07,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve",
+        "Geom2d_BSplineCurve"
+      ]
+    },
+    {
+      "edge": 12,
+      "faces": [
+        375
+      ],
+      "degenerate": false,
+      "build_ok": true,
+      "curve_exists": true,
+      "original_tolerance": 1e-07,
+      "new_tolerance": 1e-07,
+      "max_sample_error": 6.630121919262585e-10,
+      "pcurve_types": [
+        "Geom2d_BSplineCurve"
+      ]
+    }
+  ],
+  "uniform_midpoint_rejected": {
+    "edges": [
+      {
+        "edge": 0,
+        "faces": [
+          132
+        ],
+        "max_error": 7.326608420426612e-10,
+        "original_tolerance": 1.3908017577756325e-06,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 7.326608420426612e-10,
+        "pass": true
+      },
+      {
+        "edge": 1,
+        "faces": [
+          132
+        ],
+        "max_error": 1.3548311574451162e-10,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 1.3548311574451162e-10,
+        "pass": true
+      },
+      {
+        "edge": 2,
+        "faces": [
+          132
+        ],
+        "max_error": 1.9396307710228632e-10,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 1.9396307710228632e-10,
+        "pass": true
+      },
+      {
+        "edge": 3,
+        "faces": [
+          132,
+          132
+        ],
+        "max_error": 4.3186022849547425e-12,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 2.167095646008017e-12,
+        "pass": true
+      },
+      {
+        "edge": 4,
+        "faces": [
+          132,
+          204
+        ],
+        "max_error": 0.00019055692275897295,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 0.0001905569221077677,
+        "pass": false
+      },
+      {
+        "edge": 5,
+        "faces": [
+          132
+        ],
+        "max_error": 2.879357921048495e-10,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 2.879357921048495e-10,
+        "pass": true
+      },
+      {
+        "edge": 6,
+        "faces": [
+          132
+        ],
+        "max_error": 2.0549318410180167e-11,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 2.0549318410180167e-11,
+        "pass": true
+      },
+      {
+        "edge": 7,
+        "faces": [
+          204,
+          204
+        ],
+        "max_error": 3.195765656724668e-10,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 3.1872871949973707e-10,
+        "pass": true
+      },
+      {
+        "edge": 8,
+        "faces": [
+          204,
+          287
+        ],
+        "max_error": 0.0001606141789336099,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 0.00016061417828783914,
+        "pass": false
+      },
+      {
+        "edge": 9,
+        "faces": [
+          287,
+          287
+        ],
+        "max_error": 4.31797831775238e-12,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 2.1667288786386473e-12,
+        "pass": true
+      },
+      {
+        "edge": 10,
+        "faces": [
+          287,
+          375
+        ],
+        "max_error": 1.074985044506962e-06,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 1.0745503664180597e-06,
+        "pass": false
+      },
+      {
+        "edge": 11,
+        "faces": [
+          287,
+          375
+        ],
+        "max_error": 5.298105112784871e-07,
+        "original_tolerance": 3.3165430031765156e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 5.296579598782642e-07,
+        "pass": false
+      },
+      {
+        "edge": 12,
+        "faces": [
+          375,
+          375
+        ],
+        "max_error": 6.630195176072221e-10,
+        "original_tolerance": 1e-07,
+        "tolerance_delta": 0.0,
+        "midpoint_fit_error": 6.630188078843435e-10,
+        "pass": true
+      }
+    ],
+    "valid": true,
+    "raw_edges": 14,
+    "all_sample_pass": false
+  },
+  "full_model_modified": false,
+  "notes": "Original_tolerance in historical probe rows means AFTER NURBS conversion. Build72 true tolerances in local_edge_checks take precedence.",
+  "research_source_hashes": {
+    "edge_consistency.py": "2488d348bc8b94569756d7496d0f128e716da3f424646d0f9ae09b02f07399d3",
+    "edge_projection.py": "08b2feda8dd9c2857719f553e8b3c564708558911f88fa2ec454174a03745bcd"
+  }
+}
