@@ -1,0 +1,63 @@
+{
+  "baseline_build": 65,
+  "build": 67,
+  "baseline_commit": "6e4d529",
+  "all_source_cells_identical": true,
+  "all_parameters_identical": true,
+  "all_placements_identical": true,
+  "matching_shape_fingerprints": 12,
+  "different_fingerprints_geometrically_equivalent": {
+    "rear_cover": {
+      "baseline_minus_restored_mm3": 0,
+      "restored_minus_baseline_mm3": 0,
+      "baseline_topology": [
+        105,
+        326,
+        214
+      ],
+      "restored_topology": [
+        105,
+        326,
+        214
+      ]
+    },
+    "fan_axial_stops": {
+      "baseline_minus_restored_mm3": 0,
+      "restored_minus_baseline_mm3": 0,
+      "baseline_topology": [
+        12,
+        24,
+        16
+      ],
+      "restored_topology": [
+        12,
+        24,
+        16
+      ]
+    },
+    "lower_back_cover": {
+      "baseline_minus_restored_mm3": 0,
+      "restored_minus_baseline_mm3": 0,
+      "baseline_topology": [
+        184,
+        520,
+        335
+      ],
+      "restored_topology": [
+        184,
+        520,
+        335
+      ]
+    }
+  },
+  "handoff_step": "manufacturing/pup_cup_recovery/releases/export-998d3cb549c064eb93b3bb3628f0ea15/model.step",
+  "step_sha256": "9ddc02d84586d4c827cb3dd824122f80d11901ffe96a794b1374f126aa90ed67",
+  "review": "No P0 or P1 findings",
+  "post_export_collision_check": {
+    "build": 67,
+    "pairs": 105,
+    "interference": 0,
+    "undetermined": 0
+  },
+  "user_clarification": "布线 means modeling surface topology, not electrical routing. This query only restores Build65."
+}

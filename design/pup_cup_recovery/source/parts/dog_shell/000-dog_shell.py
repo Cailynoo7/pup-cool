@@ -271,45 +271,4 @@ print('SOLVED_POSE',solved_angle,solved_y,solved_z,'DELTA_X',solved_angle-BASELI
 # Downstream cover cells use the legacy Build25 frame; the complete assembly is rigidly placed by Workbench.
 contact_mount=foot_pose
 print('ROOT_SCALE_B102',rigid_shell_arm_root_x_factor,rigid_shell_arm_root_y_increment,rigid_shell_arm_root_z_increment)
-# Local subtractive finish on Build65 geometry: retain the original sweep, wrist and inner faces.
-# Compression direction is the hook's convex-to-concave section normal, not a load simulation.
-from math import pi
-rigid_shell_paw_thickness_scale=param('rigid_shell_paw_thickness_scale',0.8)
-rigid_shell_paw_upper_transition_start=param('rigid_shell_paw_upper_transition_start',0.2)
-rigid_shell_paw_bend_transition_end=param('rigid_shell_paw_bend_transition_end',0.55)
-rigid_shell_paw_outer_edge_round=param('rigid_shell_paw_outer_edge_round',0.6)
-rigid_shell_paw_tip_oval_bias=param('rigid_shell_paw_tip_oval_bias',0.04)
-L=rigid_shell_hook_outer_reach-bs-reduction; A=newcurve.length
-inward=2*r*(1-rigid_shell_paw_thickness_scale); outer_radius=r-inward
-assert 0.5<rigid_shell_paw_thickness_scale<=1
-transition_start=L*rigid_shell_paw_upper_transition_start
-transition_length=L-transition_start+A*rigid_shell_paw_bend_transition_end
-def trim_weight(d):
- u=max(0,min(1,(d-transition_start)/transition_length));return u*u*u*(10-15*u+6*u*u)
-pts=[]
-for j in range(17):
- d=L*j/16;w=trim_weight(d)
- pts.append(Vector(rigid_shell_hook_outer_reach-d,2*r-inward*w+.01*(1-w)))
-for j in range(1,25):
- t=j/24;T=newcurve.tangent_at(t);N=Vector(T.Y,-T.X,0)
- pts.append(newcurve.position_at(t)+N*(r-inward*trim_weight(L+A*t)))
-E=hook_end.position_at(1);T=hook_end.tangent_at(1);N=Vector(T.Y,-T.X,0)
-pts.append(E+N*outer_radius)
-for j in range(1,17):
- q=pi/2*j/16
- pts.append(E+N*(outer_radius*cos(q))+T*(r*(sin(q)+rigid_shell_paw_tip_oval_bias*sin(q)**2*cos(q)**2)))
-outer_edge=Spline(*pts)
-ca=pts[-1]+T*4*r;cb=ca+N*8*r;cc=pts[0]+Vector(0,8*r)
-trim_face=Face(Wire([outer_edge,Line(pts[-1],ca),Line(ca,cb),Line(cb,cc),Line(cc,pts[0])]))
-outer_trim=extrude(trim_face,amount=3*r,both=True)
-original_paw=hp.location.inverse()*shortened_hook
-shaped_paw=original_paw-outer_trim
-trim_edges=[e for e in shaped_paw.edges() if e.geom_type==GeomType.BSPLINE and on_surface(e,outer_trim) and e.length>1]
-shaped_paw=fillet(trim_edges,rigid_shell_paw_outer_edge_round)
-assert shaped_paw.is_valid and len(shaped_paw.solids())==1
-paw_outer_removal=original_paw-shaped_paw
-paw_local_removal=mount.inverse()*tilt*hp.location*paw_outer_removal
-shell=shell-paw_local_removal-paw_local_removal.mirror(Plane.YZ)
-assert shell.is_valid and len(shell.solids())==1
-print('LOCAL_PAW_FINISH','old_thickness',2*r,'target_thickness',2*r*rigid_shell_paw_thickness_scale,'outer_inward',inward,'patch_volume',paw_outer_removal.volume)
 publish('rigid_shell',shell,'Reshaped shoulder roots')
