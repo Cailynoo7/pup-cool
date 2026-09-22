@@ -1,0 +1,126 @@
+{
+  "status": "conditional_arithmetic_and_abstract_policy_only",
+  "passed": 21,
+  "total": 21,
+  "checks": [
+    {
+      "name": "conditional reserve exceeds detect plus effective-clear budget",
+      "passed": true
+    },
+    {
+      "name": "conditional C exceeds minimum",
+      "passed": true
+    },
+    {
+      "name": "qualification target exceeds detector startup",
+      "passed": true
+    },
+    {
+      "name": "reject10percent-overdrive reuse near prior2.538V trip",
+      "passed": true
+    },
+    {
+      "name": "reject openCTR max80us as450us minimum",
+      "passed": true
+    },
+    {
+      "name": "old retained-permission counterexample detected",
+      "passed": true
+    },
+    {
+      "name": "abstract fresh qualification cold_start",
+      "passed": true
+    },
+    {
+      "name": "abstract fresh qualification short_loss",
+      "passed": true
+    },
+    {
+      "name": "abstract fresh qualification repeat_loss",
+      "passed": true
+    },
+    {
+      "name": "abstract fresh qualification long_loss",
+      "passed": true
+    },
+    {
+      "name": "5mA invalidates selected conditional sizing",
+      "passed": true
+    },
+    {
+      "name": "PDF SHA C2864821",
+      "passed": true
+    },
+    {
+      "name": "PDF SHA C96333",
+      "passed": true
+    },
+    {
+      "name": "PDF SHA C61364",
+      "passed": true
+    },
+    {
+      "name": "PDF SHA C16711",
+      "passed": true
+    },
+    {
+      "name": "frozen product/requirements.json",
+      "passed": true
+    },
+    {
+      "name": "frozen product/contract.json",
+      "passed": true
+    },
+    {
+      "name": "frozen product/electrical-peripheral-networks.json",
+      "passed": true
+    },
+    {
+      "name": "frozen design/pup_cup_recovery/source/design.json",
+      "passed": true
+    },
+    {
+      "name": "frozen manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step",
+      "passed": true
+    },
+    {
+      "name": "no closure or installation claimed",
+      "passed": true
+    }
+  ],
+  "results": {
+    "voltage_headroom_v": 0.17999999999999974,
+    "required_clear_budget_us": 60.0,
+    "conditional_hold_us": 179.99999999999974,
+    "required_effective_C_uf": 0.3333333333333338,
+    "reserve_margin_us": 119.99999999999974,
+    "qualification_target_margin_us": 550.0,
+    "sensitivity": [
+      {
+        "discharge_a": 0.001,
+        "hold_us": 179.99999999999974,
+        "strict_margin": true
+      },
+      {
+        "discharge_a": 0.003,
+        "hold_us": 59.99999999999991,
+        "strict_margin": false
+      },
+      {
+        "discharge_a": 0.005,
+        "hold_us": 35.99999999999994,
+        "strict_margin": false
+      }
+    ]
+  },
+  "hardware_invariant_proven": false,
+  "item1_closed": false,
+  "off_current_upper_ua": null,
+  "actual_clear_max_us": null,
+  "limitations": [
+    "Validity observation and clear ideal in abstract policy; no device timing simulated",
+    "Repeated-dip energy/recharge not validated",
+    "50us applies only to datasheet conditions;10us effective-clear target unverified",
+    "No arbitrary shorts or rail collapse guarantee"
+  ]
+}

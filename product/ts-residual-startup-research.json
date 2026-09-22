@@ -3,6 +3,8 @@
   "status":"review_draft_conditional_architecture",
   "installed":false,"item1_closed":false,"bom_ready":false,
   "baseline":"product/ts-output-research.json",
+  "followup":"product/ts-rearm-research.json",
+  "followup_note":"Timer-only fix not qualified; early detection plus detector hold-up and fresh requalification remains unimplemented. Item1 stays open.",
   "scope":{"value":"TS残压、浮供电、启动钳位专项；原目标与Build72不变，不画PCB","source":"user"},
   "corrections":[
     {"value":"TMUX1511 p4 explicitly permits signal0..3.6V for VDD<1.5V. The missing fact is quantitative leakage at nonzero residual supply, not absence of any sub1.5V description.","source":"research"},
