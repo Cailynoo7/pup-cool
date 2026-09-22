@@ -130,13 +130,13 @@
     },
     {
       "ref": "R26",
-      "bom_id": "r_100k",
-      "connection": "SYS-CE"
+      "bom_id": "r_10k",
+      "connection": "PROTECTED_USB-CE"
     },
     {
       "ref": "R27",
       "bom_id": "r_10k",
-      "connection": "TEMP_2V8-TEMP_OK"
+      "connection": "TEMP_RESET_N-TEMP_OK"
     },
     {
       "ref": "R28",
@@ -162,6 +162,11 @@
       "ref": "R32",
       "bom_id": "r_56k",
       "connection": "U11.ILIM-GND"
+    },
+    {
+      "ref": "R33",
+      "bom_id": "r_100k",
+      "connection": "CE-GND"
     }
   ],
   "capacitors": [
@@ -284,6 +289,11 @@
       "ref": "C24",
       "bom_id": "c_22uf",
       "connection": "BOOST_OUT-GND"
+    },
+    {
+      "ref": "C25",
+      "bom_id": "c_100nf",
+      "connection": "U13.VDD-GND"
     }
   ],
   "missing_roles": [
@@ -291,13 +301,27 @@
     "input_precision_limit",
     "fan_OV_disconnect",
     "boost_inductor",
-    "temperature_power_valid_gate",
+    "temperature_startup_guarantee_and_falling_rail_response",
     "final_fault_merge_and_mcu_pinmap"
   ],
   "notes": [
     "R16 wakeup leakage not closed",
     "R31 fault merge not final",
     "MLCC effective values unverified",
-    "C13 100nF raw input 50V nominal; transient withstand not verified"
+    "C13 100nF raw input 50V nominal; transient withstand not verified",
+    "R26 is now 10k from PROTECTED_USB, not SYS; R33=100k defines CE low without USB. No-input battery sleep/backfeed must be characterized.",
+    "U13 G25 provides 120ms minimum reset-release delay only in specified supply conditions; no full-ramp CE safety claim."
+  ],
+  "active_devices_addendum": [
+    {
+      "ref": "U13",
+      "bom_id": "temperature_supervisor",
+      "pinmap": {
+        "1": "GND",
+        "2": "TEMP_RESET_N",
+        "3": "TEMP_2V8"
+      },
+      "notes": "RESET push-pull connected through R27, not directly to U10 outputs."
+    }
   ]
 }

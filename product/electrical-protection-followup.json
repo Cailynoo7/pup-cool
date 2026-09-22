@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-22",
+  "status": "partial_design_revision_external_limits_unresolved",
+  "source": "default",
+  "bom_ready": false,
+  "scope": "electrical only; Build72 unchanged; no PCB, CAD, procurement or manufacture",
+  "adopted_changes": [
+    {
+      "id": "CE_bias",
+      "source": "default",
+      "description": "R26=10k moved from SYS to PROTECTED_USB; R33=100k CE-GND added. Eliminates direct external SYS pullup path, not a guarantee of zero internal CE battery current.",
+      "conditional_CE_high_range_v": [
+        2.353086876155268,
+        5.107298747763864
+      ],
+      "conditions": "USB node2.7–5.5V, resistors±2%,10uA adverse input-current magnitude, Q3 fully off; excludes Q3 leakage and incomplete USB protection."
+    },
+    {
+      "id": "temperature_startup",
+      "source": "default",
+      "mpn": "TPS3839G25DBZR",
+      "ref": "U13",
+      "reset_delay_ms": [
+        120,
+        200,
+        350
+      ],
+      "negative_threshold_v": [
+        2.267,
+        2.325,
+        2.36
+      ],
+      "wiring": "VDD TEMP_2V8, RESET_N through R27 10k to TEMP_OK; open-drain U10 outputs pull TEMP_OK low; C25 100nF local bypass",
+      "reset_source_load_max_ma": 0.3,
+      "output_drive_spec_ma": 0.5,
+      "full_ramp_guaranteed": false,
+      "limits": [
+        "below0.6V RESET undefined; valid-output low-supply claim has load conditions",
+        "power-down propagation20us is typical only",
+        "U10 startup maximum missing",
+        "Q3 collector current at low base bias not bounded; test CE rather than assuming0.4V supervisor output guarantees Q3 off"
+      ]
+    }
+  ],
+  "candidate_decisions": [
+    {
+      "mpn": "TPS61099DRVR",
+      "code": "C2842395",
+      "decision": "retain as alternative, not installed",
+      "normal_boost_ilim_a": [
+        0.8,
+        1,
+        1.25
+      ],
+      "condition": "VOUT>=2.5V, boost operation",
+      "startup_ilim_a": [
+        0.5,
+        0.75,
+        null
+      ],
+      "internal_ovp_v": [
+        5.6,
+        5.8,
+        6.0
+      ],
+      "pinmap_DRV": {
+        "1": "GND",
+        "2": "VOUT",
+        "3": "FB",
+        "4": "EN",
+        "5": "SW",
+        "6": "VIN",
+        "7": "GND PowerPad"
+      },
+      "reason": "No maximum ILIM below2.5V; PFM reference and current ripple have only typical values; cannot close all-state peak or independent5.5V OVP. Retain baseline U2 pending an actual improvement that closes these requirements.",
+      "fixed5V_lookup": "TPS610997DRVR had no exact supplier match; TPS610995 is3.6V and was rejected as substitution"
+    },
+    {
+      "mpn": "74404024022",
+      "code": "C2046874",
+      "decision": "not selected as guaranteed peak-rated inductor",
+      "manufacturer_rated_current_a": 1.65,
+      "manufacturer_Isat_typ_a": 1.9,
+      "supplier_Isat_a": 1.95,
+      "reason": "TI recommended list does not supersede current inductor manufacturer sheet;1.9A is typical at30% inductance loss, not minimum overtemperature."
+    },
+    {
+      "mpn": "TPS259470LRPWR",
+      "code": "C3662793",
+      "decision": "conditional USB OV-disconnect candidate only",
+      "off_current_max_ua": 28.7,
+      "on_current_max_ua": 610,
+      "ovlo_threshold_v": [
+        1.183,
+        1.2,
+        1.223
+      ],
+      "ovlo_delay_typ_us": 1.2,
+      "ovlo_delay_max_us": null,
+      "reason": "Do not power directly from battery in off state: shutdown alone exceeds20uA. OVLO is adjustable cutoff, not clamp. Available response is typical; no absolute transient5.5V guarantee. Lowest tabulated normal current limit0.5A cannot limit USB to100mA.",
+      "resistor_calculation_only": {
+        "upper_ohm": 34600,
+        "lower_ohm": 10000,
+        "each_total_tolerance": 0.002,
+        "pin_leakage_abs_a": 1e-07,
+        "trip_range_v": [
+          5.256386880079841,
+          5.475007160480962
+        ],
+        "static_headroom_to5v5_mv": 24.992839519038412,
+        "purchasable_resistors_selected": false,
+        "dynamic_compliance": false
+      }
+    },
+    {
+      "mpn": "TPS22950YBHR",
+      "code": "C3230039",
+      "decision": "conditional downstream50mA candidate, not installed",
+      "ilimit_at19k2_ma": [
+        34,
+        50,
+        66
+      ],
+      "reason": "Upstream cutoff overshoot remains unbounded; resistor tolerance and startup current included only after exact network selection.66mA is not USB port instantaneous maximum. Temperature circuit and charger must be downstream; raw detector/eFuse current are additional.9.08h charge timer requires slow-charge/DPPM analysis."
+    },
+    {
+      "mpn": "TPS22946",
+      "code": "C130053",
+      "decision": "reject as strict instantaneous USB100mA solution",
+      "CL_floating_limit_max_ma": 60,
+      "inrush_limit_max_ma": 685,
+      "test_condition": "inrush3.3V input,2.3V output,1ohm load",
+      "reason": "60mA steady limit does not bound startup; CL ground maximum115/120mA also fails."
+    },
+    {
+      "mpn": "LM393BIDR",
+      "code": "C2865059",
+      "decision": "not a drop-in replacement for2.8V window",
+      "reason": "Full temperature input common mode ends VCC-2V; VOS guaranteed over5–36V. At2.8V current window thresholds exceed common mode, and moving to USB rail does not establish stated VOS below5V."
+    },
+    {
+      "mpn": "TLV1702AIDGKR",
+      "code": "C2870937",
+      "decision": "not selected as Q3 drop-in driver",
+      "ibias_max_na": 20,
+      "vos_max_mv": 5.5,
+      "reason": "Improves bounded input bias but output leakage70nA and propagation delays are typical only; VOL can reach0.9V at stated test condition, incompatible with assuming Q3 fully off. A new output interface would be needed."
+    }
+  ],
+  "standby": {
+    "target_ua": 20,
+    "previous17ua_budget_withdrawn": true,
+    "guaranteed_upper_bound_ua": null,
+    "why": [
+      "BQ24074p14 input source-current magnitude10uA is not a guaranteed extra battery draw; direction, voltage and active/sleep conditions differ from6.5uA battery-sleep measurement. Do not blindly sum them or assume they cancel.",
+      "STM32C011p62 provides typical pad leakage and a total-leakage formula with an unspecified per-pad maximum; does not prove1Mohm wakeup pullup or an additional4uA allocation.",
+      "TPS7A02 maximum ground current is no-load; cannot replace loaded maximum with a typical coefficient.",
+      "Unpowered domain injection, Q3 and battery protection-board drain require full path accounting."
+    ]
+  },
+  "external_evidence_required": [
+    {
+      "id": "boost_peak",
+      "owner": "manufacturer/electrical_design",
+      "needed": "Maximum switch current including startup VOUT<2.5V, short circuit and delay overshoot; inductor guaranteed L(I,T) minimum."
+    },
+    {
+      "id": "OV_dynamic",
+      "owner": "manufacturer/electrical_design",
+      "needed": "Guaranteed OVLO response/overshoot with defined input fault amplitude,slew,source impedance and effective output capacitance; no arbitrary-step immunity assumption."
+    },
+    {
+      "id": "temperature_startup",
+      "owner": "manufacturer/bench_validation",
+      "needed": "U10 valid-output maximum delay, low-bias Q3 leakage and supervisor falling response; CE waveform across slow ramps,brownouts,hotplug and open/short NTC."
+    },
+    {
+      "id": "standby",
+      "owner": "manufacturer/bench_validation",
+      "needed": "MCU pad maxima, charger battery-only CE state current and loaded LDO ground-current limit; leakage measurements do not themselves constitute every-device all-temperature guarantee."
+    }
+  ],
+  "evidence": [
+    {
+      "code": "C2842395",
+      "path": "product/references/electrical-selection/c2842395-datasheet.pdf",
+      "sha256": "455e0426f74907957963d73ee60676954e2f2b040489fda14da853444d69c05e",
+      "pages": [
+        3,
+        5,
+        6,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "code": "C3662793",
+      "path": "product/references/electrical-selection/c3662793-datasheet.pdf",
+      "sha256": "da23939616eb37a583dd460c305bb0419bb8c0db52ca695405ab5bedd15925f7",
+      "pages": [
+        5,
+        9,
+        10,
+        11,
+        27
+      ]
+    },
+    {
+      "code": "C2046874",
+      "path": "product/references/electrical-selection/c2046874-datasheet.pdf",
+      "sha256": "abe8d03d1ffc1fc4d47e0cf1f2a248f8db154c7f849b46e5dad609c471e00a95",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "code": "C702201",
+      "path": "product/references/electrical-selection/c702201-datasheet.pdf",
+      "sha256": "a18940237afc63cf6d1a0bb5e1c8c0b2c3274e01c47fa5f27e470a005072621b",
+      "pages": [
+        4,
+        5,
+        7,
+        8,
+        14,
+        15
+      ]
+    },
+    {
+      "code": "C2865059",
+      "path": "product/references/electrical-selection/c2865059-datasheet.pdf",
+      "sha256": "15cea39fa1eb17a78c45282f5e880fa46bd0f92f8671f96f0820172803cee64d",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "code": "C2870937",
+      "path": "product/references/electrical-selection/c2870937-datasheet.pdf",
+      "sha256": "8739e728c99f32803300a9c6beb90c4e98406d23791378715ccda059f03655bb",
+      "pages": [
+        5,
+        7,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "code": "C130053",
+      "path": "product/references/electrical-selection/c130053-datasheet.pdf",
+      "sha256": "c3d749f1e03c88130a4d48d5af6448bb524e7d18956bbf2a391fefdc0703fa3b",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "code": "C3230039",
+      "path": "product/references/electrical-selection/c3230039-datasheet.pdf",
+      "sha256": "fe3db06ebdac012834f9b2b862e6b7140f4444c9d046f5ef67a90c1966345e8f",
+      "pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "code": "C54313",
+      "path": "product/references/electrical-selection/c54313-datasheet.pdf",
+      "sha256": "43e87bbb1254f71b16b0f972923f3b101aed7049b89207bf5b7e1213b1c99856",
+      "pages": [
+        12,
+        14
+      ]
+    },
+    {
+      "code": "C5452432",
+      "path": "product/references/electrical-selection/c5452432-datasheet.pdf",
+      "sha256": "f9e1deb5c1e14f969c662326b700252bd69f93f404c68adba978f44455395509",
+      "pages": [
+        48,
+        62
+      ]
+    }
+  ],
+  "validation_scope": "document consistency and conditional bounds only; not ERC/SPICE/hardware safety certification"
+}

@@ -908,7 +908,16 @@
         "source": "default"
       },
       "temperature_window_status": "external_ratiometric_window_static_checks_conditional_startup_and_thermal_pending",
-      "ntc_open_or_short_behavior_required": "charge inhibited; not yet validated"
+      "ntc_open_or_short_behavior_required": "charge inhibited; not yet validated",
+      "startup_qualification": {
+        "mpn": "TPS3839G25DBZR",
+        "ref": "U13",
+        "supply": "TEMP_2V8",
+        "reset_delay_min_ms": 120,
+        "temperature_ok_bias": "U13.RESET through10k R27",
+        "full_ramp_verified": false
+      },
+      "CE_bias": "PROTECTED_USB through10k R26;100k R33 to GND;Q3 sink"
     },
     "boost_peripheral_specifications": {
       "status": "not_frozen",
@@ -994,12 +1003,13 @@
         "value": 20,
         "source": "default"
       },
-      "status": "power_gated_budget_not_guaranteed",
-      "budget_ua": 17,
-      "known_max_terms_ua": 11,
-      "unproven_allocations_ua": 6,
+      "status": "previous_budget_withdrawn_no_guaranteed_total",
+      "budget_ua": null,
+      "known_max_terms_ua": null,
+      "unproven_allocations_ua": null,
       "mode": "STM32 Shutdown; U8/U9 off; button released",
-      "battery_self_discharge_excluded_from_target": true
+      "battery_self_discharge_excluded_from_target": true,
+      "reason": "CE logic input magnitude/source direction and sleep applicability; GPIO max not specified; LDO loaded ground-current max absent"
     },
     "protection": {
       "cc_esd": "TPD2E2U06DCKR",
@@ -1043,7 +1053,7 @@
         "id": "temperature_window",
         "role": "battery_ntc",
         "owner": "electrical_design",
-        "description": "独立TLV7042比例窗口已选，边界静态计算附条件；上电禁充、偏置上界和热耦合未验证。",
+        "description": "U13 G25 delay mitigation selected; full-ramp/falling-supply and comparator leakage/startup proof unresolved.",
         "design_critical": true
       },
       {
@@ -1057,14 +1067,14 @@
         "id": "standby_current",
         "role": "run_latch",
         "owner": "electrical_design",
-        "description": "U8/U9切断LVC及监控/分压电源；17uA是含6uA工程配额的预算，非全温最大值保证。需关闭漏电和跨域/唤醒时序缺口。",
+        "description": "17uA budget withdrawn; no finite guaranteed total established from available tables. CE now USB-biased, but MCU pad/sleep and reverse-current conditions unresolved.",
         "design_critical": true
       },
       {
         "id": "supporting_passives",
         "role": "control_and_power",
         "owner": "electrical_design",
-        "description": "已选R1–R32/C1–C24精确料号及用量；未决保护电路所需外围、MLCC有效容量、MCU引脚映射仍需补齐。",
+        "description": "R1–R33/C1–C25 selected; remaining protection peripherals, MLCC effective capacity and MCU pinmap still unresolved.",
         "design_critical": true
       },
       {
@@ -1091,12 +1101,13 @@
     "standby_revision": {
       "source": "default",
       "value": {
-        "architecture": "power-gated LVC and supervisor; MCU Shutdown",
-        "budget_ua": 17,
+        "architecture": "power-gated LVC and supervisor; MCU Shutdown; CE bias moved off SYS",
+        "budget_ua": null,
         "guaranteed": false,
-        "allocated_not_datasheet_max_ua": 6
+        "previous_17ua_budget_withdrawn": true
       }
     },
-    "peripheral_networks": "product/electrical-peripheral-networks.json"
+    "peripheral_networks": "product/electrical-peripheral-networks.json",
+    "protection_followup": "product/electrical-protection-followup.json"
   }
 }

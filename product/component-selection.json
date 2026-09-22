@@ -43,6 +43,13 @@
         "datasheet_path": "product/references/electrical-selection/c54313-datasheet.pdf",
         "sha256": "43e87bbb1254f71b16b0f972923f3b101aed7049b89207bf5b7e1213b1c99856",
         "supplier_observed_date": "2026-09-22"
+      },
+      "ce_revision": {
+        "source": "default",
+        "pullup": "10k to PROTECTED_USB",
+        "pulldown": "100k to GND",
+        "sink": "Q3, biased only via U13 reset and U10 window",
+        "guaranteed": false
       }
     },
     {
@@ -672,9 +679,10 @@
         "R24",
         "R25",
         "R27",
-        "R28"
+        "R28",
+        "R26"
       ],
-      "quantity": 10,
+      "quantity": 11,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "YAGEO",
       "part_number": "C98220",
@@ -796,10 +804,10 @@
         "R14",
         "R15",
         "R17",
-        "R26",
         "R29",
         "R30",
-        "R31"
+        "R31",
+        "R33"
       ],
       "quantity": 12,
       "supplier": "LCSC / 嘉立创",
@@ -964,9 +972,10 @@
         "C11",
         "C12",
         "C13",
-        "C14"
+        "C14",
+        "C25"
       ],
-      "quantity": 14,
+      "quantity": 15,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "YAGEO",
       "part_number": "C14663",
@@ -1117,6 +1126,61 @@
         "source": "electronics.search/detail exact returned identity"
       },
       "part_identity": "750ee1b0a50c79d0"
+    },
+    {
+      "id": "temperature_supervisor",
+      "role": "temperature rail startup qualification",
+      "name": "TPS3839G25DBZR",
+      "description": "USB-only TEMP_2V8 supervisor, negative threshold 2.267/2.325/2.360V; reset release delay 120/200/350ms. Reset supplies TEMP_OK pullup through R27; this is a conditional startup mitigation, not a complete charge-inhibit guarantee.",
+      "designators": [
+        "U13"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "Texas Instruments",
+      "part_number": "C702201",
+      "mpn": "TPS3839G25DBZR",
+      "lcsc_code": "C702201",
+      "supplier_part_number": "C702201",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "package": "SOT-23-3",
+      "stock": "814 observed 2026-09-22",
+      "unit_price_cny": 2.35,
+      "source": "default",
+      "product_url": "https://item.szlcsc.com/737277.html",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps3839.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20241218/66498206AD5FA1C25D43470E949468AE.jpg",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "selection_reason": "Exact G25 threshold and guaranteed minimum delay; Basic exact-match not returned. Provides a timed bias source rather than shorting a push-pull reset to open-drain comparators.",
+      "supply_risk": "Comparator startup maximum, low-voltage Q3 conduction and falling-supply response remain unresolved. No qualified alternate.",
+      "power_domain": "TEMP_2V8 USB-only",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c702201-datasheet.pdf",
+        "sha256": "a18940237afc63cf6d1a0bb5e1c8c0b2c3274e01c47fa5f27e470a005072621b",
+        "supplier_observed_date": "2026-09-22",
+        "pages": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          14,
+          15
+        ]
+      },
+      "pinmap": {
+        "1": "GND",
+        "2": "TEMP_RESET_N",
+        "3": "TEMP_2V8"
+      },
+      "part_identity": "368ec423955db339"
     }
   ],
   "unresolved_items": [
@@ -1124,7 +1188,7 @@
       "id": "temperature_window",
       "role": "battery_ntc",
       "owner": "electrical_design",
-      "description": "独立TLV7042比例窗口已选，边界静态计算附条件；上电禁充、偏置上界和热耦合未验证。",
+      "description": "U13 G25 inserted as timed TEMP_OK bias source; startup below valid supervisor supply, U10 startup maximum and Q3 low-bias leakage not guaranteed.",
       "design_critical": true
     },
     {
@@ -1138,14 +1202,14 @@
       "id": "standby_current",
       "role": "run_latch",
       "owner": "electrical_design",
-      "description": "U8/U9切断LVC及监控/分压电源；17uA是含6uA工程配额的预算，非全温最大值保证。需关闭漏电和跨域/唤醒时序缺口。",
+      "description": "Withdrawn 17uA allocation: CE 10uA logic-table magnitude is not covered; source-current direction and battery-sleep applicability must be resolved. STM32 pad maximum not specified in consulted table; no guaranteed total.",
       "design_critical": true
     },
     {
       "id": "supporting_passives",
       "role": "control_and_power",
       "owner": "electrical_design",
-      "description": "已选R1–R32/C1–C24精确料号及用量；未决保护电路所需外围、MLCC有效容量、MCU引脚映射仍需补齐。",
+      "description": "已选R1–R33/C1–C25；U13延迟许可仅草案缓解。未决保护电路外围、MLCC有效容量及最终MCU引脚仍未闭合。",
       "design_critical": true
     },
     {
@@ -1162,5 +1226,6 @@
   ],
   "report": "product/electrical-selection-review.md",
   "selection_review_status": "reviewed_draft_with_five_electrical_closure_items",
-  "peripheral_report": "product/electrical-peripheral-design.md"
+  "peripheral_report": "product/electrical-peripheral-design.md",
+  "protection_followup": "product/electrical-protection-followup.json"
 }

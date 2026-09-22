@@ -303,6 +303,18 @@
       "passed": true
     },
     {
+      "name": "bom qty temperature_supervisor",
+      "passed": true
+    },
+    {
+      "name": "bom identity temperature_supervisor",
+      "passed": true
+    },
+    {
+      "name": "bom PDF temperature_supervisor",
+      "passed": true
+    },
+    {
       "name": "bom unique designators",
       "passed": true
     },
@@ -591,6 +603,18 @@
       "passed": true
     },
     {
+      "name": "selection qty temperature_supervisor",
+      "passed": true
+    },
+    {
+      "name": "selection identity temperature_supervisor",
+      "passed": true
+    },
+    {
+      "name": "selection PDF temperature_supervisor",
+      "passed": true
+    },
+    {
       "name": "selection unique designators",
       "passed": true
     },
@@ -700,6 +724,10 @@
     },
     {
       "name": "selection sync c_22uf",
+      "passed": true
+    },
+    {
+      "name": "selection sync temperature_supervisor",
       "passed": true
     },
     {
@@ -831,6 +859,10 @@
       "passed": true
     },
     {
+      "name": "network binding R33",
+      "passed": true
+    },
+    {
       "name": "network binding C1",
       "passed": true
     },
@@ -927,11 +959,15 @@
       "passed": true
     },
     {
-      "name": "32 resistors",
+      "name": "network binding C25",
       "passed": true
     },
     {
-      "name": "24 capacitors",
+      "name": "33 resistors",
+      "passed": true
+    },
+    {
+      "name": "25 capacitors",
       "passed": true
     },
     {
@@ -944,6 +980,86 @@
     },
     {
       "name": "frozen Build72 STEP",
+      "passed": true
+    },
+    {
+      "name": "followup evidence C2842395",
+      "passed": true
+    },
+    {
+      "name": "followup evidence C3662793",
+      "passed": true
+    },
+    {
+      "name": "followup evidence C2046874",
+      "passed": true
+    },
+    {
+      "name": "followup evidence C702201",
+      "passed": true
+    },
+    {
+      "name": "followup evidence C2865059",
+      "passed": true
+    },
+    {
+      "name": "followup evidence C2870937",
+      "passed": true
+    },
+    {
+      "name": "followup evidence C130053",
+      "passed": true
+    },
+    {
+      "name": "followup evidence C3230039",
+      "passed": true
+    },
+    {
+      "name": "followup evidence C54313",
+      "passed": true
+    },
+    {
+      "name": "followup evidence C5452432",
+      "passed": true
+    },
+    {
+      "name": "CE no external SYS bias",
+      "passed": true
+    },
+    {
+      "name": "CE unpowered bias defined",
+      "passed": true
+    },
+    {
+      "name": "temperature bias from supervisor",
+      "passed": true
+    },
+    {
+      "name": "supervisor pinmap",
+      "passed": true
+    },
+    {
+      "name": "withdrawn standby budget synchronized",
+      "passed": true
+    },
+    {
+      "name": "no speculative boost replacement",
+      "passed": true
+    },
+    {
+      "name": "reproduce conditional OV threshold",
+      "passed": true
+    },
+    {
+      "name": "reproduce conditional CE bias",
+      "passed": true
+    },
+    {
+      "name": "CE high with stated assumptions",
+      "passed": true
+    },
+    {
+      "name": "OV dynamic not claimed",
       "passed": true
     },
     {
@@ -963,8 +1079,8 @@
       "passed": true
     }
   ],
-  "passed": 240,
-  "total": 240,
+  "passed": 269,
+  "total": 269,
   "temperature": {
     "nominal_window_c": [
       15.994100676686463,
@@ -987,10 +1103,10 @@
     }
   },
   "standby_ua": {
-    "known_max_terms": 11,
-    "engineering_allocations_not_proven": 6,
-    "budget": 17,
+    "budget": null,
     "target": 20,
+    "guaranteed_upper_bound": null,
+    "previous17ua_budget_withdrawn": true,
     "guaranteed": false
   },
   "explicit_gaps": [
@@ -998,7 +1114,7 @@
     "input_precision_limit",
     "fan_OV_disconnect",
     "boost_inductor",
-    "temperature_power_valid_gate",
+    "temperature_startup_guarantee_and_falling_rail_response",
     "final_fault_merge_and_mcu_pinmap"
   ],
   "not_performed": [
