@@ -1,0 +1,53 @@
+{
+  "date": "2026-09-22",
+  "scope": "File identity and plan consistency only,not hardware validation",
+  "unchanged_files": 7,
+  "checks": [
+    {
+      "path": "product/requirements.json",
+      "expected_sha256": "1240ce404b134d18295229a12662e12287730ede6d0a4281ebedbc7b9e6bfc20",
+      "actual_sha256": "1240ce404b134d18295229a12662e12287730ede6d0a4281ebedbc7b9e6bfc20",
+      "unchanged": true
+    },
+    {
+      "path": "design/pup_cup_recovery/source/design.json",
+      "expected_sha256": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f",
+      "actual_sha256": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f",
+      "unchanged": true
+    },
+    {
+      "path": "manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step",
+      "expected_sha256": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0",
+      "actual_sha256": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0",
+      "unchanged": true
+    },
+    {
+      "path": "product/contract.json",
+      "expected_sha256": "0e4154d57c68746a51d09a9f1f641f93b68974bd702bfe707561d371bb972156",
+      "actual_sha256": "0e4154d57c68746a51d09a9f1f641f93b68974bd702bfe707561d371bb972156",
+      "unchanged": true
+    },
+    {
+      "path": "product/bom.json",
+      "expected_sha256": "c3a624574e88f0744f98e295ccb4fe754fa24eabbbacb8b537b7dad931fc73c8",
+      "actual_sha256": "c3a624574e88f0744f98e295ccb4fe754fa24eabbbacb8b537b7dad931fc73c8",
+      "unchanged": true
+    },
+    {
+      "path": "product/constraints.json",
+      "expected_sha256": "f9e3eceddfd1e1ab9d9601d67cb52054b0c412be2cb9a7a221e2e6b78da54f75",
+      "actual_sha256": "f9e3eceddfd1e1ab9d9601d67cb52054b0c412be2cb9a7a221e2e6b78da54f75",
+      "unchanged": true
+    },
+    {
+      "path": "product/electrical-peripheral-networks.json",
+      "expected_sha256": "6d11fdfc8075ce44bbebb930a0f3287ad4fc9fac8fc897b87a8b550ad8327308",
+      "actual_sha256": "6d11fdfc8075ce44bbebb930a0f3287ad4fc9fac8fc897b87a8b550ad8327308",
+      "unchanged": true
+    }
+  ],
+  "fan_pdf_hash_verified": true,
+  "physical_tests_performed": false,
+  "procurement_performed": false,
+  "extreme_proof_status": "paused"
+}
