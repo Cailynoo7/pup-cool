@@ -1,0 +1,113 @@
+{
+  "scope": "Conditional arithmetic and file provenance only. No physical interruption/reconnect/timer validation.",
+  "passed": 16,
+  "total": 16,
+  "checks": [
+    {
+      "name": "research_uninstalled",
+      "passed": true
+    },
+    {
+      "name": "readiness_false",
+      "passed": true
+    },
+    {
+      "name": "full_path_max_unknown",
+      "passed": true
+    },
+    {
+      "name": "no_architecture_falsely_bounded",
+      "passed": true
+    },
+    {
+      "name": "no_component_selected",
+      "passed": true
+    },
+    {
+      "name": "input_cap_energy",
+      "passed": true
+    },
+    {
+      "name": "reconnect_charge",
+      "passed": true
+    },
+    {
+      "name": "reconnect_cap_energy_change",
+      "passed": true
+    },
+    {
+      "name": "illustrative_initial_current",
+      "passed": true
+    },
+    {
+      "name": "examples_not_selected_values",
+      "passed": true
+    },
+    {
+      "name": "pdf_sha:product/references/electrical-selection/c471046-datasheet.pdf",
+      "passed": true
+    },
+    {
+      "name": "pdf_sha:product/references/electrical-selection/c205966-datasheet.pdf",
+      "passed": true
+    },
+    {
+      "name": "pdf_sha:product/references/electrical-selection/c54313-datasheet.pdf",
+      "passed": true
+    },
+    {
+      "name": "frozen:product/requirements.json",
+      "passed": true
+    },
+    {
+      "name": "frozen:design/pup_cup_recovery/source/design.json",
+      "passed": true
+    },
+    {
+      "name": "frozen:manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step",
+      "passed": true
+    }
+  ],
+  "full_path_max_s": null,
+  "item1_closed": false,
+  "evidence": [
+    {
+      "path": "product/references/electrical-selection/c471046-datasheet.pdf",
+      "sha256": "1604bced1d3c217851c3228b81b4fe8f8abc693478530bbb7fa634590627c9ab",
+      "pages": [
+        3,
+        6,
+        9,
+        10,
+        21,
+        23
+      ]
+    },
+    {
+      "path": "product/references/electrical-selection/c205966-datasheet.pdf",
+      "sha256": "85e51347cce9b4d027d3abd45e48893501e295002879c0663e303754b88e688f",
+      "pages": [
+        5,
+        6,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "path": "product/references/electrical-selection/c54313-datasheet.pdf",
+      "sha256": "43e87bbb1254f71b16b0f972923f3b101aed7049b89207bf5b7e1213b1c99856",
+      "pages": [
+        25,
+        26,
+        27,
+        28
+      ]
+    }
+  ],
+  "frozen_sha256": {
+    "product/requirements.json": "1240ce404b134d18295229a12662e12287730ede6d0a4281ebedbc7b9e6bfc20",
+    "design/pup_cup_recovery/source/design.json": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f",
+    "manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0"
+  }
+}
