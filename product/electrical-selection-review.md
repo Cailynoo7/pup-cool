@@ -1,5 +1,7 @@
 # Build72 电气核心选型与约束审查
 
+> 历史核心选型基线。当前外围修订见 `electrical-peripheral-design.md`；用量、电源域及未决项以当前BOM/constraints为准。本页原始LVC常开方案已被分域关断草案取代。
+
 日期：2026-09-22。状态：核心器件选型草案，非完整原理图/采购/生产BOM，`bom_ready=false`。
 
 ## 范围与冻结边界

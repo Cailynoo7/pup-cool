@@ -3,7 +3,7 @@
   "status": "draft",
   "bom_ready": false,
   "requirements_digest": "a901a252a2635aea3c060d3ae5c0d9ab492bf86d66cb563d8efceb9932aa89a4",
-  "scope": "Build72 electrical core selection only; no PCB/CAD edits",
+  "scope": "Build72 electrical peripheral draft; no PCB/CAD edits",
   "items": [
     {
       "id": "charger",
@@ -129,11 +129,12 @@
       "id": "logic_ldo",
       "role": "2.8V常开逻辑电源",
       "name": "TPS7A0228PDBVR",
-      "description": "2.8V固定输出，200mA级低静态电流LDO。保持常开逻辑供电，不能由风机5V支路供电。",
+      "description": "U4: always-on MCU 2.8V; U12: protected-USB-only TEMP_2V8. U12 input path unresolved.",
       "designators": [
-        "U4"
+        "U4",
+        "U12"
       ],
-      "quantity": 1,
+      "quantity": 2,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "Texas Instruments",
       "part_number": "C5220176",
@@ -203,7 +204,8 @@
         "datasheet_path": "product/references/electrical-selection/c485802-datasheet.pdf",
         "sha256": "a18940237afc63cf6d1a0bb5e1c8c0b2c3274e01c47fa5f27e470a005072621b",
         "supplier_observed_date": "2026-09-22"
-      }
+      },
+      "power_domain": "BAT_MON switched by U8; not active when off"
     },
     {
       "id": "safety_and",
@@ -243,7 +245,8 @@
         "datasheet_path": "product/references/electrical-selection/c529281-datasheet.pdf",
         "sha256": "ffd953703273b43844eae23cfbf31cfc801a3b9443f2c863d49dde62f5a9232b",
         "supplier_observed_date": "2026-09-22"
-      }
+      },
+      "power_domain": "RUN_2V8 switched by U9; NOT always-on"
     },
     {
       "id": "run_latch",
@@ -283,7 +286,8 @@
         "datasheet_path": "product/references/electrical-selection/c840104-datasheet.pdf",
         "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a",
         "supplier_observed_date": "2026-09-22"
-      }
+      },
+      "power_domain": "RUN_2V8 switched by U9; NOT always-on"
     },
     {
       "id": "cc_esd",
@@ -369,12 +373,13 @@
       "id": "signal_npn",
       "role": "PWM开集电极及USB检测",
       "name": "MMBT3904(RANGE:100-300)",
-      "description": "CJ确切料号。Q1用于风机PWM开集电极转换，Q2用于原始VBUS存在检测；不是电机功率开关。",
+      "description": "PWM open collector, raw USB detect, and CE pull-down temperature permit.",
       "designators": [
         "Q1",
-        "Q2"
+        "Q2",
+        "Q3"
       ],
-      "quantity": 2,
+      "quantity": 3,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "CJ",
       "part_number": "C20526",
@@ -454,6 +459,664 @@
         "integration_status": "not_installed_or_fit_verified_in_Build72",
         "no_cad_change": true
       }
+    },
+    {
+      "id": "switched_logic_power",
+      "role": "switched_logic_power",
+      "name": "TPS22919DCKR",
+      "designators": [
+        "U8",
+        "U9"
+      ],
+      "quantity": 2,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "TI",
+      "part_number": "C2149796",
+      "mpn": "TPS22919DCKR",
+      "lcsc_code": "C2149796",
+      "supplier_part_number": "C2149796",
+      "package": "SC-70-6",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "stock": "in-stock (78216 observed 2026-09-22)",
+      "unit_price_cny": 0.769,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/2241843.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230105/F9154ADAD0D6D0DD95A694C497321935.jpg",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps22919.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity",
+        "datasheet_path": "product/references/electrical-selection/c2149796-datasheet.pdf",
+        "sha256": "d86b87a56d653e6d07f1a6eba6bdb1e45d5e7775699b8a72262ef677d4166817"
+      },
+      "part_identity": "c465f21f92144a82"
+    },
+    {
+      "id": "temperature_window",
+      "role": "temperature_window",
+      "name": "TLV7042DGKR",
+      "designators": [
+        "U10"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "TI",
+      "part_number": "C2760466",
+      "mpn": "TLV7042DGKR",
+      "lcsc_code": "C2760466",
+      "supplier_part_number": "C2760466",
+      "package": "VSSOP-8",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "stock": "in-stock (350 observed 2026-09-22)",
+      "unit_price_cny": 6.94,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/2881340.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/285C6982EB01E3A82791AF29F4088641.jpg",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tlv7042.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity",
+        "datasheet_path": "product/references/electrical-selection/c2760466-datasheet.pdf",
+        "sha256": "a3633b61a9467efab520acf3a6dda1527a5279e566dc53fbabbb3efbb0491c9d"
+      },
+      "part_identity": "4e46e3fb42fd2747"
+    },
+    {
+      "id": "boost_input_limiter",
+      "role": "boost_input_limiter",
+      "name": "TPS2553DBVR-1",
+      "designators": [
+        "U11"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "TI",
+      "part_number": "C111738",
+      "mpn": "TPS2553DBVR-1",
+      "lcsc_code": "C111738",
+      "supplier_part_number": "C111738",
+      "package": "SOT-23-6",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "stock": "in-stock (15800 observed 2026-09-22)",
+      "unit_price_cny": 1.795,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/112967.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230101/904273DAA633972296D7F250B49C0834.jpg",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps2553-1.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity",
+        "datasheet_path": "product/references/electrical-selection/c111738-datasheet.pdf",
+        "sha256": "88e453700cea2b263cdb5b44fce1e883e0f6d3b975457f879ac1423eeea42071"
+      },
+      "part_identity": "1395f348548c6dcf"
+    },
+    {
+      "id": "r_8k87",
+      "role": "r_8k87",
+      "name": "RC0603FR-078K87L",
+      "designators": [
+        "R3",
+        "R4"
+      ],
+      "quantity": 2,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "YAGEO",
+      "part_number": "C137675",
+      "mpn": "RC0603FR-078K87L",
+      "lcsc_code": "C137675",
+      "supplier_part_number": "C137675",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "stock": "in-stock (68002 observed 2026-09-22)",
+      "unit_price_cny": 0.0329,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/148991.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250904/6493820E1639E9B171F3F46EFC5021FF.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity"
+      },
+      "part_identity": "328acb7015d3bba7"
+    },
+    {
+      "id": "r_68k1",
+      "role": "r_68k1",
+      "name": "RC0603FR-0768K1L",
+      "designators": [
+        "R5"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "YAGEO",
+      "part_number": "C185315",
+      "mpn": "RC0603FR-0768K1L",
+      "lcsc_code": "C185315",
+      "supplier_part_number": "C185315",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "stock": "in-stock (82 observed 2026-09-22)",
+      "unit_price_cny": 0.0252,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/196720.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250809/163550C3E306AE9EDB62BB94818205F1.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity"
+      },
+      "part_identity": "fbe148891d66c469"
+    },
+    {
+      "id": "r_10k",
+      "role": "r_10k",
+      "name": "RC0603FR-0710KL",
+      "designators": [
+        "R11",
+        "R13",
+        "R18",
+        "R19",
+        "R20",
+        "R21",
+        "R24",
+        "R25",
+        "R27",
+        "R28"
+      ],
+      "quantity": 10,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "YAGEO",
+      "part_number": "C98220",
+      "mpn": "RC0603FR-0710KL",
+      "lcsc_code": "C98220",
+      "supplier_part_number": "C98220",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "stock": "in-stock (13309298 observed 2026-09-22)",
+      "unit_price_cny": 0.0207,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/99429.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221231/D171F83886DDF64A77E4240EE85CAFD2.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity"
+      },
+      "part_identity": "741d6ddfe3b468a4"
+    },
+    {
+      "id": "r_15k",
+      "role": "r_15k",
+      "name": "RC0603FR-0715KL",
+      "designators": [
+        "R22",
+        "R23"
+      ],
+      "quantity": 2,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "YAGEO",
+      "part_number": "C114661",
+      "mpn": "RC0603FR-0715KL",
+      "lcsc_code": "C114661",
+      "supplier_part_number": "C114661",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "stock": "in-stock (473035 observed 2026-09-22)",
+      "unit_price_cny": 0.0266,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/115905.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250828/04DD18B1FB86B0825AE39B2EE1E1E1EB.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity"
+      },
+      "part_identity": "b092a184d364da98"
+    },
+    {
+      "id": "r_5k1",
+      "role": "r_5k1",
+      "name": "0603WAF5101T5E",
+      "designators": [
+        "R1",
+        "R2"
+      ],
+      "quantity": 2,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "UNI-ROYAL",
+      "part_number": "C23186",
+      "mpn": "0603WAF5101T5E",
+      "lcsc_code": "C23186",
+      "supplier_part_number": "C23186",
+      "package": "0603",
+      "jlc_smt_library": "basic",
+      "procurement_status": "selected",
+      "stock": "in-stock (26700371 observed 2026-09-22)",
+      "unit_price_cny": 0.0108,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/23913.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/9C39306753CE9CDBEABF99F9866081BF.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity"
+      },
+      "part_identity": "596e8c9f876b243f"
+    },
+    {
+      "id": "r_100k",
+      "role": "r_100k",
+      "name": "0603WAF1003T5E",
+      "designators": [
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R12",
+        "R14",
+        "R15",
+        "R17",
+        "R26",
+        "R29",
+        "R30",
+        "R31"
+      ],
+      "quantity": 12,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "UNI-ROYAL",
+      "part_number": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "lcsc_code": "C25803",
+      "supplier_part_number": "C25803",
+      "package": "0603",
+      "jlc_smt_library": "basic",
+      "procurement_status": "selected",
+      "stock": "in-stock (23487223 observed 2026-09-22)",
+      "unit_price_cny": 0.0187,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/26546.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221229/9CADD82CDD9E855DF3936BDC26AC09E2.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity"
+      },
+      "part_identity": "9c6bb2792482b95f"
+    },
+    {
+      "id": "r_1m",
+      "role": "r_1m",
+      "name": "0603WAF1004T5E",
+      "designators": [
+        "R16"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "UNI-ROYAL",
+      "part_number": "C22935",
+      "mpn": "0603WAF1004T5E",
+      "lcsc_code": "C22935",
+      "supplier_part_number": "C22935",
+      "package": "0603",
+      "jlc_smt_library": "basic",
+      "procurement_status": "selected",
+      "stock": "in-stock (7105572 observed 2026-09-22)",
+      "unit_price_cny": 0.0108,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/23662.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250816/F4E5F7DDBEF3B37F38E06DDE617700EE.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity"
+      },
+      "part_identity": "b9c457700ce1abc9"
+    },
+    {
+      "id": "r_732k",
+      "role": "r_732k",
+      "name": "RC0603FR-07732KL",
+      "designators": [
+        "R6"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "YAGEO",
+      "part_number": "C246003",
+      "mpn": "RC0603FR-07732KL",
+      "lcsc_code": "C246003",
+      "supplier_part_number": "C246003",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "stock": "in-stock (7 observed 2026-09-22)",
+      "unit_price_cny": 0.0173,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/243504.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20251016/2CD4300894779CEE017C624F460378EA.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity"
+      },
+      "part_identity": "a538da79997c2210"
+    },
+    {
+      "id": "r_56k",
+      "role": "r_56k",
+      "name": "0603WAF5602T5E",
+      "designators": [
+        "R32"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "UNI-ROYAL",
+      "part_number": "C23206",
+      "mpn": "0603WAF5602T5E",
+      "lcsc_code": "C23206",
+      "supplier_part_number": "C23206",
+      "package": "0603",
+      "jlc_smt_library": "basic",
+      "procurement_status": "selected",
+      "stock": "in-stock (1033862 observed 2026-09-22)",
+      "unit_price_cny": 0.0153,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/23933.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250807/B7730D8178930AE85F304E11814D43A2.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity"
+      },
+      "part_identity": "27c647ee2d46ba41"
+    },
+    {
+      "id": "c_100nf",
+      "role": "c_100nf",
+      "name": "CC0603KRX7R9BB104",
+      "designators": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "quantity": 14,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "YAGEO",
+      "part_number": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_code": "C14663",
+      "supplier_part_number": "C14663",
+      "package": "0603",
+      "jlc_smt_library": "basic",
+      "procurement_status": "selected",
+      "stock": "in-stock (52077102 observed 2026-09-22)",
+      "unit_price_cny": 0.0757,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/15331.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250715/565F44E7FCAE51D13767AECBC328360D.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250214/096C4C206003071F5D32E5F0D8E7F8DF.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity"
+      },
+      "part_identity": "f57eded814c6b118"
+    },
+    {
+      "id": "c_1uf",
+      "role": "c_1uf",
+      "name": "CL10A105KB8NNNC",
+      "designators": [
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20"
+      ],
+      "quantity": 6,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "SAMSUNG",
+      "part_number": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "lcsc_code": "C15849",
+      "supplier_part_number": "C15849",
+      "package": "0603",
+      "jlc_smt_library": "basic",
+      "procurement_status": "selected",
+      "stock": "in-stock (7082557 observed 2026-09-22)",
+      "unit_price_cny": 0.093,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/16531.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/5F5303D0D45633FD8A94BF04275D83DA.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20160218/1457707763339.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity"
+      },
+      "part_identity": "f7f5d0e445851c46"
+    },
+    {
+      "id": "c_10uf",
+      "role": "c_10uf",
+      "name": "CL21A106KAYNNNE",
+      "designators": [
+        "C21",
+        "C22"
+      ],
+      "quantity": 2,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "SAMSUNG",
+      "part_number": "C15850",
+      "mpn": "CL21A106KAYNNNE",
+      "lcsc_code": "C15850",
+      "supplier_part_number": "C15850",
+      "package": "0805",
+      "jlc_smt_library": "basic",
+      "procurement_status": "selected",
+      "stock": "in-stock (5886962 observed 2026-09-22)",
+      "unit_price_cny": 0.485,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/16532.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/D3325A0FDAD994CB215E3779F563E840.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20160218/1457707763339.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity"
+      },
+      "part_identity": "bcc952ae31e0d48d"
+    },
+    {
+      "id": "c_22uf",
+      "role": "c_22uf",
+      "name": "CL21A226MAQNNNE",
+      "designators": [
+        "C23",
+        "C24"
+      ],
+      "quantity": 2,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "SAMSUNG",
+      "part_number": "C45783",
+      "mpn": "CL21A226MAQNNNE",
+      "lcsc_code": "C45783",
+      "supplier_part_number": "C45783",
+      "package": "0805",
+      "jlc_smt_library": "basic",
+      "procurement_status": "selected",
+      "stock": "in-stock (4449364 observed 2026-09-22)",
+      "unit_price_cny": 1.364,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/46786.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221229/B7CAB22E8A49DFDC5AFBD8BCC75A42EF.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20160218/1457707763339.pdf",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "required_user_evidence": [],
+      "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
+      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "evidence": {
+        "supplier_observed_date": "2026-09-22",
+        "source": "electronics.search/detail exact returned identity"
+      },
+      "part_identity": "750ee1b0a50c79d0"
     }
   ],
   "unresolved_items": [
@@ -461,28 +1124,28 @@
       "id": "temperature_window",
       "role": "battery_ntc",
       "owner": "electrical_design",
-      "description": "10–40°C不能用BQ24074原生TS及被动串并联网络直接保证；需独立窗口电路或失效默认禁充的温度控制方案及全容差核算。",
+      "description": "独立TLV7042比例窗口已选，边界静态计算附条件；上电禁充、偏置上界和热耦合未验证。",
       "design_critical": true
     },
     {
       "id": "boost_fault_current",
       "role": "fan_boost",
       "owner": "electrical_design",
-      "description": "电感及输入短路/过流协调未冻结。DFE201610E-1R0M=P2的3.6A饱和电流不足以据此覆盖TPS61023谷值限流及纹波；不列为已选BOM。",
+      "description": "U11 TPS2553-1+56k改善连续限流；电感瞬态峰值、本地储能和独立风机过压切断仍未闭合，电感未选。",
       "design_critical": true
     },
     {
       "id": "standby_current",
       "role": "run_latch",
       "owner": "electrical_design",
-      "description": "20uA关机目标保留；两颗LVC逻辑的最大静态电流已合计20uA，尚未包含充电器/MCU/分压等，现有方案不能保证目标。",
+      "description": "U8/U9切断LVC及监控/分压电源；17uA是含6uA工程配额的预算，非全温最大值保证。需关闭漏电和跨域/唤醒时序缺口。",
       "design_critical": true
     },
     {
       "id": "supporting_passives",
       "role": "control_and_power",
       "owner": "electrical_design",
-      "description": "充电设置、反馈、去耦、偏置及测量网络已列功能约束，但完整外围精确料号/数量和MCU引脚分配尚未冻结。",
+      "description": "已选R1–R32/C1–C24精确料号及用量；未决保护电路所需外围、MLCC有效容量、MCU引脚映射仍需补齐。",
       "design_critical": true
     },
     {
@@ -490,7 +1153,7 @@
       "role": "input_protection",
       "owner": "electrical_design",
       "design_critical": true,
-      "description": "BQ24074 USB100最大100mA只包含芯片主路径；原始VBUS检测/ESD等旁路需计入整机≤100mA总预算，并冻结输入限流/持续过压故障处理。"
+      "description": "候选前级与50mA后级尚未满足电压/总电流/慢充定时器共同约束；不能使用最大100mA输出限流声称总输入达标。"
     }
   ],
   "supply_risks": [
@@ -498,5 +1161,6 @@
     "无已核验的直接替代充电/升压/MCU；替换必须重算外围与接口。"
   ],
   "report": "product/electrical-selection-review.md",
-  "selection_review_status": "reviewed_draft_with_five_electrical_closure_items"
+  "selection_review_status": "reviewed_draft_with_five_electrical_closure_items",
+  "peripheral_report": "product/electrical-peripheral-design.md"
 }

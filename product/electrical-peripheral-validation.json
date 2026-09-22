@@ -1,0 +1,1012 @@
+{
+  "status": "document_checks_passed",
+  "electrical_validation_status": "incomplete_not_safety_verified",
+  "checks": [
+    {
+      "name": "requirements unchanged",
+      "passed": true
+    },
+    {
+      "name": "bom draft gate",
+      "passed": true
+    },
+    {
+      "name": "bom digest",
+      "passed": true
+    },
+    {
+      "name": "bom unique ids",
+      "passed": true
+    },
+    {
+      "name": "bom qty usb_c_receptacle",
+      "passed": true
+    },
+    {
+      "name": "bom qty user_switch",
+      "passed": true
+    },
+    {
+      "name": "bom qty battery_connector",
+      "passed": true
+    },
+    {
+      "name": "bom qty charger",
+      "passed": true
+    },
+    {
+      "name": "bom identity charger",
+      "passed": true
+    },
+    {
+      "name": "bom PDF charger",
+      "passed": true
+    },
+    {
+      "name": "bom qty fan_boost",
+      "passed": true
+    },
+    {
+      "name": "bom identity fan_boost",
+      "passed": true
+    },
+    {
+      "name": "bom PDF fan_boost",
+      "passed": true
+    },
+    {
+      "name": "bom qty mcu",
+      "passed": true
+    },
+    {
+      "name": "bom identity mcu",
+      "passed": true
+    },
+    {
+      "name": "bom PDF mcu",
+      "passed": true
+    },
+    {
+      "name": "bom qty logic_ldo",
+      "passed": true
+    },
+    {
+      "name": "bom identity logic_ldo",
+      "passed": true
+    },
+    {
+      "name": "bom PDF logic_ldo",
+      "passed": true
+    },
+    {
+      "name": "bom qty battery_supervisor",
+      "passed": true
+    },
+    {
+      "name": "bom identity battery_supervisor",
+      "passed": true
+    },
+    {
+      "name": "bom PDF battery_supervisor",
+      "passed": true
+    },
+    {
+      "name": "bom qty safety_and",
+      "passed": true
+    },
+    {
+      "name": "bom identity safety_and",
+      "passed": true
+    },
+    {
+      "name": "bom PDF safety_and",
+      "passed": true
+    },
+    {
+      "name": "bom qty run_latch",
+      "passed": true
+    },
+    {
+      "name": "bom identity run_latch",
+      "passed": true
+    },
+    {
+      "name": "bom PDF run_latch",
+      "passed": true
+    },
+    {
+      "name": "bom qty cc_esd",
+      "passed": true
+    },
+    {
+      "name": "bom identity cc_esd",
+      "passed": true
+    },
+    {
+      "name": "bom PDF cc_esd",
+      "passed": true
+    },
+    {
+      "name": "bom qty vbus_esd",
+      "passed": true
+    },
+    {
+      "name": "bom identity vbus_esd",
+      "passed": true
+    },
+    {
+      "name": "bom PDF vbus_esd",
+      "passed": true
+    },
+    {
+      "name": "bom qty signal_npn",
+      "passed": true
+    },
+    {
+      "name": "bom identity signal_npn",
+      "passed": true
+    },
+    {
+      "name": "bom PDF signal_npn",
+      "passed": true
+    },
+    {
+      "name": "bom qty battery_ntc",
+      "passed": true
+    },
+    {
+      "name": "bom identity battery_ntc",
+      "passed": true
+    },
+    {
+      "name": "bom PDF battery_ntc",
+      "passed": true
+    },
+    {
+      "name": "bom qty switched_logic_power",
+      "passed": true
+    },
+    {
+      "name": "bom identity switched_logic_power",
+      "passed": true
+    },
+    {
+      "name": "bom PDF switched_logic_power",
+      "passed": true
+    },
+    {
+      "name": "bom qty temperature_window",
+      "passed": true
+    },
+    {
+      "name": "bom identity temperature_window",
+      "passed": true
+    },
+    {
+      "name": "bom PDF temperature_window",
+      "passed": true
+    },
+    {
+      "name": "bom qty boost_input_limiter",
+      "passed": true
+    },
+    {
+      "name": "bom identity boost_input_limiter",
+      "passed": true
+    },
+    {
+      "name": "bom PDF boost_input_limiter",
+      "passed": true
+    },
+    {
+      "name": "bom qty r_8k87",
+      "passed": true
+    },
+    {
+      "name": "bom identity r_8k87",
+      "passed": true
+    },
+    {
+      "name": "bom qty r_68k1",
+      "passed": true
+    },
+    {
+      "name": "bom identity r_68k1",
+      "passed": true
+    },
+    {
+      "name": "bom qty r_10k",
+      "passed": true
+    },
+    {
+      "name": "bom identity r_10k",
+      "passed": true
+    },
+    {
+      "name": "bom qty r_15k",
+      "passed": true
+    },
+    {
+      "name": "bom identity r_15k",
+      "passed": true
+    },
+    {
+      "name": "bom qty r_5k1",
+      "passed": true
+    },
+    {
+      "name": "bom identity r_5k1",
+      "passed": true
+    },
+    {
+      "name": "bom qty r_100k",
+      "passed": true
+    },
+    {
+      "name": "bom identity r_100k",
+      "passed": true
+    },
+    {
+      "name": "bom qty r_1m",
+      "passed": true
+    },
+    {
+      "name": "bom identity r_1m",
+      "passed": true
+    },
+    {
+      "name": "bom qty r_732k",
+      "passed": true
+    },
+    {
+      "name": "bom identity r_732k",
+      "passed": true
+    },
+    {
+      "name": "bom qty r_56k",
+      "passed": true
+    },
+    {
+      "name": "bom identity r_56k",
+      "passed": true
+    },
+    {
+      "name": "bom qty c_100nf",
+      "passed": true
+    },
+    {
+      "name": "bom identity c_100nf",
+      "passed": true
+    },
+    {
+      "name": "bom qty c_1uf",
+      "passed": true
+    },
+    {
+      "name": "bom identity c_1uf",
+      "passed": true
+    },
+    {
+      "name": "bom qty c_10uf",
+      "passed": true
+    },
+    {
+      "name": "bom identity c_10uf",
+      "passed": true
+    },
+    {
+      "name": "bom qty c_22uf",
+      "passed": true
+    },
+    {
+      "name": "bom identity c_22uf",
+      "passed": true
+    },
+    {
+      "name": "bom unique designators",
+      "passed": true
+    },
+    {
+      "name": "selection draft gate",
+      "passed": true
+    },
+    {
+      "name": "selection digest",
+      "passed": true
+    },
+    {
+      "name": "selection unique ids",
+      "passed": true
+    },
+    {
+      "name": "selection qty charger",
+      "passed": true
+    },
+    {
+      "name": "selection identity charger",
+      "passed": true
+    },
+    {
+      "name": "selection PDF charger",
+      "passed": true
+    },
+    {
+      "name": "selection qty fan_boost",
+      "passed": true
+    },
+    {
+      "name": "selection identity fan_boost",
+      "passed": true
+    },
+    {
+      "name": "selection PDF fan_boost",
+      "passed": true
+    },
+    {
+      "name": "selection qty mcu",
+      "passed": true
+    },
+    {
+      "name": "selection identity mcu",
+      "passed": true
+    },
+    {
+      "name": "selection PDF mcu",
+      "passed": true
+    },
+    {
+      "name": "selection qty logic_ldo",
+      "passed": true
+    },
+    {
+      "name": "selection identity logic_ldo",
+      "passed": true
+    },
+    {
+      "name": "selection PDF logic_ldo",
+      "passed": true
+    },
+    {
+      "name": "selection qty battery_supervisor",
+      "passed": true
+    },
+    {
+      "name": "selection identity battery_supervisor",
+      "passed": true
+    },
+    {
+      "name": "selection PDF battery_supervisor",
+      "passed": true
+    },
+    {
+      "name": "selection qty safety_and",
+      "passed": true
+    },
+    {
+      "name": "selection identity safety_and",
+      "passed": true
+    },
+    {
+      "name": "selection PDF safety_and",
+      "passed": true
+    },
+    {
+      "name": "selection qty run_latch",
+      "passed": true
+    },
+    {
+      "name": "selection identity run_latch",
+      "passed": true
+    },
+    {
+      "name": "selection PDF run_latch",
+      "passed": true
+    },
+    {
+      "name": "selection qty cc_esd",
+      "passed": true
+    },
+    {
+      "name": "selection identity cc_esd",
+      "passed": true
+    },
+    {
+      "name": "selection PDF cc_esd",
+      "passed": true
+    },
+    {
+      "name": "selection qty vbus_esd",
+      "passed": true
+    },
+    {
+      "name": "selection identity vbus_esd",
+      "passed": true
+    },
+    {
+      "name": "selection PDF vbus_esd",
+      "passed": true
+    },
+    {
+      "name": "selection qty signal_npn",
+      "passed": true
+    },
+    {
+      "name": "selection identity signal_npn",
+      "passed": true
+    },
+    {
+      "name": "selection PDF signal_npn",
+      "passed": true
+    },
+    {
+      "name": "selection qty battery_ntc",
+      "passed": true
+    },
+    {
+      "name": "selection identity battery_ntc",
+      "passed": true
+    },
+    {
+      "name": "selection PDF battery_ntc",
+      "passed": true
+    },
+    {
+      "name": "selection qty switched_logic_power",
+      "passed": true
+    },
+    {
+      "name": "selection identity switched_logic_power",
+      "passed": true
+    },
+    {
+      "name": "selection PDF switched_logic_power",
+      "passed": true
+    },
+    {
+      "name": "selection qty temperature_window",
+      "passed": true
+    },
+    {
+      "name": "selection identity temperature_window",
+      "passed": true
+    },
+    {
+      "name": "selection PDF temperature_window",
+      "passed": true
+    },
+    {
+      "name": "selection qty boost_input_limiter",
+      "passed": true
+    },
+    {
+      "name": "selection identity boost_input_limiter",
+      "passed": true
+    },
+    {
+      "name": "selection PDF boost_input_limiter",
+      "passed": true
+    },
+    {
+      "name": "selection qty r_8k87",
+      "passed": true
+    },
+    {
+      "name": "selection identity r_8k87",
+      "passed": true
+    },
+    {
+      "name": "selection qty r_68k1",
+      "passed": true
+    },
+    {
+      "name": "selection identity r_68k1",
+      "passed": true
+    },
+    {
+      "name": "selection qty r_10k",
+      "passed": true
+    },
+    {
+      "name": "selection identity r_10k",
+      "passed": true
+    },
+    {
+      "name": "selection qty r_15k",
+      "passed": true
+    },
+    {
+      "name": "selection identity r_15k",
+      "passed": true
+    },
+    {
+      "name": "selection qty r_5k1",
+      "passed": true
+    },
+    {
+      "name": "selection identity r_5k1",
+      "passed": true
+    },
+    {
+      "name": "selection qty r_100k",
+      "passed": true
+    },
+    {
+      "name": "selection identity r_100k",
+      "passed": true
+    },
+    {
+      "name": "selection qty r_1m",
+      "passed": true
+    },
+    {
+      "name": "selection identity r_1m",
+      "passed": true
+    },
+    {
+      "name": "selection qty r_732k",
+      "passed": true
+    },
+    {
+      "name": "selection identity r_732k",
+      "passed": true
+    },
+    {
+      "name": "selection qty r_56k",
+      "passed": true
+    },
+    {
+      "name": "selection identity r_56k",
+      "passed": true
+    },
+    {
+      "name": "selection qty c_100nf",
+      "passed": true
+    },
+    {
+      "name": "selection identity c_100nf",
+      "passed": true
+    },
+    {
+      "name": "selection qty c_1uf",
+      "passed": true
+    },
+    {
+      "name": "selection identity c_1uf",
+      "passed": true
+    },
+    {
+      "name": "selection qty c_10uf",
+      "passed": true
+    },
+    {
+      "name": "selection identity c_10uf",
+      "passed": true
+    },
+    {
+      "name": "selection qty c_22uf",
+      "passed": true
+    },
+    {
+      "name": "selection identity c_22uf",
+      "passed": true
+    },
+    {
+      "name": "selection unique designators",
+      "passed": true
+    },
+    {
+      "name": "selection sync charger",
+      "passed": true
+    },
+    {
+      "name": "selection sync fan_boost",
+      "passed": true
+    },
+    {
+      "name": "selection sync mcu",
+      "passed": true
+    },
+    {
+      "name": "selection sync logic_ldo",
+      "passed": true
+    },
+    {
+      "name": "selection sync battery_supervisor",
+      "passed": true
+    },
+    {
+      "name": "selection sync safety_and",
+      "passed": true
+    },
+    {
+      "name": "selection sync run_latch",
+      "passed": true
+    },
+    {
+      "name": "selection sync cc_esd",
+      "passed": true
+    },
+    {
+      "name": "selection sync vbus_esd",
+      "passed": true
+    },
+    {
+      "name": "selection sync signal_npn",
+      "passed": true
+    },
+    {
+      "name": "selection sync battery_ntc",
+      "passed": true
+    },
+    {
+      "name": "selection sync switched_logic_power",
+      "passed": true
+    },
+    {
+      "name": "selection sync temperature_window",
+      "passed": true
+    },
+    {
+      "name": "selection sync boost_input_limiter",
+      "passed": true
+    },
+    {
+      "name": "selection sync r_8k87",
+      "passed": true
+    },
+    {
+      "name": "selection sync r_68k1",
+      "passed": true
+    },
+    {
+      "name": "selection sync r_10k",
+      "passed": true
+    },
+    {
+      "name": "selection sync r_15k",
+      "passed": true
+    },
+    {
+      "name": "selection sync r_5k1",
+      "passed": true
+    },
+    {
+      "name": "selection sync r_100k",
+      "passed": true
+    },
+    {
+      "name": "selection sync r_1m",
+      "passed": true
+    },
+    {
+      "name": "selection sync r_732k",
+      "passed": true
+    },
+    {
+      "name": "selection sync r_56k",
+      "passed": true
+    },
+    {
+      "name": "selection sync c_100nf",
+      "passed": true
+    },
+    {
+      "name": "selection sync c_1uf",
+      "passed": true
+    },
+    {
+      "name": "selection sync c_10uf",
+      "passed": true
+    },
+    {
+      "name": "selection sync c_22uf",
+      "passed": true
+    },
+    {
+      "name": "network binding R1",
+      "passed": true
+    },
+    {
+      "name": "network binding R2",
+      "passed": true
+    },
+    {
+      "name": "network binding R3",
+      "passed": true
+    },
+    {
+      "name": "network binding R4",
+      "passed": true
+    },
+    {
+      "name": "network binding R5",
+      "passed": true
+    },
+    {
+      "name": "network binding R6",
+      "passed": true
+    },
+    {
+      "name": "network binding R7",
+      "passed": true
+    },
+    {
+      "name": "network binding R8",
+      "passed": true
+    },
+    {
+      "name": "network binding R9",
+      "passed": true
+    },
+    {
+      "name": "network binding R10",
+      "passed": true
+    },
+    {
+      "name": "network binding R11",
+      "passed": true
+    },
+    {
+      "name": "network binding R12",
+      "passed": true
+    },
+    {
+      "name": "network binding R13",
+      "passed": true
+    },
+    {
+      "name": "network binding R14",
+      "passed": true
+    },
+    {
+      "name": "network binding R15",
+      "passed": true
+    },
+    {
+      "name": "network binding R16",
+      "passed": true
+    },
+    {
+      "name": "network binding R17",
+      "passed": true
+    },
+    {
+      "name": "network binding R18",
+      "passed": true
+    },
+    {
+      "name": "network binding R19",
+      "passed": true
+    },
+    {
+      "name": "network binding R20",
+      "passed": true
+    },
+    {
+      "name": "network binding R21",
+      "passed": true
+    },
+    {
+      "name": "network binding R22",
+      "passed": true
+    },
+    {
+      "name": "network binding R23",
+      "passed": true
+    },
+    {
+      "name": "network binding R24",
+      "passed": true
+    },
+    {
+      "name": "network binding R25",
+      "passed": true
+    },
+    {
+      "name": "network binding R26",
+      "passed": true
+    },
+    {
+      "name": "network binding R27",
+      "passed": true
+    },
+    {
+      "name": "network binding R28",
+      "passed": true
+    },
+    {
+      "name": "network binding R29",
+      "passed": true
+    },
+    {
+      "name": "network binding R30",
+      "passed": true
+    },
+    {
+      "name": "network binding R31",
+      "passed": true
+    },
+    {
+      "name": "network binding R32",
+      "passed": true
+    },
+    {
+      "name": "network binding C1",
+      "passed": true
+    },
+    {
+      "name": "network binding C2",
+      "passed": true
+    },
+    {
+      "name": "network binding C3",
+      "passed": true
+    },
+    {
+      "name": "network binding C4",
+      "passed": true
+    },
+    {
+      "name": "network binding C5",
+      "passed": true
+    },
+    {
+      "name": "network binding C6",
+      "passed": true
+    },
+    {
+      "name": "network binding C7",
+      "passed": true
+    },
+    {
+      "name": "network binding C8",
+      "passed": true
+    },
+    {
+      "name": "network binding C9",
+      "passed": true
+    },
+    {
+      "name": "network binding C10",
+      "passed": true
+    },
+    {
+      "name": "network binding C11",
+      "passed": true
+    },
+    {
+      "name": "network binding C12",
+      "passed": true
+    },
+    {
+      "name": "network binding C13",
+      "passed": true
+    },
+    {
+      "name": "network binding C14",
+      "passed": true
+    },
+    {
+      "name": "network binding C15",
+      "passed": true
+    },
+    {
+      "name": "network binding C16",
+      "passed": true
+    },
+    {
+      "name": "network binding C17",
+      "passed": true
+    },
+    {
+      "name": "network binding C18",
+      "passed": true
+    },
+    {
+      "name": "network binding C19",
+      "passed": true
+    },
+    {
+      "name": "network binding C20",
+      "passed": true
+    },
+    {
+      "name": "network binding C21",
+      "passed": true
+    },
+    {
+      "name": "network binding C22",
+      "passed": true
+    },
+    {
+      "name": "network binding C23",
+      "passed": true
+    },
+    {
+      "name": "network binding C24",
+      "passed": true
+    },
+    {
+      "name": "32 resistors",
+      "passed": true
+    },
+    {
+      "name": "24 capacitors",
+      "passed": true
+    },
+    {
+      "name": "no rejected inductor",
+      "passed": true
+    },
+    {
+      "name": "frozen Build72 source",
+      "passed": true
+    },
+    {
+      "name": "frozen Build72 STEP",
+      "passed": true
+    },
+    {
+      "name": "conditional 10C charge inhibit",
+      "passed": true
+    },
+    {
+      "name": "conditional 40C charge inhibit",
+      "passed": true
+    },
+    {
+      "name": "conditional open probe charge inhibit",
+      "passed": true
+    },
+    {
+      "name": "conditional short probe charge inhibit",
+      "passed": true
+    }
+  ],
+  "passed": 240,
+  "total": 240,
+  "temperature": {
+    "nominal_window_c": [
+      15.994100676686463,
+      34.524188753227364
+    ],
+    "cold_margin_at_2v7_mv": 65.81841710424523,
+    "hot_margin_at_2v7_mv": 31.762395614139795,
+    "assumed_unbounded_leakage_equivalent_mv": 5,
+    "guaranteed": false,
+    "reason": "power-up CE gate, comparator leakage maximum and thermal coupling unresolved"
+  },
+  "boost_current_formula_limits": {
+    "0.01": {
+      "min_ma": 418.1842762712028,
+      "max_ma": 527.4195162152095
+    },
+    "0.02": {
+      "min_ma": 414.0191606490235,
+      "max_ma": 532.4768950102849
+    }
+  },
+  "standby_ua": {
+    "known_max_terms": 11,
+    "engineering_allocations_not_proven": 6,
+    "budget": 17,
+    "target": 20,
+    "guaranteed": false
+  },
+  "explicit_gaps": [
+    "input_OV_disconnect",
+    "input_precision_limit",
+    "fan_OV_disconnect",
+    "boost_inductor",
+    "temperature_power_valid_gate",
+    "final_fault_merge_and_mcu_pinmap"
+  ],
+  "not_performed": [
+    "ERC",
+    "SPICE",
+    "PCB",
+    "CAD changes",
+    "physical tests",
+    "independent review"
+  ]
+}

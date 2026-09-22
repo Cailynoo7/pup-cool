@@ -820,8 +820,8 @@
     }
   },
   "electrical": {
-    "status": "core_selected_not_schematic_or_pcb_ready",
-    "report": "product/electrical-selection-review.md",
+    "status": "peripheral_draft_safety_closure_pending",
+    "report": "product/electrical-peripheral-design.md",
     "selection": "product/component-selection.json",
     "scope": {
       "value": "只做电气选型/BOM/约束；Build72不变、暂不画PCB",
@@ -836,7 +836,7 @@
     "source_note": "其他Build306/453/486/495字段是历史机械记录；本次未重验或据此修改CAD。",
     "power": {
       "path": {
-        "value": "USB5V→输入保护/限流→BQ24074→SYS；SYS→TPS7A0228逻辑；SYS→TPS61023→风机",
+        "value": "USB→unresolved OV/current protection→BQ24074→SYS; SYS→U4 always-on 2.8V; SYS→U11→TPS61023; BAT→U8→BAT_MON; 2.8V→U9→RUN_2V8; protected USB→U12→TEMP_2V8",
         "source": "default"
       },
       "system_usb_voltage_v": {
@@ -858,7 +858,7 @@
         "value": 0.1,
         "source": "default"
       },
-      "usb_total_current_compliance": "not_proven_bypass_current_unbudgeted",
+      "usb_total_current_compliance": "not_proven_input_frontend_and_precision_limit_pending",
       "charger_mode": {
         "value": "USB100: EN1=EN2=GND",
         "source": "default"
@@ -886,7 +886,7 @@
       }
     },
     "charger_peripheral_specifications": {
-      "status": "values_proposed_exact_passive_skus_not_selected",
+      "status": "exact_setting_resistors_selected",
       "ISET_ohm": 8870,
       "ISET_tolerance_percent": 1,
       "ITERM_ohm": 8870,
@@ -907,7 +907,7 @@
         ],
         "source": "default"
       },
-      "temperature_window_status": "requires_additional_control_not_achievable_by_selected_NTC_plus_passive_TS_series_parallel_network",
+      "temperature_window_status": "external_ratiometric_window_static_checks_conditional_startup_and_thermal_pending",
       "ntc_open_or_short_behavior_required": "charge inhibited; not yet validated"
     },
     "boost_peripheral_specifications": {
@@ -930,14 +930,14 @@
       "inductor_selection": "C161082 evaluated, NOT selected; fault current coordination incomplete"
     },
     "hardware_interlock": {
-      "UV_detector": "TPS3839G33 on protected BAT, not SYS; push-pull output into U6 only",
+      "UV_detector": "TPS3839G33 on switched BAT_MON from protected BAT; active during run/qualification; no automatic restart",
       "UV_threshold_nominal_v": {
         "value": 3.08,
         "source": "research"
       },
-      "USB_detector": "Q2 raw VBUS sense produces USB_ABSENT at 2.8V; bias values pending; not PGOOD-only",
+      "USB_detector": "Q2 RAW_VBUS through 10k; base pulldown100k; collector pullup100k to switched RUN_2V8; voltage/current faults not yet closed",
       "permit": "UV_OK & USB_ABSENT & MCU_RUN_ALLOW -> U7 /CLR",
-      "latch": "U7 D and /PRE high; Q -> TPS61023 EN; CLK only a new explicit start pulse; /Q unused",
+      "latch": "U7 switched RUN_2V8: D,/PRE high; Q to U11 and U2 EN; CLK explicit new start only; fault merge pending",
       "defaults": "MCU_RUN_ALLOW, CLK and boost EN externally pulled low; /PRE must never float",
       "reset_usb_uv_stop": true,
       "usb_removal_automatic_restart": false,
@@ -994,17 +994,11 @@
         "value": 20,
         "source": "default"
       },
-      "status": "not_guaranteed_with_selected_LVC_parts",
-      "two_logic_ic_maximum_static_sum_ua": 20,
-      "charger_battery_sleep_max_ua": 6.5,
-      "other_loads_not_yet_added": [
-        "MCU",
-        "LDO",
-        "supervisor",
-        "bias",
-        "measurement",
-        "leakage"
-      ],
+      "status": "power_gated_budget_not_guaranteed",
+      "budget_ua": 17,
+      "known_max_terms_ua": 11,
+      "unproven_allocations_ua": 6,
+      "mode": "STM32 Shutdown; U8/U9 off; button released",
       "battery_self_discharge_excluded_from_target": true
     },
     "protection": {
@@ -1049,28 +1043,28 @@
         "id": "temperature_window",
         "role": "battery_ntc",
         "owner": "electrical_design",
-        "description": "10–40°C不能用BQ24074原生TS及被动串并联网络直接保证；需独立窗口电路或失效默认禁充的温度控制方案及全容差核算。",
+        "description": "独立TLV7042比例窗口已选，边界静态计算附条件；上电禁充、偏置上界和热耦合未验证。",
         "design_critical": true
       },
       {
         "id": "boost_fault_current",
         "role": "fan_boost",
         "owner": "electrical_design",
-        "description": "电感及输入短路/过流协调未冻结。DFE201610E-1R0M=P2的3.6A饱和电流不足以据此覆盖TPS61023谷值限流及纹波；不列为已选BOM。",
+        "description": "U11 TPS2553-1+56k改善连续限流；电感瞬态峰值、本地储能和独立风机过压切断仍未闭合，电感未选。",
         "design_critical": true
       },
       {
         "id": "standby_current",
         "role": "run_latch",
         "owner": "electrical_design",
-        "description": "20uA关机目标保留；两颗LVC逻辑的最大静态电流已合计20uA，尚未包含充电器/MCU/分压等，现有方案不能保证目标。",
+        "description": "U8/U9切断LVC及监控/分压电源；17uA是含6uA工程配额的预算，非全温最大值保证。需关闭漏电和跨域/唤醒时序缺口。",
         "design_critical": true
       },
       {
         "id": "supporting_passives",
         "role": "control_and_power",
         "owner": "electrical_design",
-        "description": "充电设置、反馈、去耦、偏置及测量网络已列功能约束，但完整外围精确料号/数量和MCU引脚分配尚未冻结。",
+        "description": "已选R1–R32/C1–C24精确料号及用量；未决保护电路所需外围、MLCC有效容量、MCU引脚映射仍需补齐。",
         "design_critical": true
       },
       {
@@ -1078,7 +1072,7 @@
         "role": "input_protection",
         "owner": "electrical_design",
         "design_critical": true,
-        "description": "BQ24074 USB100最大100mA只包含芯片主路径；原始VBUS检测/ESD等旁路需计入整机≤100mA总预算，并冻结输入限流/持续过压故障处理。"
+        "description": "候选前级与50mA后级尚未满足电压/总电流/慢充定时器共同约束；不能使用最大100mA输出限流声称总输入达标。"
       }
     ],
     "supplier_stock_and_price_are_advisory": true,
@@ -1093,6 +1087,16 @@
       "5V overshoot and discharge",
       "standby current",
       "closed-shell thermal testing"
-    ]
+    ],
+    "standby_revision": {
+      "source": "default",
+      "value": {
+        "architecture": "power-gated LVC and supervisor; MCU Shutdown",
+        "budget_ua": 17,
+        "guaranteed": false,
+        "allocated_not_datasheet_max_ua": 6
+      }
+    },
+    "peripheral_networks": "product/electrical-peripheral-networks.json"
   }
 }
