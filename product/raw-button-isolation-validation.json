@@ -1,0 +1,357 @@
+{
+  "status": "abstract_research_checks_passed",
+  "passed": 86,
+  "total": 86,
+  "checks": [
+    {
+      "name": "frozen product/requirements.json",
+      "passed": true
+    },
+    {
+      "name": "frozen product/contract.json",
+      "passed": true
+    },
+    {
+      "name": "frozen product/electrical-peripheral-networks.json",
+      "passed": true
+    },
+    {
+      "name": "frozen design/pup_cup_recovery/source/design.json",
+      "passed": true
+    },
+    {
+      "name": "frozen manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step",
+      "passed": true
+    },
+    {
+      "name": "PDF C426705",
+      "passed": true
+    },
+    {
+      "name": "PDF C7836",
+      "passed": true
+    },
+    {
+      "name": "PDF C2673443",
+      "passed": true
+    },
+    {
+      "name": "PDF C2864500",
+      "passed": true
+    },
+    {
+      "name": "PDF C657391",
+      "passed": true
+    },
+    {
+      "name": "PDF C458778",
+      "passed": true
+    },
+    {
+      "name": "no backdate to wake",
+      "passed": true
+    },
+    {
+      "name": "1500ms observed press",
+      "passed": true
+    },
+    {
+      "name": "release restarts timer",
+      "passed": true
+    },
+    {
+      "name": "fresh full duration after release",
+      "passed": true
+    },
+    {
+      "name": "inhibit held cannot restart",
+      "passed": true
+    },
+    {
+      "name": "inhibit new press may restart",
+      "passed": true
+    },
+    {
+      "name": "reset held cannot restart",
+      "passed": true
+    },
+    {
+      "name": "reset new press may restart",
+      "passed": true
+    },
+    {
+      "name": "invalid held cannot restart",
+      "passed": true
+    },
+    {
+      "name": "invalid new press may restart",
+      "passed": true
+    },
+    {
+      "name": "generic cold boot held not authorized",
+      "passed": true
+    },
+    {
+      "name": "short press does not start",
+      "passed": true
+    },
+    {
+      "name": "fault0000 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0025 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0050 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0075 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0100 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0125 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0150 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0175 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0200 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0225 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0250 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0275 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0300 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0325 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0350 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0375 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0400 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0425 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0450 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0475 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0500 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0525 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0550 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0575 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0600 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0625 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0650 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0675 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0700 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0725 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0750 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0775 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0800 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0825 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0850 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0875 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0900 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0925 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0950 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault0975 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1000 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1025 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1050 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1075 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1100 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1125 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1150 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1175 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1200 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1225 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1250 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1275 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1300 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1325 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1350 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1375 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1400 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1425 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1450 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "fault1475 no recovery restart",
+      "passed": true
+    },
+    {
+      "name": "no invented current upper bound",
+      "passed": true
+    },
+    {
+      "name": "not installed",
+      "passed": true
+    },
+    {
+      "name": "BOM not ready",
+      "passed": true
+    }
+  ],
+  "hardware_verified": false,
+  "event_detection_assumed": true,
+  "cold_wake_token_assumed_not_implemented": true,
+  "swept_fault_cases": 60,
+  "button_path_upper_ua": null,
+  "system_off_upper_ua": null
+}

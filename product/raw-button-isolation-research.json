@@ -1,0 +1,225 @@
+{
+  "date": "2026-09-22",
+  "status": "conditional_research_not_installed",
+  "source": "default",
+  "bom_ready": false,
+  "system_off_upper_ua": null,
+  "button_path_upper_ua": null,
+  "items": [
+    {
+      "mpn": "74LVC1G17GW,125",
+      "lcsc_code": "C426705",
+      "quantity_selected": 0,
+      "status": "preferred_raw_button_observer_conditional",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/420774.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230108/82207D84E683EE05C89E34C34B54F9D1.jpg",
+      "evidence_path": "product/references/electrical-selection/c426705-datasheet.pdf",
+      "sha256": "3db133d57486306950ba1140ac13a8a0ea95509dcefb88db36c08423a819b163"
+    },
+    {
+      "mpn": "SN74LVC1G17DBVR",
+      "lcsc_code": "C7836",
+      "quantity_selected": 0,
+      "status": "alternative_larger_tabulated_leakage",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/8313.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/01448D882CD7C418B8C54F6790E5C97C.jpg",
+      "evidence_path": "product/references/electrical-selection/c7836-datasheet.pdf",
+      "sha256": "9a74fc8daf9ee80ca1704fc21baa1865787e9987f9d6305aa46c341f10751bde"
+    },
+    {
+      "mpn": "TMUX1574PWR",
+      "lcsc_code": "C2673443",
+      "quantity_selected": 0,
+      "status": "reject_direct_battery_signal_off",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/2765359.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230105/862FB0FE77F2C8EFDF4087A21D9A364F.jpg",
+      "evidence_path": "product/references/electrical-selection/c2673443-datasheet.pdf",
+      "sha256": "bd00b669364db226e97bc8f0a2b570dd8ec2f6a8bf87c3b87109bc4e27c79e0e"
+    },
+    {
+      "mpn": "TMUX1247DCKR",
+      "lcsc_code": "C2864500",
+      "quantity_selected": 0,
+      "status": "reject_unpowered_analog_path",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/3069177.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230105/2BCCF676107D1987D1367728FBD2F317.jpg",
+      "evidence_path": "product/references/electrical-selection/c2864500-datasheet.pdf",
+      "sha256": "d7a5cd0a467f0f97ba00431d174488fc368cdbf24ce37c891679688e618598f8"
+    },
+    {
+      "mpn": "ADG4612BRUZ",
+      "lcsc_code": "C657391",
+      "quantity_selected": 0,
+      "status": "not_selected_test_bias_and_supply_mismatch",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/686842.html",
+      "image_url": null,
+      "evidence_path": "product/references/electrical-selection/c657391-datasheet.pdf",
+      "sha256": "da7e5b537396e1b53eb5e8b1cd45fcb3076b3991978a98ecf381bdaee038ba9d"
+    },
+    {
+      "mpn": "74AUP1T34GW,125",
+      "lcsc_code": "C458778",
+      "quantity_selected": 0,
+      "status": "reject_direct_raw_battery_and_slow_input",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/462709.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230108/44B083C8E0934D81C657F9346D169B61.jpg",
+      "evidence_path": "product/references/electrical-selection/c458778-datasheet.pdf",
+      "sha256": "544536818a486614f3bcd730a46976dfdfd011da8058498c5aca7a858aafbbe7"
+    }
+  ],
+  "frozen": {
+    "product/requirements.json": "1240ce404b134d18295229a12662e12287730ede6d0a4281ebedbc7b9e6bfc20",
+    "product/contract.json": "0e4154d57c68746a51d09a9f1f641f93b68974bd702bfe707561d371bb972156",
+    "product/electrical-peripheral-networks.json": "6d11fdfc8075ce44bbebb930a0f3287ad4fc9fac8fc897b87a8b550ad8327308",
+    "design/pup_cup_recovery/source/design.json": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f",
+    "manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0"
+  },
+  "architecture": {
+    "connection": "Existing mechanical PB -> controller PB and buffer A; buffer VCC=RUN_2V8, GND=GND, Y=dedicated MCU raw-button input. No new pullup to BAT and no raw PB direct to MCU.",
+    "candidate": "74LVC1G17GW,125",
+    "pinmap": {
+      "1": "NC",
+      "2": "A/raw PB",
+      "3": "GND",
+      "4": "Y/MCU_BUTTON_RAW",
+      "5": "RUN_2V8"
+    },
+    "required_external": [
+      "local supply bypass (100nF engineering default)",
+      "no capacitive slow-release filter assumed; ESD/cable and series resistor choice unresolved",
+      "any Y bias or rail bleeder requires source-current calculation; no fabricated0V clamp guarantee"
+    ],
+    "functional_benefit": "Combinational raw level observation independent of STM6601 PBOUT/INT startup masking once buffer rail and MCU valid. Not galvanic isolation.",
+    "not_proven": [
+      "buffer powered-off output injection atY0 with A at actual battery voltage",
+      "whole input voltage interval leakage rather than endpoint test",
+      "output behavior during0<VCC<1.65V",
+      "logic thresholds for actual2.7..2.9V rail and loaded PB",
+      "boot time and fresh wake cause retention"
+    ]
+  },
+  "evidence_findings": [
+    {
+      "part": "74LVC1G17GW,125",
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "facts": [
+        "OperatingVCC1.65..5.5V; input can exceed VCC within permitted input range. Schmitt input.",
+        "II max magnitude1uA atVI5.5V orGND,VCC0..5.5V.",
+        "IOFF max magnitude2uA atVI orVO5.5V,VCC0V.",
+        "These endpoints are useful qualification evidence, not explicit full-battery voltage sweep or Y0 injection with A swept.",
+        "VT table gives discrete VCC points; do not interpolate guarantee for2.8V."
+      ],
+      "current_classification": "neither II nor IOFF assigned as battery-domain total; avoid summing same terminal current twice"
+    },
+    {
+      "part": "SN74LVC1G17DBVR",
+      "pages": [
+        6,
+        11,
+        12
+      ],
+      "facts": [
+        "II max magnitude5uA;Ioff10uA with corresponding endpoint conditions",
+        "Partial power-down feature is not a zero-current isolation guarantee; secondary candidate only."
+      ]
+    },
+    {
+      "part": "TMUX1574PWR",
+      "pages": [
+        5,
+        6
+      ],
+      "facts": [
+        "Powered-off signal range0..3.6V,IPOFF max magnitude2uA full temperature withVDD0,VD0.",
+        "Active supply68uA max;disabled supply15uA max. Not direct4.2V PB isolation when off."
+      ]
+    },
+    {
+      "part": "TMUX1247DCKR",
+      "pages": [
+        4,
+        5
+      ],
+      "facts": [
+        "Analog terminals diode-clamped to rails; absolute VS/VD<=VDD+0.5V.",
+        "Fail-safe logic input feature is not powered-off analog-path isolation. Reject rawPB whileVDD0."
+      ]
+    },
+    {
+      "part": "ADG4612BRUZ",
+      "pages": [
+        7,
+        8,
+        19
+      ],
+      "facts": [
+        "Isolation mode3uA max atVDD/VSS0 or floating withVS/VD1V and16V.",
+        "This is not a measured drain0V specification;5V single-supply table not a2.8V application guarantee.",
+        "No new5V always-on rail authorized. Not selected."
+      ]
+    },
+    {
+      "part": "74AUP1T34GW,125",
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "facts": [
+        "Recommended both supplies and input<=3.6V;input transition<=200ns/V.",
+        "4.6V absolute maximum is not operating allowance. Direct battery supply/raw PB rejected.",
+        "Page5 power-off0..3.6V and output0V inclusion is25C section, not full-temp claim; no use of these numbers as full-temp maxima."
+      ]
+    }
+  ],
+  "timing_contract": {
+    "status": "abstract_safety_model_not_firmware",
+    "original_long_press_s": 1.5,
+    "observation_start": "Only after MCU/buffer rail valid and raw input qualified; no backdating to controller wake",
+    "cold_wake_permission": "Requires independently trusted fresh-button wake cause; generic boot/reset cannot assume it",
+    "bootstrap_hold": "PSHOLD must be asserted before1.4s minimum deadline; independent of fan permission, no waiting1.5s for this handshake",
+    "on_raw_release": "Immediately cancel accumulated hold; qualify release before rearming; debounce must not count released gaps as held",
+    "on_USB_UV_reset": "Clear permission/timer, disarm, require observed release and new press; USB removal or voltage recovery cannot arm",
+    "blind_interval": "Any lost observation or invalid rail cancels time, never bridges gap",
+    "startup_held": "Allow initial held press only with trusted fresh-wake token; token source remains unresolved hardware interface",
+    "added_latency": "Conservative1.5s after valid observation adds boot delay; not approved change to original1.5s physical press target. Need bounded wake latency/timestamp to close compatibility.",
+    "not_covered": [
+      "missed narrow release pulses/sampling bandwidth",
+      "analog metastability/noise",
+      "firmware clock error",
+      "boot reason provenance across total power loss",
+      "automatic power retry held button",
+      "permanent shorts not indistinguishable from user press"
+    ]
+  },
+  "unresolved": [
+    "Controller standby maximum over full protected battery voltage remains missing; no new controller selected.",
+    "Raw observer leakage at actual input voltage and output0V source current needs manufacturer guarantee.",
+    "PSHOLD/EN/optional other controller interfaces unchanged unresolved.",
+    "Cold wake token vs software reset/brownout requires independent retained evidence or release-before-arm strategy; latter changes first press behavior if blindly used.",
+    "Rail discharge and nonzeroVCC leakage remain unresolved; endpoint Ioff alone insufficient.",
+    "Exact original1.5s physical long press vs boot latency not reconciled."
+  ],
+  "next_evidence_request_not_sent": {
+    "Nexperia": [
+      "74LVC1G17 input leakage envelope VI0..4.3V forVCC0 and2.7..2.9V over-40..85C; are5.5V endpoint limits intended as range maxima?",
+      "AtA0..4.3V,VCC0,Y0, bound sourced Y current and VCC backfeed separately without double counting.",
+      "Maximum leakage and output state during residual supply0..1.65V; thresholds and propagation atVCC2.7..2.9V."
+    ],
+    "ST": [
+      "STM6601 battery-range standby guarantee and fresh wake evidence independent of PBOUT masking; retain previous requests."
+    ]
+  }
+}
