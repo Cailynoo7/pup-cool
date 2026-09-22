@@ -1,0 +1,92 @@
+{
+  "passed": 16,
+  "total": 16,
+  "scope": "Conditional arithmetic and PDF/frozen-file provenance only. No gate/diode transient, cutoff, discharge or timer proof.",
+  "checks": [
+    {
+      "name": "research_not_installed",
+      "passed": true
+    },
+    {
+      "name": "readiness_not_promoted",
+      "passed": true
+    },
+    {
+      "name": "no_part_selected",
+      "passed": true
+    },
+    {
+      "name": "system_limits_remain_unknown",
+      "passed": true
+    },
+    {
+      "name": "conditional_gate_offset",
+      "passed": true
+    },
+    {
+      "name": "conditional_gate_sink_current",
+      "passed": true
+    },
+    {
+      "name": "Q_over_I_is_only_conditional",
+      "passed": true
+    },
+    {
+      "name": "diode_voltage_sensitivity",
+      "passed": true
+    },
+    {
+      "name": "diode_heat_sensitivity",
+      "passed": true
+    },
+    {
+      "name": "examples_not_selected",
+      "passed": true
+    },
+    {
+      "name": "pdf:product/references/electrical-selection/c111356-datasheet.pdf",
+      "passed": true
+    },
+    {
+      "name": "pdf:product/references/electrical-selection/c840103-datasheet.pdf",
+      "passed": true
+    },
+    {
+      "name": "pdf:product/references/electrical-selection/c690091-datasheet.pdf",
+      "passed": true
+    },
+    {
+      "name": "frozen:product/requirements.json",
+      "passed": true
+    },
+    {
+      "name": "frozen:design/pup_cup_recovery/source/design.json",
+      "passed": true
+    },
+    {
+      "name": "frozen:manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step",
+      "passed": true
+    }
+  ],
+  "frozen_sha256": {
+    "product/requirements.json": "1240ce404b134d18295229a12662e12287730ede6d0a4281ebedbc7b9e6bfc20",
+    "design/pup_cup_recovery/source/design.json": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f",
+    "manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0"
+  },
+  "evidence": [
+    {
+      "path": "product/references/electrical-selection/c111356-datasheet.pdf",
+      "sha256": "5a10e6af6b9a214f937ffa3cf5e08cfd5f97075b6d39970aae68edc50ecfe459"
+    },
+    {
+      "path": "product/references/electrical-selection/c840103-datasheet.pdf",
+      "sha256": "aecca0ce8bec40e26479b077b84fc5944f86347fb71acca0abbab69db82bd45b"
+    },
+    {
+      "path": "product/references/electrical-selection/c690091-datasheet.pdf",
+      "sha256": "ce387f16d3075365b5f094881ef16880ff31da96e3daecb69312fc5fa14cffc3"
+    }
+  ],
+  "full_fault_to_inhibit_max_s": null,
+  "item1_closed": false
+}
