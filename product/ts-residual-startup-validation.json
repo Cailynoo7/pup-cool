@@ -1,0 +1,162 @@
+{
+  "status": "conditional_calculation_only",
+  "passed": 25,
+  "total": 25,
+  "checks": [
+    {
+      "name": "common VCHG sub1.5 is below worst settled BQ falling UVLO",
+      "passed": true
+    },
+    {
+      "name": "old47k100k is rejected even without leakage belowPOR",
+      "passed": true
+    },
+    {
+      "name": "conditional belowPOR passive SEL low",
+      "passed": true
+    },
+    {
+      "name": "conditional POR clamp needs less than15uA",
+      "passed": true
+    },
+    {
+      "name": "conditional middle clamp below0.4mA",
+      "passed": true
+    },
+    {
+      "name": "conditional normal clamp below1mA",
+      "passed": true
+    },
+    {
+      "name": "documented0.3V and0.4V clamp levels below VIL",
+      "passed": true
+    },
+    {
+      "name": "conditional RC slope slower than15us per volt",
+      "passed": true
+    },
+    {
+      "name": "settled normal VSUP in supervisor range",
+      "passed": true
+    },
+    {
+      "name": "conditional settled normal SEL high",
+      "passed": true
+    },
+    {
+      "name": "SEL stays below5.5V maximum in model",
+      "passed": true
+    },
+    {
+      "name": "minimum release delay longer than comparator startup",
+      "passed": true
+    },
+    {
+      "name": "conditional100uA equilibrium below1.5V",
+      "passed": true
+    },
+    {
+      "name": "zero-volt inference explicitly false for positive injection",
+      "passed": true
+    },
+    {
+      "name": "item1 and installation remain false",
+      "passed": true
+    },
+    {
+      "name": "all residual evidence gaps remain explicit",
+      "passed": true
+    },
+    {
+      "name": "evidence SHA C2866750",
+      "passed": true
+    },
+    {
+      "name": "evidence SHA C54313",
+      "passed": true
+    },
+    {
+      "name": "evidence SHA C19653",
+      "passed": true
+    },
+    {
+      "name": "evidence SHA C33002",
+      "passed": true
+    },
+    {
+      "name": "frozen product/requirements.json",
+      "passed": true
+    },
+    {
+      "name": "frozen product/contract.json",
+      "passed": true
+    },
+    {
+      "name": "frozen product/electrical-peripheral-networks.json",
+      "passed": true
+    },
+    {
+      "name": "frozen design/pup_cup_recovery/source/design.json",
+      "passed": true
+    },
+    {
+      "name": "frozen manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step",
+      "passed": true
+    }
+  ],
+  "results": {
+    "bq_settled_falling_uvlo_min_v": 2.9000000000000004,
+    "old_sel_at_0_8_no_leak_v": 0.54421768707483,
+    "new_sel_at_0_8_v": [
+      0.26067791140203994,
+      0.4237646302250804
+    ],
+    "belowPOR_low_margin_mv": 26.235369774919636,
+    "POR_clamp_required_ua": 13.764585834333733,
+    "middle_clamp_required_ua": 17.45606242496999,
+    "normal_clamp_required_ua": 64.68495398159263,
+    "ideal_RC_rise_min_us_per_v": 21.368682270044545,
+    "VSUP_settled_min_v": 3.9675,
+    "SEL_settled_min_range_v": [
+      1.5838047191353328,
+      1.8089093247588424
+    ],
+    "startup_release_minus_detector_ms": 11.55,
+    "floating_sensitivity": [
+      {
+        "injection_ua": 0.0,
+        "vchg_upper_v": 0.0
+      },
+      {
+        "injection_ua": 2.0,
+        "vchg_upper_v": 0.020399999999999998
+      },
+      {
+        "injection_ua": 20.0,
+        "vchg_upper_v": 0.20400000000000001
+      },
+      {
+        "injection_ua": 78.0,
+        "vchg_upper_v": 0.7956
+      },
+      {
+        "injection_ua": 100.0,
+        "vchg_upper_v": 1.02
+      }
+    ],
+    "injection_to_reach1_5V_ua": 147.05882352941174,
+    "injection_to_reach2_9V_ua": 284.3137254901961,
+    "bleed_at5_5V_max_ua": 561.2244897959184,
+    "supervisor_RC_initial_input_ma": 3.7414965986394555
+  },
+  "scope_limits": [
+    "No validated injection maxima; all leakage-target dependent results conditional",
+    "No transient simulation; no arbitrary brownout or rearm proof",
+    "BQ UVLO static exclusion is not zero-delay cutoff",
+    "New rails not installed; upstream USB protection and LDO remain unresolved"
+  ],
+  "item1_closed": false,
+  "system_off_upper_ua": null,
+  "full_disable_delay_max_us": null,
+  "physical_validation": false
+}

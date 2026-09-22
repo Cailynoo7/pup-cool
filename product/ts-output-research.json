@@ -6,6 +6,8 @@
   "item1_closed": false,
   "bom_ready": false,
   "baseline": "product/charge-temperature-research.json",
+  "followup": "product/ts-residual-startup-research.json",
+  "followup_note": "Common-input supply and segmented startup clamp candidate supersedes the switched-temperature-rail architecture for further research only. Original hard-VDD0 arithmetic remains conditional; no installed circuit change.",
   "topology": {"value":"33k TS-GND always; TS--10k--S1(TMUX1511)--D1--GND; D1 directly grounded. VDD from switched temperature rail. SEL high permits charge only after valid temperature and supply; not a raw MCU permission.","source":"default"},
   "control_trial": {"value":"47k pullup to temperature rail,100k pulldown to GND; temperature fault and supervisor open-drain clamps on SEL. Assumed total node leakage +/-3uA and asserted clamp <=0.25V are unverified design targets; no low-supply guarantee.","source":"default"},
   "resistor_total_tolerance": {"value":0.02,"source":"default"},

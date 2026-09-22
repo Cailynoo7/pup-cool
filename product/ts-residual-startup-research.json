@@ -1,0 +1,57 @@
+{
+  "date":"2026-09-22",
+  "status":"review_draft_conditional_architecture",
+  "installed":false,"item1_closed":false,"bom_ready":false,
+  "baseline":"product/ts-output-research.json",
+  "scope":{"value":"TS残压、浮供电、启动钳位专项；原目标与Build72不变，不画PCB","source":"user"},
+  "corrections":[
+    {"value":"TMUX1511 p4 explicitly permits signal0..3.6V for VDD<1.5V. The missing fact is quantitative leakage at nonzero residual supply, not absence of any sub1.5V description.","source":"research"},
+    {"value":"TMUX1511 p7/p15 supplies tOFF(VDD) max4us for1us falling supply and200ohm/15pF load, measured to90percent output. It is neither arbitrary-ramp nor complete TS-disabling time.","source":"research"},
+    {"value":"TPS3808 p7 POR condition includes supply rise>=15us/V and15uA RESET load for0.2V. Direct fast USB powering must not silently use this guarantee.","source":"research"}
+  ],
+  "architecture":{"value":"VCHG is a single net after future whole-USB current limit and OVP, shared directly by BQ24074 IN and TMUX1511 VDD. No diode, switch or RC allowed between those two pins. VCHG also feeds a dedicated temperature LDO (not SYS/RUN logic rail). Separate VCHG--1.5k--VSUP with100nF GND supplies TPS3808; VCHG--10k--GND provides bleed. TS33k andTS--10k--S1/D1-GND retained. VSUP--75k--SEL--56k--GND; TPS3808 RESET clamps SEL. TPS3700 OUTA/OUTB wired-OR to supervisor MR; SENSE monitors VTEMP using existing54.2k/10k divider. CT open. No MCU, BAT or SYS pullup on this island; leave CE startup policy unresolved, do not tie CE low.","source":"default"},
+  "calculation_inputs":{
+    "passive_error":{"value":0.02,"source":"default"},
+    "rc_resistor_ohm":{"value":1500,"source":"default"},
+    "rc_cap_effective_f":{"value":[8e-8,1.2e-7],"source":"default"},
+    "sel_up_ohm":{"value":75000,"source":"default"},"sel_down_ohm":{"value":56000,"source":"default"},
+    "sel_total_leak_abs_a":{"value":0.0000023,"source":"default","note":"Unverified full-bias total injection/withdrawal target, including receiver, supervisor and board; not extension of endpoint specs or assumption of zero below-POR RESET current."},
+    "vsup_positive_injection_max_a":{"value":0.0000023,"source":"default","note":"Separate unverified total into VSUP, including SENSE and retained VTEMP; do not equate automatically to SEL leakage."},
+    "vsup_load_max_a":{"value":0.00025,"source":"default","note":"Unverified rail load ceiling covering IC, MR internal pullup and SEL network."},
+    "vchg_settled_enable_range_v":{"value":[4.35,5.5],"source":"default","note":"Calculation window, not a changed charging input requirement. Availability below4.35V remains unresolved."},
+    "vchg_bleed_ohm":{"value":10000,"source":"default"},
+    "vchg_external_injection_sweep_a":{"value":[0,0.000002,0.00002,0.000078,0.0001],"source":"default","note":"Sensitivity points only, not actual BAT-to-IN or TS-to-VDD leakage maxima."}
+  },
+  "evidence":[
+    {"code":"C2866750","path":"product/references/electrical-selection/c2866750-datasheet.pdf","sha256":"7499161beb70b7fcd069bdff2c05a69106508ed535b41aace7f1dbda5b99610e","pages":[4,6,7,15,21,24]},
+    {"code":"C54313","path":"product/references/electrical-selection/c54313-datasheet.pdf","sha256":"43e87bbb1254f71b16b0f972923f3b101aed7049b89207bf5b7e1213b1c99856","pages":[12,18,19]},
+    {"code":"C19653","path":"product/references/electrical-selection/c19653-datasheet.pdf","sha256":"508cd6b5f24c9f2587e6f005d2ff63287d0434f84c425061e8f63eda167fae06","pages":[7,8,11,12,14]},
+    {"code":"C33002","path":"product/references/electrical-selection/c33002-datasheet.pdf","sha256":"93d2b46073af734474ecd540ca636d750c98fdb7c11a158cee27b926d5bdf3bb","pages":[6,12]}
+  ],
+  "items":[
+    {"mpn":"TMUX1511PWR","lcsc_code":"C2866750","quantity_selected":0,"status":"retained_research_candidate_new_supply_connection","image_url":"https://alimg.szlcsc.com/upload/public/product/source/20230105/8FF6D69ECDEDBC875A3D5928010C3518.jpg"},
+    {"mpn":"TPS3808G01DBVR","lcsc_code":"C19653","quantity_selected":0,"status":"retained_research_candidate_RC_supply_and_MR_interlock","product_url":"https://item.szlcsc.com/20362.html","image_url":"https://alimg.szlcsc.com/upload/public/product/source/20221228/CAF1B424E7BDDDB7FED78634F704CCB2.jpg","supplier_note":"Exact TI identity rechecked2026-09-22; catalog20us reset-time summary must not replace datasheet12..28ms CT-open delay."},
+    {"mpn":"TPS3700DDCR","lcsc_code":"C33002","quantity_selected":0,"status":"existing_temperature_detector_research_candidate"},
+    {"role":"dedicated_temperature_LDO","quantity_selected":0,"status":"unresolved_implementation","candidate_family":"TPS7A0228","note":"Existing MCU LDO remains unchanged. Any dedicated part must resolve EN, startup, output discharge, retained charge and reverse current. No new exact order code selected."}
+  ],
+  "state_cases":[
+    {"state":"settled shared VCHG0..1.5V","result":"Static charging exclusion: BQ worst descending UVLO3.2-0.3=2.9V, provided common-node equality. No claim of switch leakage or instantaneous UVLO response."},
+    {"state":"VCHG charge-capable; VSUP0..0.8V","result":"Conditional75k/56k passive low under specified leakage target; supervisor output is undefined, so its below-POR contribution must be bounded."},
+    {"state":"VSUP0.8..1.3V","result":"Conditional required sink below15uA atVOL0.2V; POR/ramp conditions must hold."},
+    {"state":"VSUP1.3..1.8V","result":"Asserted RESET VOL<=0.3V within documented load; low-voltage functional mode still required."},
+    {"state":"VSUP>=1.8V while SENSE low or MR low","result":"Asserted RESET VOL<=0.4V vs TMUX VIL0.45V; no guaranteed max assertion delay."},
+    {"state":"normal startup/recovery with continuous valid VTEMP","result":"CT-open min12ms exceeds detector450us by11.55ms; static/delay design margin only, not proof for glitches, retained charge or arbitrary brownout."},
+    {"state":"VCHG floating from BAT/TS/control leakage","result":"10k bleed gives finite conditional equilibrium, not zero voltage or zero battery drain. Injection maxima unknown."},
+    {"state":"fast fall or brownout restart","result":"No full max response; retained VSUP/VTEMP and timer rearming unresolved."},
+    {"state":"shared supply wire opens only at TMUX VDD","result":"Common-node assumption broken; not independently single-fault tolerant."}
+  ],
+  "risks":[
+    {"id":"shared_input_protection","status":"open","action":"Whole USB limit must include all added branches and inrush; VCHG maximum including overshoot<=5.5V. BQ24074 internal OVP10.2..10.8V does not protect5.5V TMUX. Item2 prerequisite not solved here."},
+    {"id":"injection_bounds","status":"open","action":"Obtain full-bias SEL/VSUP/VCHG injection limits including below-POR RESET, SENSE into dead supervisor, comparator MR interface and LDO reverse path; endpoint specs not enough for assumed2.3uA."},
+    {"id":"startup_transient","status":"open","action":"Validate parasitic feedthrough and chosen capacitor effective range. RC ideal derivative alone does not certify actual hot-plug/ESD edges."},
+    {"id":"retained_rail_rearm","status":"open","action":"Bound VTEMP/VSUP discharge and detect short dips; add qualified rearm control if RESET timer can remain released while detector restarts."},
+    {"id":"max_delay","status":"open","action":"Bound SENSE/MR falling delay, BQ UVLO response and TS deglitch; no typical value may become maximum."},
+    {"id":"off_and_charge_budget","status":"open","action":"System off maximum remains null; USB total100mA unchanged; input validity below4.35V and final current/timer compatibility retained."}
+  ],
+  "not_performed":["PCB","CAD","ERC","SPICE","bench tests","manufacturer contact"]
+}
