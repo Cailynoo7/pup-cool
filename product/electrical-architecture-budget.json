@@ -1,0 +1,147 @@
+{
+  "status": "draft",
+  "review_status": "engineering_proposal_not_validated",
+  "scope": {
+    "value": "Architecture only; preserve Build72; no PCB",
+    "source": "user"
+  },
+  "not_a_procurement_bom": true,
+  "proposals": {
+    "fan_supply_v": {
+      "value": 5,
+      "source": "default"
+    },
+    "logic_supply_v": {
+      "value": 2.8,
+      "source": "default"
+    },
+    "initial_charge_current_ma": {
+      "value": 100,
+      "source": "default"
+    },
+    "usb_total_input_limit_ma": {
+      "value": 100,
+      "source": "default"
+    },
+    "usb_present_fan_enabled": {
+      "value": false,
+      "source": "default"
+    },
+    "boost_efficiency": {
+      "value": 0.85,
+      "source": "default"
+    },
+    "usable_energy_fraction": {
+      "value": 0.8,
+      "source": "default"
+    },
+    "control_battery_side_w": {
+      "value": 0.015,
+      "source": "default"
+    },
+    "off_current_target_ua": {
+      "value": 20,
+      "source": "default"
+    }
+  },
+  "nominal_energy_wh": 1.4800000000000002,
+  "usable_energy_wh": 1.1840000000000002,
+  "budget": [
+    {
+      "scenario": "datasheet_typical_not_mid_speed",
+      "fan_power_w": 0.4,
+      "battery_power_w": 0.4855882352941177,
+      "battery_current_at_3v3_a": 0.1471479500891266,
+      "runtime_h": 2.438279830405815
+    },
+    {
+      "scenario": "datasheet_max_average_not_peak",
+      "fan_power_w": 0.75,
+      "battery_power_w": 0.8973529411764706,
+      "battery_current_at_3v3_a": 0.27192513368983956,
+      "runtime_h": 1.319436250409702
+    },
+    {
+      "scenario": "transient_placeholder",
+      "fan_power_w": 1.25,
+      "battery_power_w": 1.4855882352941177,
+      "battery_current_at_3v3_a": 0.4501782531194296,
+      "runtime_h": null
+    }
+  ],
+  "unresolved_roles": [
+    {
+      "id": "usb_input_protection",
+      "status": "unselected",
+      "owner": "hardware_selection",
+      "closure": "Exact identity, ratings, interfaces and package fit verified"
+    },
+    {
+      "id": "charger_power_path",
+      "status": "unselected",
+      "owner": "hardware_selection",
+      "closure": "Exact identity, ratings, interfaces and package fit verified"
+    },
+    {
+      "id": "fan_5v_converter",
+      "status": "unselected",
+      "owner": "hardware_selection",
+      "closure": "Exact identity, ratings, interfaces and package fit verified"
+    },
+    {
+      "id": "fan_hardware_inhibit",
+      "status": "unselected",
+      "owner": "hardware_selection",
+      "closure": "Exact identity, ratings, interfaces and package fit verified"
+    },
+    {
+      "id": "logic_2v8_regulator",
+      "status": "unselected",
+      "owner": "hardware_selection",
+      "closure": "Exact identity, ratings, interfaces and package fit verified"
+    },
+    {
+      "id": "mcu",
+      "status": "unselected",
+      "owner": "hardware_selection",
+      "closure": "Exact identity, ratings, interfaces and package fit verified"
+    },
+    {
+      "id": "pwm_fg_interface",
+      "status": "unselected",
+      "owner": "hardware_selection",
+      "closure": "Exact identity, ratings, interfaces and package fit verified"
+    },
+    {
+      "id": "voltage_temperature_sensing",
+      "status": "unselected",
+      "owner": "hardware_selection",
+      "closure": "Exact identity, ratings, interfaces and package fit verified"
+    },
+    {
+      "id": "wiring",
+      "status": "unselected",
+      "owner": "hardware_selection",
+      "closure": "Exact identity, ratings, interfaces and package fit verified"
+    },
+    {
+      "id": "passives_test_points",
+      "status": "unselected",
+      "owner": "hardware_selection",
+      "closure": "Exact identity, ratings, interfaces and package fit verified"
+    }
+  ],
+  "risks": [
+    "Startup current unknown; 250mA output scenario is not measured",
+    "NTC integration and PCB fit unverified",
+    "Charging current and behavior are proposals, existing constraints unchanged",
+    "No safety or runtime validation performed"
+  ],
+  "source_hashes": {
+    "product/requirements.json": "1240ce404b134d18295229a12662e12287730ede6d0a4281ebedbc7b9e6bfc20",
+    "product/bom.json": "fee4fed194a9511ddc2b4d1e22bbb76eb03291f3bf912a062f6ad56994aa32ba",
+    "product/constraints.json": "5e2cf9c2c883b3a7afa71cd6aeeb3b4be8ea4a2f83ac555aabdaaef9c551cc83",
+    "design/pup_cup_recovery/source/design.json": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f",
+    "manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0"
+  }
+}
