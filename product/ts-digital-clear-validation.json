@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "scope": "Conditional arithmetic, ideal logical state model and frozen file hashes only; no physical short-pulse, clock, current-off or system safety proof.",
+  "checks": [
+    {
+      "name": "research_not_installed",
+      "passed": true
+    },
+    {
+      "name": "readiness_not_promoted",
+      "passed": true
+    },
+    {
+      "name": "actual_inhibit_max_remains_unknown",
+      "passed": true
+    },
+    {
+      "name": "seven_not_eight_intervals",
+      "passed": true
+    },
+    {
+      "name": "conditional_startup_margin",
+      "passed": true
+    },
+    {
+      "name": "all_256_prior_states_require_eight_new_edges_after_ideal_clear",
+      "passed": true
+    },
+    {
+      "name": "repeated_ideal_clear_does_not_accumulate_progress",
+      "passed": true
+    },
+    {
+      "name": "frozen:product/requirements.json",
+      "passed": true
+    },
+    {
+      "name": "frozen:design/pup_cup_recovery/source/design.json",
+      "passed": true
+    },
+    {
+      "name": "frozen:manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step",
+      "passed": true
+    },
+    {
+      "name": "pdf:c581054",
+      "passed": true
+    },
+    {
+      "name": "pdf:c2877173",
+      "passed": true
+    },
+    {
+      "name": "pdf:c581011",
+      "passed": true
+    }
+  ],
+  "passed": 13,
+  "total": 13,
+  "evidence_sha256": {
+    "c581054": "ddc7413e4b6e837f61345fcd8aef33f5656875c20ec4a9ca86229b0c186ca9cf",
+    "c2877173": "9ba3414cea81045ddd17349babd42f8b44f5ed65d096ece868f3b014bb3e3f67",
+    "c581011": "9aa2fb09f6933a8a1951cbd515ff7d55ba2d09b600f6ff1fbb142ad595556ce2"
+  },
+  "frozen_sha256": {
+    "product/requirements.json": "1240ce404b134d18295229a12662e12287730ede6d0a4281ebedbc7b9e6bfc20",
+    "design/pup_cup_recovery/source/design.json": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f",
+    "manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0"
+  },
+  "actual_charge_inhibit_max_s": null,
+  "item1_closed": false
+}

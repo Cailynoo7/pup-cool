@@ -1,0 +1,34 @@
+{
+  "date":"2026-09-22",
+  "status":"conditional_digital_architecture_not_qualified",
+  "installed":false,"item1_closed":false,"bom_ready":false,
+  "scope":{"value":"继续第1项；落实清除与从零计时并核对实际禁充最大响应，原目标和Build72不变，不画PCB","source":"user"},
+  "baseline":"product/ts-rearm-research.json",
+  "decision":{"value":"Advance asynchronous whole-register clear plus fresh shift qualification as a research candidate. Do not install or treat as a finished circuit. Reject LTC6994-1 as standalone safety qualification.","source":"default"},
+  "items":[
+    {"mpn":"SN74HCS164PWR","lcsc_code":"C2877173","quantity_selected":0,"status":"conditional_clear_and_fresh_state_candidate","product_url":"https://item.szlcsc.com/3085785.html","image_url":null,"evidence_pages":[3,5,6,12,14,15,16],"facts":"CLR low asynchronously resets all outputs. At VCC=2V, CL=50pF, -40..125C: CLR low minimum12ns, CLR inactive setup9ns, CLR-to-Q tPHL maximum42ns. At4.5V max18ns and6V max15ns. These are table conditions, not interpolated guarantees over the intended reserve rail."},
+    {"mpn":"LTC6994IS6-1#TRMPBF","lcsc_code":"C581054","quantity_selected":0,"status":"rejected_as_standalone","product_url":"https://item.szlcsc.com/608831.html","image_url":"https://alimg.szlcsc.com/upload/public/product/source/20230915/C767961F3D218C48958EF28876B296E9.jpg","evidence_pages":[3,4,5,13,14,15,16,17],"facts":"Normal retrigger behavior does not solve startup: p16 OUT follows IN at completion of startup without the programmed delay. Non-delayed propagation on p5 has typical values only. Cannot prove bounded clear plus fresh cold-start delay."},
+    {"mpn":"LTC6900IS5#TRMPBF","lcsc_code":"C581011","quantity_selected":0,"status":"clock_not_qualified","product_url":"https://item.szlcsc.com/608788.html","image_url":"https://alimg.szlcsc.com/upload/public/product/source/20231113/4B1E52FD2C0FE8FD2A013727BBA68606.jpg","evidence_pages":[2,3,5,6],"facts":"2.7..5.5V supply does not cover existing2.5..2.9V temperature rail. Frequency accuracy cannot alone establish a hard shortest individual period through startup/jitter. Independent qualified rail/clock is unresolved; not selected."}
+  ],
+  "candidate_connections":{"source":"default","value":["New isolated control rail powers register and qualified clock; do not assume existing MCU rail is always valid.","SN74HCS164 VCC pin14, GND pin7; local bypass. A pin1 and B pin2 tied to control VCC so every qualified rising CLK pin8 shifts a one.","Active-low CLR pin9 held low by every qualified power-validity fault and startup inhibit; final permission QH pin13. CLR must clear all eight stages, not only final output.","Fault assertion is asynchronous and dominant. Release requires explicit clock-safe release implementation; naked supervisor output release near CLK is not qualified.","QH is a proposed logical permit only, not direct approval to replace the existing SEL/POR network. Its fail-low interface, loading, backfeed, voltage limits and control-rail collapse remain open.","Thermal pause remains via TS; do not cycle CE for routine thermal control. Clear startup/rail-validity state independently of a possibly unstarted detector's good indication."]},
+  "conditional_timing":{"source":"default","stages":8,"clock_frequency_max_hz_target":5000,"minimum_full_intervals":7,"fresh_delay_min_s_if_clock_release_valid":0.0014,"detector_startup_max_s":0.00045,"margin_s":0.00095,"note":"First rising edge can occur immediately after release; never claim8/f maximum-frequency lower bound. Requires qualified clear pulse, release setup, no extra clock edges, guaranteed minimum periods and valid supply. Target frequency is not an established LTC6900 guarantee."},
+  "inhibit_paths":[
+    {"path":"fault -> logical clear -> TMUX off -> TS voltage -> BQ charge current inhibited","maximum_s":null,"blocking":"BQ24074 p13 tDGL(TS)=50ms typical only, MAX blank. TS capacitance/leakage and switch residual-supply behavior also unqualified. A42ns logic propagation is not battery-current shutdown."},
+    {"path":"fault -> CE high -> BQ charge current inhibited","maximum_s":null,"blocking":"Reviewed BQ control specifications do not provide CE-to-current-off maximum. p27 CE cycling resets safety timers; no thermal-pause substitution."},
+    {"path":"fault -> disconnect BQ IN","maximum_s":null,"blocking":"No selected isolation/discharge circuit. A load-switch output edge is not charge-current extinction: input capacitor energy, reverse feeds and BQ UVLO dynamic delay require bounds. Do not assume SYS fan disconnect interrupts charging."}
+  ],
+  "risks":[
+    {"id":"effective_inhibit_max","owner":"manufacturer_evidence_or_output_architecture","status":"open","closure":"Obtain guaranteed TS/CE-to-charge-current-inhibit maximum under stated conditions or qualify independent series charge interruption, including stored energy and timer/power-path effects."},
+    {"id":"clock_safe_release","owner":"engineering","status":"open","closure":"Concrete reset-release and clock topology meeting setup/pulse widths at all corners. Two-flop synchronizer alone provides probabilistic metastability mitigation, not arbitrary deterministic zero-failure guarantee."},
+    {"id":"reserve_and_startup","owner":"engineering","status":"open","closure":"Retain prior reverse-isolation, early detection, full-chain hold-up, cold-start clamp, repeated-dip recharge and rail-fall conditions; new register is not a substitute."},
+    {"id":"logic_corner_and_clock","owner":"engineering","status":"open","closure":"Qualify timing across actual VCC, load, logic thresholds and clock minimum individual period; table endpoint values not blindly interpolated."},
+    {"id":"system_budget","owner":"engineering","status":"open","closure":"USB total/inrush<=100mA and released-button off<=20uA. Added clock/control must not become unbudgeted battery always-on current."},
+    {"id":"alternate_supply","owner":"engineering","status":"open","closure":"No qualified alternate clear/clock circuit selected; supplier identity does not establish circuit safety."}
+  ],
+  "manufacturer_questions":[
+    "BQ24074: specify guaranteed maximum time from TS crossing cold fault threshold to defined inhibited BAT charge current, across VIN/VBAT/temperature, with TS and BAT capacitance conditions; is50ms only characterization?",
+    "BQ24074: specify CE-high to BAT charge-current-off maximum and timer behavior under short and repeated CE pulses; existing datasheet logic thresholds are not delay guarantees.",
+    "SN74HCS164: confirm CLR propagation, pulse width and release setup bounds over proposed continuously varying control rail and load, rather than only2/4.5/6V table points."
+  ],
+  "not_performed":["manufacturer contact","PCB","CAD","installed network change","BOM change","SPICE","bench testing"]
+}
