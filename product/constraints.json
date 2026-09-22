@@ -193,7 +193,7 @@
       },
       "location": "lowest_butt_surface",
       "input": "5V, source capability >=1A",
-      "default_charge_current_a": 0.4,
+      "default_charge_current_a": 0.1,
       "current_cad_status": "Build486 TYPE-C-31-M-12 body, dielectric insert and tongue modeled; original 9.2×3.6 mm cutout retained; static fit and 0/8/16/24/32 mm board-assembly extraction verified"
     },
     "mechanical_contract": {
@@ -275,7 +275,7 @@
         "note": "local cutouts preserve the frozen PCB center, thickness and guide interfaces"
       }
     },
-    "charging_operation": "PCB阶段验证边充边用；验证前原型默认充电时风机停止"
+    "charging_operation": "USB存在即硬件停风；拔线不自动恢复，禁止边充边用；本次电气草案尚未实现和测试。"
   },
   "materials": {
     "prototype_shell": "PETG or ABS/ASA, 2.0-2.4 mm walls",
@@ -304,7 +304,7 @@
     },
     {
       "id": "battery_thermal",
-      "mitigation": "0.4 A maximum charge current, soft-pouch compression protection, and temperature validation inside closed shell"
+      "mitigation": "电池额定最大400mA；本版充电设置约100mA且USB100限流；10–40°C温度窗口电路仍待闭合，不能宣称已提供该保护。软包不挤压，需封壳热验证。"
     },
     {
       "id": "selected_edge_component_substitution",
@@ -374,7 +374,7 @@
       ]
     }
   },
-  "requirements_digest": "9f664b8e635c00e6b67c4c5466a08200ec7460346e56b945c104b0bde18f9a23",
+  "requirements_digest": "a901a252a2635aea3c060d3ae5c0d9ab492bf86d66cb563d8efceb9932aa89a4",
   "electronics_cavity_build313": {
     "source": "user",
     "design_id": "pup_cup_cooler",
@@ -818,5 +818,281 @@
       "review": "reviewed",
       "full_assembly_interference_pairs": 0
     }
+  },
+  "electrical": {
+    "status": "core_selected_not_schematic_or_pcb_ready",
+    "report": "product/electrical-selection-review.md",
+    "selection": "product/component-selection.json",
+    "scope": {
+      "value": "只做电气选型/BOM/约束；Build72不变、暂不画PCB",
+      "source": "user"
+    },
+    "frozen_cad": {
+      "design_id": "pup_cup_recovery",
+      "build_number": 72,
+      "source_sha256": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f",
+      "step_sha256": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0"
+    },
+    "source_note": "其他Build306/453/486/495字段是历史机械记录；本次未重验或据此修改CAD。",
+    "power": {
+      "path": {
+        "value": "USB5V→输入保护/限流→BQ24074→SYS；SYS→TPS7A0228逻辑；SYS→TPS61023→风机",
+        "source": "default"
+      },
+      "system_usb_voltage_v": {
+        "value": [
+          4.3,
+          4.5
+        ],
+        "source": "research"
+      },
+      "logic_voltage_v": {
+        "value": 2.8,
+        "source": "default"
+      },
+      "fan_voltage_target_v": {
+        "value": 5,
+        "source": "default"
+      },
+      "usb_total_current_max_a": {
+        "value": 0.1,
+        "source": "default"
+      },
+      "usb_total_current_compliance": "not_proven_bypass_current_unbudgeted",
+      "charger_mode": {
+        "value": "USB100: EN1=EN2=GND",
+        "source": "default"
+      },
+      "charger_input_limit_min_typ_max_ma": {
+        "value": [
+          90,
+          95,
+          100
+        ],
+        "source": "research"
+      },
+      "charge_nominal_ma": {
+        "value": 100,
+        "source": "default"
+      },
+      "charge_current_note": "设定不是电池实得电流，受SYS负载、DPPM、温度及输入限流影响",
+      "battery_charge_rating_max_ma": {
+        "value": 400,
+        "source": "research"
+      },
+      "battery_continuous_discharge_rating_ma": {
+        "value": 600,
+        "source": "research"
+      }
+    },
+    "charger_peripheral_specifications": {
+      "status": "values_proposed_exact_passive_skus_not_selected",
+      "ISET_ohm": 8870,
+      "ISET_tolerance_percent": 1,
+      "ITERM_ohm": 8870,
+      "ITERM_tolerance_percent": 1,
+      "TMR_ohm": 68100,
+      "TMR_tolerance_percent": 1,
+      "USB100_ITERM_factor_min_typ_max": [
+        0.008,
+        0.01,
+        0.012
+      ],
+      "nominal_fast_timer_hours": 9.079999999999998,
+      "disable_charge_default": true,
+      "temperature_window_c": {
+        "value": [
+          10,
+          40
+        ],
+        "source": "default"
+      },
+      "temperature_window_status": "requires_additional_control_not_achievable_by_selected_NTC_plus_passive_TS_series_parallel_network",
+      "ntc_open_or_short_behavior_required": "charge inhibited; not yet validated"
+    },
+    "boost_peripheral_specifications": {
+      "status": "not_frozen",
+      "inductance_nominal_uh": 1,
+      "allowed_effective_inductance_uh": [
+        0.37,
+        2.9
+      ],
+      "calculation_derating_percent": 30,
+      "input_cap_nominal_uf": 10,
+      "output_cap_nominal_uf_each": 22,
+      "output_cap_quantity": 2,
+      "feedback_upper_ohm": 732000,
+      "feedback_lower_ohm": 100000,
+      "feedback_resistor_tolerance_percent": 1,
+      "voltage_nominal_pwm_v": 4.9504,
+      "voltage_nominal_pfm_v": 5.00032,
+      "dc_bias_effective_capacitance_check_required": true,
+      "inductor_selection": "C161082 evaluated, NOT selected; fault current coordination incomplete"
+    },
+    "hardware_interlock": {
+      "UV_detector": "TPS3839G33 on protected BAT, not SYS; push-pull output into U6 only",
+      "UV_threshold_nominal_v": {
+        "value": 3.08,
+        "source": "research"
+      },
+      "USB_detector": "Q2 raw VBUS sense produces USB_ABSENT at 2.8V; bias values pending; not PGOOD-only",
+      "permit": "UV_OK & USB_ABSENT & MCU_RUN_ALLOW -> U7 /CLR",
+      "latch": "U7 D and /PRE high; Q -> TPS61023 EN; CLK only a new explicit start pulse; /Q unused",
+      "defaults": "MCU_RUN_ALLOW, CLK and boost EN externally pulled low; /PRE must never float",
+      "reset_usb_uv_stop": true,
+      "usb_removal_automatic_restart": false,
+      "undervoltage_rebound_automatic_restart": false,
+      "schematic_and_power_sequence_verified": false
+    },
+    "firmware": {
+      "pwm_hz": {
+        "value": 25000,
+        "source": "default"
+      },
+      "fan_active_duty_percent": {
+        "value": [
+          40,
+          65,
+          100
+        ],
+        "source": "default"
+      },
+      "startup_duty_percent": {
+        "value": 100,
+        "source": "default"
+      },
+      "startup_time_ms": {
+        "value": 300,
+        "source": "default"
+      },
+      "long_press_s": {
+        "value": 1.5,
+        "source": "default"
+      },
+      "fg_loss_lockout_s": {
+        "value": 1,
+        "source": "default"
+      },
+      "software_uv_stop_v": {
+        "value": 3.3,
+        "source": "default"
+      },
+      "software_uv_delay_s": {
+        "value": 1,
+        "source": "default"
+      },
+      "restart_eligibility_v": {
+        "value": 3.5,
+        "source": "default"
+      },
+      "restart_requires_button": true,
+      "adc_fg_pwm_swd_pin_assignment": "not_frozen",
+      "no_new_led_or_shell_opening": true
+    },
+    "standby": {
+      "target_ua": {
+        "value": 20,
+        "source": "default"
+      },
+      "status": "not_guaranteed_with_selected_LVC_parts",
+      "two_logic_ic_maximum_static_sum_ua": 20,
+      "charger_battery_sleep_max_ua": 6.5,
+      "other_loads_not_yet_added": [
+        "MCU",
+        "LDO",
+        "supervisor",
+        "bias",
+        "measurement",
+        "leakage"
+      ],
+      "battery_self_discharge_excluded_from_target": true
+    },
+    "protection": {
+      "cc_esd": "TPD2E2U06DCKR",
+      "vbus_esd": "TPD1E10B06DPYR",
+      "esd_is_not_sustained_ovp": true,
+      "pack_protection_retained": true,
+      "input_fault_protection_status": "not_frozen",
+      "fan_rail_ovp_single_fault_guaranteed": false
+    },
+    "layout_handoff": {
+      "max_board_outline_mm": [
+        36,
+        16
+      ],
+      "board_thickness_mm": 1.6,
+      "populated_envelope_mm": [
+        36,
+        16,
+        5.5
+      ],
+      "button_notch_width_mm": 6.5,
+      "existing_connector_and_switch_placements": "unchanged; actual routing and fit not evaluated",
+      "thermal": "charger exposed pad to GND copper with vias; check temperature rise and battery separation",
+      "boost": "minimum switching loops; feedback away from SW; local bypass",
+      "test_points": [
+        "BAT",
+        "SYS",
+        "2V8",
+        "5V_FAN",
+        "EN",
+        "PWM",
+        "FG",
+        "SWDIO",
+        "SWCLK",
+        "GND"
+      ],
+      "new_ntc_fit_verified": false
+    },
+    "unresolved_items": [
+      {
+        "id": "temperature_window",
+        "role": "battery_ntc",
+        "owner": "electrical_design",
+        "description": "10–40°C不能用BQ24074原生TS及被动串并联网络直接保证；需独立窗口电路或失效默认禁充的温度控制方案及全容差核算。",
+        "design_critical": true
+      },
+      {
+        "id": "boost_fault_current",
+        "role": "fan_boost",
+        "owner": "electrical_design",
+        "description": "电感及输入短路/过流协调未冻结。DFE201610E-1R0M=P2的3.6A饱和电流不足以据此覆盖TPS61023谷值限流及纹波；不列为已选BOM。",
+        "design_critical": true
+      },
+      {
+        "id": "standby_current",
+        "role": "run_latch",
+        "owner": "electrical_design",
+        "description": "20uA关机目标保留；两颗LVC逻辑的最大静态电流已合计20uA，尚未包含充电器/MCU/分压等，现有方案不能保证目标。",
+        "design_critical": true
+      },
+      {
+        "id": "supporting_passives",
+        "role": "control_and_power",
+        "owner": "electrical_design",
+        "description": "充电设置、反馈、去耦、偏置及测量网络已列功能约束，但完整外围精确料号/数量和MCU引脚分配尚未冻结。",
+        "design_critical": true
+      },
+      {
+        "id": "usb_total_current",
+        "role": "input_protection",
+        "owner": "electrical_design",
+        "design_critical": true,
+        "description": "BQ24074 USB100最大100mA只包含芯片主路径；原始VBUS检测/ESD等旁路需计入整机≤100mA总预算，并冻结输入限流/持续过压故障处理。"
+      }
+    ],
+    "supplier_stock_and_price_are_advisory": true,
+    "validation_pending": [
+      "electrical closure items",
+      "exact PCB footprint and pinout mapping",
+      "PCB fit and routing",
+      "NTC open/short and temperature corners",
+      "input fault and total current",
+      "UV/USB rebound lockout and MCU reset",
+      "fan startup and blocked rotor",
+      "5V overshoot and discharge",
+      "standby current",
+      "closed-shell thermal testing"
+    ]
   }
 }

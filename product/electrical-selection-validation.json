@@ -1,0 +1,354 @@
+{
+  "date": "2026-09-22",
+  "status": "document_checks_passed_electrical_design_not_ready",
+  "checks": [
+    {
+      "check": "requirements digests synchronized",
+      "passed": true
+    },
+    {
+      "check": "BOM draft not ready",
+      "passed": true
+    },
+    {
+      "check": "unique BOM ids",
+      "passed": true
+    },
+    {
+      "check": "identity fan",
+      "passed": true
+    },
+    {
+      "check": "identity battery",
+      "passed": true
+    },
+    {
+      "check": "identity control_board",
+      "passed": true
+    },
+    {
+      "check": "identity usb_c_receptacle",
+      "passed": true
+    },
+    {
+      "check": "identity user_switch",
+      "passed": true
+    },
+    {
+      "check": "identity battery_connector",
+      "passed": true
+    },
+    {
+      "check": "identity grip_pads",
+      "passed": true
+    },
+    {
+      "check": "identity button_cap",
+      "passed": true
+    },
+    {
+      "check": "identity charger",
+      "passed": true
+    },
+    {
+      "check": "identity fan_boost",
+      "passed": true
+    },
+    {
+      "check": "identity mcu",
+      "passed": true
+    },
+    {
+      "check": "identity logic_ldo",
+      "passed": true
+    },
+    {
+      "check": "identity battery_supervisor",
+      "passed": true
+    },
+    {
+      "check": "identity safety_and",
+      "passed": true
+    },
+    {
+      "check": "identity run_latch",
+      "passed": true
+    },
+    {
+      "check": "identity cc_esd",
+      "passed": true
+    },
+    {
+      "check": "identity vbus_esd",
+      "passed": true
+    },
+    {
+      "check": "identity signal_npn",
+      "passed": true
+    },
+    {
+      "check": "identity battery_ntc",
+      "passed": true
+    },
+    {
+      "check": "11 core rows / 12 instances",
+      "passed": true
+    },
+    {
+      "check": "BOM mirrored charger",
+      "passed": true
+    },
+    {
+      "check": "evidence hash charger",
+      "passed": true
+    },
+    {
+      "check": "supplier fields charger",
+      "passed": true
+    },
+    {
+      "check": "BOM mirrored fan_boost",
+      "passed": true
+    },
+    {
+      "check": "evidence hash fan_boost",
+      "passed": true
+    },
+    {
+      "check": "supplier fields fan_boost",
+      "passed": true
+    },
+    {
+      "check": "BOM mirrored mcu",
+      "passed": true
+    },
+    {
+      "check": "evidence hash mcu",
+      "passed": true
+    },
+    {
+      "check": "supplier fields mcu",
+      "passed": true
+    },
+    {
+      "check": "BOM mirrored logic_ldo",
+      "passed": true
+    },
+    {
+      "check": "evidence hash logic_ldo",
+      "passed": true
+    },
+    {
+      "check": "supplier fields logic_ldo",
+      "passed": true
+    },
+    {
+      "check": "BOM mirrored battery_supervisor",
+      "passed": true
+    },
+    {
+      "check": "evidence hash battery_supervisor",
+      "passed": true
+    },
+    {
+      "check": "supplier fields battery_supervisor",
+      "passed": true
+    },
+    {
+      "check": "BOM mirrored safety_and",
+      "passed": true
+    },
+    {
+      "check": "evidence hash safety_and",
+      "passed": true
+    },
+    {
+      "check": "supplier fields safety_and",
+      "passed": true
+    },
+    {
+      "check": "BOM mirrored run_latch",
+      "passed": true
+    },
+    {
+      "check": "evidence hash run_latch",
+      "passed": true
+    },
+    {
+      "check": "supplier fields run_latch",
+      "passed": true
+    },
+    {
+      "check": "BOM mirrored cc_esd",
+      "passed": true
+    },
+    {
+      "check": "evidence hash cc_esd",
+      "passed": true
+    },
+    {
+      "check": "supplier fields cc_esd",
+      "passed": true
+    },
+    {
+      "check": "BOM mirrored vbus_esd",
+      "passed": true
+    },
+    {
+      "check": "evidence hash vbus_esd",
+      "passed": true
+    },
+    {
+      "check": "supplier fields vbus_esd",
+      "passed": true
+    },
+    {
+      "check": "BOM mirrored signal_npn",
+      "passed": true
+    },
+    {
+      "check": "evidence hash signal_npn",
+      "passed": true
+    },
+    {
+      "check": "supplier fields signal_npn",
+      "passed": true
+    },
+    {
+      "check": "BOM mirrored battery_ntc",
+      "passed": true
+    },
+    {
+      "check": "evidence hash battery_ntc",
+      "passed": true
+    },
+    {
+      "check": "supplier fields battery_ntc",
+      "passed": true
+    },
+    {
+      "check": "old identity and quantity retained fan",
+      "passed": true
+    },
+    {
+      "check": "old identity and quantity retained battery",
+      "passed": true
+    },
+    {
+      "check": "old identity and quantity retained control_board",
+      "passed": true
+    },
+    {
+      "check": "old identity and quantity retained usb_c_receptacle",
+      "passed": true
+    },
+    {
+      "check": "old identity and quantity retained user_switch",
+      "passed": true
+    },
+    {
+      "check": "old identity and quantity retained battery_connector",
+      "passed": true
+    },
+    {
+      "check": "old identity and quantity retained grip_pads",
+      "passed": true
+    },
+    {
+      "check": "old identity and quantity retained button_cap",
+      "passed": true
+    },
+    {
+      "check": "nominal charging synchronized",
+      "passed": true
+    },
+    {
+      "check": "five electrical closure items",
+      "passed": true
+    },
+    {
+      "check": "unchanged design/pup_cup_recovery/source/design.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step",
+      "passed": true
+    },
+    {
+      "check": "Build72 retained",
+      "passed": true
+    },
+    {
+      "check": "no tracked design edits",
+      "passed": true
+    },
+    {
+      "check": "abstract latch initial",
+      "passed": true
+    },
+    {
+      "check": "abstract latch button start",
+      "passed": true
+    },
+    {
+      "check": "abstract latch USB inserted",
+      "passed": true
+    },
+    {
+      "check": "abstract latch USB removed",
+      "passed": true
+    },
+    {
+      "check": "abstract latch new button",
+      "passed": true
+    },
+    {
+      "check": "abstract latch UV fault",
+      "passed": true
+    },
+    {
+      "check": "abstract latch battery rebound",
+      "passed": true
+    },
+    {
+      "check": "abstract latch new button",
+      "passed": true
+    },
+    {
+      "check": "abstract latch MCU reset",
+      "passed": true
+    },
+    {
+      "check": "abstract latch reset released",
+      "passed": true
+    }
+  ],
+  "limits": [
+    "Document consistency and abstract logic only; not ERC/DRC, analog simulation, safety certification, PCB fit or physical testing.",
+    "Five electrical closure items remain. No PCB/CAD changes."
+  ],
+  "requirements_digest": "a901a252a2635aea3c060d3ae5c0d9ab492bf86d66cb563d8efceb9932aa89a4",
+  "protected_files": {
+    "design/pup_cup_recovery/source/design.json": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f",
+    "manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0"
+  },
+  "bookkeeping_repair": "Six legacy part_identity stamps normalized; exact identities and quantities retained.",
+  "calculation_results": {
+    "charge_set_nominal_ma": 100.33821871476889,
+    "charge_set_worst_range_ma": [
+      88.96380055141928,
+      111.03139626251239
+    ],
+    "termination_range_ma": [
+      7.841584158415841,
+      12.242424242424244
+    ],
+    "fast_timer_nominal_hours": 9.079999999999998,
+    "boost_nominal_pwm_v": 4.9504,
+    "boost_nominal_pfm_v": 5.00032,
+    "ntc_beta_approx_r10_r40_ohm": [
+      20271.594558742065,
+      5278.52005323318
+    ]
+  }
+}

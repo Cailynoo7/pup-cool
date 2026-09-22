@@ -90,7 +90,7 @@
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "JST-PH插头极性必须在接入定制PCB前与板端丝印逐线核对；软包不得受尖角、螺钉或刚性卡扣挤压。供应商数据表允许最大400 mA充电和600 mA连续放电，因此控制板默认充电电流需由0.5 A降至不超过0.4 A。",
+      "supply_risk": "保留Adafruit3898受保护400mAh软包；最大充电400mA是电池限值，本设计设置约100mA且输入限流。核对JST极性，禁止挤压和裸电芯焊接。",
       "selection_reason": "成品受保护软包满足冻结7.8×17×36 mm产品级机械包络；Build487已完成正式实体安装、静态间隙和0/8/16/24/32 mm维护抽出验证。",
       "cad_relevance": {
         "envelope_mm": {
@@ -137,7 +137,7 @@
           "maximum_continuous_discharge_a": 0.6
         }
       },
-      "part_identity": "bada4355fd214fca",
+      "part_identity": "4cbb15fc65d80cec",
       "user_response": {
         "value": "先在Build186外形内寻找更小且符合空间的成品电池包，找到合适型号则不扩壳",
         "source": "user"
@@ -172,7 +172,7 @@
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "PCB尚未设计；36×16 mm为最大板框，实际板边须落实按钮6.5 mm缺口和下后角避让。EVQP7A01P与USB-C、JST PH均为JLC Extended器件。开关推荐焊盘、禁布区和板边缺口必须在PCB阶段按Panasonic图纸复核；充电时运行风机仍待电源路径与热验证。",
+      "supply_risk": "尚未设计PCB；保持36×16mm及板边缺口/接口，充电硬件停风；新器件未做布局适配验证。",
       "selection_reason": "单板集成功能可减少线束和体积，并让背部按钮与底部USB-C位置受控",
       "cad_relevance": {
         "envelope_mm": {
@@ -198,7 +198,7 @@
           "retention": "两条长边各留1.5 mm无器件压持带，由可拆内托架边缘压持；不预设安装孔",
           "ports": "USB-C C165948固定在臀底板边；Panasonic EVQP7A01P/C79167固定在后侧+X板面且保持X=2.65，X=0中央按钮经防转T形滑块驱动；JST PH C295747朝后盖维修区水平拔插",
           "status": "mechanical_contract_resolved_with_build486_battery_usb_and_service_extraction",
-          "charging_operation_note": "PCB阶段验证边充边用；在验证前原型默认充电时风机停止",
+          "charging_operation_note": "本版USB存在即硬件停风；拔线不自动恢复。",
           "edge_retention": "长边压持仅用于无器件区；USB-C、侧按开关和JST PH插座所在板边设局部中断，不跨器件施压",
           "button_edge_notch_mm": {
             "width": 6.5,
@@ -212,7 +212,7 @@
           }
         }
       },
-      "part_identity": "0ba2aebd3da1589e",
+      "part_identity": "6f97fd7b02ad3186",
       "selection_authority": {
         "value": "继续定制板，由助手安排板形与安装接口",
         "source": "user"
@@ -243,9 +243,9 @@
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20220525/466408E853115E789EDB0DDC29077C05.pdf",
       "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230219/3E861F43795E38979FD2C74B28EE327C.jpg",
       "assembly": {
-        "method": "smt",
+        "method": "jlc_smt",
         "population": "mounted",
-        "jlc_smt_verified": true
+        "jlc_smt_verified": false
       },
       "required_user_evidence": [],
       "supply_risk": "JLC Extended器件，会产生扩展库装配费；沉板替代型不可在未重做板边与壳体接口时直接替换。",
@@ -265,7 +265,7 @@
         "datasheet_path": "references/suppliers/c165948/c165948-datasheet.pdf",
         "cad_status": "Build486 detailed mechanical body modeled; aligned to unchanged 9.2×3.6 mm shell cutout; 1.0 mm cover and 1.4 mm fixed-shell clearance; 0/8/16/24/32 mm extraction sweep verified"
       },
-      "part_identity": "27ad0faa804fee10"
+      "part_identity": "ec83d8788459b6b0"
     },
     {
       "id": "user_switch",
@@ -292,9 +292,9 @@
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20160718/1468827518725.pdf",
       "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221231/39047D216C91325E43B2E266B0BD6EEE.jpg",
       "assembly": {
-        "method": "smt",
+        "method": "jlc_smt",
         "population": "mounted",
-        "jlc_smt_verified": true
+        "jlc_smt_verified": false
       },
       "required_user_evidence": [],
       "supply_risk": "JLC Extended器件，会产生扩展库装配费；无防水等级。PCB封装必须按Panasonic推荐焊盘和禁布区建立，不能用旧TS-1088封装替代。",
@@ -337,13 +337,13 @@
           3.4
         ]
       },
-      "part_identity": "442ad96deffdebb4"
+      "part_identity": "4554aa4b0d63468e"
     },
     {
       "id": "battery_connector",
       "role": "battery_disconnect",
       "name": "JST S2B-PH-SM4-TB(LF)(SN) 2针卧贴座",
-      "description": "14500带线电池包的板端可断开接口；PH系列2.0 mm间距、卧贴、2 A，板上最大约7.9×8.6×5.5 mm，插头从板边朝后维护区水平插拔。",
+      "description": "Adafruit3898带线软包的板端可断开接口；PH系列2.0 mm间距、卧贴、2 A，板上最大约7.9×8.6×5.5 mm，插头从板边朝后维护区水平插拔。",
       "designators": [
         "J2"
       ],
@@ -364,9 +364,9 @@
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20210203/C295747_344B2E64535E381E727D98C302AB61C7.pdf",
       "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230107/8A0885812D76BCEAB8497C162911C91F.jpg",
       "assembly": {
-        "method": "smt",
+        "method": "jlc_smt",
         "population": "mounted",
-        "jlc_smt_verified": true
+        "jlc_smt_verified": false
       },
       "required_user_evidence": [],
       "supply_risk": "JLC Extended器件；电池供应商必须配同系列2针插头并按PCB丝印极性装线。",
@@ -382,7 +382,7 @@
         "pitch_mm": 2.0,
         "datasheet_path": "references/suppliers/c295747/c295747-datasheet.pdf"
       },
-      "part_identity": "70430e3cb0f06933"
+      "part_identity": "6b9bf87213fff7c8"
     },
     {
       "id": "grip_pads",
@@ -418,7 +418,7 @@
         "maximum_intrusion_mm": 12,
         "prior_build494_validation": "superseded"
       },
-      "part_identity": "cef296e7e72ee944"
+      "part_identity": "bdab111748f92036"
     },
     {
       "id": "button_cap",
@@ -457,6 +457,456 @@
         "cad_build": 453
       },
       "part_identity": "ae9c90ec8983faae"
+    },
+    {
+      "id": "charger",
+      "role": "充电及电源路径",
+      "name": "BQ24074RGTR",
+      "description": "单节4.2V线性充电，带电源路径。OUT 4.3–4.5V；USB100模式；TS不能仅靠串并联电阻缩窄为10–40°C。",
+      "designators": [
+        "U1"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "Texas Instruments",
+      "part_number": "C54313",
+      "mpn": "BQ24074RGTR",
+      "lcsc_code": "C54313",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "supplier_part_number": "C54313",
+      "package": "QFN-16-EP(3x3)",
+      "stock": "in-stock (106 observed 2026-09-22)",
+      "unit_price_cny": 13.06,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/55331.html",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/bq24074.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221230/1928ADBB5C08FB4143F0C4E318441FC6.jpg",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "selection_reason": "单节4.2V线性充电，带电源路径。OUT 4.3–4.5V；USB100模式；TS不能仅靠串并联电阻缩窄为10–40°C。",
+      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "part_identity": "85a2572e15b47bbf",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c54313-datasheet.pdf",
+        "sha256": "43e87bbb1254f71b16b0f972923f3b101aed7049b89207bf5b7e1213b1c99856",
+        "supplier_observed_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "fan_boost",
+      "role": "5V风机升压",
+      "name": "TPS61023DRLR",
+      "description": "真负载断开同步升压。标称3.7A为谷值开关限流，非5V输出额定；电感与输入故障限流尚待定。",
+      "designators": [
+        "U2"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "Texas Instruments",
+      "part_number": "C919459",
+      "mpn": "TPS61023DRLR",
+      "lcsc_code": "C919459",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "supplier_part_number": "C919459",
+      "package": "SOT-563",
+      "stock": "in-stock (4262 observed 2026-09-22)",
+      "unit_price_cny": 1.635,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/997354.html",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps61023.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230104/28C1095BB10153C1D0088D80FCEA9596.jpg",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "selection_reason": "真负载断开同步升压。标称3.7A为谷值开关限流，非5V输出额定；电感与输入故障限流尚待定。",
+      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "part_identity": "6ea3e8a0542daa81",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c919459-datasheet.pdf",
+        "sha256": "3584f283b8c8ce7f495b9c969083fcc9fd37f3f0f7c041d022994d2d86f59f6b",
+        "supplier_observed_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "mcu",
+      "role": "按键/PWM/FG/电压监控",
+      "name": "STM32C011F4P6",
+      "description": "16KB Flash、6KB RAM、48MHz、2–3.6V；不能沿用供应商标题32KB。",
+      "designators": [
+        "U3"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "STMicroelectronics",
+      "part_number": "C5452432",
+      "mpn": "STM32C011F4P6",
+      "lcsc_code": "C5452432",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "supplier_part_number": "C5452432",
+      "package": "TSSOP-20",
+      "stock": "in-stock (1222 observed 2026-09-22)",
+      "unit_price_cny": 8,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/6358748.html",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20230519/66A85D086D406063FE429877EEDFC272.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230525/175FA34463B8F4983DA094039B62EF2B.jpg",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "selection_reason": "16KB Flash、6KB RAM、48MHz、2–3.6V；不能沿用供应商标题32KB。",
+      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "part_identity": "0aeb9588c804df34",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c5452432-datasheet.pdf",
+        "sha256": "f9e1deb5c1e14f969c662326b700252bd69f93f404c68adba978f44455395509",
+        "supplier_observed_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "logic_ldo",
+      "role": "2.8V常开逻辑电源",
+      "name": "TPS7A0228PDBVR",
+      "description": "2.8V固定输出，200mA级低静态电流LDO。保持常开逻辑供电，不能由风机5V支路供电。",
+      "designators": [
+        "U4"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "Texas Instruments",
+      "part_number": "C5220176",
+      "mpn": "TPS7A0228PDBVR",
+      "lcsc_code": "C5220176",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "supplier_part_number": "C5220176",
+      "package": "SOT-23-5",
+      "stock": "in-stock (1044 observed 2026-09-22)",
+      "unit_price_cny": 5.27,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/5916023.html",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps7a02.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230103/A80BC963191EB778965B2F59498C9F11.jpg",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "selection_reason": "2.8V固定输出，200mA级低静态电流LDO。保持常开逻辑供电，不能由风机5V支路供电。",
+      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "part_identity": "0f33e1bc546f2083",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c5220176-datasheet.pdf",
+        "sha256": "7d38f085d24e6850154486874adc384da71e6ed76d90b73d4fd925d805ba5fd1",
+        "supplier_observed_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "battery_supervisor",
+      "role": "独立欠压监控",
+      "name": "TPS3839G33DBZR",
+      "description": "G33阈值3.08V，推挽低有效复位；检测受保护电池端，不检测USB供电SYS；不得与其他推挽输出线与。",
+      "designators": [
+        "U5"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "Texas Instruments",
+      "part_number": "C485802",
+      "mpn": "TPS3839G33DBZR",
+      "lcsc_code": "C485802",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "supplier_part_number": "C485802",
+      "package": "SOT-23-3",
+      "stock": "in-stock (3475 observed 2026-09-22)",
+      "unit_price_cny": 2.67,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/494296.html",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps3839.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230107/2F63687869328DD32D82E494A1237BBF.jpg",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "selection_reason": "G33阈值3.08V，推挽低有效复位；检测受保护电池端，不检测USB供电SYS；不得与其他推挽输出线与。",
+      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "part_identity": "ebe4f783565adbf8",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c485802-datasheet.pdf",
+        "sha256": "a18940237afc63cf6d1a0bb5e1c8c0b2c3274e01c47fa5f27e470a005072621b",
+        "supplier_observed_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "safety_and",
+      "role": "硬件许可与门",
+      "name": "SN74LVC1G11DCKR",
+      "description": "2.8V供电三输入与门；输入为UV_OK、USB_ABSENT和MCU_RUN_ALLOW；静态最大电流影响20uA关机目标。",
+      "designators": [
+        "U6"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "Texas Instruments",
+      "part_number": "C529281",
+      "mpn": "SN74LVC1G11DCKR",
+      "lcsc_code": "C529281",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "supplier_part_number": "C529281",
+      "package": "SC-70-6",
+      "stock": "in-stock (5051 observed 2026-09-22)",
+      "unit_price_cny": 0.792,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/549714.html",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/sn74lvc1g11.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230104/68820AD0E2282C91B1A0F3ED984B59B4.jpg",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "selection_reason": "2.8V供电三输入与门；输入为UV_OK、USB_ABSENT和MCU_RUN_ALLOW；静态最大电流影响20uA关机目标。",
+      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "part_identity": "bf64bbc9adc1f9cd",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c529281-datasheet.pdf",
+        "sha256": "ffd953703273b43844eae23cfbf31cfc801a3b9443f2c863d49dde62f5a9232b",
+        "supplier_observed_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "run_latch",
+      "role": "故障后重启锁存",
+      "name": "SN74LVC1G74DCTR",
+      "description": "D触发器带异步清零；许可撤销清零，恢复许可本身不得重新置位。",
+      "designators": [
+        "U7"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "Texas Instruments",
+      "part_number": "C840104",
+      "mpn": "SN74LVC1G74DCTR",
+      "lcsc_code": "C840104",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "supplier_part_number": "C840104",
+      "package": "TI DCT SM8, 8 pins (supplier label MSOP-8; do not use generic MSOP footprint)",
+      "stock": "in-stock (259 observed 2026-09-22)",
+      "unit_price_cny": 5.11,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/896080.html",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/sn74lvc1g74.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230104/961A818532F15E18A7E0F37D4463B091.jpg",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "selection_reason": "D触发器带异步清零；许可撤销清零，恢复许可本身不得重新置位。",
+      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "part_identity": "1662270efe2bc509",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c840104-datasheet.pdf",
+        "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a",
+        "supplier_observed_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "cc_esd",
+      "role": "USB-C CC静电保护",
+      "name": "TPD2E2U06DCKR",
+      "description": "双通道5.5V静电保护，分别连接CC1/CC2；不能承担持续过压切断。",
+      "designators": [
+        "D1"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "Texas Instruments",
+      "part_number": "C1855726",
+      "mpn": "TPD2E2U06DCKR",
+      "lcsc_code": "C1855726",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "supplier_part_number": "C1855726",
+      "package": "SC-70-3",
+      "stock": "in-stock (42 observed 2026-09-22)",
+      "unit_price_cny": 1.288,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/1946539.html",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tpd2e2u06.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230105/3E9DC2B0AF8BA84059B8707094B75171.jpg",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "selection_reason": "双通道5.5V静电保护，分别连接CC1/CC2；不能承担持续过压切断。",
+      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "part_identity": "041ca5160d97634a",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c1855726-datasheet.pdf",
+        "sha256": "e467ee0ab3b375029282c9caeb604c65d9a72bad38594613f7af3fa5ebfc0a0d",
+        "supplier_observed_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "vbus_esd",
+      "role": "USB VBUS静电保护",
+      "name": "TPD1E10B06DPYR",
+      "description": "单通道5.5V静电保护；不能把6V击穿电压当作持续过压稳压或系统级ESD保证。",
+      "designators": [
+        "D2"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "Texas Instruments",
+      "part_number": "C48260",
+      "mpn": "TPD1E10B06DPYR",
+      "lcsc_code": "C48260",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "supplier_part_number": "C48260",
+      "package": "X1-SON-2(0.6x1)",
+      "stock": "in-stock (99289 observed 2026-09-22)",
+      "unit_price_cny": 0.256,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/49267.html",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tpd1e10b06.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221230/B0C64C42416EDD4FF9440156101C4C3D.jpg",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "selection_reason": "单通道5.5V静电保护；不能把6V击穿电压当作持续过压稳压或系统级ESD保证。",
+      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "part_identity": "341436fecfbfc826",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c48260-datasheet.pdf",
+        "sha256": "0eb238cd96b82984b470c649f5c4b1b8c4a794c5c9b46ad327eb885a882ad990",
+        "supplier_observed_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "signal_npn",
+      "role": "PWM开集电极及USB检测",
+      "name": "MMBT3904(RANGE:100-300)",
+      "description": "CJ确切料号。Q1用于风机PWM开集电极转换，Q2用于原始VBUS存在检测；不是电机功率开关。",
+      "designators": [
+        "Q1",
+        "Q2"
+      ],
+      "quantity": 2,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "CJ",
+      "part_number": "C20526",
+      "mpn": "MMBT3904(RANGE:100-300)",
+      "lcsc_code": "C20526",
+      "jlc_smt_library": "basic",
+      "procurement_status": "selected",
+      "supplier_part_number": "C20526",
+      "package": "SOT-23",
+      "stock": "in-stock (253437 observed 2026-09-22)",
+      "unit_price_cny": 0.0707,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/21237.html",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20220704/70F575FB75061E03F919270A6BB8BA7F.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/8E0D38CB11BA2112DE16C3C997A7A661.jpg",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "selection_reason": "CJ确切料号。Q1用于风机PWM开集电极转换，Q2用于原始VBUS存在检测；不是电机功率开关。",
+      "supply_risk": "Basic候选；仍需PCB封装与旋转核验。",
+      "part_identity": "2833a22400138845",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c20526-datasheet.pdf",
+        "sha256": "6c2034cb0bd0d85be51c9c4f82aad838a688aa70c20de1a71681be8ec02b659b",
+        "supplier_observed_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "battery_ntc",
+      "role": "电池外贴温度检测",
+      "name": "NTCLE100E3103JB0",
+      "description": "10kΩ±5%，B25/85=3977K±0.75%。引脚Ø0.6±0.06mm不是本体直径；本体宽最大3.8、H2最大6、厚最大3mm。涂层无额定绝缘，不能直接接触电池导电部位，不灌封。",
+      "designators": [
+        "TH1"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "Vishay",
+      "part_number": "C141588",
+      "mpn": "NTCLE100E3103JB0",
+      "lcsc_code": "C141588",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "supplier_part_number": "C141588",
+      "package": "Radial P=2.54mm",
+      "stock": "in-stock (1916 observed 2026-09-22)",
+      "unit_price_cny": 3.82,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/152919.html",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20171123/C141588_15114109445491137575.pdf",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20251204/E2B194F1667263AC1487D3007ED24062.jpg",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_status": "selected_for_electrical_draft_not_release",
+      "selection_reason": "10kΩ±5%，B25/85=3977K±0.75%。引脚Ø0.6±0.06mm不是本体直径；本体宽最大3.8、H2最大6、厚最大3mm。涂层无额定绝缘，不能直接接触电池导电部位，不灌封。",
+      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "part_identity": "0632daddc61f3538",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c141588-datasheet.pdf",
+        "sha256": "b35861567a32693dd5ec2f9d5062291e91d0cc717ccb1078a368f5ac6ee04d44",
+        "supplier_observed_date": "2026-09-22"
+      },
+      "cad_relevance": {
+        "body_width_max_mm": 3.8,
+        "body_H2_max_mm": 6,
+        "body_thickness_max_mm": 3,
+        "lead_diameter_mm": 0.6,
+        "lead_pitch_mm": 2.54,
+        "integration_status": "not_installed_or_fit_verified_in_Build72",
+        "no_cad_change": true
+      }
     }
   ],
   "unresolved_items": [
@@ -471,13 +921,47 @@
       "role": "air_mover",
       "owner": "hardware",
       "description": "确定圆嘴孔有效开口、背部格栅进气面积与新风道包络，复核候选Delta风机安装及维护空间。"
+    },
+    {
+      "id": "temperature_window",
+      "role": "battery_ntc",
+      "owner": "electrical_design",
+      "description": "10–40°C不能用BQ24074原生TS及被动串并联网络直接保证；需独立窗口电路或失效默认禁充的温度控制方案及全容差核算。",
+      "design_critical": true
+    },
+    {
+      "id": "boost_fault_current",
+      "role": "fan_boost",
+      "owner": "electrical_design",
+      "description": "电感及输入短路/过流协调未冻结。DFE201610E-1R0M=P2的3.6A饱和电流不足以据此覆盖TPS61023谷值限流及纹波；不列为已选BOM。",
+      "design_critical": true
+    },
+    {
+      "id": "standby_current",
+      "role": "run_latch",
+      "owner": "electrical_design",
+      "description": "20uA关机目标保留；两颗LVC逻辑的最大静态电流已合计20uA，尚未包含充电器/MCU/分压等，现有方案不能保证目标。",
+      "design_critical": true
+    },
+    {
+      "id": "supporting_passives",
+      "role": "control_and_power",
+      "owner": "electrical_design",
+      "description": "充电设置、反馈、去耦、偏置及测量网络已列功能约束，但完整外围精确料号/数量和MCU引脚分配尚未冻结。",
+      "design_critical": true
+    },
+    {
+      "id": "usb_total_current",
+      "role": "input_protection",
+      "owner": "electrical_design",
+      "design_critical": true,
+      "description": "BQ24074 USB100最大100mA只包含芯片主路径；原始VBUS检测/ESD等旁路需计入整机≤100mA总预算，并冻结输入限流/持续过压故障处理。"
     }
   ],
   "supply_risks": [
     "Delta风机官方STEP不含完整导线；CAD须为标签面左上角出线和维修余量建线束走廊。",
-    "电池由最大采购规格解决机械接口；下单时必须筛掉超过Ø15.6×55.5 mm、无JST PH兼容插头或极性不明确的电池包。",
     "USB-C与JST PH板端座为JLC Extended器件；若为降低装配费而替换，必须重新核对封装和壳体接口。",
-    "控制板电路、EMC、实际三档风量及边充边用能力属于PCB与样机验证；验证前默认充电停风。"
+    "本版USB存在即硬件停风；不启用边充边用。电气选型未改变既有机械验证状态。"
   ],
   "cad_revision_note": "Build453在外观和挂杯姿态不变的前提下，将背部按钮帽、9×9 mm窗口、11.8×11.8 mm沉台和11.4×11.4 mm卡匣全部移到X=0。PCB和EVQP7A01P保持X=2.65；3.6×3.0 mm矩形防转滑块在4.0×3.4 mm导向孔内运动，并通过可拆T形横臂驱动开关。释放和0.35 mm压下状态均无实体干涉；维护顺序为先拆下背盖/按钮总成，再沿局部+Y抽板，0/8/16/24/32 mm均无干涉。器件身份和数量不变。",
   "user_choices_resolved": true,
@@ -498,5 +982,8 @@
       "user_control"
     ],
     "unverified": "新造型下的风道、壳体壁厚、夹持接触和装配空间尚未验证。"
-  }
+  },
+  "electrical_selection": "product/component-selection.json",
+  "electrical_status": "core_selected_peripheral_and_protection_closure_pending",
+  "electrical_review": "product/electrical-selection-review.md"
 }
