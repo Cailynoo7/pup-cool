@@ -1108,6 +1108,13 @@
       }
     },
     "peripheral_networks": "product/electrical-peripheral-networks.json",
-    "protection_followup": "product/electrical-protection-followup.json"
+    "protection_followup": "product/electrical-protection-followup.json",
+    "architecture_research": {
+      "path": "product/electrical-architecture-research.json",
+      "source": "default",
+      "status": "not_applied_to_functional_baseline",
+      "critical_compatibility_gap": "G25 release threshold is below2.7V minimum used by candidate temperature window; startup delay alone cannot establish validity",
+      "off_current_upper_ua": null
+    }
   }
 }

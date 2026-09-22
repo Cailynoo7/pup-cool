@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-22",
+  "status": "research_only_not_schematic",
+  "bom_ready": false,
+  "source": "default",
+  "requirements_unchanged": true,
+  "Build72_unchanged": true,
+  "items": [
+    {
+      "mpn": "TPS3700DDCR",
+      "lcsc_code": "C33002",
+      "status": "research_candidate_not_installed",
+      "quantity_selected": 0,
+      "jlc_smt_library": "extended",
+      "supplier_observed_date": "2026-09-22",
+      "product_url": "https://item.szlcsc.com/33967.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221229/111BFE2838EAF37AF681D054D3ADC558.jpg"
+    },
+    {
+      "mpn": "LTC2954ITS8-1#TRMPBF",
+      "lcsc_code": "C580654",
+      "status": "research_candidate_not_installed",
+      "quantity_selected": 0,
+      "jlc_smt_library": "extended",
+      "supplier_observed_date": "2026-09-22",
+      "product_url": "https://item.szlcsc.com/608431.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20240116/2759C61E860AE5E488EC026E13755642.jpg"
+    },
+    {
+      "mpn": "BQ25170DSGR",
+      "lcsc_code": "C5208201",
+      "status": "research_candidate_not_installed",
+      "quantity_selected": 0,
+      "jlc_smt_library": "extended",
+      "supplier_observed_date": "2026-09-22",
+      "product_url": "https://item.szlcsc.com/5900308.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230105/23FE27FCD18E14E202D4FFD896812F5B.jpg"
+    },
+    {
+      "mpn": "TPS22860DBVR",
+      "lcsc_code": "C132005",
+      "status": "research_candidate_not_installed",
+      "quantity_selected": 0,
+      "jlc_smt_library": "extended",
+      "supplier_observed_date": "2026-09-22",
+      "product_url": "https://item.szlcsc.com/143301.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230110/4C36C01AF3C090AA71B2275067E53AEA.jpg"
+    },
+    {
+      "mpn": "SN74LVC1G04DBVR",
+      "lcsc_code": "C7827",
+      "status": "research_candidate_not_installed",
+      "quantity_selected": 0,
+      "jlc_smt_library": "extended",
+      "supplier_observed_date": "2026-09-22",
+      "product_url": "https://item.szlcsc.com/8304.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/FEB35A0EBFE67A8DB9EFF30ACABD4BD1.jpg"
+    },
+    {
+      "mpn": "SN74LVC1G14DBVR",
+      "lcsc_code": "C7835",
+      "status": "research_candidate_not_installed",
+      "quantity_selected": 0,
+      "jlc_smt_library": "extended",
+      "supplier_observed_date": "2026-09-22",
+      "product_url": "https://item.szlcsc.com/8312.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/81C433092429B4CC11420D13A8C91397.jpg"
+    },
+    {
+      "mpn": "MAX16150AUT+T",
+      "lcsc_code": "C3688042",
+      "status": "research_candidate_not_installed",
+      "quantity_selected": 0,
+      "jlc_smt_library": "extended",
+      "supplier_observed_date": "2026-09-22",
+      "product_url": "https://item.szlcsc.com/4255847.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20260730/274F76A0D10917794F13CAEA7D804A64.jpg"
+    },
+    {
+      "mpn": "TPS61040DBVR",
+      "lcsc_code": "C7722",
+      "status": "research_candidate_not_installed",
+      "quantity_selected": 0,
+      "jlc_smt_library": "extended",
+      "supplier_observed_date": "2026-09-22",
+      "product_url": "https://item.szlcsc.com/8199.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/4483C297616A6EBD11D3BC94B2E4D33B.jpg"
+    }
+  ],
+  "evidence": [
+    {
+      "code": "C33002",
+      "path": "product/references/electrical-selection/c33002-datasheet.pdf",
+      "sha256": "93d2b46073af734474ecd540ca636d750c98fdb7c11a158cee27b926d5bdf3bb",
+      "pages": [
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "code": "C580654",
+      "path": "product/references/electrical-selection/c580654-datasheet.pdf",
+      "sha256": "1e9e2567d15e569ecc95023a40e4fb99eb0288db842803ff78cd14fdd621d8ae",
+      "pages": [
+        3,
+        4,
+        8,
+        9
+      ]
+    },
+    {
+      "code": "C5208201",
+      "path": "product/references/electrical-selection/c5208201-datasheet.pdf",
+      "sha256": "1b313997170d686b0a3a4609131d81016a5e8143a2ff3249ba35bbc761b91e19",
+      "pages": [
+        6,
+        7,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "code": "C132005",
+      "path": "product/references/electrical-selection/c132005-datasheet.pdf",
+      "sha256": "7e832fd12c301a48b186042be9e342acd189d5277ed6a12c24975f20cbbe3346",
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "code": "C7827",
+      "path": "product/references/electrical-selection/c7827-datasheet.pdf",
+      "sha256": "4bd500c538c846f6a84fb512eb0695dfc51c62e15fce5ed72a0349cd8c05b594",
+      "pages": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "code": "C7835",
+      "path": "product/references/electrical-selection/c7835-datasheet.pdf",
+      "sha256": "62bd30d0f8b416336ea72951d7666eb932649939ed98297d5cc9ae20346b23da",
+      "pages": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "code": "C3688042",
+      "path": "product/references/electrical-selection/c3688042-datasheet.pdf",
+      "sha256": "83687adcab214bdd50fe8ad32bad861b22b074a185be4cba258ad44f9c76dd50",
+      "pages": [
+        6,
+        7,
+        10,
+        12,
+        16
+      ]
+    },
+    {
+      "code": "C7722",
+      "path": "product/references/electrical-selection/c7722-datasheet.pdf",
+      "sha256": "d192004ca7a38ac473c8dbe7b25c810770423f671cbadea5f7ec81b3ca4afe0a",
+      "pages": [
+        5,
+        6,
+        10,
+        11
+      ]
+    }
+  ],
+  "preferred_research_architecture": {
+    "temperature": "TPS3700 loaded-tap single-NTC window + independent valid-rail supervisor + normally inhibited charging interface",
+    "off_state": "Switch the complete MCU/logic/LDO input domain off, retain a dedicated pushbutton latch; fan permission remains independent and reset-low. Do not use button latch OUT directly as fan EN.",
+    "charge_power": "Retain BQ24074 baseline until charging path and battery drain are proven; evaluate BQ25170 only as a non-power-path alternative, not a drop-in.",
+    "input": "Assess passive source impedance ahead of every VBUS load for a finite voltage envelope, or retain active limiter with explicitly bounded fault dynamics; no unconditional all-voltage claim."
+  },
+  "findings": [
+    {
+      "id": "bounded_temperature_detector",
+      "status": "new_maximum_evidence_found",
+      "part": "TPS3700DDCR",
+      "startup_max_us": 450,
+      "input_A_abs_max_na": 25,
+      "input_B_abs_max_na": 15,
+      "output_leakage_max_na_each": 300,
+      "rising_threshold_mv": [
+        396,
+        404
+      ],
+      "falling_threshold_mv": [
+        387,
+        400
+      ],
+      "supply_operating_v": [
+        1.8,
+        18
+      ],
+      "POR_output_condition": "VDD>=0.8V,load15uA,VOL<=0.2V;tr(VDD)>15us/V. BelowPOR undefined. UVLO drives OUTA low but OUTB high-Z.",
+      "decision": "Preferred replacement candidate for U10; not installed pending valid-rail/output interface and complete application review."
+    },
+    {
+      "id": "loaded_single_NTC_window",
+      "status": "conditional_equations_complete",
+      "source": "default",
+      "connection": "TEMP_2V8 ->10k ->SENSE ->existing TH1 ->GND. SENSE ->182k ->INA+ ->100k ->GND. SENSE ->294k ->INB- ->100k ->GND. OUTA/OUTB may be wired-AND because both open-drain.",
+      "total_resistor_tolerance": 0.02,
+      "rail_v": [
+        2.7,
+        2.9
+      ],
+      "purchase_resistors_selected": false,
+      "reason": "Calculates both divider loading and bounded input currents, not the original ratiometric0.4/0.6 references. Existing NTC curve/tolerances retained.",
+      "remaining": [
+        "supply must stay inside assumed range while enable permitted",
+        "noise and PCB leakage must fit residual margins",
+        "self heating and thermal lag",
+        "safe output interface replaces unbounded low-bias Q3 assumption"
+      ]
+    },
+    {
+      "id": "startup_composition",
+      "status": "conditional_not_full_ramp_proof",
+      "source": "default",
+      "sequence": [
+        "hold charging disabled before valid-rail indication",
+        "TPS3700 must see>1.8V for450us maximum before outputs trusted",
+        "U13 minimum120ms release gives timing margin on monotonic ramp with common supply",
+        "enable only if valid rail AND window OK; no direct push-pull/open-drain short",
+        "on USB removal/brownout require default inhibit independent of firmware"
+      ],
+      "remaining": [
+        "G25 threshold2.267–2.360V is BELOW calculated2.7V window minimum: it is NOT sufficient rail qualification by itself",
+        "supervisor falling propagation maximum missing",
+        "belowPOR outputs undefined; charger power-path/default inhibit must cover it",
+        "Schmitt output stage still unspecified during its own undervoltage; changing Q3 to logic alone is not proof"
+      ]
+    },
+    {
+      "id": "complete_logic_power_off",
+      "status": "architecture_preferred_hardware_unresolved",
+      "source": "default",
+      "connections": [
+        "battery/SYS -> isolation switch ->LDO+MCU+UV monitor+run logic; remove separate unswitched GPIO/ADC pullups",
+        "pushbutton connected only to dedicated always-on controller; information to MCU must not backfeed",
+        "controller output powers logic only; fresh long-press qualification and independent USB/UV latch still control fan",
+        "ADC/FG/USB sense/power-good/charger-status/SWD all audited for bypass power",
+        "power-down must reset fan latch before logic disappears"
+      ],
+      "benefit": "No dependence on MCU Shutdown pad-current maximum for the completely disconnected domain. Off current instead depends on switch/controller and every bypass path.",
+      "controller_candidates": {
+        "LTC2954ITS8-1#TRMPBF": "Full-temperature12uA supply-current maximum listed for power-on condition;6uA typical must not be used as universal standby bound. Little margin alongside BQ sleep and bypass currents.",
+        "MAX16150AUT+T": "40nA standby maximum specified at5V,OUT low,PB open,up to85C; not automatically a bound across entire battery range. First battery insertion needs PB or CLR to initialize OUT. CLR ignored initially1.6..2.4 times32ms; never rely on CLR alone for immediate fan inhibition. A variant50ms/8s does not itself implement1.5s long press."
+      },
+      "switch_candidate": "TPS22860 supports small logic load only;200mA absolute continuous rating not a fan/boost branch design rating. Shutdown100nA bias and50nA VIN have3.3V/3.0V test conditions; not a universal battery-domain bound. No promised reverse blocking.",
+      "off_current_upper_ua": null
+    },
+    {
+      "id": "BQ25170",
+      "status": "not_drop_in",
+      "research_facts": "0.8uA OUT quiescent max atOUT4.2V,charge disabled,Tj<105C; lacks existing SYS power path; TS native window typically0–45C. Fixed10h fast timer,30min precharge. TS enable toggles restart timer.",
+      "reason": "Low leakage does not by itself solve10–40C,startup or slow charging. Native passive series/parallel NTC network cannot be presumed to narrow a voltage/current window; solve actual boundaries and open/short cases. Repeated temperature permission toggles must not indefinitely reset timeout.",
+      "decision": "Do not replace U1 yet; standalone charge branch would require new power-domain and timer proof."
+    },
+    {
+      "id": "logic_output_stage",
+      "status": "not_installed",
+      "decision": "SN74LVC1G04 not preferred for slowly rising open-drain window input because input slew constraint; SN74LVC1G14 Schmitt input is a better candidate but power-up and undervoltage remain undefined. Both USB-only, never always-on merely for convenience."
+    },
+    {
+      "id": "TPS61040",
+      "status": "rejected_for150mA_fan_at_low_battery",
+      "facts": "Switch ILIM350..450mA; DCM peak-current architecture; passive inductor+diode path remains when EN low.",
+      "calculation": "At minimum device peak350mA andVin3V,Vout5V,lossless DCM current ceiling=0.350/2*3/5=105mA<150mA; losses only reduce.",
+      "decision": "Do not confuse400mA switch rating with output load rating. No change to baseline U2."
+    },
+    {
+      "id": "strict_input_current",
+      "status": "quantified_tradeoff_not_adopted",
+      "scenarios_only": true,
+      "source": "default",
+      "model": "I<=Vsource_max/Rmin when all positive VBUS load current crosses resistor and downstream voltage>=0; excludes parasitic bypass and ESD transients.",
+      "notes": [
+        "62ohm±2% gives<=90.52mA for5.5V source ceiling, but at5V/4.2V battery even ideal charge current<=12.90mA before overhead/dropout.400mAh/12.90mA>31h. The31h quotient is only a fixed-current reference, not a lower bound on the actual cycle; battery voltage varies.",
+        "220ohm±2% gives<=92.77mA for20V scenario, dissipates up to1.86W in sustained short; incompatible with casually inserting0603 resistor in small enclosure.",
+        "Neither scenario is a user-approved new fault envelope; targets unchanged. A resistor is not OVP. Do not simply disable safety timer to accommodate slow charge."
+      ]
+    }
+  ],
+  "open_roles": [
+    "valid-rail+default-disabled charger interface across ramps/brownouts",
+    "temperature output stage and exact resistor identities",
+    "complete-domain power switch/controller with guaranteed entire battery-voltage limits",
+    "input fault dynamics and total current including parasitics",
+    "boost all-state peak,inductor bound and independent fanOVP",
+    "charge safety timer and battery operating envelope"
+  ],
+  "boundary": "No selected BOM rows replaced, no functional baseline nets modified, no supplier contact or physical tests. Research facts do not imply completed circuit qualification.",
+  "validation_script": "product/analyze-protection-architectures.py"
+}

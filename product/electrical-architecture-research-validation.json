@@ -1,0 +1,213 @@
+{
+  "date": "2026-09-22",
+  "status": "conditional_research_checks_passed",
+  "electrical_safety_verified": false,
+  "installed_in_baseline": false,
+  "checks": [
+    {
+      "name": "conditional window cold10C",
+      "passed": true
+    },
+    {
+      "name": "conditional window hot40C",
+      "passed": true
+    },
+    {
+      "name": "conditional window open",
+      "passed": true
+    },
+    {
+      "name": "conditional window short",
+      "passed": true
+    },
+    {
+      "name": "25C valid after settling",
+      "passed": true
+    },
+    {
+      "name": "minimum release delay exceeds detector maximum startup",
+      "passed": true
+    },
+    {
+      "name": "ideal resistor total-current envelope 5.5",
+      "passed": true
+    },
+    {
+      "name": "ideal resistor total-current envelope 20",
+      "passed": true
+    },
+    {
+      "name": "TPS61040 reject150mA at3V in stated DCM model",
+      "passed": true
+    },
+    {
+      "name": "frozen Build72 source",
+      "passed": true
+    },
+    {
+      "name": "frozen Build72 STEP",
+      "passed": true
+    },
+    {
+      "name": "bom.json not ready",
+      "passed": true
+    },
+    {
+      "name": "component-selection.json not ready",
+      "passed": true
+    },
+    {
+      "name": "PDF C33002",
+      "passed": true
+    },
+    {
+      "name": "PDF C580654",
+      "passed": true
+    },
+    {
+      "name": "PDF C5208201",
+      "passed": true
+    },
+    {
+      "name": "PDF C132005",
+      "passed": true
+    },
+    {
+      "name": "PDF C7827",
+      "passed": true
+    },
+    {
+      "name": "PDF C7835",
+      "passed": true
+    },
+    {
+      "name": "PDF C3688042",
+      "passed": true
+    },
+    {
+      "name": "PDF C7722",
+      "passed": true
+    }
+  ],
+  "passed": 21,
+  "total": 21,
+  "temperature": {
+    "rail_v": [
+      2.7,
+      2.9
+    ],
+    "resistor_total_tolerance": 0.02,
+    "cases": {
+      "cold10C": {
+        "corners": 256,
+        "A_v": [
+          0.5793967495873842,
+          0.6689040229785831
+        ],
+        "B_v": [
+          0.4130313850006517,
+          0.48071764182674825
+        ]
+      },
+      "hot40C": {
+        "corners": 256,
+        "A_v": [
+          0.32271893091161047,
+          0.3781717923159749
+        ],
+        "B_v": [
+          0.23008099590066214,
+          0.27175188366764597
+        ]
+      },
+      "open": {
+        "corners": 256,
+        "A_v": [
+          0.8764540512688662,
+          0.9976363942752572
+        ],
+        "B_v": [
+          0.6247418403861911,
+          0.7170170143816048
+        ]
+      },
+      "short": {
+        "corners": 256,
+        "A_v": [
+          -0.0016457446808510639,
+          0.0016457446808510639
+        ],
+        "B_v": [
+          -0.0011416751269035532,
+          0.0011416751269035532
+        ]
+      },
+      "nominal25C": {
+        "corners": 256,
+        "A_v": [
+          0.4463597933559145,
+          0.519004271257781
+        ],
+        "B_v": [
+          0.31820969025280793,
+          0.37297402930851736
+        ]
+      }
+    },
+    "margins_mv": {
+      "cold10C": 9.031385000651648,
+      "hot40C": 8.828207684025092,
+      "open": 220.74184038619106,
+      "short": 385.354255319149
+    },
+    "startup_comparison": {
+      "detector_max_ms": 0.45,
+      "supervisor_min_ms": 120,
+      "ratio": 266.6666666666667
+    },
+    "exclusions": [
+      "temperature rail outside range",
+      "startup and brownout trajectory",
+      "external PCB leakage and noise",
+      "probe thermal coupling and self-heating",
+      "output driver and CE thresholds",
+      "negative input corner model below GND requires protection review"
+    ]
+  },
+  "input_passive_scenarios": [
+    {
+      "scenario_vmax": 5.5,
+      "resistor_ohm": 62,
+      "rmin_ohm": 60.76,
+      "short_current_ma": 90.52007899934166,
+      "short_power_w": 0.49786043449637923,
+      "ideal_max_current_at5v_into4v2_ma": 12.903225806451609,
+      "full_capacity_at_fixed_4v2_current_hours_not_charge_time_bound": 31.00000000000001
+    },
+    {
+      "scenario_vmax": 20,
+      "resistor_ohm": 220,
+      "rmin_ohm": 215.6,
+      "short_current_ma": 92.7643784786642,
+      "short_power_w": 1.855287569573284,
+      "ideal_max_current_at5v_into4v2_ma": 3.6363636363636354,
+      "full_capacity_at_fixed_4v2_current_hours_not_charge_time_bound": 110.00000000000003
+    }
+  ],
+  "input_scenario_exclusions": [
+    "not a selected input fault specification",
+    "all VBUS loads and intentional capacitors must follow resistor",
+    "parasitic feedthrough and ESD bypass not bounded",
+    "not a voltage clamp",
+    "resistor rating,temperature and failure modes unqualified"
+  ],
+  "TPS61040_ideal_DCM_ceiling_ma": 104.99999999999999,
+  "system_off_current_upper_ua": null,
+  "not_performed": [
+    "schematic ERC",
+    "SPICE",
+    "PCB",
+    "CAD change",
+    "physical tests"
+  ]
+}
