@@ -1,0 +1,39 @@
+{
+  "date": "2026-09-22",
+  "status": "review_draft_conditional_DC_only",
+  "installed": false,
+  "output_stage_closed": false,
+  "item1_closed": false,
+  "bom_ready": false,
+  "baseline": "product/charge-temperature-research.json",
+  "topology": {"value":"33k TS-GND always; TS--10k--S1(TMUX1511)--D1--GND; D1 directly grounded. VDD from switched temperature rail. SEL high permits charge only after valid temperature and supply; not a raw MCU permission.","source":"default"},
+  "control_trial": {"value":"47k pullup to temperature rail,100k pulldown to GND; temperature fault and supervisor open-drain clamps on SEL. Assumed total node leakage +/-3uA and asserted clamp <=0.25V are unverified design targets; no low-supply guarantee.","source":"default"},
+  "resistor_total_tolerance": {"value":0.02,"source":"default"},
+  "items": [
+    {"mpn":"TMUX1511","lcsc_code":"C2866750","status":"preferred_research_candidate_not_selected","quantity_selected":0,"image_url":null,"role":"TS permission branch"},
+    {"mpn":"2N7002P,215","lcsc_code":"C81488","status":"not_qualified","quantity_selected":0,"product_url":"https://item.szlcsc.com/82640.html","image_url":"https://alimg.szlcsc.com/upload/public/product/source/20221231/FFA04267A303253DD6B05304776E8B19.jpg","reason":"5V RDSon specification does not qualify2.5V drive; IDSS1uA at25C/10uA at150C both at60V do not bound full actual sweep; gate stored charge/Miller coupling remain."},
+    {"mpn":"TLP3440(TP,F)","lcsc_code":"C2152201","status":"not_qualified","quantity_selected":0,"product_url":"https://item.szlcsc.com/2244249.html","image_url":null,"identity_note":"Supplier returned truncated suffix TLP3440(TP,F; no assembly selection.","reason":"1nA output leakage and300us turnoff maximum are25C/test-circuit values. Return-current test allows10uA output, exceeding TS sink budget. Full temperature LED-off and transient behavior remain unresolved."}
+  ],
+  "evidence":[
+    {"code":"C2866750","path":"product/references/electrical-selection/c2866750-datasheet.pdf","sha256":"7499161beb70b7fcd069bdff2c05a69106508ed535b41aace7f1dbda5b99610e","pages":[6,14,21,24]},
+    {"code":"C81488","path":"product/references/electrical-selection/c81488-datasheet.pdf","sha256":"e46f90824a350be0ec3fcfea619b388a736ddec3c986561a8819fa07b987a767","pages":[1,5]},
+    {"code":"C2152201","path":"product/references/electrical-selection/c2152201-datasheet.pdf","sha256":"abece6bb9a4753de26d937a2af3fb991386608a51aa20606e9f27935de6e9624","pages":[1,3,4]}
+  ],
+  "risks":[
+    {"id":"partial_supply","status":"open","detail":"VDD0 Ipoff does not specify0<VDD<1.5V. Actual rail can float upward from residual injection; grounded-supply test is not proof of zero backfeed."},
+    {"id":"powered_off_bias","status":"open","detail":"Powered OFF100nA test uses0.2/0.8VDD endpoints, not D1=0. Do not extrapolate into TS branch without evidence."},
+    {"id":"permission_startup","status":"open","detail":"Pullup can assert permission before comparators are valid. Need valid clamp startup, release and maximum falling delay, including brownout oscillation and restart."},
+    {"id":"dynamic","status":"open","detail":"No guaranteed full system disabling time; TS deglitch50ms typical cannot be a maximum. Stored charge, capacitive injection and fast USB insertion remain unbounded."},
+    {"id":"current_budget","status":"open","detail":"70uA TMUX supply maximum prevents certifying an always-on battery implementation under20uA system off target. Switched-domain residual backfeed requires separate current accounting."},
+    {"id":"other_item1","status":"open","detail":"Keep upstream sensor/supply actual error envelope and final charge timer/current compatibility open; do not make CE permanently low."}
+  ],
+  "fault_cases": [
+    {"case":"VDD hard0; D1 GND; S1 within0..3.6V","result":"conditional DC pass with +/-2uA Ipoff"},
+    {"case":"VDD floats or ramps0..1.5V","result":"unresolved"},
+    {"case":"valid VDD but SEL clamp invalid during startup","result":"unresolved possible false permission"},
+    {"case":"temperature fault with valid clamp","result":"logical disable only; actual off leakage and delay unresolved"},
+    {"case":"TS branch switch stuck closed or S1 short GND","result":"unsafe charge permission; not single-fault tolerant"},
+    {"case":"switch open or10k branch open","result":"default cold fault subject to leakage assumptions"},
+    {"case":"33k open, common ground loss or TS short","result":"not covered by this conditional DC proof; retain system fault analysis"}
+  ]
+}

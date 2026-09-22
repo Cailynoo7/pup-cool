@@ -1,0 +1,94 @@
+{
+  "status": "conditional_DC_checks",
+  "passed": 15,
+  "total": 15,
+  "checks": [
+    {
+      "name": "VDD0 TS remains above2.2V with specified Ipoff",
+      "passed": true
+    },
+    {
+      "name": "S stays in explicit0..3.6V test interval",
+      "passed": true
+    },
+    {
+      "name": "positive remaining board sink budget",
+      "passed": true
+    },
+    {
+      "name": "conditional on state between trip thresholds",
+      "passed": true
+    },
+    {
+      "name": "conditional SEL high above1.2V",
+      "passed": true
+    },
+    {
+      "name": "valid clamp below SEL VIL",
+      "passed": true
+    },
+    {
+      "name": "frozen product/requirements.json",
+      "passed": true
+    },
+    {
+      "name": "frozen product/contract.json",
+      "passed": true
+    },
+    {
+      "name": "frozen product/electrical-peripheral-networks.json",
+      "passed": true
+    },
+    {
+      "name": "frozen design/pup_cup_recovery/source/design.json",
+      "passed": true
+    },
+    {
+      "name": "frozen manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step",
+      "passed": true
+    },
+    {
+      "name": "evidence C2866750",
+      "passed": true
+    },
+    {
+      "name": "evidence C81488",
+      "passed": true
+    },
+    {
+      "name": "evidence C2152201",
+      "passed": true
+    },
+    {
+      "name": "not installed and not closed",
+      "passed": true
+    }
+  ],
+  "physical_validation": false,
+  "output_stage_closed": false,
+  "VDD0": {
+    "TS_v": [
+      2.2638000000000003,
+      2.6927999999999996
+    ],
+    "S1_v": [
+      2.2434000000000003,
+      2.7131999999999996
+    ],
+    "D1_v": 0,
+    "Ipoff_abs_max_ua": 2,
+    "remaining_other_sink_budget_ua": 1.972789115646249
+  },
+  "on_conditional_TS_v": [
+    0.541506976744186,
+    0.6107834503983859
+  ],
+  "SEL_conditional_v": [
+    1.582195696861724,
+    2.0930322842091043
+  ],
+  "clamp_pullup_current_ma": 0.05753365175857576,
+  "residual_supply_leakage_upper_ua": null,
+  "system_off_upper_ua": null,
+  "full_system_disable_time_max_us": null
+}
