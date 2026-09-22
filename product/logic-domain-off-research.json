@@ -1,0 +1,323 @@
+{
+  "date": "2026-09-22",
+  "status": "research_draft_not_installed",
+  "source": "default",
+  "bom_ready": false,
+  "target_off_ua": 20,
+  "system_off_upper_ua": null,
+  "items": [
+    {
+      "mpn": "LTC2955ITS8-1#TRMPBF",
+      "lcsc_code": "C473668",
+      "quantity_selected": 0,
+      "status": "not_selected_fixed_voltage_evidence",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/480242.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230108/C3EB4A9358C317C8EFEFD7ACF652C655.jpg",
+      "evidence_path": "product/references/electrical-selection/c473668-datasheet.pdf",
+      "sha256": "808f40fbceb9702466bcd228666b046fc984e96726a4993da46ab29f452aeb1f"
+    },
+    {
+      "mpn": "LTC2950ITS8-1#TRMPBF",
+      "lcsc_code": "C462644",
+      "quantity_selected": 0,
+      "status": "not_selected_power_on_current_condition",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/467370.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230107/8EF269E99FF95F4BB2A6154CEF008377.jpg",
+      "evidence_path": "product/references/electrical-selection/c462644-datasheet.pdf",
+      "sha256": "f02460b98a36fa5918e776e1b44771a081fa1bcdc56efd8f32a9249f7631b3a7"
+    },
+    {
+      "mpn": "MAX16054AZT+T",
+      "lcsc_code": "C79401",
+      "quantity_selected": 0,
+      "status": "not_selected_no_budget_margin",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/80541.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221231/5F9EFAA628A472169516B4EFFFA61D9E.jpg",
+      "evidence_path": "product/references/electrical-selection/c79401-datasheet.pdf",
+      "sha256": "7dfb9962d107623f1d618a3e66a93484f12c724e3b5160cfa85c5d5297f248b0"
+    },
+    {
+      "mpn": "STM6601CA2BDM6F",
+      "lcsc_code": "C109022",
+      "quantity_selected": 0,
+      "status": "conditional_controller_candidate",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/110243.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230101/0F59543A731F001BCAC9AB60D7F3D9D4.jpg",
+      "evidence_path": "product/references/electrical-selection/c109022-datasheet.pdf",
+      "sha256": "24305a688f436ae9f1676394ff29bbe6da655550c31f778f79a1ffc7c58fd9a5"
+    },
+    {
+      "mpn": "TMUX1511PWR",
+      "lcsc_code": "C2866750",
+      "quantity_selected": 0,
+      "status": "rejected_direct_BAT_signal_isolation",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/3071427.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230105/8FF6D69ECDEDBC875A3D5928010C3518.jpg",
+      "evidence_path": "product/references/electrical-selection/c2866750-datasheet.pdf",
+      "sha256": "7499161beb70b7fcd069bdff2c05a69106508ed535b41aace7f1dbda5b99610e"
+    },
+    {
+      "mpn": "TPS22916CYFPR",
+      "lcsc_code": "C2680319",
+      "quantity_selected": 0,
+      "status": "preferred_isolation_candidate_not_installed",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/2772236.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230105/6D0E7460B2867CBA127942CEEA53E11B.jpg",
+      "evidence_path": "product/references/electrical-selection/c2680319-datasheet.pdf",
+      "sha256": "c69a7189173b89d8187849f067c35a2efbff8f73dea6825aa9fec86219f66dca"
+    }
+  ],
+  "frozen": {
+    "product/requirements.json": "1240ce404b134d18295229a12662e12287730ede6d0a4281ebedbc7b9e6bfc20",
+    "product/contract.json": "0e4154d57c68746a51d09a9f1f641f93b68974bd702bfe707561d371bb972156",
+    "product/electrical-peripheral-networks.json": "6d11fdfc8075ce44bbebb930a0f3287ad4fc9fac8fc897b87a8b550ad8327308",
+    "design/pup_cup_recovery/source/design.json": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f",
+    "manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0"
+  },
+  "scope": "Whole logic domain hard-off research only; no PCB or CAD changes. Existing BOM devices/networks remain authoritative.",
+  "power_tree": {
+    "always_on": [
+      "existing protected battery",
+      "charger and SYS",
+      "dedicated controller supplied from BAT,not switched SYS",
+      "two power gate inputs"
+    ],
+    "switched": [
+      "SYS gate -> RUN_RAW -> existing2.8V LDO -> MCU/U6/U7/logic pullups",
+      "BAT gate -> BAT_MON -> U5/ADC divider"
+    ],
+    "remove_if_implemented": [
+      "U9 second2.8V gate redundant inside switched domain",
+      "old R16 MCU wake pullup",
+      "all other always-on GPIO pullups"
+    ],
+    "notes": [
+      "Do not power battery ADC/supervisor from SYS; charging raises SYS independently of battery.",
+      "Do not connect controller EN directly to fan enable.",
+      "No numerical0uA assigned to MCU domain while any bypass unresolved."
+    ]
+  },
+  "controller": {
+    "primary_research": "STM6601CA2BDM6F",
+    "alternative": "MAX16150AUT+T (prior evidence; unresolved voltage range and startup initialization)",
+    "status": "not_frozen",
+    "supply_bound": {
+      "ua": 1,
+      "condition": "standby,VCC3.6V,-40..85C",
+      "battery_range_covered": false
+    },
+    "exact_variant": {
+      "EN": "active_high",
+      "long_push": "deassert_EN",
+      "SR_pullup": true,
+      "VTH_nominal_v": 2.5,
+      "hysteresis_typ_v": 0.2,
+      "blanking_min_s": 1.4
+    },
+    "behavior_blockers": [
+      "Built-in2.5V threshold does not replace original3.3V/1s stop and3.5V eligibility.",
+      "Must assert PSHOLD before minimum1.4s startup deadline; waiting for1.5s user long press can lose power first.",
+      "Logic-only bootstrap hold before deadline does not grant fan permission.",
+      "PB/INT/UV monitoring suppressed during startup blanking; PBOUT not raw release signal. First long press cannot be qualified from PBOUT alone.",
+      "SR must not be permanently grounded.",
+      "Restore after USB/UV/reset requires button release then a new event; controller alone not proof."
+    ],
+    "required_external": [
+      "0.1uF supply decoupling",
+      "mandatory VREF capacitor even if unused;1uF recommended",
+      "SR kept valid inactive; no permanently grounded shortcut",
+      "PSHOLD pulldown and qualified level interface",
+      "exact pinmap and layout deferred until viable interface exists"
+    ]
+  },
+  "gate": {
+    "mpn": "TPS22916CYFPR",
+    "candidate_quantity": 2,
+    "pinmap": {
+      "A1": "VOUT",
+      "A2": "VIN",
+      "B1": "GND",
+      "B2": "ON"
+    },
+    "operating_v": [
+      1,
+      5.5
+    ],
+    "temperature_c": [
+      -40,
+      85
+    ],
+    "ISD_max_ua": 0.1,
+    "ISD_condition": "disabled,VOUT=GND; table expressly entire recommended input range",
+    "ON_high_leak_abs_max_ua": 0.01,
+    "ON_low_bound_ua": null,
+    "QOD_typ_ohm": 150,
+    "QOD_max_ohm": null,
+    "reverse_leak_abs_max_ua": 0.3,
+    "reverse_condition": "0<=VIN+VRCB<=VOUT<=5.5V; separate direction,not add unconditionally",
+    "remaining": [
+      "OFF output residual/injection bound and nonzero VOUT condition",
+      "ON low current and controller VOL compatibility",
+      "fall and turn-off maximum timing,controller below valid supply",
+      "WLCSP assembly/land pattern and36x16mm fit not checked"
+    ],
+    "application": [
+      "Input and output bypass capacitors close to device;1uF input typical recommendation,not all transient proof",
+      "Wide short VIN/VOUT/GND routing,ground connection separating output capacitor ground and device ground perp20",
+      "No current-limiter or instantaneous reverse-isolation claim;500mA threshold and10us RCB shown typical",
+      "C variant QOD active in disabled state; CN does not include QOD"
+    ]
+  },
+  "signal_isolator": {
+    "mpn": "TMUX1511PWR",
+    "status": "not_selected",
+    "facts": {
+      "off_signal_max_v": 3.6,
+      "Ipoff_abs_max_ua": 2,
+      "Ipoff_conditions": "VDD0V,VS0..3.6V,VD0V,-40..125C",
+      "Ipoff_25C_max_na": 10,
+      "IDD_max_ua": 70
+    },
+    "decision": "Reject direct rawPB/BAT4.2V and SYS4.5V isolation when unpowered; cannot run always-on within20uA target. At most evaluate regulated<=3.6V signals, and re-prove bias at nonzero downstream voltage."
+  },
+  "crossings": [
+    {
+      "id": "logic_supply",
+      "connection": "SYS -> gate -> RUN_RAW -> U4 -> RUN_2V8",
+      "evidence": "TPS22916C disabled input100nA atVOUT=GND,1..5.5V,-40..85C",
+      "status": "conditional",
+      "upper_ua": 0.1,
+      "gap": "Cannot infer output injection or rail residual voltage from supply-current table; external backfeed must be separately bounded."
+    },
+    {
+      "id": "battery_measurement",
+      "connection": "BAT -> separate gate -> BAT_MON -> U5 and ADC divider",
+      "evidence": "Second TPS22916C avoids measuring charger SYS as battery",
+      "status": "conditional",
+      "upper_ua": 0.1,
+      "gap": "Keeps true battery measurement; ON from controller; ADC input saturation during LDO ramp still needs audit."
+    },
+    {
+      "id": "button_raw",
+      "connection": "BAT controller PB -> existing switch -> GND; REMOVE old R16 and MCU direct PB connection",
+      "evidence": "No permanent raw PB path into dead MCU",
+      "status": "unresolved",
+      "upper_ua": null,
+      "gap": "MCU needs trustworthy held/released information during startup blanking; dedicated isolation or other controller required."
+    },
+    {
+      "id": "controller_PBOUT",
+      "connection": "controller PBOUT -> MCU; pullup ONLY RUN_2V8",
+      "evidence": "STM6601 +/-0.1uA at output3V only",
+      "status": "unresolved",
+      "upper_ua": null,
+      "gap": "No output0V source-current bound; startup PBOUT stretches/ignores events. Do not treat as raw button."
+    },
+    {
+      "id": "controller_PSHOLD",
+      "connection": "MCU -> controller PSHOLD; external pulldown, no BAT pullup",
+      "evidence": "STM6601 +/-0.1uA at0.6V only",
+      "status": "unresolved",
+      "upper_ua": null,
+      "gap": "Need current at0V and powered MCU drive margins; reset must remove hold."
+    },
+    {
+      "id": "controller_reset_interrupt",
+      "connection": "optional INT/RST/VCCLO -> MCU/reset logic, pullups ONLY RUN_2V8",
+      "evidence": "Unused outputs leave unconnected; retain only required signals",
+      "status": "unresolved",
+      "upper_ua": null,
+      "gap": "Each connected output needs injection at0V specification, do not multiply a3V test number."
+    },
+    {
+      "id": "USB_detect",
+      "connection": "RAW_VBUS -> Q2 base network; collector USB_ABSENT pullup RUN_2V8",
+      "evidence": "No intentional BAT pullup",
+      "status": "unresolved",
+      "upper_ua": null,
+      "gap": "Q2 forward base-collector conduction into dead rail during USB input not excluded; CJ leakage25C reverse bias cannot bound this."
+    },
+    {
+      "id": "charger_status",
+      "connection": "BQ CHG/PGOOD -> MCU if used; pullups RUN_2V8",
+      "evidence": "Possible open-drain does not mean zero source leakage",
+      "status": "unresolved",
+      "upper_ua": null,
+      "gap": "No new status connections until no-input/output0V and USB-present limits established."
+    },
+    {
+      "id": "fan_PWM",
+      "connection": "MCU -> Q1 base; collector fan PWM",
+      "evidence": "Remove permanent logic supply source; retain base pulldown",
+      "status": "unresolved",
+      "upper_ua": null,
+      "gap": "CJ cutoff50/100nA at25C with different terminal biases; no full-temperature actual off-state bound. Fan residual supply must be bounded."
+    },
+    {
+      "id": "fan_FG",
+      "connection": "fan FG -> MCU; pullup RUN_2V8 only",
+      "evidence": "No BAT/SYS pullup allowed",
+      "status": "unresolved",
+      "upper_ua": null,
+      "gap": "Fan powered while MCU off or retained5V capacitor is a backfeed case; require output injection limit or isolation."
+    },
+    {
+      "id": "fan_EN_and_fault",
+      "connection": "U7 Q -> U11/U2 EN; U11 FAULT -> local logic pullup",
+      "evidence": "Fan permission reset-low independent of controller EN",
+      "status": "unresolved",
+      "upper_ua": null,
+      "gap": "EN internal leakage to unpowered U7 plus FAULT injection and reset/falling-rail timing need bounds."
+    },
+    {
+      "id": "SWD",
+      "connection": "SWDIO/SWCLK/NRST/VREF -> internal service pads",
+      "evidence": "No cable/no probe in ordinary off measurement",
+      "status": "conditional_disconnected",
+      "upper_ua": 0,
+      "gap": "External-powered probe state reported separately; VREF sense-only, never use as unreviewed power feed."
+    },
+    {
+      "id": "temperature",
+      "connection": "USB-only U10/U12/U13 and CE path; no MCU tap",
+      "evidence": "Keep temperature subsystem separate",
+      "status": "unresolved",
+      "upper_ua": null,
+      "gap": "BQ BAT->CE/internal USB path remains whole-system current issue, not removed by logic gating."
+    },
+    {
+      "id": "capacitors_protection_board",
+      "connection": "All always-on decoupling,board contamination,ESD; pack protection separate",
+      "evidence": "Inventory not hidden under MCU shutdown",
+      "status": "unresolved",
+      "upper_ua": null,
+      "gap": "Need insulation resistance at operating conditions; battery protection and self-discharge separately stated."
+    }
+  ],
+  "budget_policy": "Only two gate VIN currents can be conditionally subtotaled0.2uA with outputs grounded. Do not sum mismatched controller voltage, charger no-load,GPIO0V unknown,or gate supply and same transferred current twice.",
+  "bench_not_performed": [
+    "battery simulator across normal/discharged voltages and temperatures",
+    "button release/repress during blanking",
+    "USB attach/remove at every startup state",
+    "MCU reset/blank firmware/PSHOLD fault",
+    "all rails and crossed pins measured during power-down",
+    "external SWD powered case separated"
+  ],
+  "manufacturer_questions_not_sent": {
+    "ST": [
+      "STM6601 standby maximum across1.6..4.3V and-40..85C,not only3.6V",
+      "PBOUT/INT/RST/VCCLO sourced current at0V and PSHOLD0V during standby",
+      "raw button observation method during startup blanking without defeated release lockout"
+    ],
+    "TI": [
+      "TPS22916C shutdown/output-injection bounds for nonzeroVOUT,ON low current,maximum QOD resistance and turn-off timing",
+      "existing BQ24074 sleep with SYS externally loaded by known gate currents and CE USB-biased network"
+    ]
+  }
+}

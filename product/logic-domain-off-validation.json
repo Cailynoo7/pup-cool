@@ -1,0 +1,128 @@
+{
+  "status": "research_checks_passed",
+  "electrical_safety_verified": false,
+  "checks": [
+    {
+      "name": "unchanged product/requirements.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged product/contract.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged product/electrical-peripheral-networks.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged design/pup_cup_recovery/source/design.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step",
+      "passed": true
+    },
+    {
+      "name": "datasheet C473668",
+      "passed": true
+    },
+    {
+      "name": "datasheet C462644",
+      "passed": true
+    },
+    {
+      "name": "datasheet C79401",
+      "passed": true
+    },
+    {
+      "name": "datasheet C109022",
+      "passed": true
+    },
+    {
+      "name": "datasheet C2866750",
+      "passed": true
+    },
+    {
+      "name": "datasheet C2680319",
+      "passed": true
+    },
+    {
+      "name": "research not installed",
+      "passed": true
+    },
+    {
+      "name": "unknown whole system bound",
+      "passed": true
+    },
+    {
+      "name": "target unchanged",
+      "passed": true
+    },
+    {
+      "name": "BOM remains not ready",
+      "passed": true
+    },
+    {
+      "name": "no selected new quantities",
+      "passed": true
+    },
+    {
+      "name": "14 distinct crossing groups",
+      "passed": true
+    },
+    {
+      "name": "unresolved paths not assigned zero",
+      "passed": true
+    },
+    {
+      "name": "two gates conditional input sum",
+      "passed": true
+    },
+    {
+      "name": "mux not nA across full temperature",
+      "passed": true
+    },
+    {
+      "name": "raw BAT not compatible with off mux",
+      "passed": true
+    },
+    {
+      "name": "hold must precede user long press",
+      "passed": true
+    },
+    {
+      "name": "example discharge finite",
+      "passed": true
+    }
+  ],
+  "passed": 23,
+  "total": 23,
+  "conditional_gate_VIN_subtotal_ua": 0.2,
+  "conditional_four_channel_mux_Ipoff_sum_ua": 8,
+  "old_pullup_example_ua": 4.2857142857142865,
+  "discharge_example_not_implemented": {
+    "assumed_injection_ua": 8,
+    "assumed_Rmax_ohm": 10200.0,
+    "assumed_Cmax_uf": 10,
+    "V_initial": 2.9,
+    "V_target": 0.2,
+    "V_final": 0.08159999999999999,
+    "time_after_supply_disconnection_s": 0.3233253022668665,
+    "includes_switch_turnoff_delay": false,
+    "bound_for_actual_design": false
+  },
+  "system_off_upper_ua": null,
+  "unresolved_crossings": [
+    "button_raw",
+    "controller_PBOUT",
+    "controller_PSHOLD",
+    "controller_reset_interrupt",
+    "USB_detect",
+    "charger_status",
+    "fan_PWM",
+    "fan_FG",
+    "fan_EN_and_fault",
+    "temperature",
+    "capacitors_protection_board"
+  ]
+}
