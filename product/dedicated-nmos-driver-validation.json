@@ -1,0 +1,133 @@
+{
+  "scope": "Arithmetic, research status and evidence hashes only; no current-off, powerdown, gate/recovery or system qualification.",
+  "passed": 18,
+  "total": 18,
+  "checks": [
+    {
+      "name": "not_installed",
+      "passed": true
+    },
+    {
+      "name": "not_ready",
+      "passed": true
+    },
+    {
+      "name": "no_part_selected",
+      "passed": true
+    },
+    {
+      "name": "unknown_system_bounds",
+      "passed": true
+    },
+    {
+      "name": "bootstrap_droop_conditional",
+      "passed": true
+    },
+    {
+      "name": "pump_40ms_typical_not_max",
+      "passed": true
+    },
+    {
+      "name": "gate_bleed_100000",
+      "passed": true
+    },
+    {
+      "name": "gate_bleed_1000000",
+      "passed": true
+    },
+    {
+      "name": "precharge_differential",
+      "passed": true
+    },
+    {
+      "name": "ninety_percent_endpoint_not_off",
+      "passed": true
+    },
+    {
+      "name": "gate_static_headroom_only",
+      "passed": true
+    },
+    {
+      "name": "pdf:product/references/electrical-selection/ltc7001-revg-manufacturer.pdf",
+      "passed": true
+    },
+    {
+      "name": "pdf:product/references/electrical-selection/csd18504q5a-english.pdf",
+      "passed": true
+    },
+    {
+      "name": "pdf:product/references/electrical-selection/c78118-datasheet.pdf",
+      "passed": true
+    },
+    {
+      "name": "pdf:product/references/electrical-selection/c181551-datasheet.pdf",
+      "passed": true
+    },
+    {
+      "name": "frozen:product/requirements.json",
+      "passed": true
+    },
+    {
+      "name": "frozen:design/pup_cup_recovery/source/design.json",
+      "passed": true
+    },
+    {
+      "name": "frozen:manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step",
+      "passed": true
+    }
+  ],
+  "frozen_sha256": {
+    "product/requirements.json": "1240ce404b134d18295229a12662e12287730ede6d0a4281ebedbc7b9e6bfc20",
+    "design/pup_cup_recovery/source/design.json": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f",
+    "manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0"
+  },
+  "evidence": [
+    {
+      "path": "product/references/electrical-selection/ltc7001-revg-manufacturer.pdf",
+      "sha256": "2fc8d931da744f5d279e15e2dc8fb7e80feba17e22460c0210fdd29350b04815",
+      "pages": [
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        17
+      ]
+    },
+    {
+      "path": "product/references/electrical-selection/csd18504q5a-english.pdf",
+      "sha256": "034789b8fb4d281745514ee727e5a509c7abf9ab13f157dddaa77f456ea49052",
+      "pages": [
+        1,
+        3
+      ]
+    },
+    {
+      "path": "product/references/electrical-selection/c78118-datasheet.pdf",
+      "sha256": "0af6e8d94e12ca2f9cc5a0a61c03a6bf112ed66114fc5bb20b457bb4de935b05",
+      "pages": [
+        1,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "path": "product/references/electrical-selection/c181551-datasheet.pdf",
+      "sha256": "3aef117fc51c49f7cb2be0ab8367312be26a9d801a05937f659710e1567275b4",
+      "pages": [
+        5,
+        8,
+        9,
+        11,
+        15
+      ]
+    }
+  ],
+  "full_current_off_max_s": null,
+  "item1_closed": false
+}
