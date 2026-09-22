@@ -1,0 +1,201 @@
+{
+  "status": "conditional_calculations_only",
+  "safety_verified": false,
+  "item1_closed": false,
+  "installed": false,
+  "checks": [
+    {
+      "name": "conditional cold",
+      "passed": true
+    },
+    {
+      "name": "conditional hot",
+      "passed": true
+    },
+    {
+      "name": "conditional open",
+      "passed": true
+    },
+    {
+      "name": "conditional probe_short",
+      "passed": true
+    },
+    {
+      "name": "conditional 25C_hot_release",
+      "passed": true
+    },
+    {
+      "name": "conditional 25C_cold_release",
+      "passed": true
+    },
+    {
+      "name": "probe short positive common mode",
+      "passed": true
+    },
+    {
+      "name": "static monitor trips above modeled lower rail",
+      "passed": true
+    },
+    {
+      "name": "static monitor can release below nominal2.8",
+      "passed": true
+    },
+    {
+      "name": "ideal TS default above max cold trip",
+      "passed": true
+    },
+    {
+      "name": "ideal TS normal between trip thresholds",
+      "passed": true
+    },
+    {
+      "name": "default TS sink budget positive",
+      "passed": true
+    },
+    {
+      "name": "frozen product/requirements.json",
+      "passed": true
+    },
+    {
+      "name": "frozen product/contract.json",
+      "passed": true
+    },
+    {
+      "name": "frozen product/electrical-peripheral-networks.json",
+      "passed": true
+    },
+    {
+      "name": "frozen design/pup_cup_recovery/source/design.json",
+      "passed": true
+    },
+    {
+      "name": "frozen manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step",
+      "passed": true
+    },
+    {
+      "name": "BOM remains not ready",
+      "passed": true
+    },
+    {
+      "name": "PDF C54313",
+      "passed": true
+    },
+    {
+      "name": "PDF C33002",
+      "passed": true
+    },
+    {
+      "name": "PDF C5220176",
+      "passed": true
+    },
+    {
+      "name": "PDF C19653",
+      "passed": true
+    },
+    {
+      "name": "PDF C1509297",
+      "passed": true
+    },
+    {
+      "name": "PDF C2673506",
+      "passed": true
+    },
+    {
+      "name": "PDF C141588",
+      "passed": true
+    }
+  ],
+  "passed": 25,
+  "total": 25,
+  "window": {
+    "rail_v": [
+      2.5,
+      2.9
+    ],
+    "total_resistor_tolerance": 0.005,
+    "results": {
+      "cold10": {
+        "corners": 512,
+        "A_min": 0.550753925593654,
+        "A_max": 0.6532394398051544,
+        "B_min": 0.40842722802212544,
+        "B_max": 0.48513495218714126
+      },
+      "hot40": {
+        "corners": 512,
+        "A_min": 0.3109079517128526,
+        "A_max": 0.3713167319142192,
+        "B_min": 0.23060486775421574,
+        "B_max": 0.2757197350430952
+      },
+      "open": {
+        "corners": 512,
+        "A_min": 0.8276055588977409,
+        "A_max": 0.9768106927020376,
+        "B_min": 0.613681403200194,
+        "B_max": 0.7254920045778336
+      },
+      "probe_short": {
+        "corners": 512,
+        "A_min": 0.007018187943383649,
+        "A_max": 0.011959531005579397,
+        "B_min": 0.005295364821725276,
+        "B_max": 0.0087910470411858
+      },
+      "25C_low": {
+        "corners": 512,
+        "A_min": 0.41599259742662464,
+        "A_max": 0.4950205076890039,
+        "B_min": 0.3085152897444665,
+        "B_max": 0.36760774474237584
+      },
+      "25C_high": {
+        "corners": 512,
+        "A_min": 0.43651036828386147,
+        "A_max": 0.5191401565056464,
+        "B_min": 0.3237272181605098,
+        "B_max": 0.38552407288338314
+      }
+    },
+    "margins_mv": {
+      "cold": 4.427228022125417,
+      "hot": 15.6832680857808,
+      "open": 209.681403200194,
+      "probe_short": 375.0404689944206,
+      "25C_hot_release": 11.992597426624618,
+      "25C_cold_release": 1.4759271166168708
+    }
+  },
+  "monitor": {
+    "falling_trip_v": [
+      2.5381580932335335,
+      2.662433665911824
+    ],
+    "maximum_release_v": 2.7422659445891786,
+    "headroom_to_invalid_v": 0.038158093233533474,
+    "falling_delay_max_s": null,
+    "slew_limit_guaranteed_v_per_s": null
+  },
+  "TS_ideal": {
+    "default_v": [
+      2.32848,
+      2.62548
+    ],
+    "permitted_v": [
+      0.541506976744186,
+      0.6105767441860465
+    ],
+    "max_other_sink_before_cold_trip_ua": 3.9727891156462487,
+    "fault_response_max_s": null
+  },
+  "exclusions": [
+    "switch/driver not qualified",
+    "TPS3700 endpoint bias specs not confirmed as interval envelope",
+    "fast rail collapse, ramps, output undefined region",
+    "short to ground bypassing100ohm return resistor",
+    "board leakage, noise, probe thermal coupling",
+    "real timer and current measurements",
+    "0..125C charger table not extended to-40C",
+    "no validated full LDO supply/load/overshoot envelope"
+  ]
+}

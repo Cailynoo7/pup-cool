@@ -1,0 +1,221 @@
+{
+  "date": "2026-09-22",
+  "status": "partial_design_research_external_evidence_gaps",
+  "item1_closed": false,
+  "installed": false,
+  "bom_ready": false,
+  "items": [
+    {
+      "mpn": "TPS3808G01DBVR",
+      "lcsc_code": "C19653",
+      "status": "static_supervisor_candidate_dynamic_max_missing",
+      "quantity_selected": 0,
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/20362.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/CAF1B424E7BDDDB7FED78634F704CCB2.jpg",
+      "evidence_path": "product/references/electrical-selection/c19653-datasheet.pdf"
+    },
+    {
+      "mpn": "TPS389001DSER",
+      "lcsc_code": "C1509297",
+      "status": "alternative_not_selected_dynamic_max_missing",
+      "quantity_selected": 0,
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/1600012.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230104/3AECC893C516CA0322CE0824C852895B.jpg",
+      "evidence_path": "product/references/electrical-selection/c1509297-datasheet.pdf"
+    },
+    {
+      "mpn": "TMUX1101DCKR",
+      "lcsc_code": "C2673506",
+      "status": "not_qualified_TS_switch",
+      "quantity_selected": 0,
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/2765422.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230105/25982140E9236E3D03E6981D5CEBC06D.jpg",
+      "evidence_path": "product/references/electrical-selection/c2673506-datasheet.pdf"
+    }
+  ],
+  "evidence": [
+    {
+      "code": "C54313",
+      "path": "product/references/electrical-selection/c54313-datasheet.pdf",
+      "pages": [
+        13,
+        19,
+        27,
+        29
+      ],
+      "sha256": "43e87bbb1254f71b16b0f972923f3b101aed7049b89207bf5b7e1213b1c99856"
+    },
+    {
+      "code": "C33002",
+      "path": "product/references/electrical-selection/c33002-datasheet.pdf",
+      "pages": [
+        6,
+        12,
+        14
+      ],
+      "sha256": "93d2b46073af734474ecd540ca636d750c98fdb7c11a158cee27b926d5bdf3bb"
+    },
+    {
+      "code": "C5220176",
+      "path": "product/references/electrical-selection/c5220176-datasheet.pdf",
+      "pages": [
+        6
+      ],
+      "sha256": "7d38f085d24e6850154486874adc384da71e6ed76d90b73d4fd925d805ba5fd1"
+    },
+    {
+      "code": "C19653",
+      "path": "product/references/electrical-selection/c19653-datasheet.pdf",
+      "pages": [
+        4,
+        7,
+        8,
+        11,
+        15
+      ],
+      "sha256": "508cd6b5f24c9f2587e6f005d2ff63287d0434f84c425061e8f63eda167fae06"
+    },
+    {
+      "code": "C1509297",
+      "path": "product/references/electrical-selection/c1509297-datasheet.pdf",
+      "pages": [
+        5
+      ],
+      "sha256": "2e4edd01aa5645e52511092814e030cf6885f35729796869c9baabc5e524c649"
+    },
+    {
+      "code": "C2673506",
+      "path": "product/references/electrical-selection/c2673506-datasheet.pdf",
+      "pages": [
+        4,
+        7,
+        8,
+        19
+      ],
+      "sha256": "452948b62c1c7637e67d6918e2f25b61a52af752ec53e4d540b95950a48fde61"
+    },
+    {
+      "code": "C141588",
+      "path": "product/references/electrical-selection/c141588-datasheet.pdf",
+      "pages": [
+        10
+      ],
+      "sha256": "b35861567a32693dd5ec2f9d5062291e91d0cc717ccb1078a368f5ac6ee04d44"
+    }
+  ],
+  "frozen": {
+    "product/requirements.json": "1240ce404b134d18295229a12662e12287730ede6d0a4281ebedbc7b9e6bfc20",
+    "product/contract.json": "0e4154d57c68746a51d09a9f1f641f93b68974bd702bfe707561d371bb972156",
+    "product/electrical-peripheral-networks.json": "6d11fdfc8075ce44bbebb930a0f3287ad4fc9fac8fc897b87a8b550ad8327308",
+    "design/pup_cup_recovery/source/design.json": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f",
+    "manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0"
+  },
+  "decisions": [
+    {
+      "value": "Do not use repeated CE or EN suspend toggling as the normal temperature pause mechanism",
+      "source": "research",
+      "evidence": "BQ24074 p27: toggling resets timers; p28 clears timer fault"
+    },
+    {
+      "value": "Prefer native TS fault for temperature pause, preserving timer count",
+      "source": "research",
+      "evidence": "BQ24074 p29; explicitly applies to this BQ24074, not TS-disable behavior of72/73"
+    },
+    {
+      "value": "Do not install candidate network until default-off output and ramp guarantees resolved",
+      "source": "default"
+    }
+  ],
+  "candidate_network": {
+    "source": "default",
+    "detector": "TPS3700DDCR existing research candidate, not installed",
+    "excitation_range_v": [
+      2.5,
+      2.9
+    ],
+    "feed_ohm": 10000,
+    "ntc": "NTCLE100E3103JB0 retained",
+    "ntc_return_series_ohm": 100,
+    "A_upper_lower_ohm": [
+      182000,
+      100000
+    ],
+    "B_upper_lower_ohm": [
+      280000,
+      100000
+    ],
+    "resistor_total_error": 0.005,
+    "short_scope": "probe terminals short with PCB100ohm return intact; not a short of SENSE toGND bypassing return",
+    "supervisor": "TPS3808G01DBVR candidate, SENSE divider54.2k/10k totalerror0.2%, CT open12..28ms; VDD and complete wiring unresolved",
+    "TS_policy": "33k TS-GND always, qualified switch adds10k TS-GND parallel branch. CE must not be temperature-cycled. StartupCE control not frozen.",
+    "TS_resistor_total_error": 0.02,
+    "output_switch": "unresolved; TMUX1101 not accepted as powered-off safe",
+    "no_user_requirement_changed": true
+  },
+  "critical_findings": [
+    {
+      "id": "ce_timer_reset",
+      "status": "confirmed",
+      "detail": "CE and USB suspend toggles reset timers; inappropriate as repeated thermal pause without independent time budget."
+    },
+    {
+      "id": "ts_timer_preserved",
+      "status": "confirmed",
+      "detail": "TS temperature faults suspend count and resume retained count; CHG remains low, so CHG is not proof of actual charging."
+    },
+    {
+      "id": "ts_response",
+      "status": "unresolved",
+      "detail": "p13 TS fault deglitch50ms is typical, MAX blank; cannot use as latest inhibit deadline."
+    },
+    {
+      "id": "supervisor_response",
+      "status": "unresolved",
+      "detail": "TPS3808 SENSE fall20us typical only p8. TPS3890 SENSE fall18us@3.3V or8us@5.5V nominal only p5. Startup delays do not bound falling edges."
+    },
+    {
+      "id": "LDO_envelope",
+      "status": "unresolved",
+      "detail": "TPS7A02 p6 full temp accuracy +/-1.5% under header conditions; line5mV and load38mV(-40..85C) are separate. Do not assume2.5..2.9V valid through transient/short or all light-load conditions."
+    },
+    {
+      "id": "detector_endpoint_envelope",
+      "status": "unresolved",
+      "detail": "TPS3700 input current bounds tested at A6.5V/B0.1V and supply endpoints1.8/18V; calculations conditionally reuse them, no newly claimed full interval guarantee."
+    }
+  ],
+  "closure_gaps": [
+    {
+      "id": "default_output",
+      "owner": "engineering/manufacturer",
+      "action": "Choose and verify TS branch switch/driver under all charging-capable input conditions, unpowered detector, low supply, and residual supply. Include clamp/backfeed and control node bias."
+    },
+    {
+      "id": "dynamic_deadline",
+      "owner": "manufacturer/lab",
+      "action": "Bound monitor + output + BQ TS response; derive required rail hold-up/slew and thermal guard from actual maximum, not typical."
+    },
+    {
+      "id": "sensor_and_supply",
+      "owner": "engineering/lab",
+      "action": "Verify resistor total error, detector bias range, LDO envelope and sensor attachment/self-heating/lag; ground-short bypass remains unresolved."
+    },
+    {
+      "id": "charge_timer_system",
+      "owner": "engineering",
+      "action": "Keep TMR enabled; confirm programmed precharge/fastcharge timing against final USB current and battery limits; TS pause solves reset path only, not full charge cycle duration."
+    }
+  ],
+  "not_performed": [
+    "PCB",
+    "CAD",
+    "schematic ERC",
+    "SPICE",
+    "hardware tests",
+    "supplier contact"
+  ],
+  "system_off_upper_ua": null
+}
