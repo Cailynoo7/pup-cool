@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "08fc1e894a0b8ba885290a96f80ec2fec14afaf8380ab7e5d9bacd13c87e4086",
+  "designId": "pup_usb",
+  "buildNumber": 3,
+  "candidateId": "7c7d462ff25c550ade2c1a251f9ff024b1180eb9d5736a387908fc232bcc09e9",
+  "approvedAt": "2026-09-23T07:11:58.852Z",
+  "sections": [
+    {
+      "id": "fabrication",
+      "status": "ready",
+      "files": [
+        "drill/board-NPTH.drl",
+        "drill/board-PTH.drl",
+        "drill/pup_usb-drill-report.txt",
+        "gerbers/board-B_Cu.gbl",
+        "gerbers/board-B_Mask.gbs",
+        "gerbers/board-B_Paste.gbp",
+        "gerbers/board-B_Silkscreen.gbo",
+        "gerbers/board-Edge_Cuts.gm1",
+        "gerbers/board-F_Cu.gtl",
+        "gerbers/board-F_Mask.gts",
+        "gerbers/board-F_Paste.gtp",
+        "gerbers/board-F_Silkscreen.gto",
+        "gerbers/board-job.gbrjob"
+      ],
+      "blockingCodes": []
+    },
+    {
+      "id": "assembly",
+      "status": "ready",
+      "files": [
+        "jlc-smt-bom.csv",
+        "jlc-smt-placement.csv"
+      ],
+      "blockingCodes": []
+    },
+    {
+      "id": "mechanical",
+      "status": "ready",
+      "files": [
+        "assembly.glb",
+        "assembly.step"
+      ],
+      "blockingCodes": []
+    }
+  ],
+  "reviewReportSha256": "6e1ec07d50b611d68c17fcdd654a783f65d5bac7b49b73db6dee730bc9c06305",
+  "package": [
+    {
+      "path": "assembly.glb",
+      "sha256": "2a360d64883334598a14933e061e9c25622ef5ea2207d3487899ce7e1122c85e",
+      "sizeBytes": 10426044
+    },
+    {
+      "path": "assembly.step",
+      "sha256": "b6c4fbeeb7594117d8a2abd546ef50edf337d08b75795abb1e1fe1295971788e",
+      "sizeBytes": 5524569
+    },
+    {
+      "path": "circuit.json",
+      "sha256": "164bca14b2d3de4e086907792b2da0eb903e704148b7f61360b7f281b4369865",
+      "sizeBytes": 168668
+    },
+    {
+      "path": "drill/board-NPTH.drl",
+      "sha256": "489a09a35010fb9bf30e632c4b42a08b1dfa3024d5646dc269f5120f537edfb5",
+      "sizeBytes": 359
+    },
+    {
+      "path": "drill/board-PTH.drl",
+      "sha256": "caa762a04397289171bee0e24c3b00f135df1982d7a981956f851ce848a84ca4",
+      "sizeBytes": 699
+    },
+    {
+      "path": "drill/pup_usb-drill-report.txt",
+      "sha256": "a4eabe45e8aac968517feb75d0901588082ea73def9e4f96f7af72332e80e97b",
+      "sizeBytes": 729
+    },
+    {
+      "path": "gerbers/board-B_Cu.gbl",
+      "sha256": "66e363c6ca122755449da51cc7a2a710c64668e67acf40ef37492e42309b4bb6",
+      "sizeBytes": 14597
+    },
+    {
+      "path": "gerbers/board-B_Mask.gbs",
+      "sha256": "4f2b43844a788f7e27c516ad7d8ca255446878cb971a580b0bc3cfc8c9d18c4f",
+      "sizeBytes": 837
+    },
+    {
+      "path": "gerbers/board-B_Paste.gbp",
+      "sha256": "4a5581e7e2df5708e5d94b48766284bfb4dc96e8c1666388b3c859dc290f80a6",
+      "sizeBytes": 450
+    },
+    {
+      "path": "gerbers/board-B_Silkscreen.gbo",
+      "sha256": "db4d912f742f2aff0e910d9aaa0db10a50a53d203805d922dfde02079412f35a",
+      "sizeBytes": 451
+    },
+    {
+      "path": "gerbers/board-Edge_Cuts.gm1",
+      "sha256": "388f746542670eb72accda7b8ed188a79d7a7603df57f2fdf948f5dccbf9d587",
+      "sizeBytes": 982
+    },
+    {
+      "path": "gerbers/board-F_Cu.gtl",
+      "sha256": "b125ba8abbd306dac892675ef7cc87994ddfd0cfa5361fa7a61e76cc61f79f7f",
+      "sizeBytes": 21401
+    },
+    {
+      "path": "gerbers/board-F_Mask.gts",
+      "sha256": "5d5cd42199f09eef30f4e3c0654ead9799b9f084cd9e021c56725787610bb421",
+      "sizeBytes": 2294
+    },
+    {
+      "path": "gerbers/board-F_Paste.gtp",
+      "sha256": "564653df428dc62a58d4b3c2a31e4881be7b8e8386f3c9fe45b90798824fddcd",
+      "sizeBytes": 1919
+    },
+    {
+      "path": "gerbers/board-F_Silkscreen.gto",
+      "sha256": "a65888f336a30304970731d45796e58f94bcbac99ec99bbab00a3a442cef6eb4",
+      "sizeBytes": 2385
+    },
+    {
+      "path": "gerbers/board-job.gbrjob",
+      "sha256": "c31085743b66bf7f6d7234c49dd5da0863f84f65c797a8875b887ad574d8ef63",
+      "sizeBytes": 2656
+    },
+    {
+      "path": "jlc-smt-bom.csv",
+      "sha256": "f38adf7352f71719e788188199fd35776401c0e31298b676fecc57e6ff4d8e63",
+      "sizeBytes": 556
+    },
+    {
+      "path": "jlc-smt-placement.csv",
+      "sha256": "89d6cb73a3dc339187e2598f70c0189361f337b7381171f4b565cd72a6d1b102",
+      "sizeBytes": 384
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "1024a8a98058dcd8b457392b41ad37c27883ee5f8008137c758425382451d3cb",
+      "sizeBytes": 55787
+    },
+    {
+      "path": "previews/assembly-iso.png",
+      "sha256": "3da6c0d2305f3b49154217f3f7c7c92938e33f0516fffa505ce7c4201308e717",
+      "sizeBytes": 248221
+    },
+    {
+      "path": "previews/gerber-bottom.png",
+      "sha256": "15588581825ce7a2438293cc434a0c1bc1aa7576c1de1af7c8bf8a823bd53b04",
+      "sizeBytes": 87382
+    },
+    {
+      "path": "previews/gerber-bottom.svg",
+      "sha256": "ac43d8dceacfe000dc4d59ff6d0f52880546e6f3a1c0f55a7e767c60369cb3c5",
+      "sizeBytes": 16866
+    },
+    {
+      "path": "previews/gerber-top.png",
+      "sha256": "1a05c7c853afa91b1836b98c564c82eb114d67b5b3913ab6508e0e1ea3188631",
+      "sizeBytes": 124016
+    },
+    {
+      "path": "previews/gerber-top.svg",
+      "sha256": "1e97b4518509ebca1db9b3543354299bfcac1c7359360358b27b62006d3e8cdb",
+      "sizeBytes": 28827
+    }
+  ]
+}
