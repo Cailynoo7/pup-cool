@@ -1,13 +1,18 @@
 {
   "schema_version": 1,
-  "status": "draft",
+  "status": "regular_circuit_draft",
   "bom_ready": false,
   "internal_power_control_convergence": {
     "path": "product/internal-power-control-convergence.json",
     "status": "architecture_converged_implementation_review_draft",
     "source": "default",
     "board_strategy": "single_custom_integrated_board_in_existing_space_no_development_board",
-    "priorities": ["G1_temperature_interface", "G2_usb_input_frontend", "G3_boost_passives", "G4_mcu_interfaces"],
+    "priorities": [
+      "G1_temperature_interface",
+      "G2_usb_input_frontend",
+      "G3_boost_passives",
+      "G4_mcu_interfaces"
+    ],
     "extreme_proof": "paused_not_closed",
     "note": "Existing item identities and quantities retained; temperature rows and CE functional draft are not approved for direct PCB implementation. No newly researched barrier parts added."
   },
@@ -518,7 +523,7 @@
       "id": "fan_boost",
       "role": "5V风机升压",
       "name": "TPS61023DRLR",
-      "description": "真负载断开同步升压。标称3.7A为谷值开关限流，非5V输出额定；电感与输入故障限流尚待定。",
+      "description": "真负载断开同步升压；L1=XEL4030-102MEC，输入U11 TPS2553-1+56k；有效容量和实际启动仍待验证。",
       "designators": [
         "U2"
       ],
@@ -545,7 +550,7 @@
       },
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
-      "selection_reason": "真负载断开同步升压。标称3.7A为谷值开关限流，非5V输出额定；电感与输入故障限流尚待定。",
+      "selection_reason": "真负载断开同步升压；L1=XEL4030-102MEC，输入U11 TPS2553-1+56k；有效容量和实际启动仍待验证。",
       "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
       "part_identity": "6ea3e8a0542daa81",
       "evidence": {
@@ -592,7 +597,8 @@
         "datasheet_path": "product/references/electrical-selection/c5452432-datasheet.pdf",
         "sha256": "f9e1deb5c1e14f969c662326b700252bd69f93f404c68adba978f44455395509",
         "supplier_observed_date": "2026-09-22"
-      }
+      },
+      "pin_assignment": "product/electrical-peripheral-networks.json#mcu_interfaces"
     },
     {
       "id": "logic_ldo",
@@ -682,9 +688,10 @@
       "name": "SN74LVC1G11DCKR",
       "description": "2.8V供电三输入与门；输入为UV_OK、USB_ABSENT和MCU_RUN_ALLOW；静态最大电流影响20uA关机目标。",
       "designators": [
-        "U6"
+        "U6",
+        "U16"
       ],
-      "quantity": 1,
+      "quantity": 2,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "Texas Instruments",
       "part_number": "C529281",
@@ -1008,7 +1015,8 @@
         "datasheet_path": "product/references/electrical-selection/c2760466-datasheet.pdf",
         "sha256": "a3633b61a9467efab520acf3a6dda1527a5279e566dc53fbabbb3efbb0491c9d"
       },
-      "part_identity": "4e46e3fb42fd2747"
+      "part_identity": "4e46e3fb42fd2747",
+      "implementation_note": "TEMP_OK drives TS switch only; CE startup sink driven separately by G25 reset."
     },
     {
       "id": "boost_input_limiter",
@@ -1055,10 +1063,9 @@
       "role": "r_8k87",
       "name": "RC0603FR-078K87L",
       "designators": [
-        "R3",
         "R4"
       ],
-      "quantity": 2,
+      "quantity": 1,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "YAGEO",
       "part_number": "C137675",
@@ -1134,17 +1141,20 @@
       "designators": [
         "R11",
         "R13",
+        "R17",
         "R18",
         "R19",
         "R20",
         "R21",
         "R24",
         "R25",
+        "R26",
         "R27",
         "R28",
-        "R26"
+        "R31",
+        "R38"
       ],
-      "quantity": 11,
+      "quantity": 14,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "YAGEO",
       "part_number": "C98220",
@@ -1220,9 +1230,10 @@
       "name": "0603WAF5101T5E",
       "designators": [
         "R1",
-        "R2"
+        "R2",
+        "R43"
       ],
-      "quantity": 2,
+      "quantity": 3,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "UNI-ROYAL",
       "part_number": "C23186",
@@ -1265,13 +1276,17 @@
         "R12",
         "R14",
         "R15",
-        "R17",
+        "R16",
         "R29",
         "R30",
-        "R31",
-        "R33"
+        "R33",
+        "R37",
+        "R39",
+        "R40",
+        "R41",
+        "R42"
       ],
-      "quantity": 12,
+      "quantity": 16,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "UNI-ROYAL",
       "part_number": "C25803",
@@ -1306,10 +1321,8 @@
       "id": "r_1m",
       "role": "r_1m",
       "name": "0603WAF1004T5E",
-      "designators": [
-        "R16"
-      ],
-      "quantity": 1,
+      "designators": [],
+      "quantity": 0,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "UNI-ROYAL",
       "part_number": "C22935",
@@ -1326,9 +1339,8 @@
       "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250816/F4E5F7DDBEF3B37F38E06DDE617700EE.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
       "assembly": {
-        "method": "jlc_smt",
-        "population": "mounted",
-        "jlc_smt_verified": false
+        "method": "manual",
+        "population": "not_mounted"
       },
       "selection_status": "selected_for_electrical_draft_not_release",
       "required_user_evidence": [],
@@ -1338,7 +1350,8 @@
         "supplier_observed_date": "2026-09-22",
         "source": "electronics.search/detail exact returned identity"
       },
-      "part_identity": "b9c457700ce1abc9"
+      "part_identity": "b9c457700ce1abc9",
+      "description": "历史1M按钮上拉不装；本版使用100k R16。"
     },
     {
       "id": "r_732k",
@@ -1435,9 +1448,12 @@
         "C12",
         "C13",
         "C14",
-        "C25"
+        "C25",
+        "C26",
+        "C27",
+        "C28"
       ],
-      "quantity": 15,
+      "quantity": 18,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "YAGEO",
       "part_number": "C14663",
@@ -1473,14 +1489,13 @@
       "role": "c_1uf",
       "name": "CL10A105KB8NNNC",
       "designators": [
-        "C15",
-        "C16",
         "C17",
         "C18",
-        "C19",
-        "C20"
+        "C20",
+        "C29",
+        "C30"
       ],
-      "quantity": 6,
+      "quantity": 5,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "SAMSUNG",
       "part_number": "C15849",
@@ -1516,10 +1531,13 @@
       "role": "c_10uf",
       "name": "CL21A106KAYNNNE",
       "designators": [
+        "C15",
+        "C16",
+        "C19",
         "C21",
         "C22"
       ],
-      "quantity": 2,
+      "quantity": 5,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "SAMSUNG",
       "part_number": "C15850",
@@ -1642,7 +1660,200 @@
         "2": "TEMP_RESET_N",
         "3": "TEMP_2V8"
       },
-      "part_identity": "368ec423955db339"
+      "part_identity": "368ec423955db339",
+      "implementation_note": "Ratiometric TLV7042 window checked down to2.267V; not the TPS3700 absolute-reference candidate. Startup delay remains ordinary qualification,not arbitrary-collapse proof."
+    },
+    {
+      "id": "usb_current_limiter",
+      "role": "usb_current_limiter",
+      "name": "TPS22950YBHR",
+      "description": "原版可调输入限流负载开关；非TPS22950C",
+      "designators": [
+        "U14"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "TI(德州仪器)",
+      "part_number": "C3230039",
+      "mpn": "TPS22950YBHR",
+      "lcsc_code": "C3230039",
+      "supplier_part_number": "C3230039",
+      "package": "DSBGA-6(0.7x1.1)",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "source": "default",
+      "stock": "advisory; exact identity observed2026-09-23",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_reason": "Exact catalog identity and local datasheet; no credible Basic equivalent established. No procurement authorized.",
+      "supply_risk": "No qualified interchangeable alternate; Extended placement cost; footprint/board fit not evaluated.",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c3230039-datasheet.pdf",
+        "sha256": "fe3db06ebdac012834f9b2b862e6b7140f4444c9d046f5ef67a90c1966345e8f",
+        "supplier_observed_date": "2026-09-23"
+      },
+      "product_url": "https://item.szlcsc.com/3793059.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230319/A32B8360C2C696387D340B0172B87381.jpg",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps22950.pdf",
+      "part_identity": "f8e72080f7b86c1a"
+    },
+    {
+      "id": "ts_switch",
+      "role": "ts_switch",
+      "name": "TMUX1511PWR",
+      "description": "温度窗口控制TS偏置支路的断电保护模拟开关",
+      "designators": [
+        "U15"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "TI(德州仪器)",
+      "part_number": "C2866750",
+      "mpn": "TMUX1511PWR",
+      "lcsc_code": "C2866750",
+      "supplier_part_number": "C2866750",
+      "package": "TSSOP-14",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "source": "default",
+      "stock": "advisory; exact identity observed2026-09-23",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_reason": "Exact catalog identity and local datasheet; no credible Basic equivalent established. No procurement authorized.",
+      "supply_risk": "No qualified interchangeable alternate; Extended placement cost; footprint/board fit not evaluated.",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c2866750-datasheet.pdf",
+        "sha256": "7499161beb70b7fcd069bdff2c05a69106508ed535b41aace7f1dbda5b99610e",
+        "supplier_observed_date": "2026-09-23"
+      },
+      "product_url": "https://item.szlcsc.com/3071427.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230105/8FF6D69ECDEDBC875A3D5928010C3518.jpg",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tmux1511.pdf",
+      "part_identity": "00be5079fc391726"
+    },
+    {
+      "id": "boost_inductor",
+      "role": "boost_inductor",
+      "name": "XEL4030-102MEC",
+      "description": "1uH±20%屏蔽电感；E端接/C卷盘；厂家推荐系列；9A为典型饱和数据",
+      "designators": [
+        "L1"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "Coilcraft(线艺)",
+      "part_number": "C5441341",
+      "mpn": "XEL4030-102MEC",
+      "lcsc_code": "C5441341",
+      "supplier_part_number": "C5441341",
+      "package": "4.0x4.0x3.1mm",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "source": "default",
+      "stock": "advisory; exact identity observed2026-09-23",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_reason": "Exact catalog identity and local datasheet; no credible Basic equivalent established. No procurement authorized.",
+      "supply_risk": "No qualified interchangeable alternate; Extended placement cost; footprint/board fit not evaluated.",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c5441341-datasheet.pdf",
+        "sha256": "9764cf540f92fc19453469e99eb9d1a3d2ff1757c25c97e17be82e9a4854626e",
+        "supplier_observed_date": "2026-09-23"
+      },
+      "part_identity": "295d6bd7d1c3008a",
+      "product_url": "https://item.szlcsc.com/6327762.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20231220/3806FCC3C492F73582CBCC57BA18626C.jpg",
+      "datasheet_url": "https://www.coilcraft.com/getmedia/8245f050-f190-4295-8c41-7c03d662ee3d/xel4030.pdf"
+    },
+    {
+      "id": "r_8k66",
+      "role": "r_8k66",
+      "name": "RC0603FR-078K66L",
+      "description": "8.66kΩ±1%,100mW,100ppm/K",
+      "designators": [
+        "R3",
+        "R35",
+        "R36"
+      ],
+      "quantity": 3,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "YAGEO(国巨)",
+      "part_number": "C141682",
+      "mpn": "RC0603FR-078K66L",
+      "lcsc_code": "C141682",
+      "supplier_part_number": "C141682",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "source": "default",
+      "stock": "advisory; exact identity observed2026-09-23",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_reason": "Exact catalog identity and local datasheet; no credible Basic equivalent established. No procurement authorized.",
+      "supply_risk": "No qualified interchangeable alternate; Extended placement cost; footprint/board fit not evaluated.",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c141682-datasheet.pdf",
+        "sha256": "e7dbabb0611925227ccfc429c14c8833a7b1f2c755684444124446f20b22a229",
+        "supplier_observed_date": "2026-09-23"
+      },
+      "product_url": "https://item.szlcsc.com/153013.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20251009/BE2E1F4F71327D5E85891D013EC3C88D.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
+      "part_identity": "66d09b6de2782f3c"
+    },
+    {
+      "id": "r_33k",
+      "role": "r_33k",
+      "name": "RC0603FR-0733KL",
+      "description": "33kΩ±1%,100mW,100ppm/K",
+      "designators": [
+        "R34"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC / 嘉立创",
+      "manufacturer": "YAGEO(国巨)",
+      "part_number": "C126359",
+      "mpn": "RC0603FR-0733KL",
+      "lcsc_code": "C126359",
+      "supplier_part_number": "C126359",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "procurement_status": "selected",
+      "source": "default",
+      "stock": "advisory; exact identity observed2026-09-23",
+      "assembly": {
+        "method": "jlc_smt",
+        "population": "mounted",
+        "jlc_smt_verified": false
+      },
+      "required_user_evidence": [],
+      "selection_reason": "Exact catalog identity and local datasheet; no credible Basic equivalent established. No procurement authorized.",
+      "supply_risk": "No qualified interchangeable alternate; Extended placement cost; footprint/board fit not evaluated.",
+      "evidence": {
+        "datasheet_path": "product/references/electrical-selection/c126359-datasheet.pdf",
+        "sha256": "e7dbabb0611925227ccfc429c14c8833a7b1f2c755684444124446f20b22a229",
+        "supplier_observed_date": "2026-09-23"
+      },
+      "product_url": "https://item.szlcsc.com/137639.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230102/9C2288E948BB6AC264C4B3F50A101D0A.jpg",
+      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
+      "part_identity": "03e0e1a870159c5c"
     }
   ],
   "unresolved_items": [
@@ -1659,39 +1870,32 @@
       "description": "确定圆嘴孔有效开口、背部格栅进气面积与新风道包络，复核候选Delta风机安装及维护空间。"
     },
     {
-      "id": "temperature_window",
-      "role": "battery_ntc",
+      "id": "biased_capacitance",
       "owner": "electrical_design",
-      "description": "U13 G25 inserted as timed TEMP_OK bias source; startup below valid supervisor supply, U10 startup maximum and Q3 low-bias leakage not guaranteed.",
-      "design_critical": true
+      "design_critical": true,
+      "description": "功率及LDO电容精确DC偏压/温漂/老化有效容量未取得；原厂页面HTTP500，不以标称值替代。",
+      "status": "evidence_pending"
     },
     {
-      "id": "boost_fault_current",
-      "role": "fan_boost",
+      "id": "usb_normal_validation",
       "owner": "electrical_design",
-      "description": "U11 TPS2553-1+56k改善连续限流；电感瞬态峰值、本地储能和独立风机过压切断仍未闭合，电感未选。",
-      "design_critical": true
+      "design_critical": true,
+      "description": "17.32k限流容差估计不是厂家全条件上下界；正常插拔浪涌、限流与VIN-DPM动态配合未验证。",
+      "status": "evidence_pending"
+    },
+    {
+      "id": "fan_interface_validation",
+      "owner": "electrical_design",
+      "design_critical": true,
+      "description": "Q1 PWM上升/下降沿<500ns及实际风机启动峰值未验证；电感已选，不再列作缺料。",
+      "status": "evidence_pending"
     },
     {
       "id": "standby_current",
-      "role": "run_latch",
-      "owner": "electrical_design",
-      "description": "Withdrawn 17uA allocation: CE 10uA logic-table magnitude is not covered; source-current direction and battery-sleep applicability must be resolved. STM32 pad maximum not specified in consulted table; no guaranteed total.",
-      "design_critical": true
-    },
-    {
-      "id": "supporting_passives",
-      "role": "control_and_power",
-      "owner": "electrical_design",
-      "description": "已选R1–R33/C1–C25；U13延迟许可仅草案缓解。未决保护电路外围、MLCC有效容量及最终MCU引脚仍未闭合。",
-      "design_critical": true
-    },
-    {
-      "id": "usb_total_current",
-      "role": "input_protection",
       "owner": "electrical_design",
       "design_critical": true,
-      "description": "候选前级与50mA后级尚未满足电压/总电流/慢充定时器共同约束；不能使用最大100mA输出限流声称总输入达标。"
+      "description": "松键关机≤20µA尚无整机上界/实测；不复用撤回的17µA预算。",
+      "status": "evidence_pending"
     }
   ],
   "supply_risks": [
@@ -1720,7 +1924,7 @@
     "unverified": "新造型下的风道、壳体壁厚、夹持接触和装配空间尚未验证。"
   },
   "electrical_selection": "product/component-selection.json",
-  "electrical_status": "peripheral_draft_safety_closure_pending",
+  "electrical_status": "numbered_connections_written_ordinary_evidence_pending",
   "electrical_review": "product/electrical-selection-review.md",
   "peripheral_report": "product/electrical-peripheral-design.md",
   "protection_followup": "product/electrical-protection-followup.json",
@@ -1730,5 +1934,18 @@
     "preferred_temperature_candidate": "TPS3700DDCR",
     "preferred_off_architecture": "complete_logic_domain_isolation",
     "requirements_unchanged": true
+  },
+  "regular_circuit": {
+    "networks": "product/electrical-peripheral-networks.json",
+    "report": "product/electrical-peripheral-design.md",
+    "validation": "product/electrical-peripheral-validation.json",
+    "paused_fault_proofs": [
+      "independent battery charge barrier and12V driver",
+      "additional shift-register/oscillator requalification",
+      "isolated reserve solely for arbitrary supply dip proof",
+      "full-temperature all-bias maximum gate turnoff/recovery proof",
+      "independent fan OV cutoff as an all-single-fault guarantee"
+    ],
+    "not_for_purchase_or_pcb_release": true
   }
 }

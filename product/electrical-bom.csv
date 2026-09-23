@@ -1,0 +1,34 @@
+id,mpn,lcsc_code,designators,quantity,package,image_url
+charger,BQ24074RGTR,C54313,U1,1,QFN-16-EP(3x3),https://alimg.szlcsc.com/upload/public/product/source/20221230/1928ADBB5C08FB4143F0C4E318441FC6.jpg
+fan_boost,TPS61023DRLR,C919459,U2,1,SOT-563,https://alimg.szlcsc.com/upload/public/product/source/20230104/28C1095BB10153C1D0088D80FCEA9596.jpg
+mcu,STM32C011F4P6,C5452432,U3,1,TSSOP-20,https://alimg.szlcsc.com/upload/public/product/source/20230525/175FA34463B8F4983DA094039B62EF2B.jpg
+logic_ldo,TPS7A0228PDBVR,C5220176,U4;U12,2,SOT-23-5,https://alimg.szlcsc.com/upload/public/product/source/20230103/A80BC963191EB778965B2F59498C9F11.jpg
+battery_supervisor,TPS3839G33DBZR,C485802,U5,1,SOT-23-3,https://alimg.szlcsc.com/upload/public/product/source/20230107/2F63687869328DD32D82E494A1237BBF.jpg
+safety_and,SN74LVC1G11DCKR,C529281,U6;U16,2,SC-70-6,https://alimg.szlcsc.com/upload/public/product/source/20230104/68820AD0E2282C91B1A0F3ED984B59B4.jpg
+run_latch,SN74LVC1G74DCTR,C840104,U7,1,"TI DCT SM8, 8 pins (supplier label MSOP-8; do not use generic MSOP footprint)",https://alimg.szlcsc.com/upload/public/product/source/20230104/961A818532F15E18A7E0F37D4463B091.jpg
+cc_esd,TPD2E2U06DCKR,C1855726,D1,1,SC-70-3,https://alimg.szlcsc.com/upload/public/product/source/20230105/3E9DC2B0AF8BA84059B8707094B75171.jpg
+vbus_esd,TPD1E10B06DPYR,C48260,D2,1,X1-SON-2(0.6x1),https://alimg.szlcsc.com/upload/public/product/source/20221230/B0C64C42416EDD4FF9440156101C4C3D.jpg
+signal_npn,MMBT3904(RANGE:100-300),C20526,Q1;Q2;Q3,3,SOT-23,https://alimg.szlcsc.com/upload/public/product/source/20221228/8E0D38CB11BA2112DE16C3C997A7A661.jpg
+battery_ntc,NTCLE100E3103JB0,C141588,TH1,1,Radial P=2.54mm,https://alimg.szlcsc.com/upload/public/product/source/20251204/E2B194F1667263AC1487D3007ED24062.jpg
+switched_logic_power,TPS22919DCKR,C2149796,U8;U9,2,SC-70-6,https://alimg.szlcsc.com/upload/public/product/source/20230105/F9154ADAD0D6D0DD95A694C497321935.jpg
+temperature_window,TLV7042DGKR,C2760466,U10,1,VSSOP-8,https://alimg.szlcsc.com/upload/public/product/source/20221228/285C6982EB01E3A82791AF29F4088641.jpg
+boost_input_limiter,TPS2553DBVR-1,C111738,U11,1,SOT-23-6,https://alimg.szlcsc.com/upload/public/product/source/20230101/904273DAA633972296D7F250B49C0834.jpg
+r_8k87,RC0603FR-078K87L,C137675,R4,1,0603,https://alimg.szlcsc.com/upload/public/product/source/20250904/6493820E1639E9B171F3F46EFC5021FF.jpg
+r_68k1,RC0603FR-0768K1L,C185315,R5,1,0603,https://alimg.szlcsc.com/upload/public/product/source/20250809/163550C3E306AE9EDB62BB94818205F1.jpg
+r_10k,RC0603FR-0710KL,C98220,R11;R13;R17;R18;R19;R20;R21;R24;R25;R26;R27;R28;R31;R38,14,0603,https://alimg.szlcsc.com/upload/public/product/source/20221231/D171F83886DDF64A77E4240EE85CAFD2.jpg
+r_15k,RC0603FR-0715KL,C114661,R22;R23,2,0603,https://alimg.szlcsc.com/upload/public/product/source/20250828/04DD18B1FB86B0825AE39B2EE1E1E1EB.jpg
+r_5k1,0603WAF5101T5E,C23186,R1;R2;R43,3,0603,https://alimg.szlcsc.com/upload/public/product/source/20221228/9C39306753CE9CDBEABF99F9866081BF.jpg
+r_100k,0603WAF1003T5E,C25803,R7;R8;R9;R10;R12;R14;R15;R16;R29;R30;R33;R37;R39;R40;R41;R42,16,0603,https://alimg.szlcsc.com/upload/public/product/source/20221229/9CADD82CDD9E855DF3936BDC26AC09E2.jpg
+r_1m,0603WAF1004T5E,C22935,,0,0603,https://alimg.szlcsc.com/upload/public/product/source/20250816/F4E5F7DDBEF3B37F38E06DDE617700EE.jpg
+r_732k,RC0603FR-07732KL,C246003,R6,1,0603,https://alimg.szlcsc.com/upload/public/product/source/20251016/2CD4300894779CEE017C624F460378EA.jpg
+r_56k,0603WAF5602T5E,C23206,R32,1,0603,https://alimg.szlcsc.com/upload/public/product/source/20250807/B7730D8178930AE85F304E11814D43A2.jpg
+c_100nf,CC0603KRX7R9BB104,C14663,C1;C2;C3;C4;C5;C6;C7;C8;C9;C10;C11;C12;C13;C14;C25;C26;C27;C28,18,0603,https://alimg.szlcsc.com/upload/public/product/source/20250715/565F44E7FCAE51D13767AECBC328360D.jpg
+c_1uf,CL10A105KB8NNNC,C15849,C17;C18;C20;C29;C30,5,0603,https://alimg.szlcsc.com/upload/public/product/source/20221228/5F5303D0D45633FD8A94BF04275D83DA.jpg
+c_10uf,CL21A106KAYNNNE,C15850,C15;C16;C19;C21;C22,5,0805,https://alimg.szlcsc.com/upload/public/product/source/20221228/D3325A0FDAD994CB215E3779F563E840.jpg
+c_22uf,CL21A226MAQNNNE,C45783,C23;C24,2,0805,https://alimg.szlcsc.com/upload/public/product/source/20221229/B7CAB22E8A49DFDC5AFBD8BCC75A42EF.jpg
+temperature_supervisor,TPS3839G25DBZR,C702201,U13,1,SOT-23-3,https://alimg.szlcsc.com/upload/public/product/source/20241218/66498206AD5FA1C25D43470E949468AE.jpg
+usb_current_limiter,TPS22950YBHR,C3230039,U14,1,DSBGA-6(0.7x1.1),https://alimg.szlcsc.com/upload/public/product/source/20230319/A32B8360C2C696387D340B0172B87381.jpg
+ts_switch,TMUX1511PWR,C2866750,U15,1,TSSOP-14,https://alimg.szlcsc.com/upload/public/product/source/20230105/8FF6D69ECDEDBC875A3D5928010C3518.jpg
+boost_inductor,XEL4030-102MEC,C5441341,L1,1,4.0x4.0x3.1mm,https://alimg.szlcsc.com/upload/public/product/source/20231220/3806FCC3C492F73582CBCC57BA18626C.jpg
+r_8k66,RC0603FR-078K66L,C141682,R3;R35;R36,3,0603,https://alimg.szlcsc.com/upload/public/product/source/20251009/BE2E1F4F71327D5E85891D013EC3C88D.jpg
+r_33k,RC0603FR-0733KL,C126359,R34,1,0603,https://alimg.szlcsc.com/upload/public/product/source/20230102/9C2288E948BB6AC264C4B3F50A101D0A.jpg

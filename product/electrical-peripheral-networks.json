@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "status": "functional_draft_not_erc_netlist",
+  "schema_version": 2,
+  "status": "regular_circuit_connection_draft_not_erc_or_release",
   "source": "default",
   "resistors": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "ref": "R3",
-      "bom_id": "r_8k87",
+      "bom_id": "r_8k66",
       "connection": "ISET-GND"
     },
     {
@@ -80,12 +80,12 @@
     },
     {
       "ref": "R16",
-      "bom_id": "r_1m",
+      "bom_id": "r_100k",
       "connection": "AON_2V8-BUTTON"
     },
     {
       "ref": "R17",
-      "bom_id": "r_100k",
+      "bom_id": "r_10k",
       "connection": "RUN_2V8-FG"
     },
     {
@@ -126,12 +126,12 @@
     {
       "ref": "R25",
       "bom_id": "r_10k",
-      "connection": "TS-GND"
+      "connection": "TS_NORMAL-GND"
     },
     {
       "ref": "R26",
       "bom_id": "r_10k",
-      "connection": "PROTECTED_USB-CE"
+      "connection": "USB_LIMITED-CE"
     },
     {
       "ref": "R27",
@@ -141,7 +141,7 @@
     {
       "ref": "R28",
       "bom_id": "r_10k",
-      "connection": "TEMP_OK-Q3.B"
+      "connection": "TEMP_RESET_N-Q3.B"
     },
     {
       "ref": "R29",
@@ -155,8 +155,8 @@
     },
     {
       "ref": "R31",
-      "bom_id": "r_100k",
-      "connection": "RUN_2V8-U11_FAULT"
+      "bom_id": "r_10k",
+      "connection": "RUN_2V8-BOOST_FAULT_N"
     },
     {
       "ref": "R32",
@@ -167,6 +167,56 @@
       "ref": "R33",
       "bom_id": "r_100k",
       "connection": "CE-GND"
+    },
+    {
+      "ref": "R34",
+      "bom_id": "r_33k",
+      "connection": "TS-GND"
+    },
+    {
+      "ref": "R35",
+      "bom_id": "r_8k66",
+      "connection": "USB_ILIM-USB_ILIM_MID"
+    },
+    {
+      "ref": "R36",
+      "bom_id": "r_8k66",
+      "connection": "USB_ILIM_MID-GND"
+    },
+    {
+      "ref": "R37",
+      "bom_id": "r_100k",
+      "connection": "TEMP_OK-GND"
+    },
+    {
+      "ref": "R38",
+      "bom_id": "r_10k",
+      "connection": "AON_2V8-NRST"
+    },
+    {
+      "ref": "R39",
+      "bom_id": "r_100k",
+      "connection": "SWCLK-GND"
+    },
+    {
+      "ref": "R40",
+      "bom_id": "r_100k",
+      "connection": "RUN_2V8-PGOOD_N"
+    },
+    {
+      "ref": "R41",
+      "bom_id": "r_100k",
+      "connection": "RUN_2V8-CHG_N"
+    },
+    {
+      "ref": "R42",
+      "bom_id": "r_100k",
+      "connection": "RAW_VBUS-USB_FLT_N"
+    },
+    {
+      "ref": "R43",
+      "bom_id": "r_5k1",
+      "connection": "BQ_ILIM-GND"
     }
   ],
   "capacitors": [
@@ -238,16 +288,16 @@
     {
       "ref": "C14",
       "bom_id": "c_100nf",
-      "connection": "PROTECTED_USB-GND"
+      "connection": "USB_LIMITED-GND"
     },
     {
       "ref": "C15",
-      "bom_id": "c_1uf",
+      "bom_id": "c_10uf",
       "connection": "U4.OUT-GND"
     },
     {
       "ref": "C16",
-      "bom_id": "c_1uf",
+      "bom_id": "c_10uf",
       "connection": "U12.OUT-GND"
     },
     {
@@ -262,7 +312,7 @@
     },
     {
       "ref": "C19",
-      "bom_id": "c_1uf",
+      "bom_id": "c_10uf",
       "connection": "BQ.BAT-GND"
     },
     {
@@ -294,25 +344,235 @@
       "ref": "C25",
       "bom_id": "c_100nf",
       "connection": "U13.VDD-GND"
+    },
+    {
+      "ref": "C26",
+      "bom_id": "c_100nf",
+      "connection": "U15.VDD-GND"
+    },
+    {
+      "ref": "C27",
+      "bom_id": "c_100nf",
+      "connection": "U16.VCC-GND"
+    },
+    {
+      "ref": "C28",
+      "bom_id": "c_100nf",
+      "connection": "NRST-GND"
+    },
+    {
+      "ref": "C29",
+      "bom_id": "c_1uf",
+      "connection": "RAW_VBUS-GND"
+    },
+    {
+      "ref": "C30",
+      "bom_id": "c_1uf",
+      "connection": "USB_LIMITED-GND"
     }
   ],
   "missing_roles": [
-    "input_OV_disconnect",
-    "input_precision_limit",
-    "fan_OV_disconnect",
-    "boost_inductor",
-    "temperature_startup_guarantee_and_falling_rail_response",
-    "final_fault_merge_and_mcu_pinmap"
+    "biased_capacitance_evidence",
+    "normal_USB_inrush_and_limit_validation",
+    "PWM_edge_and_fan_startup_validation",
+    "released_button_off_current_validation"
   ],
   "notes": [
-    "R16 wakeup leakage not closed",
-    "R31 fault merge not final",
-    "MLCC effective values unverified",
-    "C13 100nF raw input 50V nominal; transient withstand not verified",
-    "R26 is now 10k from PROTECTED_USB, not SYS; R33=100k defines CE low without USB. No-input battery sleep/backfeed must be characterized.",
-    "U13 G25 provides 120ms minimum reset-release delay only in specified supply conditions; no full-ramp CE safety claim."
+    "This is a numbered connection design, not an ERC-tested CAD schematic or PCB.",
+    "Normal USB5V only; U14 recommended maximum5.5V. No sustained wrong-adapter protection claimed; USB-C source excursions/inrush still need normal-operation verification.",
+    "L1 exact1uH XEL4030-102MEC selected for ordinary design;9A saturation is typical at25C/30% drop,not a guaranteed short-circuit ceiling.",
+    "C15/C16 increased to10uF nominal; all critical effective capacitances remain subject to exact DC-bias evidence.",
+    "Temperature corner calculation includes an explicit5mV leakage/contamination allocation, not a manufacturer guaranteed input-bias bound.",
+    "Paused fault proofs do not count as completed and are not the reason for current bom_ready=false."
   ],
-  "active_devices_addendum": [
+  "date": "2026-09-23",
+  "scope": {
+    "value": "常规电路、连接资料、BOM；不画PCB、不恢复极端故障证明",
+    "source": "user"
+  },
+  "net_aliases": {
+    "BQ": "U1",
+    "PROTECTED_USB": "USB_LIMITED",
+    "BOOST_EN": "RUN_Q",
+    "U11_FAULT": "BOOST_FAULT_N"
+  },
+  "inductors": [
+    {
+      "ref": "L1",
+      "bom_id": "boost_inductor",
+      "connection": "BOOST_IN-SW",
+      "value_uh": 1
+    }
+  ],
+  "active_devices": [
+    {
+      "ref": "U1",
+      "bom_id": "charger",
+      "pinmap": {
+        "1": "TS",
+        "2": "BAT",
+        "3": "BAT",
+        "4": "CE",
+        "5": "GND",
+        "6": "GND",
+        "7": "PGOOD_N",
+        "8": "GND",
+        "9": "CHG_N",
+        "10": "SYS",
+        "11": "SYS",
+        "12": "BQ_ILIM",
+        "13": "USB_LIMITED",
+        "14": "TMR",
+        "15": "ITERM",
+        "16": "ISET",
+        "EP": "GND"
+      }
+    },
+    {
+      "ref": "U2",
+      "bom_id": "fan_boost",
+      "pinmap": {
+        "1": "FB",
+        "2": "RUN_Q",
+        "3": "BOOST_IN",
+        "4": "GND",
+        "5": "SW",
+        "6": "BOOST_OUT"
+      }
+    },
+    {
+      "ref": "U3",
+      "bom_id": "mcu",
+      "pinmap": {
+        "1": "NC_PB7",
+        "2": "NC_PC14",
+        "3": "NC_PC15",
+        "4": "AON_2V8",
+        "5": "GND",
+        "6": "NRST",
+        "7": "BUTTON",
+        "8": "ADC_BAT",
+        "9": "SENSE_EN",
+        "10": "MCU_RUN_ALLOW",
+        "11": "CLK",
+        "12": "USB_ABSENT",
+        "13": "MCU_PWM",
+        "14": "FG",
+        "15": "BOOST_FAULT_N",
+        "16": "PGOOD_N",
+        "17": "CHG_N",
+        "18": "SWDIO",
+        "19": "SWCLK",
+        "20": "NC_PB6"
+      }
+    },
+    {
+      "ref": "U4",
+      "bom_id": "logic_ldo",
+      "pinmap": {
+        "1": "SYS",
+        "2": "GND",
+        "3": "SYS",
+        "4": "NC",
+        "5": "AON_2V8"
+      }
+    },
+    {
+      "ref": "U12",
+      "bom_id": "logic_ldo",
+      "pinmap": {
+        "1": "USB_LIMITED",
+        "2": "GND",
+        "3": "USB_LIMITED",
+        "4": "NC",
+        "5": "TEMP_2V8"
+      }
+    },
+    {
+      "ref": "U5",
+      "bom_id": "battery_supervisor",
+      "pinmap": {
+        "1": "GND",
+        "2": "UV_OK",
+        "3": "BAT_MON"
+      }
+    },
+    {
+      "ref": "U6",
+      "bom_id": "safety_and",
+      "pinmap": {
+        "1": "UV_OK",
+        "2": "GND",
+        "3": "USB_ABSENT",
+        "4": "BASE_PERMIT",
+        "5": "RUN_2V8",
+        "6": "MCU_RUN_ALLOW"
+      }
+    },
+    {
+      "ref": "U7",
+      "bom_id": "run_latch",
+      "pinmap": {
+        "1": "CLK",
+        "2": "RUN_2V8",
+        "3": "NC",
+        "4": "GND",
+        "5": "RUN_Q",
+        "6": "RUN_CLEAR_N",
+        "7": "RUN_2V8",
+        "8": "RUN_2V8"
+      }
+    },
+    {
+      "ref": "U8",
+      "bom_id": "switched_logic_power",
+      "pinmap": {
+        "1": "BAT",
+        "2": "GND",
+        "3": "SENSE_EN",
+        "4": "NC",
+        "5": "BAT_MON",
+        "6": "BAT_MON"
+      }
+    },
+    {
+      "ref": "U9",
+      "bom_id": "switched_logic_power",
+      "pinmap": {
+        "1": "AON_2V8",
+        "2": "GND",
+        "3": "SENSE_EN",
+        "4": "NC",
+        "5": "RUN_2V8",
+        "6": "RUN_2V8"
+      }
+    },
+    {
+      "ref": "U10",
+      "bom_id": "temperature_window",
+      "pinmap": {
+        "1": "TEMP_OK",
+        "2": "TEMP_SENSE",
+        "3": "COLD_REF",
+        "4": "GND",
+        "5": "TEMP_SENSE",
+        "6": "HOT_REF",
+        "7": "TEMP_OK",
+        "8": "TEMP_2V8"
+      }
+    },
+    {
+      "ref": "U11",
+      "bom_id": "boost_input_limiter",
+      "pinmap": {
+        "1": "SYS",
+        "2": "GND",
+        "3": "RUN_Q",
+        "4": "BOOST_FAULT_N",
+        "5": "BOOST_ILIM",
+        "6": "BOOST_IN"
+      }
+    },
     {
       "ref": "U13",
       "bom_id": "temperature_supervisor",
@@ -320,8 +580,262 @@
         "1": "GND",
         "2": "TEMP_RESET_N",
         "3": "TEMP_2V8"
-      },
-      "notes": "RESET push-pull connected through R27, not directly to U10 outputs."
+      }
+    },
+    {
+      "ref": "U14",
+      "bom_id": "usb_current_limiter",
+      "pinmap": {
+        "A1": "RAW_VBUS",
+        "A2": "USB_FLT_N",
+        "B1": "RAW_VBUS",
+        "B2": "USB_LIMITED",
+        "C1": "GND",
+        "C2": "USB_ILIM"
+      }
+    },
+    {
+      "ref": "U15",
+      "bom_id": "ts_switch",
+      "pinmap": {
+        "1": "TEMP_OK",
+        "2": "TS",
+        "3": "TS_NORMAL",
+        "4": "GND",
+        "5": "GND",
+        "6": "GND",
+        "7": "GND",
+        "8": "GND",
+        "9": "GND",
+        "10": "GND",
+        "11": "GND",
+        "12": "GND",
+        "13": "GND",
+        "14": "TEMP_2V8"
+      }
+    },
+    {
+      "ref": "U16",
+      "bom_id": "safety_and",
+      "pinmap": {
+        "1": "BASE_PERMIT",
+        "2": "GND",
+        "3": "BOOST_FAULT_N",
+        "4": "RUN_CLEAR_N",
+        "5": "RUN_2V8",
+        "6": "RUN_2V8"
+      }
+    },
+    {
+      "ref": "Q1",
+      "bom_id": "signal_npn",
+      "pinmap": {
+        "1": "Q1.B",
+        "2": "GND",
+        "3": "FAN_PWM"
+      }
+    },
+    {
+      "ref": "Q2",
+      "bom_id": "signal_npn",
+      "pinmap": {
+        "1": "Q2.B",
+        "2": "GND",
+        "3": "USB_ABSENT"
+      }
+    },
+    {
+      "ref": "Q3",
+      "bom_id": "signal_npn",
+      "pinmap": {
+        "1": "Q3.B",
+        "2": "GND",
+        "3": "CE"
+      }
+    },
+    {
+      "ref": "TH1",
+      "bom_id": "battery_ntc",
+      "pinmap": {
+        "1": "TEMP_SENSE",
+        "2": "GND"
+      }
     }
+  ],
+  "symbolic_pin_aliases": {
+    "U11.ILIM": "BOOST_ILIM",
+    "U3.VDD": "AON_2V8",
+    "U4.IN": "SYS",
+    "U4.OUT": "AON_2V8",
+    "U5.VDD": "BAT_MON",
+    "U6.VCC": "RUN_2V8",
+    "U7.VCC": "RUN_2V8",
+    "U8.IN": "BAT",
+    "U8.OUT": "BAT_MON",
+    "U9.IN": "AON_2V8",
+    "U9.OUT": "RUN_2V8",
+    "U10.VCC": "TEMP_2V8",
+    "U11.IN": "SYS",
+    "U12.IN": "USB_LIMITED",
+    "U12.OUT": "TEMP_2V8",
+    "U13.VDD": "TEMP_2V8",
+    "U15.VDD": "TEMP_2V8",
+    "U16.VCC": "RUN_2V8",
+    "BQ.BAT": "BAT",
+    "BQ.IN": "USB_LIMITED",
+    "BQ.OUT": "SYS"
+  },
+  "external_connections": [
+    {
+      "ref": "J1",
+      "connection": "all VBUS contacts -> RAW_VBUS; all GND and shell tabs -> GND; CC1/R1 and CC2/R2 separately; D+/D-/SBU NC",
+      "note": "retain exact connector and location; no PD negotiation"
+    },
+    {
+      "ref": "J2",
+      "connection": "protected pack positive -> BAT; negative -> GND",
+      "note": "verify polarity from existing pack and connector drawing, not wire colour alone"
+    },
+    {
+      "ref": "SW1",
+      "connection": "BUTTON-GND; redundant switch contacts paired per existing drawing"
+    },
+    {
+      "ref": "FAN",
+      "connection": "red BOOST_OUT; black GND; yellow FG; blue FAN_PWM",
+      "note": "existing fan, no added module/connector identity"
+    },
+    {
+      "ref": "D1",
+      "connection": "CC1/CC2 ESD to GND per existing part pinout"
+    },
+    {
+      "ref": "D2",
+      "connection": "RAW_VBUS-GND ESD only; not a sustained-overvoltage clamp"
+    }
+  ],
+  "mcu_interfaces": {
+    "button": {
+      "pin": 7,
+      "port": "PA0",
+      "function": "WKUP1 falling edge / GPIO",
+      "off": "external100k pullup; switch to GND; enter Shutdown only after release"
+    },
+    "battery_adc": {
+      "pin": 8,
+      "port": "PA1",
+      "function": "ADC_IN1",
+      "off": "analog no pull; BAT_MON disabled",
+      "operation": "wait >=5ms after SENSE_EN; calibrate ADC/use VREFINT; account divider tolerance"
+    },
+    "sense_enable": {
+      "pin": 9,
+      "port": "PA2",
+      "function": "GPIO out",
+      "off": "low; external100k pulldown"
+    },
+    "run_allow": {
+      "pin": 10,
+      "port": "PA3",
+      "function": "GPIO out",
+      "off": "low; external100k pulldown"
+    },
+    "run_clock": {
+      "pin": 11,
+      "port": "PA4",
+      "function": "GPIO out",
+      "off": "low; external100k pulldown"
+    },
+    "usb_absent": {
+      "pin": 12,
+      "port": "PA5",
+      "function": "GPIO/EXTI input",
+      "off": "analog no pull; Q2 collector pulled to RUN_2V8"
+    },
+    "pwm": {
+      "pin": 13,
+      "port": "PA6",
+      "function": "AF1 TIM3_CH1",
+      "off": "low; Q1 off",
+      "operation": "inverted: MCU high duty60/35/0% -> fan high duty40/65/100%"
+    },
+    "fg": {
+      "pin": 14,
+      "port": "PA7",
+      "function": "AF1 TIM3_CH2 input capture or EXTI7",
+      "off": "analog no pull; external10k to RUN_2V8"
+    },
+    "boost_fault": {
+      "pin": 15,
+      "port": "PA8",
+      "function": "GPIO/EXTI input",
+      "off": "analog no pull"
+    },
+    "pgood": {
+      "pin": 16,
+      "port": "PA11",
+      "function": "GPIO input",
+      "off": "analog no pull; do not remap to PA9"
+    },
+    "charge_status": {
+      "pin": 17,
+      "port": "PA12",
+      "function": "GPIO input",
+      "off": "analog no pull; do not remap to PA10"
+    },
+    "swdio": {
+      "pin": 18,
+      "port": "PA13",
+      "function": "AF0 SWDIO",
+      "off": "debug probe detached; low-power analog after debug session"
+    },
+    "swclk": {
+      "pin": 19,
+      "port": "PA14",
+      "function": "AF0 SWCLK / BOOT0",
+      "off": "100k pulldown; option bytes boot from flash"
+    },
+    "reset": {
+      "pin": 6,
+      "port": "PF2-NRST",
+      "function": "NRST retained",
+      "off": "10k AON pullup;100nF to GND"
+    },
+    "unused": {
+      "pins": [
+        1,
+        2,
+        3,
+        20
+      ],
+      "operation": "unconnected, analog no pull; internal HSI, no external crystal"
+    }
+  },
+  "programming_pads": [
+    "GND",
+    "AON_2V8_VREF_ONLY",
+    "SWDIO",
+    "SWCLK",
+    "NRST"
+  ],
+  "programming_note": "Use product battery power; probe VREF senses2.8V only; no external3.3V/5V injection; disconnect probe for sleep measurements; no new enclosure opening.",
+  "sequence": [
+    "After reset: RUN_ALLOW=CLK=PWM=SENSE_EN=0; never restore retained run state.",
+    "Button PA0 falling wakes Shutdown; time1.5s continuously held after wake; short press does not start.",
+    "Enable SENSE_EN; wait400ms for UV supervisor and sample battery; require >=3.5V,USB_ABSENT and no fault. Long-press timer overlaps supply qualification.",
+    "Set RUN_ALLOW high only after qualification; issue one CLK rising edge; RUN_Q enables U11 and U2.",
+    "Keep Q1 off (fan PWM floating/high) from before fan power; no modulation for at least100ms after fan supply establishes; startup full speed300ms before selected duty.",
+    "Use 25kHz TIM3 (48MHz timer: PSC0,ARR1919); handle FG with overflow extension or EXTI timestamps, not raw16-bit capture subtraction alone.",
+    "USB,UV or U11 fault asynchronously clears latch; release of fault does not clock latch. Firmware latches stopped state until a fresh button press.",
+    "Software BAT<3.3V continuously1s or FG missing1s after startup => RUN_ALLOW=0; battery rebound alone never restarts.",
+    "Stop: RUN_ALLOW=0,CLK=0,PWM=0; SENSE_EN=0 after switch-off; cross-domain IO analog/no pull; wait button release then Shutdown."
+  ],
+  "temperature_operation": "U13 reset low keeps Q3 off/CE high and TEMP_OK low throughR27. After release Q3 sinksCE independently of temperature. Window outputs wired open-drain TEMP_OK control U15 only: valid closes10k TS branch in parallel33k; invalid opens branch causing native TS cold pause. TS pause preserves timer; CE is not thermally cycled.",
+  "paused_not_closed": [
+    "independent battery charge barrier and12V driver",
+    "additional shift-register/oscillator requalification",
+    "isolated reserve solely for arbitrary supply dip proof",
+    "full-temperature all-bias maximum gate turnoff/recovery proof",
+    "independent fan OV cutoff as an all-single-fault guarantee"
   ]
 }

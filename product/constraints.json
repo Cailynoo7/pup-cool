@@ -820,7 +820,7 @@
     }
   },
   "electrical": {
-    "status": "peripheral_draft_safety_closure_pending",
+    "status": "numbered_connections_written_ordinary_evidence_pending",
     "report": "product/electrical-peripheral-design.md",
     "selection": "product/component-selection.json",
     "scope": {
@@ -836,7 +836,7 @@
     "source_note": "其他Build306/453/486/495字段是历史机械记录；本次未重验或据此修改CAD。",
     "power": {
       "path": {
-        "value": "USB→unresolved OV/current protection→BQ24074→SYS; SYS→U4 always-on 2.8V; SYS→U11→TPS61023; BAT→U8→BAT_MON; 2.8V→U9→RUN_2V8; protected USB→U12→TEMP_2V8",
+        "value": "5V USB-C -> U14 TPS22950YBHR -> USB_LIMITED -> U1 BQ24074; USB_LIMITED -> U12 TEMP_2V8; SYS->U4 AON_2V8; SYS->U11->U2->fan; BAT->U8 BAT_MON; AON_2V8->U9 RUN_2V8",
         "source": "default"
       },
       "system_usb_voltage_v": {
@@ -858,7 +858,7 @@
         "value": 0.1,
         "source": "default"
       },
-      "usb_total_current_compliance": "not_proven_input_frontend_and_precision_limit_pending",
+      "usb_total_current_compliance": "steady_estimate_has_margin_normal_inrush_and_full_condition_limits_unverified",
       "charger_mode": {
         "value": "USB100: EN1=EN2=GND",
         "source": "default"
@@ -872,10 +872,10 @@
         "source": "research"
       },
       "charge_nominal_ma": {
-        "value": 100,
+        "value": 102.77136258660508,
         "source": "default"
       },
-      "charge_current_note": "设定不是电池实得电流，受SYS负载、DPPM、温度及输入限流影响",
+      "charge_current_note": "ISET setpoint≈102.77mA,NOT battery actual; upstream nominal≈55.5mA less system/thermal loads; VIN-DPM reduces charging and proportionally slows safety timer.",
       "battery_charge_rating_max_ma": {
         "value": 400,
         "source": "research"
@@ -883,11 +883,23 @@
       "battery_continuous_discharge_rating_ma": {
         "value": 600,
         "source": "research"
+      },
+      "input_limiter": {
+        "mpn": "TPS22950YBHR",
+        "ref": "U14",
+        "resistors": [
+          "R35",
+          "R36"
+        ],
+        "resistance_ohm": 17320,
+        "nominal_ma_formula": 55.48283853222284,
+        "source": "default",
+        "not_manufacturer_guaranteed_bound": true
       }
     },
     "charger_peripheral_specifications": {
       "status": "exact_setting_resistors_selected",
-      "ISET_ohm": 8870,
+      "ISET_ohm": 8660,
       "ISET_tolerance_percent": 1,
       "ITERM_ohm": 8870,
       "ITERM_tolerance_percent": 1,
@@ -907,20 +919,27 @@
         ],
         "source": "default"
       },
-      "temperature_window_status": "external_ratiometric_window_static_checks_conditional_startup_and_thermal_pending",
-      "ntc_open_or_short_behavior_required": "charge inhibited; not yet validated",
+      "temperature_window_status": "TS_pause_numbered_connections_conditional_corners",
+      "ntc_open_or_short_behavior_required": "static conditional calculation inhibits; physical attachment and response not tested",
       "startup_qualification": {
         "mpn": "TPS3839G25DBZR",
         "ref": "U13",
         "supply": "TEMP_2V8",
         "reset_delay_min_ms": 120,
-        "temperature_ok_bias": "U13.RESET through10k R27",
+        "temperature_ok_bias": "U13.RESET through10k R27;100k TEMP_OK pulldown;Q3 base separately viaR28",
         "full_ramp_verified": false
       },
-      "CE_bias": "PROTECTED_USB through10k R26;100k R33 to GND;Q3 sink"
+      "CE_bias": "USB_LIMITED throughR26=10k;R33=100k toGND;Q3 driven by TEMP_RESET_N,not TEMP_OK",
+      "TS_bias": {
+        "permanent_ohm": 33000,
+        "switched_ohm": 10000,
+        "switch": "TMUX1511PWR",
+        "valid": "33k parallel10k",
+        "invalid": "33k only, cold suspend"
+      }
     },
     "boost_peripheral_specifications": {
-      "status": "not_frozen",
+      "status": "inductor_selected_caps_bias_pending",
       "inductance_nominal_uh": 1,
       "allowed_effective_inductance_uh": [
         0.37,
@@ -936,7 +955,8 @@
       "voltage_nominal_pwm_v": 4.9504,
       "voltage_nominal_pfm_v": 5.00032,
       "dc_bias_effective_capacitance_check_required": true,
-      "inductor_selection": "C161082 evaluated, NOT selected; fault current coordination incomplete"
+      "inductor_selection": "XEL4030-102MEC/C5441341,1uH±20%,4x4x3.1mm;C packaging suffix verified",
+      "inductor_peak_rating_note": "9A typ @25C and30% L drop,not guaranteed minimum; ordinary estimate only"
     },
     "hardware_interlock": {
       "UV_detector": "TPS3839G33 on switched BAT_MON from protected BAT; active during run/qualification; no automatic restart",
@@ -945,8 +965,8 @@
         "source": "research"
       },
       "USB_detector": "Q2 RAW_VBUS through 10k; base pulldown100k; collector pullup100k to switched RUN_2V8; voltage/current faults not yet closed",
-      "permit": "UV_OK & USB_ABSENT & MCU_RUN_ALLOW -> U7 /CLR",
-      "latch": "U7 switched RUN_2V8: D,/PRE high; Q to U11 and U2 EN; CLK explicit new start only; fault merge pending",
+      "permit": "U6: UV_OK & USB_ABSENT & MCU_RUN_ALLOW; U16: U6.Y & BOOST_FAULT_N & RUN_2V8 -> U7 /CLR",
+      "latch": "D,/PRE=RUN_2V8; pin5Q=RUN_Q; pin3/Q NC; pin1CLK; pin6/CLR=U16.Y",
       "defaults": "MCU_RUN_ALLOW, CLK and boost EN externally pulled low; /PRE must never float",
       "reset_usb_uv_stop": true,
       "usb_removal_automatic_restart": false,
@@ -995,7 +1015,7 @@
         "source": "default"
       },
       "restart_requires_button": true,
-      "adc_fg_pwm_swd_pin_assignment": "not_frozen",
+      "adc_fg_pwm_swd_pin_assignment": "product/electrical-peripheral-networks.json#mcu_interfaces",
       "no_new_led_or_shell_opening": true
     },
     "standby": {
@@ -1016,7 +1036,7 @@
       "vbus_esd": "TPD1E10B06DPYR",
       "esd_is_not_sustained_ovp": true,
       "pack_protection_retained": true,
-      "input_fault_protection_status": "not_frozen",
+      "input_fault_protection_status": "U14 current limiting for normal5V; sustained input_OV and all-single-fault proofs not implemented",
       "fan_rail_ovp_single_fault_guaranteed": false
     },
     "layout_handoff": {
@@ -1044,45 +1064,44 @@
         "FG",
         "SWDIO",
         "SWCLK",
-        "GND"
+        "GND",
+        "NRST",
+        "TS",
+        "TEMP_OK",
+        "USB_LIMITED",
+        "BOOST_FAULT_N"
       ],
-      "new_ntc_fit_verified": false
+      "new_ntc_fit_verified": false,
+      "new_population_fit_verified": false
     },
     "unresolved_items": [
       {
-        "id": "temperature_window",
-        "role": "battery_ntc",
+        "id": "biased_capacitance",
         "owner": "electrical_design",
-        "description": "U13 G25 delay mitigation selected; full-ramp/falling-supply and comparator leakage/startup proof unresolved.",
-        "design_critical": true
+        "design_critical": true,
+        "description": "功率及LDO电容精确DC偏压/温漂/老化有效容量未取得；原厂页面HTTP500，不以标称值替代。",
+        "status": "evidence_pending"
       },
       {
-        "id": "boost_fault_current",
-        "role": "fan_boost",
+        "id": "usb_normal_validation",
         "owner": "electrical_design",
-        "description": "U11 TPS2553-1+56k改善连续限流；电感瞬态峰值、本地储能和独立风机过压切断仍未闭合，电感未选。",
-        "design_critical": true
+        "design_critical": true,
+        "description": "17.32k限流容差估计不是厂家全条件上下界；正常插拔浪涌、限流与VIN-DPM动态配合未验证。",
+        "status": "evidence_pending"
+      },
+      {
+        "id": "fan_interface_validation",
+        "owner": "electrical_design",
+        "design_critical": true,
+        "description": "Q1 PWM上升/下降沿<500ns及实际风机启动峰值未验证；电感已选，不再列作缺料。",
+        "status": "evidence_pending"
       },
       {
         "id": "standby_current",
-        "role": "run_latch",
-        "owner": "electrical_design",
-        "description": "17uA budget withdrawn; no finite guaranteed total established from available tables. CE now USB-biased, but MCU pad/sleep and reverse-current conditions unresolved.",
-        "design_critical": true
-      },
-      {
-        "id": "supporting_passives",
-        "role": "control_and_power",
-        "owner": "electrical_design",
-        "description": "R1–R33/C1–C25 selected; remaining protection peripherals, MLCC effective capacity and MCU pinmap still unresolved.",
-        "design_critical": true
-      },
-      {
-        "id": "usb_total_current",
-        "role": "input_protection",
         "owner": "electrical_design",
         "design_critical": true,
-        "description": "候选前级与50mA后级尚未满足电压/总电流/慢充定时器共同约束；不能使用最大100mA输出限流声称总输入达标。"
+        "description": "松键关机≤20µA尚无整机上界/实测；不复用撤回的17µA预算。",
+        "status": "evidence_pending"
       }
     ],
     "supplier_stock_and_price_are_advisory": true,
@@ -1114,7 +1133,7 @@
       "architecture_decision": "single_integrated_custom_board",
       "implementation_ready": false,
       "extreme_fault_proof": "paused_not_closed",
-      "legacy_net_warning": "CE temperature cycling must be revised; TS ordinary pause preferred. Existing peripheral networks are not approved production wiring. Read convergence record for current work priorities."
+      "legacy_net_warning": "Numbered network revision2 supersedes old CE-cycling draft; ordinary validation pending,not ERC or release."
     },
     "peripheral_networks": "product/electrical-peripheral-networks.json",
     "protection_followup": "product/electrical-protection-followup.json",
@@ -1122,7 +1141,7 @@
       "path": "product/electrical-architecture-research.json",
       "source": "default",
       "status": "not_applied_to_functional_baseline",
-      "critical_compatibility_gap": "G25 release threshold is below2.7V minimum used by candidate temperature window; startup delay alone cannot establish validity",
+      "critical_compatibility_gap": "Historical TPS3700 reference-network gap does not apply automatically to ratiometric TLV7042; current calculation at2.267V in peripheral validation.",
       "off_current_upper_ua": null
     }
   }

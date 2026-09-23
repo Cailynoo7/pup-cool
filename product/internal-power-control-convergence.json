@@ -1,48 +1,278 @@
 {
- "date":"2026-09-23",
- "status":"architecture_converged_implementation_review_draft",
- "scope":{"value":"沿用现有电池和板空间，收敛内置电源/控制板方案","source":"user"},
- "implementation_ready":false,"bom_ready":false,"installed_hardware":false,
- "decision":{"value":"One custom integrated power/control PCB in existing envelope plus existing protected battery; no development board or stacked charger/boost modules. Bench power supply is optional test equipment, not an internal part or required product purchase.","source":"default"},
- "constraints":{"source":"user","reuse_existing_battery":true,"reuse_existing_board_space":true,"build72_unchanged":true},
- "mechanical_baseline":{"source":"research","battery":"Adafruit3898 / PKCELL LIPO801735 protected3.7V400mAh","battery_envelope_mm":[36,17,7.8],"board_outline_max_mm":[36,16],"board_thickness_mm":1.6,"populated_envelope_height_mm":5.5,"ports_and_switch_positions":"unchanged","fit_status":"target envelope from project; no placed PCB or new Build72 fit proof"},
- "items":[
-  {"bom_id":"battery","decision":"retain_existing_finished_pack"},
-  {"bom_id":"fan","decision":"retain_BSB0205HP-00EFG"},
-  {"bom_id":"control_board","decision":"single_custom_integrated_board_not_purchasable_module"},
-  {"bom_id":"charger","mpn":"BQ24074RGTR","decision":"retain_core; revise_temperature_interface_before_implementation"},
-  {"bom_id":"fan_boost","mpn":"TPS61023DRLR","decision":"retain_core; exact_inductor_and_capacitor_derating_pending"},
-  {"bom_id":"mcu","mpn":"STM32C011F4P6","decision":"retain_core; no_development_board; pinmap_pending"},
-  {"bom_id":"logic_ldo","mpn":"TPS7A0228PDBVR","decision":"retain_existing_logic_supply_architecture; temperature_rail_details_not_frozen"},
-  {"bom_id":"boost_input_limiter","mpn":"TPS2553DBVR-1","decision":"retain_existing_input_current_limiting_role"},
-  {"bom_id":"run_latch","mpn":"SN74LVC1G74DCTR","decision":"retain_existing_basic_run_interlock_not_extended_requalification_chain"},
-  {"bom_id":"safety_and","mpn":"SN74LVC1G11DCKR","decision":"retain_basic_USB_UV_run_interlock"},
-  {"bom_id":"battery_supervisor","mpn":"TPS3839G33DBZR","decision":"retain_basic_undervoltage_role; not_replace3.3V_software_threshold"},
-  {"bom_id":"switched_logic_power","mpn":"TPS22919DCKR","decision":"retain_existing_power_gating_role"},
-  {"bom_id":"signal_npn","decision":"retain_existing_PWM_level_interface_and_USB_detection_roles; base_values_and_edges_need_check"},
-  {"bom_id":"battery_ntc","mpn":"NTCLE100E3103JB0","decision":"retain_temperature_sensor_candidate; physical_attachment_and_route_pending"},
-  {"bom_id":"temperature_window","mpn":"TLV7042DGKR","decision":"existing_candidate_not_approved_as_complete_temperature_subsystem"},
-  {"bom_id":"temperature_supervisor","mpn":"TPS3839G25DBZR","decision":"existing_candidate_not_proof_of_valid_comparator_rail; no_automatic_population_release"},
-  {"bom_id":"usb_c_receptacle","mpn":"TYPE-C-31-M-12","decision":"retain_identity_and_position"},
-  {"bom_id":"user_switch","mpn":"EVQP7A01P","decision":"retain_identity_and_position"},
-  {"bom_id":"battery_connector","mpn":"S2B-PH-SM4-TB(LF)(SN)","decision":"retain_identity_and_position"},
-  {"bom_id":"cc_esd","decision":"retain_basic_ESD_role"},
-  {"bom_id":"vbus_esd","decision":"retain_basic_ESD_role_not_sustained_OV_protection"}
- ],
- "power_tree":{"source":"default","usb":"USB-C -> input_frontend_still_to_finalize -> BQ24074 IN","battery":"protected_pack -> J2 -> BQ BAT","system":"BQ OUT/SYS -> TPS7A0228 -> MCU; SYS -> TPS2553-1 -> TPS61023 ->5V fan","run":"USB or UV or MCU fault clears existing RUN latch; new button action required after fault removal","temperature":"sensor/window -> native TS fault for normal temperature pause; CE startup/default-inhibit wiring must be finalized and must not be permanently grounded"},
- "states":[{"state":"off_no_usb","intent":"boost and switched measurement/run logic off; MCU low-power wake by existing button;20uA target unverified"},{"state":"start","intent":"explicit1.5s long press; check battery eligibility and USB absent; qualify supply then enable fan and PWM startup sequence"},{"state":"run","intent":"25kHz high-level duty40/65/100%; startup100%300ms project setting;3.3V1s stop; FG loss policy includes startup observation period before applying1s timeout"},{"state":"usb_present","intent":"stop fan and clear run; temperature-valid charging only; unplugging does not restart"},{"state":"fault","intent":"fan supply disabled; no automatic rebound restart; restart eligibility3.5V plus new button; charging sensor fault inhibits charge"}],
- "implementation_gaps":[
-  {"id":"G1","role":"temperature_interface","owner":"electrical_design","priority":1,"status":"open","closure":"A complete10..40C sensing/TS pause circuit with ordinary startup,NTC open/short and hysteresis verification; do not reuse old CE cycling. No requirement to first prove arbitrary sub-microsecond collapse."},
-  {"id":"G2","role":"usb_input_frontend","owner":"electrical_design","priority":2,"status":"open","closure":"Choose actual input circuitry and account all USB current branches,inrush and normal voltage range. BQ USB100 maximum alone leaves no allowance for parallel sensing/current. Keep total100mA target; no unverified wire-through of PROTECTED_USB label."},
-  {"id":"G3","role":"boost_inductor_and_caps","owner":"electrical_design","priority":3,"status":"open","closure":"Exact inductor and effective biased capacitance,ordinary operating/startup/short-circuit current coordination and5V range. Do not call the old rejected candidate installed. Separate this from optional all-single-fault OVP proof."},
-  {"id":"G4","role":"mcu_pinmap_and_basic_interfaces","owner":"electrical_design","priority":4,"status":"open","closure":"Assign PWM/FG/ADC/button/wake/run/fault/SWD pins,voltage domains and default states; preserve accessible programming pads without shell openings; final fault merge and ordinary sequencing."}
- ],
- "later_validation":["20uA released-button battery-off current","PWM/FG timing and startup behavior","closed-shell thermal performance","ordinary USB insertion/removal and no autorestart","actual board placement/routing and three-dimensional fit","USB total current and temperature thresholds on prototype after schematic evidence"],
- "paused_not_closed":["independent battery charge barrier and12V driver","additional shift-register/oscillator requalification","isolated reserve solely for arbitrary supply dip proof","full-temperature all-bias maximum gate turnoff/recovery proof","independent fan OV cutoff as an all-single-fault guarantee"],
- "do_not_drop":["battery pack protection","correct charge termination/current/temperature behavior","ordinary component rating and current checks","basic low-voltage stop and USB run inhibition","insulation and connector polarity"],
- "legacy_network_policy":"product/electrical-peripheral-networks.json is a historical functional draft,not an ERC netlist or production wiring authority; temperature CE section must be revised before implementation. This convergence record sets planning priority,does not silently alter pin-level nets or certify them.",
- "alternatives_policy":"Reuse prior exact identities/evidence; no new module or alternate purchased. Old research alternatives remain archived,not automatic substitutes; availability and exact interchangeable alternatives not requalified.",
- "evidence":["product/bom.json","product/constraints.json","product/electrical-peripheral-networks.json","product/charge-temperature-research.json","product/electrical-protection-followup.json","product/self-use-prototype-review.json"],
- "not_performed":["PCB routing","CAD modification","purchase","firmware","bench test","manufacturer contact"],
- "web_note":"Native technical lookup returned no usable results; reused exact project evidence rather than inventing new specifications."
+  "date": "2026-09-23",
+  "status": "regular_numbered_circuit_draft",
+  "scope": {
+    "value": "沿用现有电池和板空间，收敛内置电源/控制板方案",
+    "source": "user"
+  },
+  "implementation_ready": false,
+  "bom_ready": false,
+  "installed_hardware": false,
+  "decision": {
+    "value": "One custom integrated power/control PCB in existing envelope plus existing protected battery; no development board or stacked charger/boost modules. Bench power supply is optional test equipment, not an internal part or required product purchase.",
+    "source": "default"
+  },
+  "constraints": {
+    "source": "user",
+    "reuse_existing_battery": true,
+    "reuse_existing_board_space": true,
+    "build72_unchanged": true
+  },
+  "mechanical_baseline": {
+    "source": "research",
+    "battery": "Adafruit3898 / PKCELL LIPO801735 protected3.7V400mAh",
+    "battery_envelope_mm": [
+      36,
+      17,
+      7.8
+    ],
+    "board_outline_max_mm": [
+      36,
+      16
+    ],
+    "board_thickness_mm": 1.6,
+    "populated_envelope_height_mm": 5.5,
+    "ports_and_switch_positions": "unchanged",
+    "fit_status": "target envelope from project; no placed PCB or new Build72 fit proof"
+  },
+  "items": [
+    {
+      "bom_id": "battery",
+      "decision": "retain_existing_finished_pack"
+    },
+    {
+      "bom_id": "fan",
+      "decision": "retain_BSB0205HP-00EFG"
+    },
+    {
+      "bom_id": "control_board",
+      "decision": "single_custom_integrated_board_not_purchasable_module"
+    },
+    {
+      "bom_id": "charger",
+      "mpn": "BQ24074RGTR",
+      "decision": "retain; see revision2 numbered networks and ordinary evidence gaps"
+    },
+    {
+      "bom_id": "fan_boost",
+      "mpn": "TPS61023DRLR",
+      "decision": "retain; see revision2 numbered networks and ordinary evidence gaps"
+    },
+    {
+      "bom_id": "mcu",
+      "mpn": "STM32C011F4P6",
+      "decision": "retain; see revision2 numbered networks and ordinary evidence gaps"
+    },
+    {
+      "bom_id": "logic_ldo",
+      "mpn": "TPS7A0228PDBVR",
+      "decision": "retain_existing_logic_supply_architecture; temperature_rail_details_not_frozen"
+    },
+    {
+      "bom_id": "boost_input_limiter",
+      "mpn": "TPS2553DBVR-1",
+      "decision": "retain_existing_input_current_limiting_role"
+    },
+    {
+      "bom_id": "run_latch",
+      "mpn": "SN74LVC1G74DCTR",
+      "decision": "retain_existing_basic_run_interlock_not_extended_requalification_chain"
+    },
+    {
+      "bom_id": "safety_and",
+      "mpn": "SN74LVC1G11DCKR",
+      "decision": "retain_basic_USB_UV_run_interlock"
+    },
+    {
+      "bom_id": "battery_supervisor",
+      "mpn": "TPS3839G33DBZR",
+      "decision": "retain_basic_undervoltage_role; not_replace3.3V_software_threshold"
+    },
+    {
+      "bom_id": "switched_logic_power",
+      "mpn": "TPS22919DCKR",
+      "decision": "retain_existing_power_gating_role"
+    },
+    {
+      "bom_id": "signal_npn",
+      "decision": "retain_existing_PWM_level_interface_and_USB_detection_roles; base_values_and_edges_need_check"
+    },
+    {
+      "bom_id": "battery_ntc",
+      "mpn": "NTCLE100E3103JB0",
+      "decision": "retain_temperature_sensor_candidate; physical_attachment_and_route_pending"
+    },
+    {
+      "bom_id": "temperature_window",
+      "mpn": "TLV7042DGKR",
+      "decision": "retain; see revision2 numbered networks and ordinary evidence gaps"
+    },
+    {
+      "bom_id": "temperature_supervisor",
+      "mpn": "TPS3839G25DBZR",
+      "decision": "retain; see revision2 numbered networks and ordinary evidence gaps"
+    },
+    {
+      "bom_id": "usb_c_receptacle",
+      "mpn": "TYPE-C-31-M-12",
+      "decision": "retain_identity_and_position"
+    },
+    {
+      "bom_id": "user_switch",
+      "mpn": "EVQP7A01P",
+      "decision": "retain_identity_and_position"
+    },
+    {
+      "bom_id": "battery_connector",
+      "mpn": "S2B-PH-SM4-TB(LF)(SN)",
+      "decision": "retain_identity_and_position"
+    },
+    {
+      "bom_id": "cc_esd",
+      "decision": "retain_basic_ESD_role"
+    },
+    {
+      "bom_id": "vbus_esd",
+      "decision": "retain_basic_ESD_role_not_sustained_OV_protection"
+    }
+  ],
+  "power_tree": {
+    "source": "default",
+    "usb": "5V USB-C -> U14 TPS22950YBHR -> USB_LIMITED -> U1 BQ24074; USB_LIMITED -> U12 TEMP_2V8; SYS->U4 AON_2V8; SYS->U11->U2->fan; BAT->U8 BAT_MON; AON_2V8->U9 RUN_2V8",
+    "battery": "protected_pack -> J2 -> BQ BAT",
+    "system": "BQ OUT/SYS -> TPS7A0228 -> MCU; SYS -> TPS2553-1 -> TPS61023 ->5V fan",
+    "run": "USB or UV or MCU fault clears existing RUN latch; new button action required after fault removal",
+    "temperature": "U13 reset low keeps Q3 off/CE high and TEMP_OK low throughR27. After release Q3 sinksCE independently of temperature. Window outputs wired open-drain TEMP_OK control U15 only: valid closes10k TS branch in parallel33k; invalid opens branch causing native TS cold pause. TS pause preserves timer; CE is not thermally cycled."
+  },
+  "states": [
+    {
+      "state": "off_no_usb",
+      "intent": "boost and switched measurement/run logic off; MCU low-power wake by existing button;20uA target unverified"
+    },
+    {
+      "state": "start",
+      "intent": "explicit1.5s long press; check battery eligibility and USB absent; qualify supply then enable fan and PWM startup sequence"
+    },
+    {
+      "state": "run",
+      "intent": "25kHz high-level duty40/65/100%; startup100%300ms project setting;3.3V1s stop; FG loss policy includes startup observation period before applying1s timeout"
+    },
+    {
+      "state": "usb_present",
+      "intent": "stop fan and clear run; temperature-valid charging only; unplugging does not restart"
+    },
+    {
+      "state": "fault",
+      "intent": "fan supply disabled; no automatic rebound restart; restart eligibility3.5V plus new button; charging sensor fault inhibits charge"
+    }
+  ],
+  "implementation_gaps": [
+    {
+      "id": "G1",
+      "role": "temperature_interface",
+      "owner": "electrical_design",
+      "priority": 1,
+      "status": "connections_written_validation_pending",
+      "closure": "A complete10..40C sensing/TS pause circuit with ordinary startup,NTC open/short and hysteresis verification; do not reuse old CE cycling. No requirement to first prove arbitrary sub-microsecond collapse.",
+      "implementation": "product/electrical-peripheral-networks.json"
+    },
+    {
+      "id": "G2",
+      "role": "usb_input_frontend",
+      "owner": "electrical_design",
+      "priority": 2,
+      "status": "connections_written_validation_pending",
+      "closure": "Choose actual input circuitry and account all USB current branches,inrush and normal voltage range. BQ USB100 maximum alone leaves no allowance for parallel sensing/current. Keep total100mA target; no unverified wire-through of PROTECTED_USB label.",
+      "implementation": "product/electrical-peripheral-networks.json"
+    },
+    {
+      "id": "G3",
+      "role": "boost_inductor_and_caps",
+      "owner": "electrical_design",
+      "priority": 3,
+      "status": "connections_written_validation_pending",
+      "closure": "Exact inductor and effective biased capacitance,ordinary operating/startup/short-circuit current coordination and5V range. Do not call the old rejected candidate installed. Separate this from optional all-single-fault OVP proof.",
+      "implementation": "product/electrical-peripheral-networks.json"
+    },
+    {
+      "id": "G4",
+      "role": "mcu_pinmap_and_basic_interfaces",
+      "owner": "electrical_design",
+      "priority": 4,
+      "status": "connections_written_validation_pending",
+      "closure": "Assign PWM/FG/ADC/button/wake/run/fault/SWD pins,voltage domains and default states; preserve accessible programming pads without shell openings; final fault merge and ordinary sequencing.",
+      "implementation": "product/electrical-peripheral-networks.json"
+    }
+  ],
+  "later_validation": [
+    "20uA released-button battery-off current",
+    "PWM/FG timing and startup behavior",
+    "closed-shell thermal performance",
+    "ordinary USB insertion/removal and no autorestart",
+    "actual board placement/routing and three-dimensional fit",
+    "USB total current and temperature thresholds on prototype after schematic evidence"
+  ],
+  "paused_not_closed": [
+    "independent battery charge barrier and12V driver",
+    "additional shift-register/oscillator requalification",
+    "isolated reserve solely for arbitrary supply dip proof",
+    "full-temperature all-bias maximum gate turnoff/recovery proof",
+    "independent fan OV cutoff as an all-single-fault guarantee"
+  ],
+  "do_not_drop": [
+    "battery pack protection",
+    "correct charge termination/current/temperature behavior",
+    "ordinary component rating and current checks",
+    "basic low-voltage stop and USB run inhibition",
+    "insulation and connector polarity"
+  ],
+  "legacy_network_policy": "Revision2 networks supersede prior functional draft; no PCB or ERC claim.",
+  "alternatives_policy": "Reuse prior exact identities/evidence; no new module or alternate purchased. Old research alternatives remain archived,not automatic substitutes; availability and exact interchangeable alternatives not requalified.",
+  "evidence": [
+    "product/bom.json",
+    "product/constraints.json",
+    "product/electrical-peripheral-networks.json",
+    "product/charge-temperature-research.json",
+    "product/electrical-protection-followup.json",
+    "product/self-use-prototype-review.json"
+  ],
+  "not_performed": [
+    "PCB routing",
+    "CAD modification",
+    "purchase",
+    "firmware",
+    "bench test",
+    "manufacturer contact"
+  ],
+  "web_note": "Native technical lookup returned no usable results; reused exact project evidence rather than inventing new specifications.",
+  "ordinary_remaining_evidence": [
+    {
+      "id": "biased_capacitance",
+      "owner": "electrical_design",
+      "design_critical": true,
+      "description": "功率及LDO电容精确DC偏压/温漂/老化有效容量未取得；原厂页面HTTP500，不以标称值替代。",
+      "status": "evidence_pending"
+    },
+    {
+      "id": "usb_normal_validation",
+      "owner": "electrical_design",
+      "design_critical": true,
+      "description": "17.32k限流容差估计不是厂家全条件上下界；正常插拔浪涌、限流与VIN-DPM动态配合未验证。",
+      "status": "evidence_pending"
+    },
+    {
+      "id": "fan_interface_validation",
+      "owner": "electrical_design",
+      "design_critical": true,
+      "description": "Q1 PWM上升/下降沿<500ns及实际风机启动峰值未验证；电感已选，不再列作缺料。",
+      "status": "evidence_pending"
+    },
+    {
+      "id": "standby_current",
+      "owner": "electrical_design",
+      "design_critical": true,
+      "description": "松键关机≤20µA尚无整机上界/实测；不复用撤回的17µA预算。",
+      "status": "evidence_pending"
+    }
+  ]
 }
