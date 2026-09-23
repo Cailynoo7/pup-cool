@@ -51,17 +51,17 @@
     {
       "bom_id": "charger",
       "mpn": "BQ24074RGTR",
-      "decision": "retain; see revision2 numbered networks and ordinary evidence gaps"
+      "decision": "retain; see revision3 numbered networks and ordinary evidence gaps"
     },
     {
       "bom_id": "fan_boost",
       "mpn": "TPS61023DRLR",
-      "decision": "retain; see revision2 numbered networks and ordinary evidence gaps"
+      "decision": "retain; see revision3 numbered networks and ordinary evidence gaps"
     },
     {
       "bom_id": "mcu",
       "mpn": "STM32C011F4P6",
-      "decision": "retain; see revision2 numbered networks and ordinary evidence gaps"
+      "decision": "retain; see revision3 numbered networks and ordinary evidence gaps"
     },
     {
       "bom_id": "logic_ldo",
@@ -105,12 +105,12 @@
     {
       "bom_id": "temperature_window",
       "mpn": "TLV7042DGKR",
-      "decision": "retain; see revision2 numbered networks and ordinary evidence gaps"
+      "decision": "retain; see revision3 numbered networks and ordinary evidence gaps"
     },
     {
       "bom_id": "temperature_supervisor",
       "mpn": "TPS3839G25DBZR",
-      "decision": "retain; see revision2 numbered networks and ordinary evidence gaps"
+      "decision": "retain; see revision3 numbered networks and ordinary evidence gaps"
     },
     {
       "bom_id": "usb_c_receptacle",
@@ -250,8 +250,8 @@
       "id": "biased_capacitance",
       "owner": "electrical_design",
       "design_critical": true,
-      "description": "功率及LDO电容精确DC偏压/温漂/老化有效容量未取得；原厂页面HTTP500，不以标称值替代。",
-      "status": "evidence_pending"
+      "description": "已取得Samsung典型偏压曲线；C31–C35修订和条件核算完成，尚缺批次/组合环境及电源动态验证。",
+      "status": "design_estimate_supported_physical_validation_pending"
     },
     {
       "id": "usb_normal_validation",
@@ -274,5 +274,7 @@
       "description": "松键关机≤20µA尚无整机上界/实测；不复用撤回的17µA预算。",
       "status": "evidence_pending"
     }
-  ]
+  ],
+  "ordinary_capacitance_evidence": "product/ordinary-capacitance-evidence.json",
+  "ordinary_operating_evidence": "product/ordinary-operating-evidence.json"
 }

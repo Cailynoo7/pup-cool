@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "status": "regular_circuit_connection_draft_not_erc_or_release",
   "source": "default",
   "resistors": [
@@ -369,10 +369,37 @@
       "ref": "C30",
       "bom_id": "c_1uf",
       "connection": "USB_LIMITED-GND"
+    },
+    {
+      "ref": "C31",
+      "bom_id": "c_10uf",
+      "connection": "BAT-GND"
+    },
+    {
+      "ref": "C32",
+      "bom_id": "c_10uf",
+      "connection": "SYS-GND"
+    },
+    {
+      "ref": "C33",
+      "bom_id": "c_1uf",
+      "connection": "USB_LIMITED-GND"
+    },
+    {
+      "ref": "C34",
+      "bom_id": "c_1uf",
+      "connection": "U4.IN-GND",
+      "placement_requirement": "local IN-to-GND bypass, retain existing100nF; no PCB placement performed"
+    },
+    {
+      "ref": "C35",
+      "bom_id": "c_1uf",
+      "connection": "U12.IN-GND",
+      "placement_requirement": "local IN-to-GND bypass, retain existing100nF; no PCB placement performed"
     }
   ],
   "missing_roles": [
-    "biased_capacitance_evidence",
+    "capacitance_physical_validation",
     "normal_USB_inrush_and_limit_validation",
     "PWM_edge_and_fan_startup_validation",
     "released_button_off_current_validation"
@@ -381,9 +408,10 @@
     "This is a numbered connection design, not an ERC-tested CAD schematic or PCB.",
     "Normal USB5V only; U14 recommended maximum5.5V. No sustained wrong-adapter protection claimed; USB-C source excursions/inrush still need normal-operation verification.",
     "L1 exact1uH XEL4030-102MEC selected for ordinary design;9A saturation is typical at25C/30% drop,not a guaranteed short-circuit ceiling.",
-    "C15/C16 increased to10uF nominal; all critical effective capacitances remain subject to exact DC-bias evidence.",
     "Temperature corner calculation includes an explicit5mV leakage/contamination allocation, not a manufacturer guaranteed input-bias bound.",
-    "Paused fault proofs do not count as completed and are not the reason for current bom_ready=false."
+    "Paused fault proofs do not count as completed and are not the reason for current bom_ready=false.",
+    "C31/C32 parallel existing BAT/SYS10uF and C33 parallels USB input1uF; Samsung exact-body typical curves support allocated capacitance. Not guaranteed lot minimum; no footprint placement performed.",
+    "C34/C35 add dedicated nominal1uF local LDO input bypass (TPS7A02 p5,p23); input capacitor is recommended, not a stability minimum. Do not count remotely shared bulk as proven local bypass."
   ],
   "date": "2026-09-23",
   "scope": {
@@ -837,5 +865,6 @@
     "isolated reserve solely for arbitrary supply dip proof",
     "full-temperature all-bias maximum gate turnoff/recovery proof",
     "independent fan OV cutoff as an all-single-fault guarantee"
-  ]
+  ],
+  "ordinary_evidence": "product/ordinary-operating-evidence.json"
 }

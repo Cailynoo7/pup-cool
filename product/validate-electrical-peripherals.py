@@ -35,7 +35,7 @@ for x in s['items']:check('selection synchronized '+x['id'],x==by[x['id']])
 for sec in ['resistors','capacitors','inductors','active_devices']:
  for x in n[sec]:check('network binding '+x['ref'],x['ref'] in by[x['bom_id']]['designators'])
 check('resistor sequence', [x['ref'] for x in n['resistors']]==['R'+str(i) for i in range(1,44)])
-check('capacitor sequence', [x['ref'] for x in n['capacitors']]==['C'+str(i) for i in range(1,31)])
+check('capacitor sequence', [x['ref'] for x in n['capacitors']]==['C'+str(i) for i in range(1,36)])
 u={x['ref']:x['pinmap'] for x in n['active_devices']}
 check('MCU 20 pads accounted',set(u['U3'])==set(map(str,range(1,21))))
 check('MCU unique assigned signal pads',len(set(u['U3'].values()))==20)
@@ -92,7 +92,7 @@ vout=[v*(1+732000*a/(100000*bb)) for v,a,bb in itertools.product([.580,.585,.610
 vin=3.1;eta=.8;iout=.15;vdesign=max(vout)
 iavg=vdesign*iout/(vin*eta);leff=1e-6*.8*.7;freq=1e6
 delta=vin*(1-vin/vdesign)/(leff*freq)
-boost={'input_limiter_ma':lims,'remaining_battery_current_at_limit_ma':600-lims['max_ma'],'feedback_static_range_v':[min(vout),max(vout)],'feedback_note':'excludes ripple/transient and unspecified full-temperature FB leakage; no single-faultOVP claim','assumptions':{'vin_v':vin,'efficiency':eta,'fan_output_a':iout,'frequency_hz_typical':freq,'L_effective_uh':leff*1e6},'normal_input_average_a':iavg,'CCM_ripple_estimate_a':delta,'CCM_peak_estimate_a':iavg+delta/2,'peak_note':'conditional CCM approximation; light-load/DCM and startup need measurement','inductor_isat_a':9,'inductor_isat_is_typical':True,'inductor_DCR_max_ohm':.00978,'output_cap_nominal_uf':44,'output_cap_energy_at5v_mj':.5*44e-6*25*1000,'startup_cap_energy_with20pct_tolerance_mj':.5*44e-6*1.2*25*1000,'continuous_load_margin_ma':lims['min_ma']-iavg*1000,'biased_capacitance_verified':False}
+boost={'input_limiter_ma':lims,'remaining_battery_current_at_limit_ma':600-lims['max_ma'],'feedback_static_range_v':[min(vout),max(vout)],'feedback_note':'excludes ripple/transient and unspecified full-temperature FB leakage; no single-faultOVP claim','assumptions':{'vin_v':vin,'efficiency':eta,'fan_output_a':iout,'frequency_hz_typical':freq,'L_effective_uh':leff*1e6},'normal_input_average_a':iavg,'CCM_ripple_estimate_a':delta,'CCM_peak_estimate_a':iavg+delta/2,'peak_note':'conditional CCM approximation; light-load/DCM and startup need measurement','inductor_isat_a':9,'inductor_isat_is_typical':True,'inductor_DCR_max_ohm':.00978,'output_cap_nominal_uf':44,'output_cap_energy_at5v_mj':.5*44e-6*25*1000,'startup_cap_energy_with20pct_tolerance_mj':.5*44e-6*1.2*25*1000,'continuous_load_margin_ma':lims['min_ma']-iavg*1000,'biased_capacitance_verified':False,'typical_bias_design_evidence':'product/ordinary-capacitance-evidence.json'}
 check('conditional fan operating current below limiter minimum',boost['continuous_load_margin_ma']>0)
 check('conditional static feedback within fan4.5..5.5V',min(vout)>=4.5 and max(vout)<=5.5)
 # Ideal asynchronous clear truth table. Removal of a fault cannot synthesize a clock edge.
@@ -127,6 +127,14 @@ with (P/'electrical-connections.csv').open('w',newline='') as f:
 with (P/'electrical-bom.csv').open('w',newline='') as f:
  w=csv.writer(f,lineterminator="\n");cols=['id','mpn','lcsc_code','designators','quantity','package','image_url'];w.writerow(cols)
  for x in s['items']:w.writerow([';'.join(x.get(k,[])) if k=='designators' else x.get(k,'') for k in cols])
+cap_ev=load('ordinary-capacitance-evidence.json')
+for key,part in cap_ev['parts'].items():
+ check('bias source hash '+key,sha(part['source_path'])==part['sha256'])
+ check('bias exact electrical body '+key,part['mpn']==by[key]['mpn'])
+for node in cap_ev['nodes']:
+ check('bias node bindings '+node['node'],all(ref in by[node['bom_id']]['designators'] for ref in node['refs']))
+ if node['minimum_uf'] is not None:check('conditional capacitance '+node['node'],node['allocated_total_uf']>=node['minimum_uf'])
+check('physical capacitance not falsely certified',all(x['guaranteed_minimum_uf'] is None for x in cap_ev['nodes']))
 result={'status':'document_and_conditional_checks_passed' if all(x['passed'] for x in checks) else 'document_checks_failed','electrical_validation_status':'ordinary_evidence_pending_not_release','passed':sum(x['passed'] for x in checks),'total':len(checks),'checks':checks,'temperature':temperature,'usb':usb,'boost':boost,'ideal_interlock_truth_table':truth,'standby_ua':{'target':20,'guaranteed_upper_bound':None},'remaining':b['unresolved_items'],'not_performed':['ERC','SPICE','PCB placement/routing','CAD changes','physical tests','independent review','extreme-fault proof']}
 (P/'electrical-peripheral-validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps({k:v for k,v in result.items() if k not in ['checks','ideal_interlock_truth_table','remaining']},ensure_ascii=False,indent=2))

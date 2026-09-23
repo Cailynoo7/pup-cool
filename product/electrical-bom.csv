@@ -23,8 +23,8 @@ r_1m,0603WAF1004T5E,C22935,,0,0603,https://alimg.szlcsc.com/upload/public/produc
 r_732k,RC0603FR-07732KL,C246003,R6,1,0603,https://alimg.szlcsc.com/upload/public/product/source/20251016/2CD4300894779CEE017C624F460378EA.jpg
 r_56k,0603WAF5602T5E,C23206,R32,1,0603,https://alimg.szlcsc.com/upload/public/product/source/20250807/B7730D8178930AE85F304E11814D43A2.jpg
 c_100nf,CC0603KRX7R9BB104,C14663,C1;C2;C3;C4;C5;C6;C7;C8;C9;C10;C11;C12;C13;C14;C25;C26;C27;C28,18,0603,https://alimg.szlcsc.com/upload/public/product/source/20250715/565F44E7FCAE51D13767AECBC328360D.jpg
-c_1uf,CL10A105KB8NNNC,C15849,C17;C18;C20;C29;C30,5,0603,https://alimg.szlcsc.com/upload/public/product/source/20221228/5F5303D0D45633FD8A94BF04275D83DA.jpg
-c_10uf,CL21A106KAYNNNE,C15850,C15;C16;C19;C21;C22,5,0805,https://alimg.szlcsc.com/upload/public/product/source/20221228/D3325A0FDAD994CB215E3779F563E840.jpg
+c_1uf,CL10A105KB8NNNC,C15849,C17;C18;C20;C29;C30;C33;C34;C35,8,0603,https://alimg.szlcsc.com/upload/public/product/source/20221228/5F5303D0D45633FD8A94BF04275D83DA.jpg
+c_10uf,CL21A106KAYNNNE,C15850,C15;C16;C19;C21;C22;C31;C32,7,0805,https://alimg.szlcsc.com/upload/public/product/source/20221228/D3325A0FDAD994CB215E3779F563E840.jpg
 c_22uf,CL21A226MAQNNNE,C45783,C23;C24,2,0805,https://alimg.szlcsc.com/upload/public/product/source/20221229/B7CAB22E8A49DFDC5AFBD8BCC75A42EF.jpg
 temperature_supervisor,TPS3839G25DBZR,C702201,U13,1,SOT-23-3,https://alimg.szlcsc.com/upload/public/product/source/20241218/66498206AD5FA1C25D43470E949468AE.jpg
 usb_current_limiter,TPS22950YBHR,C3230039,U14,1,DSBGA-6(0.7x1.1),https://alimg.szlcsc.com/upload/public/product/source/20230319/A32B8360C2C696387D340B0172B87381.jpg

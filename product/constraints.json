@@ -939,7 +939,7 @@
       }
     },
     "boost_peripheral_specifications": {
-      "status": "inductor_selected_caps_bias_pending",
+      "status": "inductor_and_typical_bias_capacitance_supported_dynamic_test_pending",
       "inductance_nominal_uh": 1,
       "allowed_effective_inductance_uh": [
         0.37,
@@ -1079,8 +1079,8 @@
         "id": "biased_capacitance",
         "owner": "electrical_design",
         "design_critical": true,
-        "description": "功率及LDO电容精确DC偏压/温漂/老化有效容量未取得；原厂页面HTTP500，不以标称值替代。",
-        "status": "evidence_pending"
+        "description": "已取得原厂典型偏压曲线，并联C31/C32/C33后条件容量计算有余量；剩余为组合温度/老化/批次及实际电源动态验证，不再是网页获取缺口。",
+        "status": "design_estimate_supported_physical_validation_pending"
       },
       {
         "id": "usb_normal_validation",
@@ -1133,7 +1133,7 @@
       "architecture_decision": "single_integrated_custom_board",
       "implementation_ready": false,
       "extreme_fault_proof": "paused_not_closed",
-      "legacy_net_warning": "Numbered network revision2 supersedes old CE-cycling draft; ordinary validation pending,not ERC or release."
+      "legacy_net_warning": "Numbered network revision3 supersedes old CE-cycling draft; ordinary validation pending,not ERC or release."
     },
     "peripheral_networks": "product/electrical-peripheral-networks.json",
     "protection_followup": "product/electrical-protection-followup.json",
@@ -1143,6 +1143,24 @@
       "status": "not_applied_to_functional_baseline",
       "critical_compatibility_gap": "Historical TPS3700 reference-network gap does not apply automatically to ratiometric TLV7042; current calculation at2.267V in peripheral validation.",
       "off_current_upper_ua": null
+    },
+    "capacitance_evidence": {
+      "path": "product/ordinary-capacitance-evidence.json",
+      "status": "typical_curve_design_supported_not_guaranteed",
+      "added_refs": [
+        "C31",
+        "C32",
+        "C33",
+        "C34",
+        "C35"
+      ],
+      "physical_test_passed": false,
+      "placement_requirements": [
+        "C19/C31 adjacent BQ BAT; C21/C32 adjacent BQ OUT",
+        "C20/C30/C33 adjacent BQ IN, capacitance estimate excludes C35",
+        "C34 adjacent U4 IN; C35 adjacent U12 IN; retain C2/C10",
+        "C23/C24 adjacent boost output loop; no layout or stability verification yet"
+      ]
     }
   }
 }

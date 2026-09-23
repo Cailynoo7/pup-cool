@@ -1,8 +1,8 @@
 {
   "status": "document_and_conditional_checks_passed",
   "electrical_validation_status": "ordinary_evidence_pending_not_release",
-  "passed": 423,
-  "total": 423,
+  "passed": 458,
+  "total": 458,
   "checks": [
     {
       "name": "requirements unchanged",
@@ -1189,6 +1189,26 @@
       "passed": true
     },
     {
+      "name": "network binding C31",
+      "passed": true
+    },
+    {
+      "name": "network binding C32",
+      "passed": true
+    },
+    {
+      "name": "network binding C33",
+      "passed": true
+    },
+    {
+      "name": "network binding C34",
+      "passed": true
+    },
+    {
+      "name": "network binding C35",
+      "passed": true
+    },
+    {
       "name": "network binding L1",
       "passed": true
     },
@@ -1681,6 +1701,26 @@
       "passed": true
     },
     {
+      "name": "two-ended C31",
+      "passed": true
+    },
+    {
+      "name": "two-ended C32",
+      "passed": true
+    },
+    {
+      "name": "two-ended C33",
+      "passed": true
+    },
+    {
+      "name": "two-ended C34",
+      "passed": true
+    },
+    {
+      "name": "two-ended C35",
+      "passed": true
+    },
+    {
       "name": "two-ended L1",
       "passed": true
     },
@@ -1694,6 +1734,106 @@
     },
     {
       "name": "no CE temperature gate",
+      "passed": true
+    },
+    {
+      "name": "bias source hash c_10uf",
+      "passed": true
+    },
+    {
+      "name": "bias exact electrical body c_10uf",
+      "passed": true
+    },
+    {
+      "name": "bias source hash c_22uf",
+      "passed": true
+    },
+    {
+      "name": "bias exact electrical body c_22uf",
+      "passed": true
+    },
+    {
+      "name": "bias source hash c_1uf",
+      "passed": true
+    },
+    {
+      "name": "bias exact electrical body c_1uf",
+      "passed": true
+    },
+    {
+      "name": "bias node bindings AON LDO output",
+      "passed": true
+    },
+    {
+      "name": "conditional capacitance AON LDO output",
+      "passed": true
+    },
+    {
+      "name": "bias node bindings TEMP LDO output",
+      "passed": true
+    },
+    {
+      "name": "conditional capacitance TEMP LDO output",
+      "passed": true
+    },
+    {
+      "name": "bias node bindings BAT charger bypass",
+      "passed": true
+    },
+    {
+      "name": "conditional capacitance BAT charger bypass",
+      "passed": true
+    },
+    {
+      "name": "bias node bindings SYS charger bypass",
+      "passed": true
+    },
+    {
+      "name": "conditional capacitance SYS charger bypass",
+      "passed": true
+    },
+    {
+      "name": "bias node bindings BOOST_IN",
+      "passed": true
+    },
+    {
+      "name": "bias node bindings BOOST_OUT",
+      "passed": true
+    },
+    {
+      "name": "conditional capacitance BOOST_OUT",
+      "passed": true
+    },
+    {
+      "name": "bias node bindings USB_LIMITED BQ input",
+      "passed": true
+    },
+    {
+      "name": "conditional capacitance USB_LIMITED BQ input",
+      "passed": true
+    },
+    {
+      "name": "bias node bindings AON LDO local input",
+      "passed": true
+    },
+    {
+      "name": "bias node bindings TEMP LDO local input",
+      "passed": true
+    },
+    {
+      "name": "bias node bindings BAT_MON",
+      "passed": true
+    },
+    {
+      "name": "bias node bindings RUN_2V8",
+      "passed": true
+    },
+    {
+      "name": "bias node bindings RAW_VBUS",
+      "passed": true
+    },
+    {
+      "name": "physical capacitance not falsely certified",
       "passed": true
     }
   ],
@@ -1778,7 +1918,8 @@
     "output_cap_energy_at5v_mj": 0.55,
     "startup_cap_energy_with20pct_tolerance_mj": 0.66,
     "continuous_load_margin_ma": 96.02804807496165,
-    "biased_capacitance_verified": false
+    "biased_capacitance_verified": false,
+    "typical_bias_design_evidence": "product/ordinary-capacitance-evidence.json"
   },
   "ideal_interlock_truth_table": [
     {
@@ -1947,8 +2088,8 @@
       "id": "biased_capacitance",
       "owner": "electrical_design",
       "design_critical": true,
-      "description": "功率及LDO电容精确DC偏压/温漂/老化有效容量未取得；原厂页面HTTP500，不以标称值替代。",
-      "status": "evidence_pending"
+      "description": "已取得原厂典型偏压曲线，并联C31/C32/C33后条件容量计算有余量；剩余为组合温度/老化/批次及实际电源动态验证，不再是网页获取缺口。",
+      "status": "design_estimate_supported_physical_validation_pending"
     },
     {
       "id": "usb_normal_validation",

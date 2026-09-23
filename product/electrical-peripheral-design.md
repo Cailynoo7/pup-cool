@@ -2,9 +2,9 @@
 
 ## 交付与边界
 
-当前权威连接为 `electrical-peripheral-networks.json` revision2；`electrical-connections.csv`为便于人工核对的端点列表，不是ERC网表。BOM以`bom.json`为准，电气行同步到`component-selection.json`和`electrical-bom.csv`。
+当前权威连接为 `electrical-peripheral-networks.json` revision3；`electrical-connections.csv`为便于人工核对的端点列表，不是ERC网表。BOM以`bom.json`为准，电气行同步到`component-selection.json`和`electrical-bom.csv`。
 
-已落实43电阻、30电容、1电感、U1–U16、Q1–Q3及TH1；没有采购、PCB放置/布线、固件或CAD更改。Build72、电池、风机、36×16×1.6mm板包络和原接口位置保持。新增元件未做板内排布适配验证。
+已落实43电阻、35电容、1电感、U1–U16、Q1–Q3及TH1；没有采购、PCB放置/布线、固件或CAD更改。Build72、电池、风机、36×16×1.6mm板包络和原接口位置保持。新增元件未做板内排布适配验证。
 
 这是**有明确连接和精确物料身份的电路草案**，不是通过ERC/仿真/实测的硬件。`bom_ready=false`，原因是常规证据仍不足，不是重启极端故障证明。旧外围叙述归档为`electrical-peripheral-design-legacy.md`，其中CE温度循环、缺电感、未分配MCU引脚等不再代表现设计。
 
@@ -38,7 +38,7 @@ SYS→U11 TPS2553DBVR-1→BOOST_IN→L1/U2 TPS61023→BOOST_OUT→原风机。L1
 
 R32=56k，计入2%电阻误差，连续限流公式约414.0–532.5mA。反馈732k/100k的保守静态范围约4.659–5.257V，不含纹波和过冲。以3.1V输入、80%效率、150mA负载估算输入318mA，比限流下界低约96mA；电池600mA上限相对于支路限流上界还剩67.5mA，仍须计入其他支路。此为工作点估算，不是启动峰值验证。
 
-C23/C24合计44µF标称，5V储能0.55mJ；不能用本地电容储能或上游限流推断电感故障峰值。C19原1µF低于BQ BAT要求，改为10µF；C15/C16也改10µF，为LDO有效容量留余量。**所有这些改动都不等于已验证DC偏压有效容量。**BQ BAT/OUT需满足4.7–47µF的应用要求；TPS61023输出要求有效4–1000µF；LDO按其手册有效容量要求核对。
+C23/C24合计44µF标称，5V储能0.55mJ；不能用本地电容储能或上游限流推断电感故障峰值。C19原1µF低于BQ BAT要求，改为10µF；C15/C16也改10µF，为LDO有效容量留余量。现已取得精确电气型号的原厂典型偏压曲线；条件估算不等于全批次保证下限。BQ BAT/OUT需满足4.7–47µF的应用要求；TPS61023输出要求有效4–1000µF；LDO按其手册有效容量要求核对。
 
 U6组合UV_OK、USB_ABSENT、MCU_RUN_ALLOW；新增同型号U16组合U6输出和BOOST_FAULT_N，送U7 /CLR。推挽欠压输出不与开漏故障输出短接。U7 D和/PRE接RUN_2V8，pin5 Q驱动升压许可，pin3 /Q不接；清零之后故障消失不会产生CLK，不自动重启。
 
@@ -72,9 +72,13 @@ U6组合UV_OK、USB_ABSENT、MCU_RUN_ALLOW；新增同型号U16组合U6输出和
 运行`python product/validate-electrical-peripherals.py`重建条件核算、CSV和验证JSON。检查包含BOM数量/位号/身份/来源哈希、对应连接、温度静态边界、限流估算、理想互锁真值表和冻结Build72哈希。不是ERC或独立审查。
 
 仍缺四组常规证据：
-1. 精确MLCC偏压曲线和有效容量。Samsung产品页请求HTTP500；不以该错误推断器件不合适或擅自宣称通过。
+1. MLCC典型偏压曲线已取得，C31/C32/C33补足条件容量预算，C34/C35补上LDO本地输入旁路。尚缺组合温度/偏压/老化的批次下限及实际电源动态验证。22µF原型号NRND风险保留，不自动替代。
 2. 正常USB插拔输入浪涌、17.32k限流全条件范围以及与BQ VIN-DPM的动态配合。
 3. 原风机启动电流、5V建立/PWM时序、PWM边沿和实际FG反馈。
 4. 松键关机≤20µA。保证上界仍为null；撤回的17µA不能恢复使用。
 
 不恢复LTC7001/12V隔离、任意掉电储能、移位寄存器重资格或穷举故障时序。不把未验证项写成通过，也不增加台架设备/开发板作为风扇内部BOM。
+
+## revision3 普通工作证据
+
+详见`ordinary-electrical-evidence.md`、`ordinary-capacitance-evidence.json`和`ordinary-operating-evidence.json`。本次新增C31 BAT10µF、C32 SYS10µF、C33 USB_LIMITED1µF，以及U4/U12各自本地输入旁路C34/C35各1µF；没有改动芯片、接口或机械。曲线采用25°C原厂典型数据，乘初始容差、0.85温度分配与0.95老化分配；不称为保证最小值。5%老化只是默认工程余量，不是寿命保证。

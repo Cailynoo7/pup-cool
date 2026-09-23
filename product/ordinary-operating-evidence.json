@@ -1,0 +1,77 @@
+{
+  "date": "2026-09-23",
+  "status": "desk_evidence_completed_physical_verification_pending",
+  "capacitance": "product/ordinary-capacitance-evidence.json",
+  "usb": {
+    "total_target_ma": 100,
+    "guaranteed_total_ma": null,
+    "normal_hotplug_unresolved": true,
+    "reason": "RAW_VBUS capacitors charge beforeU14 and current limiter has response interval; nominal charge5.5uC does not constrain peak.17.32k interpolation is an estimate only.",
+    "required_measurement": "measure atJ1 before all branches, record bandwidth/sample rate and peak/current-time trace; no averaging window silently added",
+    "slow_charge": "BQ p28 VIN-DPM/DPPM slows fast-charge timer proportionally; TS pauses timer. Confirm with depleted and near-full battery, fan hardware inhibited."
+  },
+  "fan": {
+    "source": "product/references/BSB0205HP-00EFG.pdf",
+    "pages": [
+      3,
+      7,
+      8,
+      9,
+      10
+    ],
+    "FG_max_sink_ma": 5,
+    "pullup_ohm": 10000,
+    "allocated_pullup_min_ohm": 9800,
+    "allocated_logic_high_v": 2.9,
+    "FG_pullup_current_upper_ma": 0.29591836734693877,
+    "FG_static_current_check": "passes given2.9V assumption; not edge validation",
+    "PWM_frequency_hz": 25000,
+    "PWM_required_edges_ns": 500,
+    "PWM_edges_verified": false,
+    "normal_startup_verified": false,
+    "required_measurement": "capture fan voltage and blue PWM wire together; >=100ms power-before-modulation; full speed300ms; measure loaded edge times and startup current at low battery; confirmFG pulses/no auto restart"
+  },
+  "temperature_startup": {
+    "status": "ordinary_sequence_supported_not_measured",
+    "nominal_network": "G25 delayedCE release and TLV7042/U15 TS pause",
+    "required_measurement": "USB normal insertion: TEMP_2V8,RESET,CE,TS and charge current; temperature sweep10..40C and sensor open/short; verify TS pause/resume withoutCE timer reset; include physicalNTC attachment",
+    "excluded": "arbitrary brownout/shift-register requalification/extremefault proof"
+  },
+  "standby": {
+    "whole_device_upper_ua": null,
+    "target_ua": 20,
+    "table_evidence": [
+      {
+        "part": "STM32C011",
+        "source": "c5452432 p48",
+        "mode": "Shutdown all clocks off",
+        "VDD_v": 3.0,
+        "typ_25c_ua": 0.019,
+        "max_characterized_25c_ua": 0.072,
+        "max_characterized_85c_ua": 1.2,
+        "qualification": "not production tested; does not establish GPIO/board/battery protection total; actual2.8V not silently substituted"
+      },
+      {
+        "part": "TPS7A02",
+        "source": "c5220176 p6",
+        "max_no_load_ua_to85c": 0.06,
+        "qualification": "IOUT=0; loaded ground current ratio only typical; cannot apply no-load bound to loadedU4"
+      },
+      {
+        "part": "TPS22919 x2",
+        "source": "c2149796 p5",
+        "each_shutdown_max_ua": 0.8,
+        "qualification": "VON low,VOUT grounded,table conditions; two parts1.6uA is not whole-device budget"
+      },
+      {
+        "part": "TPS2553-1",
+        "source": "c111738 p7",
+        "off_supply_max_ua": 1,
+        "qualification": "VIN6.5V,no load,disabled; no generic extrapolation to all rails"
+      }
+    ],
+    "button_held_extra_ua_estimate": 29.591836734693878,
+    "button_released": "100k pullup does not itself consumeV/R with open switch; leakage still unbounded",
+    "required_measurement": "protectedpack terminals,USB/debug detached,button released,MCU actuallyShutdown; sweep normal battery range/temperature,wait cap discharge; report meter burden and settle trace; protection-board consumption included; no equipment added to productBOM"
+  }
+}

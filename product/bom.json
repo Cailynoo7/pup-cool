@@ -1493,9 +1493,12 @@
         "C18",
         "C20",
         "C29",
-        "C30"
+        "C30",
+        "C33",
+        "C34",
+        "C35"
       ],
-      "quantity": 5,
+      "quantity": 8,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "SAMSUNG",
       "part_number": "C15849",
@@ -1519,12 +1522,28 @@
       "selection_status": "selected_for_electrical_draft_not_release",
       "required_user_evidence": [],
       "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
-      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "supply_risk": "Exact-body DC-bias data acquired; joint temperature/bias/aging and physical loop response not verified; layout fit not evaluated.",
       "evidence": {
         "supplier_observed_date": "2026-09-22",
         "source": "electronics.search/detail exact returned identity"
       },
-      "part_identity": "f7f5d0e445851c46"
+      "part_identity": "f7f5d0e445851c46",
+      "dc_bias_evidence": {
+        "mpn": "CL10A105KB8NNNC",
+        "source_url": "https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do",
+        "source_path": "product/references/electrical-selection/cl10a105-page.txt",
+        "sha256": "7a6c1e2513e8f9309af8e242798d018c70ad3c63faf13385ddcca4a44a2d6edd",
+        "nominal_uf": 1,
+        "tolerance": 0.1,
+        "temperature_c": 25.0,
+        "measurement_hz": 1000,
+        "ac_signal_v": 1.0,
+        "guaranteed": false,
+        "source_disclaimer": "typical data for design reference only",
+        "lifecycle": "Mass Production",
+        "packaging_note": "Manufacturer page identifies electrical body with trailing #; BOM retains exact packaging suffix."
+      },
+      "effective_capacitance_status": "typical_curve_with_explicit_allocations_not_guaranteed"
     },
     {
       "id": "c_10uf",
@@ -1535,9 +1554,11 @@
         "C16",
         "C19",
         "C21",
-        "C22"
+        "C22",
+        "C31",
+        "C32"
       ],
-      "quantity": 5,
+      "quantity": 7,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "SAMSUNG",
       "part_number": "C15850",
@@ -1561,12 +1582,28 @@
       "selection_status": "selected_for_electrical_draft_not_release",
       "required_user_evidence": [],
       "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
-      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "supply_risk": "Exact-body DC-bias data acquired; joint temperature/bias/aging and physical loop response not verified; layout fit not evaluated.",
       "evidence": {
         "supplier_observed_date": "2026-09-22",
         "source": "electronics.search/detail exact returned identity"
       },
-      "part_identity": "bcc952ae31e0d48d"
+      "part_identity": "bcc952ae31e0d48d",
+      "dc_bias_evidence": {
+        "mpn": "CL21A106KAYNNNE",
+        "source_url": "https://product.samsungsem.com/mlcc/CL21A106KAYNNN.do",
+        "source_path": "product/references/electrical-selection/cl21a106-page.txt",
+        "sha256": "72abbf59ab0c71271e9d7eb8d2b6e27c8a8ce17c6fbafe15e9ff7b98b5ad2622",
+        "nominal_uf": 10,
+        "tolerance": 0.1,
+        "temperature_c": 25.0,
+        "measurement_hz": 1000,
+        "ac_signal_v": 1.0,
+        "guaranteed": false,
+        "source_disclaimer": "typical data for design reference only",
+        "lifecycle": "Mass Production",
+        "packaging_note": "Manufacturer page identifies electrical body with trailing #; BOM retains exact packaging suffix."
+      },
+      "effective_capacitance_status": "typical_curve_with_explicit_allocations_not_guaranteed"
     },
     {
       "id": "c_22uf",
@@ -1600,12 +1637,28 @@
       "selection_status": "selected_for_electrical_draft_not_release",
       "required_user_evidence": [],
       "selection_reason": "Functional allocation in product/electrical-peripheral-networks.json; unresolved safety issues remain.",
-      "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
+      "supply_risk": "Exact-body DC-bias data acquired; joint temperature/bias/aging and physical loop response not verified; layout fit not evaluated. Manufacturer electrical-body page reports NRND; primary exact MPN preserved, no automatic substitution.",
       "evidence": {
         "supplier_observed_date": "2026-09-22",
         "source": "electronics.search/detail exact returned identity"
       },
-      "part_identity": "750ee1b0a50c79d0"
+      "part_identity": "750ee1b0a50c79d0",
+      "dc_bias_evidence": {
+        "mpn": "CL21A226MAQNNNE",
+        "source_url": "https://product.samsungsem.com/mlcc/CL21A226MAQNNN.do",
+        "source_path": "product/references/electrical-selection/cl21a226-page.txt",
+        "sha256": "20fa2b1c81af17d46b2d947f2c3d22b99149822ad802e5a90abdb59b6507be84",
+        "nominal_uf": 22,
+        "tolerance": 0.2,
+        "temperature_c": 25.0,
+        "measurement_hz": 120,
+        "ac_signal_v": 0.5,
+        "guaranteed": false,
+        "source_disclaimer": "typical data for design reference only",
+        "lifecycle": "NRND",
+        "packaging_note": "Manufacturer page identifies electrical body with trailing #; BOM retains exact packaging suffix."
+      },
+      "effective_capacitance_status": "typical_curve_with_explicit_allocations_not_guaranteed"
     },
     {
       "id": "temperature_supervisor",
@@ -1873,8 +1926,8 @@
       "id": "biased_capacitance",
       "owner": "electrical_design",
       "design_critical": true,
-      "description": "功率及LDO电容精确DC偏压/温漂/老化有效容量未取得；原厂页面HTTP500，不以标称值替代。",
-      "status": "evidence_pending"
+      "description": "已取得原厂典型偏压曲线，并联C31/C32/C33后条件容量计算有余量；剩余为组合温度/老化/批次及实际电源动态验证，不再是网页获取缺口。",
+      "status": "design_estimate_supported_physical_validation_pending"
     },
     {
       "id": "usb_normal_validation",
