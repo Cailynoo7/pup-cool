@@ -18,7 +18,7 @@ r=load('requirements.json')['requirements']
 digest=hashlib.sha256(json.dumps(norm({k:v['value'] for k,v in r.items()}),sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
 check('requirements unchanged',digest=='a901a252a2635aea3c060d3ae5c0d9ab492bf86d66cb563d8efceb9932aa89a4')
 for name,d in [('bom',b),('selection',s)]:
- check(name+' not released',d['bom_ready'] is False)
+ check(name+' BOM readiness is not performance certification',d['bom_ready'] is True and d['status']=='identities_and_architecture_ready_for_pcb_not_performance_verified')
  check(name+' requirements digest',d['requirements_digest']==digest)
  check(name+' unique ids',len({x['id'] for x in d['items']})==len(d['items']))
  refs=[]

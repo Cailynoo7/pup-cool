@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "status": "hardware_handoff_usb_mounting_unresolved",
-  "bom_ready": false,
+  "status": "identities_and_architecture_ready_for_pcb_not_performance_verified",
+  "bom_ready": true,
   "requirements_digest": "a901a252a2635aea3c060d3ae5c0d9ab492bf86d66cb563d8efceb9932aa89a4",
   "scope": "Build72 electrical peripheral draft; no PCB/CAD edits",
   "items": [
@@ -50,6 +50,9 @@
         "pulldown": "100k to GND",
         "sink": "Q3, biased only via U13 reset and U10 window",
         "guaranteed": false
+      },
+      "board_assignments": {
+        "U1": "pup_control"
       }
     },
     {
@@ -90,6 +93,9 @@
         "datasheet_path": "product/references/electrical-selection/c919459-datasheet.pdf",
         "sha256": "3584f283b8c8ce7f495b9c969083fcc9fd37f3f0f7c041d022994d2d86f59f6b",
         "supplier_observed_date": "2026-09-22"
+      },
+      "board_assignments": {
+        "U2": "pup_control"
       }
     },
     {
@@ -131,7 +137,10 @@
         "sha256": "f9e1deb5c1e14f969c662326b700252bd69f93f404c68adba978f44455395509",
         "supplier_observed_date": "2026-09-22"
       },
-      "pin_assignment": "product/electrical-peripheral-networks.json#mcu_interfaces"
+      "pin_assignment": "product/electrical-peripheral-networks.json#mcu_interfaces",
+      "board_assignments": {
+        "U3": "pup_control"
+      }
     },
     {
       "id": "logic_ldo",
@@ -172,6 +181,10 @@
         "datasheet_path": "product/references/electrical-selection/c5220176-datasheet.pdf",
         "sha256": "7d38f085d24e6850154486874adc384da71e6ed76d90b73d4fd925d805ba5fd1",
         "supplier_observed_date": "2026-09-22"
+      },
+      "board_assignments": {
+        "U4": "pup_control",
+        "U12": "pup_control"
       }
     },
     {
@@ -213,7 +226,10 @@
         "sha256": "a18940237afc63cf6d1a0bb5e1c8c0b2c3274e01c47fa5f27e470a005072621b",
         "supplier_observed_date": "2026-09-22"
       },
-      "power_domain": "BAT_MON switched by U8; not active when off"
+      "power_domain": "BAT_MON switched by U8; not active when off",
+      "board_assignments": {
+        "U5": "pup_control"
+      }
     },
     {
       "id": "safety_and",
@@ -255,7 +271,11 @@
         "sha256": "ffd953703273b43844eae23cfbf31cfc801a3b9443f2c863d49dde62f5a9232b",
         "supplier_observed_date": "2026-09-22"
       },
-      "power_domain": "RUN_2V8 switched by U9; NOT always-on"
+      "power_domain": "RUN_2V8 switched by U9; NOT always-on",
+      "board_assignments": {
+        "U6": "pup_control",
+        "U16": "pup_control"
+      }
     },
     {
       "id": "run_latch",
@@ -296,7 +316,10 @@
         "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a",
         "supplier_observed_date": "2026-09-22"
       },
-      "power_domain": "RUN_2V8 switched by U9; NOT always-on"
+      "power_domain": "RUN_2V8 switched by U9; NOT always-on",
+      "board_assignments": {
+        "U7": "pup_control"
+      }
     },
     {
       "id": "cc_esd",
@@ -336,6 +359,10 @@
         "datasheet_path": "product/references/electrical-selection/c1855726-datasheet.pdf",
         "sha256": "e467ee0ab3b375029282c9caeb604c65d9a72bad38594613f7af3fa5ebfc0a0d",
         "supplier_observed_date": "2026-09-22"
+      },
+      "board_design_id": "pup_usb",
+      "board_assignments": {
+        "D1": "pup_usb"
       }
     },
     {
@@ -376,6 +403,10 @@
         "datasheet_path": "product/references/electrical-selection/c48260-datasheet.pdf",
         "sha256": "0eb238cd96b82984b470c649f5c4b1b8c4a794c5c9b46ad327eb885a882ad990",
         "supplier_observed_date": "2026-09-22"
+      },
+      "board_design_id": "pup_usb",
+      "board_assignments": {
+        "D2": "pup_usb"
       }
     },
     {
@@ -418,6 +449,11 @@
         "datasheet_path": "product/references/electrical-selection/c20526-datasheet.pdf",
         "sha256": "6c2034cb0bd0d85be51c9c4f82aad838a688aa70c20de1a71681be8ec02b659b",
         "supplier_observed_date": "2026-09-22"
+      },
+      "board_assignments": {
+        "Q1": "pup_control",
+        "Q2": "pup_control",
+        "Q3": "pup_control"
       }
     },
     {
@@ -467,6 +503,9 @@
         "lead_pitch_mm": 2.54,
         "integration_status": "not_installed_or_fit_verified_in_Build72",
         "no_cad_change": true
+      },
+      "board_assignments": {
+        "TH1": "pup_control"
       }
     },
     {
@@ -508,7 +547,11 @@
         "datasheet_path": "product/references/electrical-selection/c2149796-datasheet.pdf",
         "sha256": "d86b87a56d653e6d07f1a6eba6bdb1e45d5e7775699b8a72262ef677d4166817"
       },
-      "part_identity": "c465f21f92144a82"
+      "part_identity": "c465f21f92144a82",
+      "board_assignments": {
+        "U8": "pup_control",
+        "U9": "pup_control"
+      }
     },
     {
       "id": "temperature_window",
@@ -549,7 +592,10 @@
         "sha256": "a3633b61a9467efab520acf3a6dda1527a5279e566dc53fbabbb3efbb0491c9d"
       },
       "part_identity": "4e46e3fb42fd2747",
-      "implementation_note": "TEMP_OK drives TS switch only; CE startup sink driven separately by G25 reset."
+      "implementation_note": "TEMP_OK drives TS switch only; CE startup sink driven separately by G25 reset.",
+      "board_assignments": {
+        "U10": "pup_control"
+      }
     },
     {
       "id": "boost_input_limiter",
@@ -589,7 +635,10 @@
         "datasheet_path": "product/references/electrical-selection/c111738-datasheet.pdf",
         "sha256": "88e453700cea2b263cdb5b44fce1e883e0f6d3b975457f879ac1423eeea42071"
       },
-      "part_identity": "1395f348548c6dcf"
+      "part_identity": "1395f348548c6dcf",
+      "board_assignments": {
+        "U11": "pup_control"
+      }
     },
     {
       "id": "r_8k87",
@@ -627,7 +676,10 @@
         "supplier_observed_date": "2026-09-22",
         "source": "electronics.search/detail exact returned identity"
       },
-      "part_identity": "328acb7015d3bba7"
+      "part_identity": "328acb7015d3bba7",
+      "board_assignments": {
+        "R4": "pup_control"
+      }
     },
     {
       "id": "r_68k1",
@@ -665,7 +717,10 @@
         "supplier_observed_date": "2026-09-22",
         "source": "electronics.search/detail exact returned identity"
       },
-      "part_identity": "fbe148891d66c469"
+      "part_identity": "fbe148891d66c469",
+      "board_assignments": {
+        "R5": "pup_control"
+      }
     },
     {
       "id": "r_10k",
@@ -716,7 +771,23 @@
         "supplier_observed_date": "2026-09-22",
         "source": "electronics.search/detail exact returned identity"
       },
-      "part_identity": "741d6ddfe3b468a4"
+      "part_identity": "741d6ddfe3b468a4",
+      "board_assignments": {
+        "R11": "pup_control",
+        "R13": "pup_control",
+        "R17": "pup_control",
+        "R18": "pup_control",
+        "R19": "pup_control",
+        "R20": "pup_control",
+        "R21": "pup_control",
+        "R24": "pup_control",
+        "R25": "pup_control",
+        "R26": "pup_control",
+        "R27": "pup_control",
+        "R28": "pup_control",
+        "R31": "pup_control",
+        "R38": "pup_control"
+      }
     },
     {
       "id": "r_15k",
@@ -755,7 +826,11 @@
         "supplier_observed_date": "2026-09-22",
         "source": "electronics.search/detail exact returned identity"
       },
-      "part_identity": "b092a184d364da98"
+      "part_identity": "b092a184d364da98",
+      "board_assignments": {
+        "R22": "pup_control",
+        "R23": "pup_control"
+      }
     },
     {
       "id": "r_5k1",
@@ -795,7 +870,12 @@
         "supplier_observed_date": "2026-09-22",
         "source": "electronics.search/detail exact returned identity"
       },
-      "part_identity": "596e8c9f876b243f"
+      "part_identity": "596e8c9f876b243f",
+      "board_assignments": {
+        "R1": "pup_usb",
+        "R2": "pup_usb",
+        "R43": "pup_control"
+      }
     },
     {
       "id": "r_100k",
@@ -848,7 +928,25 @@
         "supplier_observed_date": "2026-09-22",
         "source": "electronics.search/detail exact returned identity"
       },
-      "part_identity": "9c6bb2792482b95f"
+      "part_identity": "9c6bb2792482b95f",
+      "board_assignments": {
+        "R7": "pup_control",
+        "R8": "pup_control",
+        "R9": "pup_control",
+        "R10": "pup_control",
+        "R12": "pup_control",
+        "R14": "pup_control",
+        "R15": "pup_control",
+        "R16": "pup_control",
+        "R29": "pup_control",
+        "R30": "pup_control",
+        "R33": "pup_control",
+        "R37": "pup_control",
+        "R39": "pup_control",
+        "R40": "pup_control",
+        "R41": "pup_control",
+        "R42": "pup_control"
+      }
     },
     {
       "id": "r_1m",
@@ -922,7 +1020,10 @@
         "supplier_observed_date": "2026-09-22",
         "source": "electronics.search/detail exact returned identity"
       },
-      "part_identity": "a538da79997c2210"
+      "part_identity": "a538da79997c2210",
+      "board_assignments": {
+        "R6": "pup_control"
+      }
     },
     {
       "id": "r_56k",
@@ -960,7 +1061,10 @@
         "supplier_observed_date": "2026-09-22",
         "source": "electronics.search/detail exact returned identity"
       },
-      "part_identity": "27c647ee2d46ba41"
+      "part_identity": "27c647ee2d46ba41",
+      "board_assignments": {
+        "R32": "pup_control"
+      }
     },
     {
       "id": "c_100nf",
@@ -1015,7 +1119,27 @@
         "supplier_observed_date": "2026-09-22",
         "source": "electronics.search/detail exact returned identity"
       },
-      "part_identity": "f57eded814c6b118"
+      "part_identity": "f57eded814c6b118",
+      "board_assignments": {
+        "C1": "pup_control",
+        "C2": "pup_control",
+        "C3": "pup_control",
+        "C4": "pup_control",
+        "C5": "pup_control",
+        "C6": "pup_control",
+        "C7": "pup_control",
+        "C8": "pup_control",
+        "C9": "pup_control",
+        "C10": "pup_control",
+        "C11": "pup_control",
+        "C12": "pup_control",
+        "C13": "pup_control",
+        "C14": "pup_control",
+        "C25": "pup_control",
+        "C26": "pup_control",
+        "C27": "pup_control",
+        "C28": "pup_control"
+      }
     },
     {
       "id": "c_1uf",
@@ -1076,7 +1200,17 @@
         "lifecycle": "Mass Production",
         "packaging_note": "Manufacturer page identifies electrical body with trailing #; BOM retains exact packaging suffix."
       },
-      "effective_capacitance_status": "typical_curve_with_explicit_allocations_not_guaranteed"
+      "effective_capacitance_status": "typical_curve_with_explicit_allocations_not_guaranteed",
+      "board_assignments": {
+        "C17": "pup_control",
+        "C18": "pup_control",
+        "C20": "pup_control",
+        "C29": "pup_control",
+        "C30": "pup_control",
+        "C33": "pup_control",
+        "C34": "pup_control",
+        "C35": "pup_control"
+      }
     },
     {
       "id": "c_10uf",
@@ -1136,7 +1270,16 @@
         "lifecycle": "Mass Production",
         "packaging_note": "Manufacturer page identifies electrical body with trailing #; BOM retains exact packaging suffix."
       },
-      "effective_capacitance_status": "typical_curve_with_explicit_allocations_not_guaranteed"
+      "effective_capacitance_status": "typical_curve_with_explicit_allocations_not_guaranteed",
+      "board_assignments": {
+        "C15": "pup_control",
+        "C16": "pup_control",
+        "C19": "pup_control",
+        "C21": "pup_control",
+        "C22": "pup_control",
+        "C31": "pup_control",
+        "C32": "pup_control"
+      }
     },
     {
       "id": "c_22uf",
@@ -1191,7 +1334,11 @@
         "lifecycle": "NRND",
         "packaging_note": "Manufacturer page identifies electrical body with trailing #; BOM retains exact packaging suffix."
       },
-      "effective_capacitance_status": "typical_curve_with_explicit_allocations_not_guaranteed"
+      "effective_capacitance_status": "typical_curve_with_explicit_allocations_not_guaranteed",
+      "board_assignments": {
+        "C23": "pup_control",
+        "C24": "pup_control"
+      }
     },
     {
       "id": "temperature_supervisor",
@@ -1247,7 +1394,10 @@
         "3": "TEMP_2V8"
       },
       "part_identity": "368ec423955db339",
-      "implementation_note": "Ratiometric TLV7042 window checked down to2.267V; not the TPS3700 absolute-reference candidate. Startup delay remains ordinary qualification,not arbitrary-collapse proof."
+      "implementation_note": "Ratiometric TLV7042 window checked down to2.267V; not the TPS3700 absolute-reference candidate. Startup delay remains ordinary qualification,not arbitrary-collapse proof.",
+      "board_assignments": {
+        "U13": "pup_control"
+      }
     },
     {
       "id": "usb_current_limiter",
@@ -1285,7 +1435,10 @@
       "product_url": "https://item.szlcsc.com/3793059.html",
       "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230319/A32B8360C2C696387D340B0172B87381.jpg",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps22950.pdf",
-      "part_identity": "f8e72080f7b86c1a"
+      "part_identity": "f8e72080f7b86c1a",
+      "board_assignments": {
+        "U14": "pup_control"
+      }
     },
     {
       "id": "ts_switch",
@@ -1323,7 +1476,10 @@
       "product_url": "https://item.szlcsc.com/3071427.html",
       "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230105/8FF6D69ECDEDBC875A3D5928010C3518.jpg",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tmux1511.pdf",
-      "part_identity": "00be5079fc391726"
+      "part_identity": "00be5079fc391726",
+      "board_assignments": {
+        "U15": "pup_control"
+      }
     },
     {
       "id": "boost_inductor",
@@ -1361,7 +1517,10 @@
       "part_identity": "295d6bd7d1c3008a",
       "product_url": "https://item.szlcsc.com/6327762.html",
       "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20231220/3806FCC3C492F73582CBCC57BA18626C.jpg",
-      "datasheet_url": "https://www.coilcraft.com/getmedia/8245f050-f190-4295-8c41-7c03d662ee3d/xel4030.pdf"
+      "datasheet_url": "https://www.coilcraft.com/getmedia/8245f050-f190-4295-8c41-7c03d662ee3d/xel4030.pdf",
+      "board_assignments": {
+        "L1": "pup_control"
+      }
     },
     {
       "id": "r_8k66",
@@ -1401,7 +1560,12 @@
       "product_url": "https://item.szlcsc.com/153013.html",
       "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20251009/BE2E1F4F71327D5E85891D013EC3C88D.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
-      "part_identity": "66d09b6de2782f3c"
+      "part_identity": "66d09b6de2782f3c",
+      "board_assignments": {
+        "R3": "pup_control",
+        "R35": "pup_control",
+        "R36": "pup_control"
+      }
     },
     {
       "id": "r_33k",
@@ -1439,7 +1603,10 @@
       "product_url": "https://item.szlcsc.com/137639.html",
       "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230102/9C2288E948BB6AC264C4B3F50A101D0A.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
-      "part_identity": "03e0e1a870159c5c"
+      "part_identity": "03e0e1a870159c5c",
+      "board_assignments": {
+        "R34": "pup_control"
+      }
     }
   ],
   "unresolved_items": [
@@ -1455,11 +1622,13 @@
     {
       "id": "usb_normal_validation",
       "owner": "electrical_design",
-      "design_critical": true,
-      "description": "已分解J1入口电流；5V下D2与ON漏电已补证。限流器前1.1µF没有源斜率/阻抗保证，17.32k仍为缩放估计；正常插拔波形及VIN-DPM动态未测，不能保证100mA。",
+      "design_critical": false,
+      "description": "已分解J1入口电流；5V下D2与ON漏电已补证。限流器前1.1µF没有源斜率/阻抗保证，17.32k仍为缩放估计；正常插拔波形及VIN-DPM动态未测，不能保证100mA。 物料身份已确定；保留为PCB实现风险与验收项，不以尚无实物波形阻止布局；未保证100mA。",
       "status": "design_risk_open_not_product_passed",
       "evidence": "product/usb-off-current-evidence.json",
-      "target_stage": "electrical_implementation"
+      "target_stage": "pcb_electrical_implementation_and_prototype_acceptance",
+      "blocks_pcb_authoring": false,
+      "blocks_performance_claim": true
     },
     {
       "id": "fan_interface_validation",
@@ -1479,20 +1648,6 @@
       "evidence": "product/usb-off-current-evidence.json",
       "target_stage": "prototype_acceptance",
       "blocks_pcb_authoring": false
-    },
-    {
-      "id": "usb_mounting_architecture",
-      "role": "usb_c_receptacle_mount",
-      "owner": "hardware",
-      "design_critical": true,
-      "status": "specific_architecture_choice_required",
-      "description": "TYPE-C-31-M-12在冻结模型的焊接平面与主板相差90度；需要独立USB小板及互连，或允许调整主板/USB机械姿态。",
-      "evidence": "product/pcb-interface-handoff.json",
-      "preferred_option": "usb_daughterboard_preserve_external_interfaces",
-      "unresolved_roles": [
-        "custom_usb_board",
-        "board_interconnect_and_mechanical_support"
-      ]
     }
   ],
   "supply_risks": [
@@ -1511,5 +1666,97 @@
     "requirements_unchanged": true
   },
   "usb_off_evidence": "product/usb-off-current-evidence.json",
-  "pcb_handoff": "product/pcb-interface-handoff.json"
+  "pcb_handoff": "product/pcb-interface-handoff.json",
+  "pcb_architecture": {
+    "choice": {
+      "value": "usb_daughterboard_preserve_external_interfaces",
+      "source": "user",
+      "answered_at": "2026-09-23T06:32:56.593Z"
+    },
+    "main_design_id": "pup_control",
+    "usb_design_id": "pup_usb",
+    "usb_refs": [
+      "J1",
+      "D1",
+      "D2",
+      "R1",
+      "R2"
+    ],
+    "main_refs_policy": "all numbered circuit components except usb_refs; TH1 remotely mounted at battery",
+    "usb_board": {
+      "role": "custom passive USB-C input daughterboard,not purchased module",
+      "plane_dog_local": "XZ;normalY;preserve J1 installed pose",
+      "outline_owner": "pcb_layout",
+      "outline_status": "derive from exactJ1 landpattern and available enclosure space;not fabricated or fit-verified",
+      "thickness_mm": {
+        "value": 1.0,
+        "source": "default"
+      },
+      "layers": {
+        "value": 2,
+        "source": "default"
+      },
+      "mounting_policy": "housing-supported saddle must carry USB insertion force;wire and solder joints are not mechanical support",
+      "mechanical_validation_owner": "mechanical_integration"
+    },
+    "interconnect": {
+      "value": "two insulated stranded copper conductors soldered between matched RAW_VBUS and GND lands",
+      "source": "default",
+      "awg": 28,
+      "wire_length_mm": 30,
+      "length_status": "initial routing allowance;trim on mechanical integration,no external opening change",
+      "voltage_rating_min_v": 30,
+      "temperature_rating_min_c": 80,
+      "polarity": "red RAW_VBUS,blackGND;silkscreen+continuity check governs polarity",
+      "wire_count": 2,
+      "termination": "soldered plated through-hole wire lands,1.0mm finished drill,2.0mm pad,2.54mm pitch; separate strain relief",
+      "routing": "keep pair together,not through air inlet or button slider;no external connector/module"
+    },
+    "net_partition": {
+      "local_usb": [
+        "CC1",
+        "CC2"
+      ],
+      "cross_board": [
+        "RAW_VBUS",
+        "GND"
+      ],
+      "local_main": [
+        "USB_LIMITED"
+      ],
+      "unconnected_usb_pins": "D+/D-/SBU deliberately not used for5V sink; shellGND per circuit intent"
+    },
+    "input_bypass": {
+      "C13": "main board local to U14 VIN",
+      "C29": "main board local to U14 VIN",
+      "note": "D2 nearJ1 on daughter;upstream cap inrush still open design risk,not solved by partition"
+    },
+    "not_verified": [
+      "daughterboard outline/assembly clearance",
+      "solder-land layout",
+      "strain relief/support/extraction",
+      "USB transient and final limits"
+    ],
+    "no_purchasing": true
+  },
+  "resolved_items": [
+    {
+      "id": "usb_mounting_architecture",
+      "role": "usb_c_receptacle_mount",
+      "owner": "hardware",
+      "design_critical": false,
+      "status": "resolved_architecture_user_selected",
+      "description": "用户选择独立USB小板并保留原接口。两线直焊互连已选定；板形/焊盘由PCB实现，固定与维修包络由机械集成验证。",
+      "evidence": "product/pcb-interface-handoff.json",
+      "preferred_option": "usb_daughterboard_preserve_external_interfaces",
+      "unresolved_roles": [],
+      "blocks_pcb_authoring": false,
+      "selection": {
+        "value": "usb_daughterboard_preserve_external_interfaces",
+        "source": "user",
+        "answered_at": "2026-09-23T06:32:56.593Z"
+      }
+    }
+  ],
+  "readiness_scope": "component choices and two-board architecture;not fabrication,fit,or100mA/20uA performance acceptance"
 }

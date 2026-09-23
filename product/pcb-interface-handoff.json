@@ -1,6 +1,6 @@
 {
   "date": "2026-09-23",
-  "status": "hardware_interface_decision_required",
+  "status": "architecture_selected_hardware_handoff_for_pcb",
   "pcb_setup_attempt": "blocked_by_existing_bom_not_ready",
   "source_files": [
     {
@@ -83,5 +83,82 @@
     "fan_interface_validation",
     "standby_current"
   ],
-  "separate_design_risk_retained": "USB upstream capacitance/current-limit setting:resolve or explicitly constrain in electrical implementation before claiming100mA; not relabeled as passed"
+  "separate_design_risk_retained": "USB upstream capacitance/current-limit setting:resolve or explicitly constrain in electrical implementation before claiming100mA; not relabeled as passed",
+  "selection": {
+    "value": "usb_daughterboard_preserve_external_interfaces",
+    "source": "user",
+    "answered_at": "2026-09-23T06:32:56.593Z"
+  },
+  "implementation": {
+    "choice": {
+      "value": "usb_daughterboard_preserve_external_interfaces",
+      "source": "user",
+      "answered_at": "2026-09-23T06:32:56.593Z"
+    },
+    "main_design_id": "pup_control",
+    "usb_design_id": "pup_usb",
+    "usb_refs": [
+      "J1",
+      "D1",
+      "D2",
+      "R1",
+      "R2"
+    ],
+    "main_refs_policy": "all numbered circuit components except usb_refs; TH1 remotely mounted at battery",
+    "usb_board": {
+      "role": "custom passive USB-C input daughterboard,not purchased module",
+      "plane_dog_local": "XZ;normalY;preserve J1 installed pose",
+      "outline_owner": "pcb_layout",
+      "outline_status": "derive from exactJ1 landpattern and available enclosure space;not fabricated or fit-verified",
+      "thickness_mm": {
+        "value": 1.0,
+        "source": "default"
+      },
+      "layers": {
+        "value": 2,
+        "source": "default"
+      },
+      "mounting_policy": "housing-supported saddle must carry USB insertion force;wire and solder joints are not mechanical support",
+      "mechanical_validation_owner": "mechanical_integration"
+    },
+    "interconnect": {
+      "value": "two insulated stranded copper conductors soldered between matched RAW_VBUS and GND lands",
+      "source": "default",
+      "awg": 28,
+      "wire_length_mm": 30,
+      "length_status": "initial routing allowance;trim on mechanical integration,no external opening change",
+      "voltage_rating_min_v": 30,
+      "temperature_rating_min_c": 80,
+      "polarity": "red RAW_VBUS,blackGND;silkscreen+continuity check governs polarity",
+      "wire_count": 2,
+      "termination": "soldered plated through-hole wire lands,1.0mm finished drill,2.0mm pad,2.54mm pitch; separate strain relief",
+      "routing": "keep pair together,not through air inlet or button slider;no external connector/module"
+    },
+    "net_partition": {
+      "local_usb": [
+        "CC1",
+        "CC2"
+      ],
+      "cross_board": [
+        "RAW_VBUS",
+        "GND"
+      ],
+      "local_main": [
+        "USB_LIMITED"
+      ],
+      "unconnected_usb_pins": "D+/D-/SBU deliberately not used for5V sink; shellGND per circuit intent"
+    },
+    "input_bypass": {
+      "C13": "main board local to U14 VIN",
+      "C29": "main board local to U14 VIN",
+      "note": "D2 nearJ1 on daughter;upstream cap inrush still open design risk,not solved by partition"
+    },
+    "not_verified": [
+      "daughterboard outline/assembly clearance",
+      "solder-land layout",
+      "strain relief/support/extraction",
+      "USB transient and final limits"
+    ],
+    "no_purchasing": true
+  }
 }

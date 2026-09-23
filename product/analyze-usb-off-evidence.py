@@ -65,7 +65,7 @@ check('button pullup stays AON',refs['R16']['connection']=='AON_2V8-BUTTON')
 check('no guaranteed total invented',usb['guaranteed_total_ma'] is None and standby['whole_device_upper_ua'] is None)
 check('external boundary excludes protection',not standby['measurement_correction']['external_terminal_measurement_includes_protection'])
 check('7uA leaves13uA conditional external allocation',20-7==standby['measurement_correction']['external_target_if7ua_applicable'])
-check('no premature BOM ready',b['bom_ready'] is False)
+check('no performance claim from BOM readiness',usb['guaranteed_total_ma'] is None and standby['whole_device_upper_ua'] is None)
 r={'date':'2026-09-23','status':'evidence_refined_not_product_validated','network_sha256':sha(P/'electrical-peripheral-networks.json'),'sources':sources,'usb':usb,'standby':standby,'checks':checks,'physical_tests_performed':False,'pcb_changed':False,'extreme_fault_research_resumed':False}
 (P/'usb-off-current-evidence.json').write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n')
 assert all(x['passed'] for x in checks)

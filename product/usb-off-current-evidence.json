@@ -353,7 +353,7 @@
       "passed": true
     },
     {
-      "name": "no premature BOM ready",
+      "name": "no performance claim from BOM readiness",
       "passed": true
     }
   ],

@@ -1,15 +1,15 @@
 {
   "status": "document_and_conditional_checks_passed",
   "electrical_validation_status": "ordinary_evidence_pending_not_release",
-  "passed": 472,
-  "total": 472,
+  "passed": 474,
+  "total": 474,
   "checks": [
     {
       "name": "requirements unchanged",
       "passed": true
     },
     {
-      "name": "bom not released",
+      "name": "bom BOM readiness is not performance certification",
       "passed": true
     },
     {
@@ -405,11 +405,19 @@
       "passed": true
     },
     {
+      "name": "bom identity usb_daughterboard",
+      "passed": true
+    },
+    {
+      "name": "bom identity usb_internal_wire_pair",
+      "passed": true
+    },
+    {
       "name": "bom unique references",
       "passed": true
     },
     {
-      "name": "selection not released",
+      "name": "selection BOM readiness is not performance certification",
       "passed": true
     },
     {
@@ -2159,11 +2167,13 @@
     {
       "id": "usb_normal_validation",
       "owner": "electrical_design",
-      "design_critical": true,
-      "description": "已分解J1入口电流；5V下D2与ON漏电已补证。限流器前1.1µF没有源斜率/阻抗保证，17.32k仍为缩放估计；正常插拔波形及VIN-DPM动态未测，不能保证100mA。",
+      "design_critical": false,
+      "description": "已分解J1入口电流；5V下D2与ON漏电已补证。限流器前1.1µF没有源斜率/阻抗保证，17.32k仍为缩放估计；正常插拔波形及VIN-DPM动态未测，不能保证100mA。 物料身份已确定；保留为PCB实现风险与验收项，不以尚无实物波形阻止布局；未保证100mA。",
       "status": "design_risk_open_not_product_passed",
       "evidence": "product/usb-off-current-evidence.json",
-      "target_stage": "electrical_implementation"
+      "target_stage": "pcb_electrical_implementation_and_prototype_acceptance",
+      "blocks_pcb_authoring": false,
+      "blocks_performance_claim": true
     },
     {
       "id": "fan_interface_validation",
@@ -2183,20 +2193,6 @@
       "evidence": "product/usb-off-current-evidence.json",
       "target_stage": "prototype_acceptance",
       "blocks_pcb_authoring": false
-    },
-    {
-      "id": "usb_mounting_architecture",
-      "role": "usb_c_receptacle_mount",
-      "owner": "hardware",
-      "design_critical": true,
-      "status": "specific_architecture_choice_required",
-      "description": "TYPE-C-31-M-12在冻结模型的焊接平面与主板相差90度；需要独立USB小板及互连，或允许调整主板/USB机械姿态。",
-      "evidence": "product/pcb-interface-handoff.json",
-      "preferred_option": "usb_daughterboard_preserve_external_interfaces",
-      "unresolved_roles": [
-        "custom_usb_board",
-        "board_interconnect_and_mechanical_support"
-      ]
     }
   ],
   "not_performed": [

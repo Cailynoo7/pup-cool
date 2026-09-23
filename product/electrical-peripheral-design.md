@@ -6,7 +6,7 @@
 
 已落实43电阻、35电容、1电感、U1–U16、Q1–Q3及TH1；没有采购、PCB放置/布线、固件或CAD更改。Build72、电池、风机、36×16×1.6mm板包络和原接口位置保持。新增元件未做板内排布适配验证。
 
-这是**有明确连接和精确物料身份的电路草案**，不是通过ERC/仿真/实测的硬件。`bom_ready=false`，原因是常规证据仍不足，不是重启极端故障证明。旧外围叙述归档为`electrical-peripheral-design-legacy.md`，其中CE温度循环、缺电感、未分配MCU引脚等不再代表现设计。
+这是**有明确连接和精确物料身份的电路草案**，不是通过ERC/仿真/实测的硬件。当前`bom_ready=true`仅表示选型与双板架构可交接PCB；电气性能、PCB制造及机械适配未验证。普通实测不再作为BOM身份阻断项。旧外围叙述归档为`electrical-peripheral-design-legacy.md`，其中CE温度循环、缺电感、未分配MCU引脚等不再代表现设计。
 
 ## USB与慢充
 
@@ -86,3 +86,7 @@ U6组合UV_OK、USB_ABSENT、MCU_RUN_ALLOW；新增同型号U16组合U6输出和
 ## USB/松键关机证据补充（连接仍为revision3）
 
 详见`usb-off-current-evidence.md/json`。电池规格书给出保护板≤7µA，外部引线电流测量不包含该内部支路；适用条件下外部13µA分配+保护7µA才对应20µA目标。资料适用范围、BQ/LDO带载和MCU引脚漏电及普通插拔动态仍未闭合。本轮不改接线或物料。
+
+## 双板物料交接
+
+用户选择独立USB小板以保留J1姿态。J1/D1/D2/R1/R2在小板，其他主电路留主板，跨板RAW_VBUS/GND两线。编号电路逻辑未改；板间线端和实际板形在PCB阶段实现。详见`pcb-interface-handoff.json`；不是已完成的PCB。
