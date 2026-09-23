@@ -1,0 +1,5 @@
+﻿Comment,Description,Designator,Footprint,LibRef,Pins,Quantity,编号
+TYPE-C-31-M-12,原TYPE-C-31-M-12保持外壳开口位置与姿态；焊在独立USB小板，不直接焊在正交主板上。,J1,TYPE-C-31-M-12,,,1,C165948
+TPD2E2U06DCKR,双通道5.5V静电保护，分别连接CC1/CC2；不能承担持续过压切断。,D1,TPD2E2U06DCKR,,,1,C1855726
+TPD1E10B06DPYR,单通道5.5V静电保护；不能把6V击穿电压当作持续过压稳压或系统级ESD保证。,D2,TPD1E10B06DPYR,,,1,C48260
+0603WAF5101T5E,r_5k1,"R1, R2",0603WAF5101T5E,,,2,C23186

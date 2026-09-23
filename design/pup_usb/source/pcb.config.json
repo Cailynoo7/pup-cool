@@ -69,13 +69,19 @@
       "class": "ground"
     },
     "RAW_VBUS": {
-      "class": "power"
+      "class": "power",
+      "clearanceMm": 0.15,
+      "rationale": "Exact C165948 USB-C 0.5mm pitch / 0.3mm lands leave0.2mm adjacent pad gap. Explicit0.15mm net-wide escape clearance, within declared fabrication floor; not a global relaxation."
     },
     "CC1": {
-      "class": "signal"
+      "class": "signal",
+      "clearanceMm": 0.15,
+      "rationale": "Exact C165948 USB-C 0.5mm pitch / 0.3mm lands leave0.2mm adjacent pad gap. Explicit0.15mm net-wide escape clearance, within declared fabrication floor; not a global relaxation."
     },
     "CC2": {
-      "class": "signal"
+      "class": "signal",
+      "clearanceMm": 0.15,
+      "rationale": "Exact C165948 USB-C 0.5mm pitch / 0.3mm lands leave0.2mm adjacent pad gap. Explicit0.15mm net-wide escape clearance, within declared fabrication floor; not a global relaxation."
     }
   },
   "footprintExceptions": [],

@@ -1,0 +1,6 @@
+﻿Designator,Footprint,Mid X,Mid Y,Ref X,Ref Y,Pad X,Pad Y,Layer,Rotation,Comment
+J1,TYPE-C-31-M-12,100mm,-102.925mm,100mm,-102.925mm,,,T,0,J1
+D1,TPD2E2U06DCKR,100mm,-97.7mm,100mm,-97.7mm,,,T,0,TPD2E2U06DCKR
+D2,TPD1E10B06DPYR,96.2mm,-95mm,96.2mm,-95mm,,,T,0,TPD1E10B06DPYR
+R1,0603WAF5101T5E,96.3mm,-97.2mm,96.3mm,-97.2mm,,,T,180,5.1kΩ
+R2,0603WAF5101T5E,103.5mm,-97mm,103.5mm,-97mm,,,T,0,5.1kΩ

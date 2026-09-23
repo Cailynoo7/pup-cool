@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "releaseId": "abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029",
+      "designId": "pup_usb",
+      "buildNumber": 4,
+      "candidateId": "bf7ac187bbf1badbb5c08488a5e2bdbc8628597f0b535a281f43e73f9d4a9d1f",
+      "approvedAt": "2026-09-23T07:56:59.239Z"
+    }
+  ]
+}

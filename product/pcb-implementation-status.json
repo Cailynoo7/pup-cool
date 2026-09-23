@@ -3,8 +3,8 @@
   "date": "2026-09-23",
   "architecture": "user_confirmed_main_plus_usb_unchanged",
   "usb": {
-    "build": 3,
-    "release": "08fc1e894a0b8ba885290a96f80ec2fec14afaf8380ab7e5d9bacd13c87e4086",
+    "build": 4,
+    "release": "abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029",
     "check": "passed",
     "output_sections": [
       "fabrication",
@@ -16,25 +16,37 @@
       "W_USB_G": "GND"
     },
     "outstanding": [
-      "7mm wire pitch differs from2.54mm specification",
-      "effective0.15mmCC/VBUS clearance differs from0.25mmclass policy",
       "supplier locator NPTH/Edge.Cuts duplicate conversion unresolved"
     ],
-    "order_recommended": false
+    "order_recommended": false,
+    "wire_pitch_mm": 2.54,
+    "clearance_policy": "explicit0.15mm on CC1/CC2/RAW_VBUS",
+    "export_visual_review": "performed_with_locator_issue_open"
   },
   "main": {
-    "status": "preview_failed_not_routed",
-    "last_preview_error_count": 200,
+    "status": "placement_passed_routing_failed_not_released",
+    "last_preview_error_count": 0,
     "source": "design/pup_control/source",
     "interfaces_still_to_complete": [
-      "SW1/J2 electrical binding and exact installed pose",
-      "remoteNTC",
-      "fan wire lands",
-      "programming pads",
-      "USB input wire lands"
+      "verify SW1 installed actuation and copper-edge conflict",
+      "verify J2 mating polarity and copper-edge conflict",
+      "group fan/NTC/programming service lands and verify wire access"
     ],
     "placement_report": "design/pup_control/placement-feasibility.json",
-    "do_not_fabricate": true
+    "do_not_fabricate": true,
+    "last_check_run": "85f11ef5-7328-4d5d-87b4-cb6493dda377",
+    "unconnected_items": 124,
+    "copper_edge_error_count": 9,
+    "unresolved_silkscreen_refs": [
+      "C20",
+      "R26",
+      "R25",
+      "R27",
+      "R15"
+    ],
+    "undeclared_via_in_smd_pad_count": 5,
+    "functional_layout_complete": false,
+    "release": null
   },
   "CAD": "Build72 unchanged; newUSBboard support/wire clearance not integrated",
   "requirements_unchanged": true
