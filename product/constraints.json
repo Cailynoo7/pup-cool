@@ -1078,32 +1078,53 @@
       {
         "id": "biased_capacitance",
         "owner": "electrical_design",
-        "design_critical": true,
+        "design_critical": false,
         "description": "已取得原厂典型偏压曲线，并联C31/C32/C33后条件容量计算有余量；剩余为组合温度/老化/批次及实际电源动态验证，不再是网页获取缺口。",
-        "status": "design_estimate_supported_physical_validation_pending"
+        "status": "acceptance_pending_not_bom_identity_blocker",
+        "target_stage": "prototype_acceptance",
+        "blocks_pcb_authoring": false
       },
       {
         "id": "usb_normal_validation",
         "owner": "electrical_design",
         "design_critical": true,
         "description": "已分解J1入口电流；5V下D2与ON漏电已补证。限流器前1.1µF没有源斜率/阻抗保证，17.32k仍为缩放估计；正常插拔波形及VIN-DPM动态未测，不能保证100mA。",
-        "status": "path_evidence_refined_bounds_and_measurements_pending",
-        "evidence": "product/usb-off-current-evidence.json"
+        "status": "design_risk_open_not_product_passed",
+        "evidence": "product/usb-off-current-evidence.json",
+        "target_stage": "electrical_implementation"
       },
       {
         "id": "fan_interface_validation",
         "owner": "electrical_design",
-        "design_critical": true,
+        "design_critical": false,
         "description": "Q1 PWM上升/下降沿<500ns及实际风机启动峰值未验证；电感已选，不再列作缺料。",
-        "status": "evidence_pending"
+        "status": "acceptance_pending_not_bom_identity_blocker",
+        "target_stage": "prototype_acceptance",
+        "blocks_pcb_authoring": false
       },
       {
         "id": "standby_current",
         "owner": "electrical_design",
-        "design_critical": true,
+        "design_critical": false,
         "description": "已取得保护板供电≤7µA规格；外部P+/P-测量不含内部保护耗电，适用条件下外部分配13µA。BQ/LDO带载及MCU引脚漏电界限仍缺，整机保证上界null；不恢复17µA。",
-        "status": "path_evidence_refined_bounds_and_measurements_pending",
-        "evidence": "product/usb-off-current-evidence.json"
+        "status": "acceptance_pending_not_bom_identity_blocker",
+        "evidence": "product/usb-off-current-evidence.json",
+        "target_stage": "prototype_acceptance",
+        "blocks_pcb_authoring": false
+      },
+      {
+        "id": "usb_mounting_architecture",
+        "role": "usb_c_receptacle_mount",
+        "owner": "hardware",
+        "design_critical": true,
+        "status": "specific_architecture_choice_required",
+        "description": "TYPE-C-31-M-12在冻结模型的焊接平面与主板相差90度；需要独立USB小板及互连，或允许调整主板/USB机械姿态。",
+        "evidence": "product/pcb-interface-handoff.json",
+        "preferred_option": "usb_daughterboard_preserve_external_interfaces",
+        "unresolved_roles": [
+          "custom_usb_board",
+          "board_interconnect_and_mechanical_support"
+        ]
       }
     ],
     "supplier_stock_and_price_are_advisory": true,
@@ -1172,6 +1193,7 @@
       "protection_allowance_ua": 7,
       "qualification": "7uA pack spec applicability required; no circuit changed",
       "physical_tests_performed": false
-    }
+    },
+    "pcb_handoff": "product/pcb-interface-handoff.json"
   }
 }

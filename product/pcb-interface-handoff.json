@@ -1,0 +1,87 @@
+{
+  "date": "2026-09-23",
+  "status": "hardware_interface_decision_required",
+  "pcb_setup_attempt": "blocked_by_existing_bom_not_ready",
+  "source_files": [
+    {
+      "path": "design/pup_cup_recovery/source/design.json",
+      "sha256": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f"
+    },
+    {
+      "path": "design/pup_cup_recovery/source/parts/control_board_assembly/000-control_board_assembly.py",
+      "sha256": "0294162ec80b6de351c5eedb2ec9cc305712c3fbc7d996d9f9a8f77ddc1b3ed1"
+    },
+    {
+      "path": "references/suppliers/c165948/c165948-datasheet.pdf",
+      "sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e"
+    }
+  ],
+  "source_build": 72,
+  "analysis_kind": "source_geometry_and_manufacturer_drawing_comparison_not_new_CAD_build",
+  "manufacturer_drawing_page": 1,
+  "visual_drawing_review": true,
+  "coordinates": "dog-local frame before shared rigid assembly transform",
+  "main_board": {
+    "normal": [
+      1,
+      0,
+      0
+    ],
+    "center": [
+      2.65,
+      18,
+      -7.5
+    ],
+    "size_along_xyz_mm": [
+      1.6,
+      16,
+      36
+    ],
+    "bottom_z": -25.5
+  },
+  "usb_reference": {
+    "width_axis": "X",
+    "height_axis": "Y",
+    "insertion_axis": "Z",
+    "required_mounting_plane_normal": [
+      0,
+      1,
+      0
+    ],
+    "rear_z": -27.05,
+    "center_x": 0,
+    "center_y": 20.2
+  },
+  "result": {
+    "mounting_planes_angle_deg": 90,
+    "same_plane_direct_mount_compatible": false,
+    "source_reference_body_gap_from_board_lower_edge_mm": 1.55,
+    "warning": "1.55mm body gap is supplemental evidence only; footprint-plane orthogonality is decisive. Existing CAD reference is not a verified supplier assembly."
+  },
+  "options": [
+    {
+      "id": "usb_daughterboard",
+      "preferred": true,
+      "scope": "retain USB opening/orientation,originalUSB MPN,mainboard envelope and button; add custom orthogonal USB board and internal interconnect",
+      "status": "architecture_proposal_not_fit_verified",
+      "needs": [
+        "daughterboard footprint and perimeter",
+        "mainboard interconnect pads/strain relief",
+        "mechanical support and extraction envelope check"
+      ],
+      "not_claimed": "No invented dimensions, no purchased module, no completed board or clearance claim"
+    },
+    {
+      "id": "single_board_reorientation",
+      "preferred": false,
+      "scope": "retain one board,permit mechanical reorientation ofUSB or mainboard",
+      "status": "requires change to currently frozen mechanical interfaces; no change performed"
+    }
+  ],
+  "sample_acceptance_only": [
+    "biased_capacitance",
+    "fan_interface_validation",
+    "standby_current"
+  ],
+  "separate_design_risk_retained": "USB upstream capacitance/current-limit setting:resolve or explicitly constrain in electrical implementation before claiming100mA; not relabeled as passed"
+}
