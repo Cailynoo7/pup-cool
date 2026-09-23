@@ -8,7 +8,8 @@
     "normal_hotplug_unresolved": true,
     "reason": "RAW_VBUS capacitors charge beforeU14 and current limiter has response interval; nominal charge5.5uC does not constrain peak.17.32k interpolation is an estimate only.",
     "required_measurement": "measure atJ1 before all branches, record bandwidth/sample rate and peak/current-time trace; no averaging window silently added",
-    "slow_charge": "BQ p28 VIN-DPM/DPPM slows fast-charge timer proportionally; TS pauses timer. Confirm with depleted and near-full battery, fan hardware inhibited."
+    "slow_charge": "BQ p28 VIN-DPM/DPPM slows fast-charge timer proportionally; TS pauses timer. Confirm with depleted and near-full battery, fan hardware inhibited.",
+    "followup": "product/usb-off-current-evidence.json"
   },
   "fan": {
     "source": "product/references/BSB0205HP-00EFG.pdf",
@@ -72,6 +73,10 @@
     ],
     "button_held_extra_ua_estimate": 29.591836734693878,
     "button_released": "100k pullup does not itself consumeV/R with open switch; leakage still unbounded",
-    "required_measurement": "protectedpack terminals,USB/debug detached,button released,MCU actuallyShutdown; sweep normal battery range/temperature,wait cap discharge; report meter burden and settle trace; protection-board consumption included; no equipment added to productBOM"
+    "required_measurement": "At external protectedpack P+/P- leads measure productJ2 load only,not internal protectionIC current. Add applicable pack protection allowance (p7<=7uA) separately. Conditional external allocation13uA including uncertainty. No pack opening; USB/debug absent,button released,verify actualShutdown and settled rails. If7uA conditions not established,whole-cell electrical total remains unresolved.",
+    "followup": "product/usb-off-current-evidence.json",
+    "protection_supply_spec_ua": 7,
+    "protection_spec_qualification": "PKCELL2016 p7; no explicitV/T conditions; not externally measured",
+    "external_terminal_measurement_includes_protection": false
   }
 }

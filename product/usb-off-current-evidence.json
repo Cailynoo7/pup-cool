@@ -1,0 +1,363 @@
+{
+  "date": "2026-09-23",
+  "status": "evidence_refined_not_product_validated",
+  "network_sha256": "43804fe84f0b582adcbb6f5c2be9c1d80fcf212d12aedb57dfc0a96dea8361ea",
+  "sources": {
+    "usb_limiter": {
+      "path": "product/references/electrical-selection/c3230039-datasheet.pdf",
+      "sha256": "fe3db06ebdac012834f9b2b862e6b7140f4444c9d046f5ef67a90c1966345e8f",
+      "pages": [
+        6,
+        7,
+        8,
+        13
+      ],
+      "visual_review": true,
+      "visual_pages": [
+        6,
+        7
+      ]
+    },
+    "charger": {
+      "path": "product/references/electrical-selection/c54313-datasheet.pdf",
+      "sha256": "43e87bbb1254f71b16b0f972923f3b101aed7049b89207bf5b7e1213b1c99856",
+      "pages": [
+        12,
+        22
+      ],
+      "visual_review": true,
+      "visual_pages": [
+        12
+      ]
+    },
+    "vbus_esd": {
+      "path": "product/references/electrical-selection/c48260-datasheet.pdf",
+      "sha256": "0eb238cd96b82984b470c649f5c4b1b8c4a794c5c9b46ad327eb885a882ad990",
+      "pages": [
+        5
+      ],
+      "visual_review": true,
+      "visual_pages": [
+        5
+      ]
+    },
+    "logic_switch": {
+      "path": "product/references/electrical-selection/c2149796-datasheet.pdf",
+      "sha256": "d86b87a56d653e6d07f1a6eba6bdb1e45d5e7775699b8a72262ef677d4166817",
+      "pages": [
+        5,
+        6
+      ],
+      "visual_review": true,
+      "visual_pages": [
+        5,
+        6
+      ]
+    },
+    "boost_switch": {
+      "path": "product/references/electrical-selection/c111738-datasheet.pdf",
+      "sha256": "88e453700cea2b263cdb5b44fce1e883e0f6d3b975457f879ac1423eeea42071",
+      "pages": [
+        7
+      ],
+      "visual_review": true,
+      "visual_pages": [
+        7
+      ]
+    },
+    "mcu": {
+      "path": "product/references/electrical-selection/c5452432-datasheet.pdf",
+      "sha256": "f9e1deb5c1e14f969c662326b700252bd69f93f404c68adba978f44455395509",
+      "pages": [
+        15,
+        48,
+        62
+      ],
+      "visual_review": true,
+      "visual_pages": [
+        48,
+        62
+      ]
+    },
+    "ldo": {
+      "path": "product/references/electrical-selection/c5220176-datasheet.pdf",
+      "sha256": "7d38f085d24e6850154486874adc384da71e6ed76d90b73d4fd925d805ba5fd1",
+      "pages": [
+        6
+      ],
+      "visual_review": true,
+      "visual_pages": [
+        6
+      ]
+    },
+    "pack": {
+      "path": "product/references/electrical-selection/pkcell-3898-20161129.pdf",
+      "sha256": "659a6f7c440d80a67268723b5abdf3a0d9f27c96ca1a057e73ad89f6b8095818",
+      "pages": [
+        7
+      ],
+      "visual_review": true,
+      "visual_pages": [
+        7
+      ]
+    }
+  },
+  "usb": {
+    "measurement_boundary": "J1 VBUS before all branches; CC1/CC2 currents recorded separately, not silently declared included in a VBUS-only measurement",
+    "target_ma": 100,
+    "guaranteed_total_ma": null,
+    "equation": "I_VBUS = I_U14.OUT + I_U14.overhead + I_R13 + I_R42 + I_D2 + dQ_RAW/dt + other parasitic charging/leakage",
+    "dc_estimate": {
+      "limited_output_ma": 75.32257594632509,
+      "outside_at5v_ma": 0.6213744897959185,
+      "total_at5v_ma": 75.943950436121,
+      "outside_at5v5_excluding_D2_ma": 0.6773969387755102,
+      "status": "scaled19.2k limit estimate,not guaranteed17.32k bound",
+      "D2_max_at5v_ua": 0.1,
+      "D2_5v5_max_ua": null,
+      "U14_ON_high_leakage_max_ua": 0.05,
+      "U14_IQ_max_ua": 60,
+      "note": "R13 upper estimate ignores VBE for conservatism;R42 assumes FLT low;U14 IQ is open-output test condition; no sum here is a certified device bound"
+    },
+    "raw_input": {
+      "refs": [
+        "C13",
+        "C29"
+      ],
+      "nominal_uf": 1.1,
+      "nominal_charge_at5v_uc": 5.5,
+      "guaranteed_peak_ma": null,
+      "ramp_examples": [
+        {
+          "linear_ramp_us": 10,
+          "nominal_cap_only_ma": 550.0
+        },
+        {
+          "linear_ramp_us": 50,
+          "nominal_cap_only_ma": 110.0
+        },
+        {
+          "linear_ramp_us": 100,
+          "nominal_cap_only_ma": 55.0
+        },
+        {
+          "linear_ramp_us": 1000,
+          "nominal_cap_only_ma": 5.5
+        }
+      ],
+      "minimum_linear_ramp_us_for_cap_alone_100ma": 55.0,
+      "series_R_ohm_for_cap_alone_step100ma": 50.0,
+      "note": "illustrative constant-C model,not measured or guaranteed; no input source slew/impedance bound;U14 does not limit its own upstream capacitors"
+    },
+    "limiter_dynamics": {
+      "rise_us_typ": 600,
+      "turn_on_us_typ": 800,
+      "rise_conditions": "5V,25C,CL1uF,RL100ohm; not actual multi-rail load or VIN ramp test",
+      "current_response_us_typ": 5,
+      "reverse_response_us_typ": 3,
+      "reverse_current_max_at_VIN0_VOUT5_ua": 38,
+      "reverse_note": "not a direct battery drain term; USB_LIMITED is behind charger input isolation; transient reversal after unplug is separate from steady battery current",
+      "peak_guaranteed": false
+    },
+    "normal_unplug": "Track RAW_VBUS,USB_LIMITED,SYS,AON_2V8,USB_ABSENT,RUN_Q and VBUS current sign. Input capacitors may backfeed briefly; do not equate3us typical RCB with an instantaneous diode. Fault removal must not generate a new CLK.",
+    "simple_series_resistor_rejected": {
+      "R_ohm": 50,
+      "drop_at50ma_v": 2.5,
+      "reason": "5V step/cap-only100mA requires50ohm; at50mA leaves2.5V,below BQ VIN-DPM and ordinary charge operation. Not adopted."
+    },
+    "closure": "manufacturer bound for actual17.32k setting AND upstream charge/source-slew constraint or redesigned input path; then normal insertion/reinsertion/load and VIN-DPM traces; no part selected or connection changed"
+  },
+  "standby": {
+    "target_ua": 20,
+    "whole_device_upper_ua": null,
+    "sum_of_incompatible_table_maxima_ua": null,
+    "equation": "I_cell_electrical = I_external_J2 + I_protection; I_external_J2 = I_U8 + I_U1_overhead + I_SYS_load + directBAT_leak; I_SYS_load = I_U11 + I_U4_overhead + I_AON_load + SYS_leak",
+    "branches": [
+      {
+        "id": "pack",
+        "refs": [
+          "battery"
+        ],
+        "path": "cell B+/B- -> internal protection",
+        "value_ua": 7,
+        "kind": "pack_spec_limit",
+        "condition": "PKCELL2016 p7 supply current<=7uA; no explicit voltage/temperature test grid, applicability to installed pack retained as qualification",
+        "counting": "not seen by external P+/P- series meter"
+      },
+      {
+        "id": "charger",
+        "refs": [
+          "U1"
+        ],
+        "path": "BAT -> BQ internal -> ground",
+        "value_ua": 6.5,
+        "kind": "table_max_conditioned",
+        "condition": "input absent,CE high or low,OUT no load,TJ85C; actual SYS has loads; loaded-sleep incremental overhead not separately bounded",
+        "counting": "add SYS load once only; do not also add complete measuredJ2 current"
+      },
+      {
+        "id": "sense_switch",
+        "refs": [
+          "U8"
+        ],
+        "path": "BAT -> disabled BAT_MON switch",
+        "value_ua": 0.8,
+        "kind": "table_max_conditioned",
+        "condition": "ON low,OUT=GND,-40..125C; verify actual off-output and no backfeed",
+        "counting": "do not add powered U5 and R18/R19 normal operating current again; downstream drain supplied through switch is not an independent BAT branch"
+      },
+      {
+        "id": "ldo_overhead",
+        "refs": [
+          "U4"
+        ],
+        "path": "SYS -> AON_2V8 (overhead only)",
+        "value_ua": null,
+        "kind": "missing_loaded_max",
+        "condition": "no-load max0.060uA to85C is NOT loadedU4 bound;1% load ratio at25C typical only,specified for5uA..1mA",
+        "counting": "AON load counted separately, linear regulator is not an ideal power converter"
+      },
+      {
+        "id": "mcu",
+        "refs": [
+          "U3"
+        ],
+        "path": "AON_2V8 -> Shutdown MCU",
+        "value_ua": null,
+        "kind": "characterized_points_not_board_bound",
+        "condition": "3V25C max-characterized0.072uA,3V85C1.2uA; no silent interpolation to2.8V or addition/deduplication of unspecified pad leak",
+        "counting": "DS13866Rev3 p62 gives typical-70nA but blank maximum,footnote references Ilkg(Max) and10uA allowance; cannot resolve from this table"
+      },
+      {
+        "id": "run_switch",
+        "refs": [
+          "U9"
+        ],
+        "path": "AON_2V8 -> disabled RUN_2V8 switch",
+        "value_ua": 0.8,
+        "kind": "table_max_conditioned",
+        "condition": "same TPS22919 conditions; QOD=OUT in current circuit,24ohm is typical not guaranteed discharge resistance",
+        "counting": "U6/U7/U16 and FG/status pullups are downstream,not independently powered fromAON"
+      },
+      {
+        "id": "boost_switch",
+        "refs": [
+          "U11"
+        ],
+        "path": "SYS -> disabled boost input limiter",
+        "value_ua": 1,
+        "kind": "table_max_conditioned",
+        "condition": "VIN6.5V,no load onOUT,disabled; actual VIN and output loading differ",
+        "counting": "U2,L1,fan and feedback are downstream; do not add their powered Iq as another SYS branch"
+      },
+      {
+        "id": "pins_and_passives",
+        "refs": [
+          "R16",
+          "R38",
+          "R39",
+          "R30",
+          "C15",
+          "C19",
+          "C21",
+          "C31",
+          "C32",
+          "C34"
+        ],
+        "path": "AON/BAT/SYS -> passive leakage and MCU/cross-domain pins",
+        "value_ua": null,
+        "kind": "unresolved",
+        "condition": "button released,NRST deasserted,debug absent; no opposing pulls; MLCC insulation/board contamination and cross-domain pin paths included",
+        "counting": "avoid double counting pin currents already captured in measured AON/J2 branch"
+      },
+      {
+        "id": "usb_domain",
+        "refs": [
+          "U12",
+          "U10",
+          "U13",
+          "U14",
+          "U15",
+          "D1",
+          "D2",
+          "Q2",
+          "Q3"
+        ],
+        "path": "unpowered USB/TEMP branches,possible leakage/backfeed viaU1/signals",
+        "value_ua": null,
+        "kind": "state_dependent",
+        "condition": "RAW_VBUS/USB_LIMITED/TEMP_2V8 discharged; TS and status behavior confirmed; no assumed battery supply toU14 VOUT",
+        "counting": "do not addU14 38uA reverse test to battery sum without energized path; no claim off-domain current exactlyzero"
+      }
+    ],
+    "measurement_correction": {
+      "old_claim_withdrawn": "measuring protectedpack terminals automatically includes protectionboard consumption",
+      "external_terminal_measurement_includes_protection": false,
+      "do_not_open_pack": true,
+      "external_target_if7ua_applicable": 13,
+      "acceptance": "I_external_J2 measured upper including instrument uncertainty + applicable protectionboard upper <=20uA. If7uA scope is not supported, keep cell-total result unresolved even if external current<=13uA. Never dismantle protected pack for this check.",
+      "self_discharge": "chemical self-discharge is not directly measured by this electrical current method"
+    },
+    "diagnostic_examples": {
+      "button_held_2v8_100k_ua": 28,
+      "button_released_but_internal_pulldown_25k_100k_ua": 22.4,
+      "NRST_forced_low_2v8_10k_ua": 280,
+      "sense_divider_accidentally_on_4v2_20k_ua": 210,
+      "note": "nominal diagnostic examples only; internal25k is datasheet weakpull minimum when enabled,not a claim thatShutdown enables it"
+    },
+    "shutdown_sequence_contract": [
+      "clear run permit before disablingSENSE_EN",
+      "disable ADC/VREF and debug clocks,stop PWM/timers; no firmware implemented",
+      "deassert NRST; button released before clear wake flags; WKUP1 falling edge",
+      "no internal pull opposing R16; configure low-power pulls as well asGPIOPUPDR; verify reference-manual register semantics before implementation",
+      "R30/R9/R10/R12/R8 passive pulldowns must hold safe states after MCU context loss; do not rely on retained push-pull output",
+      "check BAT_MON/RUN_2V8 collapse and no periodic wake; QOD typical falltime not guaranteed settling deadline"
+    ],
+    "closure": "confirm pack-spec applicability and loadedBQ/LDO/pad bounds or capture separate external current and qualified pack allowance over normal operating conditions; no17uA claim"
+  },
+  "checks": [
+    {
+      "name": "raw caps upstream",
+      "passed": true
+    },
+    {
+      "name": "USB detector upstream",
+      "passed": true
+    },
+    {
+      "name": "U14 ON follows raw input",
+      "passed": true
+    },
+    {
+      "name": "load switches disabled together",
+      "passed": true
+    },
+    {
+      "name": "local switch discharge wired",
+      "passed": true
+    },
+    {
+      "name": "button pullup stays AON",
+      "passed": true
+    },
+    {
+      "name": "no guaranteed total invented",
+      "passed": true
+    },
+    {
+      "name": "external boundary excludes protection",
+      "passed": true
+    },
+    {
+      "name": "7uA leaves13uA conditional external allocation",
+      "passed": true
+    },
+    {
+      "name": "no premature BOM ready",
+      "passed": true
+    }
+  ],
+  "physical_tests_performed": false,
+  "pcb_changed": false,
+  "extreme_fault_research_resumed": false
+}

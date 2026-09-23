@@ -135,6 +135,16 @@ for node in cap_ev['nodes']:
  check('bias node bindings '+node['node'],all(ref in by[node['bom_id']]['designators'] for ref in node['refs']))
  if node['minimum_uf'] is not None:check('conditional capacitance '+node['node'],node['allocated_total_uf']>=node['minimum_uf'])
 check('physical capacitance not falsely certified',all(x['guaranteed_minimum_uf'] is None for x in cap_ev['nodes']))
+follow=load('usb-off-current-evidence.json')
+check('USB off evidence bound to current connections',follow['network_sha256']==sha(P/'electrical-peripheral-networks.json'))
+for key,src in follow['sources'].items():
+ check('USB off source hash '+key,sha(src['path'])==src['sha256'])
+check('USB total not falsely guaranteed',follow['usb']['guaranteed_total_ma'] is None)
+check('off total not falsely guaranteed',follow['standby']['whole_device_upper_ua'] is None)
+check('external meter excludes internal protection',follow['standby']['measurement_correction']['external_terminal_measurement_includes_protection'] is False)
+check('pack allowance keeps original20uA target',follow['standby']['target_ua']==20 and follow['standby']['measurement_correction']['external_target_if7ua_applicable']==13)
+check('USB off physical tests not falsely claimed',follow['physical_tests_performed'] is False)
+usb['normal_operation_followup']='product/usb-off-current-evidence.json'
 result={'status':'document_and_conditional_checks_passed' if all(x['passed'] for x in checks) else 'document_checks_failed','electrical_validation_status':'ordinary_evidence_pending_not_release','passed':sum(x['passed'] for x in checks),'total':len(checks),'checks':checks,'temperature':temperature,'usb':usb,'boost':boost,'ideal_interlock_truth_table':truth,'standby_ua':{'target':20,'guaranteed_upper_bound':None},'remaining':b['unresolved_items'],'not_performed':['ERC','SPICE','PCB placement/routing','CAD changes','physical tests','independent review','extreme-fault proof']}
 (P/'electrical-peripheral-validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps({k:v for k,v in result.items() if k not in ['checks','ideal_interlock_truth_table','remaining']},ensure_ascii=False,indent=2))

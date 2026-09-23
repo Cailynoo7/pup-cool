@@ -82,3 +82,7 @@ U6组合UV_OK、USB_ABSENT、MCU_RUN_ALLOW；新增同型号U16组合U6输出和
 ## revision3 普通工作证据
 
 详见`ordinary-electrical-evidence.md`、`ordinary-capacitance-evidence.json`和`ordinary-operating-evidence.json`。本次新增C31 BAT10µF、C32 SYS10µF、C33 USB_LIMITED1µF，以及U4/U12各自本地输入旁路C34/C35各1µF；没有改动芯片、接口或机械。曲线采用25°C原厂典型数据，乘初始容差、0.85温度分配与0.95老化分配；不称为保证最小值。5%老化只是默认工程余量，不是寿命保证。
+
+## USB/松键关机证据补充（连接仍为revision3）
+
+详见`usb-off-current-evidence.md/json`。电池规格书给出保护板≤7µA，外部引线电流测量不包含该内部支路；适用条件下外部13µA分配+保护7µA才对应20µA目标。资料适用范围、BQ/LDO带载和MCU引脚漏电及普通插拔动态仍未闭合。本轮不改接线或物料。

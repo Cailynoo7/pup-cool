@@ -166,7 +166,16 @@
       "alternatives": [
         "Adafruit 4237 350 mAh短线JST-PH软包，约32.5×25×5 mm；更薄但容量和允许充电电流更低",
         "SparkFun PRT-13851 400 mAh JST-PH软包；仅作第二采购来源，订购前复核尺寸与极性"
-      ]
+      ],
+      "protection_current_evidence": {
+        "source": "research",
+        "value_ua": 7,
+        "relation": "<=",
+        "path": "product/references/electrical-selection/pkcell-3898-20161129.pdf",
+        "page": 7,
+        "qualifications": "no explicit voltage/temperature grid; installedpack applicability not externally measured",
+        "external_terminal_series_meter_includes_this": false
+      }
     },
     {
       "id": "control_board",
@@ -1933,8 +1942,9 @@
       "id": "usb_normal_validation",
       "owner": "electrical_design",
       "design_critical": true,
-      "description": "17.32k限流容差估计不是厂家全条件上下界；正常插拔浪涌、限流与VIN-DPM动态配合未验证。",
-      "status": "evidence_pending"
+      "description": "已分解J1入口电流；5V下D2与ON漏电已补证。限流器前1.1µF没有源斜率/阻抗保证，17.32k仍为缩放估计；正常插拔波形及VIN-DPM动态未测，不能保证100mA。",
+      "status": "path_evidence_refined_bounds_and_measurements_pending",
+      "evidence": "product/usb-off-current-evidence.json"
     },
     {
       "id": "fan_interface_validation",
@@ -1947,8 +1957,9 @@
       "id": "standby_current",
       "owner": "electrical_design",
       "design_critical": true,
-      "description": "松键关机≤20µA尚无整机上界/实测；不复用撤回的17µA预算。",
-      "status": "evidence_pending"
+      "description": "已取得保护板供电≤7µA规格；外部P+/P-测量不含内部保护耗电，适用条件下外部分配13µA。BQ/LDO带载及MCU引脚漏电界限仍缺，整机保证上界null；不恢复17µA。",
+      "status": "path_evidence_refined_bounds_and_measurements_pending",
+      "evidence": "product/usb-off-current-evidence.json"
     }
   ],
   "supply_risks": [
@@ -2000,5 +2011,6 @@
       "independent fan OV cutoff as an all-single-fault guarantee"
     ],
     "not_for_purchase_or_pcb_release": true
-  }
+  },
+  "usb_off_evidence": "product/usb-off-current-evidence.json"
 }
