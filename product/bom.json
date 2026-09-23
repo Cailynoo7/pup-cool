@@ -2137,7 +2137,8 @@
       "required_user_evidence": [],
       "supply_risk": "在机械集成时核对长度、绝缘外径及应力释放；未购买，不捏造供应商料号。",
       "selection_reason": "仅需RAW_VBUS与GND跨板，CC及ESD留在USB座附近；减少板间连接高度。",
-      "physical_interface": {
+      "part_identity": "9bd211c667112535",
+      "interconnect_specification": {
         "value": "two insulated stranded copper conductors soldered between matched RAW_VBUS and GND lands",
         "source": "default",
         "awg": 28,
@@ -2149,8 +2150,7 @@
         "wire_count": 2,
         "termination": "soldered plated through-hole wire lands,1.0mm finished drill,2.0mm pad,2.54mm pitch; separate strain relief",
         "routing": "keep pair together,not through air inlet or button slider;no external connector/module"
-      },
-      "part_identity": "9bd211c667112535"
+      }
     }
   ],
   "unresolved_items": [
