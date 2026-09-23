@@ -2,6 +2,15 @@
   "schema_version": 1,
   "status": "draft",
   "bom_ready": false,
+  "internal_power_control_convergence": {
+    "path": "product/internal-power-control-convergence.json",
+    "status": "architecture_converged_implementation_review_draft",
+    "source": "default",
+    "board_strategy": "single_custom_integrated_board_in_existing_space_no_development_board",
+    "priorities": ["G1_temperature_interface", "G2_usb_input_frontend", "G3_boost_passives", "G4_mcu_interfaces"],
+    "extreme_proof": "paused_not_closed",
+    "note": "Existing item identities and quantities retained; temperature rows and CE functional draft are not approved for direct PCB implementation. No newly researched barrier parts added."
+  },
   "requirements_digest": "a901a252a2635aea3c060d3ae5c0d9ab492bf86d66cb563d8efceb9932aa89a4",
   "items": [
     {

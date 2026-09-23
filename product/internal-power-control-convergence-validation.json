@@ -1,0 +1,36 @@
+{
+  "scope": "Architecture-document consistency,not electrical or physical validation",
+  "checks": [
+    {
+      "path": "product/requirements.json",
+      "unchanged": true,
+      "sha256": "1240ce404b134d18295229a12662e12287730ede6d0a4281ebedbc7b9e6bfc20"
+    },
+    {
+      "path": "design/pup_cup_recovery/source/design.json",
+      "unchanged": true,
+      "sha256": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f"
+    },
+    {
+      "path": "manufacturing/pup_cup_recovery/releases/export-4f37b42969e31c1410340fb5ca3f030c/model.step",
+      "unchanged": true,
+      "sha256": "df3e9a286819c0e9ce2852ce82965c73a4c669186ac51db78f2d95893810efd0"
+    },
+    {
+      "path": "product/contract.json",
+      "unchanged": true,
+      "sha256": "0e4154d57c68746a51d09a9f1f641f93b68974bd702bfe707561d371bb972156"
+    },
+    {
+      "path": "product/electrical-peripheral-networks.json",
+      "unchanged": true,
+      "sha256": "6d11fdfc8075ce44bbebb930a0f3287ad4fc9fac8fc897b87a8b550ad8327308"
+    }
+  ],
+  "bom_only_new_convergence_metadata": true,
+  "constraints_only_new_convergence_metadata": true,
+  "all_retained_item_ids_and_exact_mpns_match": true,
+  "requirements_digest_unchanged": true,
+  "implementation_ready": false,
+  "physical_tests_performed": false
+}

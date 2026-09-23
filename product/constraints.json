@@ -1107,6 +1107,15 @@
         "previous_17ua_budget_withdrawn": true
       }
     },
+    "internal_power_control_convergence": {
+      "path": "product/internal-power-control-convergence.json",
+      "source": "default",
+      "scope": "existing_battery_and_board_envelope_retained",
+      "architecture_decision": "single_integrated_custom_board",
+      "implementation_ready": false,
+      "extreme_fault_proof": "paused_not_closed",
+      "legacy_net_warning": "CE temperature cycling must be revised; TS ordinary pause preferred. Existing peripheral networks are not approved production wiring. Read convergence record for current work priorities."
+    },
     "peripheral_networks": "product/electrical-peripheral-networks.json",
     "protection_followup": "product/electrical-protection-followup.json",
     "architecture_research": {
