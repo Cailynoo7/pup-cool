@@ -1,0 +1,63 @@
+{
+  "date": "2026-09-24",
+  "status": "host_logic_tests_passed_only",
+  "compiler": "Apple clang 21.0.0, arm64 host, C99",
+  "command": "sh design/pup_firmware/tests/run_host_tests.sh",
+  "test_groups_passed": 16,
+  "deterministic_random_steps": 100000,
+  "compiler_flags": [
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-fsanitize=address,undefined"
+  ],
+  "source_sha256": {
+    "design/pup_firmware/README.md": "c399fb1e121b4211c7ca769ff325b2e82e4c72f8ff0053c20a78f247ef07bb72",
+    "design/pup_firmware/source/controller.c": "6dcd09d7492ecd0160f6e9be086b90f6e76ff42a429ba0b4b824aac4f142868f",
+    "design/pup_firmware/source/controller.h": "eaaa3c1f586c5405b83ff79dd260904cc1826df86c799803bc550924aeafd25d",
+    "design/pup_firmware/tests/run_host_tests.sh": "ddeee67a8cca49214f27fb740e2f1865c031de2240d999b6a5e7f26f748eee55",
+    "design/pup_firmware/tests/test_controller.c": "86ceb840f24a70dc8a926d8aa8d9c5c71586de16834c6414fd15552779187d17"
+  },
+  "frozen_hardware_sha256": {
+    "design/pup_control/source/main.tsx": "7eb7f529601d9fb574d43d752fda9f4618ceeec0fc98592e0e62680e13f6d67b",
+    "design/pup_control/source/pcb.config.json": "134ec3ef37644d70cf3b16653fa5ad100d2990b3245fa4e091090c6ab3d7aa6d",
+    "design/pup_control/source/circuit-data.json": "161fae9e7818145e063ef2ace8a3618c762dc35c62257a509a9bb298513ff8b4",
+    "design/pup_control/source/layout.ts": "3347cd93a5dc0942107d507c25918b18222a1a849af37a52c1164623a684eba5",
+    "design/pup_control/source/lib/replicator-pcb.ts": "446c7d489653a9e6125a446821c4cda92ebc274c6c96a13ef1e8e8067856993c",
+    "design/pup_control/source/lib/footprints/XiaoEsp32S3.tsx": "c113fd7db0fcc60e62238a1b13be8b708466ab02d288b250c132e6e51df22d10",
+    "design/pup_control/source/lib/footprints/HotSwapKeySwitch.tsx": "23efcaa7d00248643dee070907b808dda1b2c6aa6d40dff7637a14c4c6fc86d2",
+    "design/pup_control/source/lib/footprints/EspressifEsp32Modules.tsx": "253ce6bf661478f1fd5b70f467ca1104ed7790d3d3598c80782f05c40db220b6",
+    "design/pup_control/source/lib/footprints/BuiltinCoreBoardModels.ts": "366f52407487e960027ddd6e367e98c48810620678e861797fd7f627a0a2a1c9",
+    "design/pup_control/source/lib/footprints/DevelopmentBoards.tsx": "508dcbe3ff68c3ea9a684036e0bfe959e98d1350825b8cdc14939ddb47b1b04b",
+    "design/pup_control/source/lib/footprints/board-models.json": "9f06ccd72c1d094c582eb21ab62d365d717436dd467ac46bf898e155ac9ec5d7",
+    "design/pup_control/source/lib/footprints/index.ts": "cb268058ebeb06c3b6bed04654dca9c7b7f75233e89f9a7c49d4b5505addb855",
+    "design/pup_usb/source/main.tsx": "da1fef88bc8e5d57bd8655d9c1c56c06eacd7dc7ac429c8fc9aed32f20ae8355",
+    "design/pup_usb/source/pcb.config.json": "022dea2de756cd81274e3b7f0236ed654d570bc76cd9de306557161a643b666b",
+    "design/pup_usb/source/layout.ts": "d22fa69427a7aecb3b10c65f13789c62a7e82035c00eb6bb69983ff32243fabf",
+    "design/pup_usb/source/lib/replicator-pcb.ts": "446c7d489653a9e6125a446821c4cda92ebc274c6c96a13ef1e8e8067856993c",
+    "design/pup_usb/source/lib/footprints/XiaoEsp32S3.tsx": "c113fd7db0fcc60e62238a1b13be8b708466ab02d288b250c132e6e51df22d10",
+    "design/pup_usb/source/lib/footprints/HotSwapKeySwitch.tsx": "23efcaa7d00248643dee070907b808dda1b2c6aa6d40dff7637a14c4c6fc86d2",
+    "design/pup_usb/source/lib/footprints/EspressifEsp32Modules.tsx": "253ce6bf661478f1fd5b70f467ca1104ed7790d3d3598c80782f05c40db220b6",
+    "design/pup_usb/source/lib/footprints/BuiltinCoreBoardModels.ts": "366f52407487e960027ddd6e367e98c48810620678e861797fd7f627a0a2a1c9",
+    "design/pup_usb/source/lib/footprints/DevelopmentBoards.tsx": "508dcbe3ff68c3ea9a684036e0bfe959e98d1350825b8cdc14939ddb47b1b04b",
+    "design/pup_usb/source/lib/footprints/board-models.json": "9f06ccd72c1d094c582eb21ab62d365d717436dd467ac46bf898e155ac9ec5d7",
+    "design/pup_usb/source/lib/footprints/index.ts": "cb268058ebeb06c3b6bed04654dca9c7b7f75233e89f9a7c49d4b5505addb855",
+    "product/bom.json": "c92b1d3a35bbcd53a2d106dca7913b9ee16a9b01f443e2d08833d016821d633c",
+    "product/requirements.json": "1240ce404b134d18295229a12662e12287730ede6d0a4281ebedbc7b9e6bfc20",
+    "product/constraints.json": "467bee9f6421f5681bdf4c98537d58d57b0278cb997ba60c4c4f0922a2b991f8",
+    "design/pup_cup_recovery/source/design.json": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f"
+  },
+  "frozen_files_verified_unchanged": 27,
+  "not_performed": [
+    "MCU build or flash",
+    "PCB compile/route/DRC",
+    "physical electrical measurements",
+    "HAL integration",
+    "formal verification"
+  ],
+  "environment_notes": [
+    "Initial compilation without explicit SDK failed: string.h/assert.h unavailable; explicit macOS SDK fixed compilation.",
+    "Script execution returned exit 0 and all tests passed; sandbox emitted /private/var/select/sh Operation not permitted warning. No sanitizer violation was reported."
+  ]
+}
