@@ -1,0 +1,68 @@
+{
+  "date": "2026-09-24",
+  "status": "host_simulation_passed_not_hardware_verified",
+  "adapter_test_groups": 8,
+  "unchanged_core_test_groups": 16,
+  "commands": [
+    "sh design/pup_firmware/tests/run_adapter_tests.sh",
+    "sh design/pup_firmware/tests/run_host_tests.sh"
+  ],
+  "flags": [
+    "C99",
+    "Wall",
+    "Wextra",
+    "Werror",
+    "pedantic",
+    "address sanitizer",
+    "undefined behavior sanitizer"
+  ],
+  "frozen_files": {
+    "design/pup_control/source/main.tsx": "7eb7f529601d9fb574d43d752fda9f4618ceeec0fc98592e0e62680e13f6d67b",
+    "design/pup_control/source/pcb.config.json": "134ec3ef37644d70cf3b16653fa5ad100d2990b3245fa4e091090c6ab3d7aa6d",
+    "design/pup_control/source/circuit-data.json": "161fae9e7818145e063ef2ace8a3618c762dc35c62257a509a9bb298513ff8b4",
+    "design/pup_control/source/layout.ts": "3347cd93a5dc0942107d507c25918b18222a1a849af37a52c1164623a684eba5",
+    "design/pup_control/source/lib/replicator-pcb.ts": "446c7d489653a9e6125a446821c4cda92ebc274c6c96a13ef1e8e8067856993c",
+    "design/pup_control/source/lib/footprints/XiaoEsp32S3.tsx": "c113fd7db0fcc60e62238a1b13be8b708466ab02d288b250c132e6e51df22d10",
+    "design/pup_control/source/lib/footprints/HotSwapKeySwitch.tsx": "23efcaa7d00248643dee070907b808dda1b2c6aa6d40dff7637a14c4c6fc86d2",
+    "design/pup_control/source/lib/footprints/EspressifEsp32Modules.tsx": "253ce6bf661478f1fd5b70f467ca1104ed7790d3d3598c80782f05c40db220b6",
+    "design/pup_control/source/lib/footprints/BuiltinCoreBoardModels.ts": "366f52407487e960027ddd6e367e98c48810620678e861797fd7f627a0a2a1c9",
+    "design/pup_control/source/lib/footprints/DevelopmentBoards.tsx": "508dcbe3ff68c3ea9a684036e0bfe959e98d1350825b8cdc14939ddb47b1b04b",
+    "design/pup_control/source/lib/footprints/board-models.json": "9f06ccd72c1d094c582eb21ab62d365d717436dd467ac46bf898e155ac9ec5d7",
+    "design/pup_control/source/lib/footprints/index.ts": "cb268058ebeb06c3b6bed04654dca9c7b7f75233e89f9a7c49d4b5505addb855",
+    "design/pup_usb/source/main.tsx": "da1fef88bc8e5d57bd8655d9c1c56c06eacd7dc7ac429c8fc9aed32f20ae8355",
+    "design/pup_usb/source/pcb.config.json": "022dea2de756cd81274e3b7f0236ed654d570bc76cd9de306557161a643b666b",
+    "design/pup_usb/source/layout.ts": "d22fa69427a7aecb3b10c65f13789c62a7e82035c00eb6bb69983ff32243fabf",
+    "design/pup_usb/source/lib/replicator-pcb.ts": "446c7d489653a9e6125a446821c4cda92ebc274c6c96a13ef1e8e8067856993c",
+    "design/pup_usb/source/lib/footprints/XiaoEsp32S3.tsx": "c113fd7db0fcc60e62238a1b13be8b708466ab02d288b250c132e6e51df22d10",
+    "design/pup_usb/source/lib/footprints/HotSwapKeySwitch.tsx": "23efcaa7d00248643dee070907b808dda1b2c6aa6d40dff7637a14c4c6fc86d2",
+    "design/pup_usb/source/lib/footprints/EspressifEsp32Modules.tsx": "253ce6bf661478f1fd5b70f467ca1104ed7790d3d3598c80782f05c40db220b6",
+    "design/pup_usb/source/lib/footprints/BuiltinCoreBoardModels.ts": "366f52407487e960027ddd6e367e98c48810620678e861797fd7f627a0a2a1c9",
+    "design/pup_usb/source/lib/footprints/DevelopmentBoards.tsx": "508dcbe3ff68c3ea9a684036e0bfe959e98d1350825b8cdc14939ddb47b1b04b",
+    "design/pup_usb/source/lib/footprints/board-models.json": "9f06ccd72c1d094c582eb21ab62d365d717436dd467ac46bf898e155ac9ec5d7",
+    "design/pup_usb/source/lib/footprints/index.ts": "cb268058ebeb06c3b6bed04654dca9c7b7f75233e89f9a7c49d4b5505addb855",
+    "product/bom.json": "c92b1d3a35bbcd53a2d106dca7913b9ee16a9b01f443e2d08833d016821d633c",
+    "product/constraints.json": "467bee9f6421f5681bdf4c98537d58d57b0278cb997ba60c4c4f0922a2b991f8",
+    "product/requirements.json": "1240ce404b134d18295229a12662e12287730ede6d0a4281ebedbc7b9e6bfc20",
+    "design/pup_cup_recovery/source/design.json": "93d6cf5c6e97b6484acef9cc21f5b4e6e74c0f54f279200ad03ddb1fbf3dc67f",
+    "design/pup_firmware/source/controller.c": "6dcd09d7492ecd0160f6e9be086b90f6e76ff42a429ba0b4b824aac4f142868f",
+    "design/pup_firmware/source/controller.h": "eaaa3c1f586c5405b83ff79dd260904cc1826df86c799803bc550924aeafd25d"
+  },
+  "source_sha256": {
+    "design/pup_firmware/adapter-contract.md": "6be3a5ed3d8a185be9f0538d0da43d878faade15e6ff0c6f65b17694bf751bd1",
+    "design/pup_firmware/source/adapter.h": "c5f3ce5d0b77d81a6007de417c80e2528f8b308240cdd17da05fb05de2c7a0fe",
+    "design/pup_firmware/source/adapter.c": "f2ff2577a222785b66622dde539cb40f5b215c653bc0d679d3eab21ac83c7afd",
+    "design/pup_firmware/tests/test_adapter.c": "a5812edf4f2dbeead8bfa13a22f199720c7872fbda8addc9b96b2429ea84c4a4",
+    "design/pup_firmware/tests/run_adapter_tests.sh": "0982e74546737816bd16f37ae2bea303ea6a9ac7e4c222f1fa1d5fd0e92308f9"
+  },
+  "hardware_blockers": [
+    "power ready/off evidence source and physical qualification",
+    "CLK pulse/setup timings and pin-level sequencing",
+    "reset cause and interrupt event capture implementation"
+  ],
+  "environment_warning": "Host shell emitted /private/var/select/sh permission warning; both commands exited 0. No sanitizer violation reported.",
+  "not_performed": [
+    "PCB run",
+    "MCU image generation",
+    "hardware tests"
+  ]
+}
