@@ -1,0 +1,79 @@
+{
+  "designId": "recovery_reference_mug",
+  "revision": "7680603e71366589f8d9f5df2cd380121e0e67bf6b22a39df729d7b8f82858aa",
+  "schemaVersion": 2,
+  "exportId": "export-62a2db942ebaca85a21d1e816d16828a",
+  "generatedAt": "2026-09-20T08:45:57.594Z",
+  "designSha256": "15c54814883f050a107fb59ac95f9dc5cf54109f9c41b44cfd13f7f05efd1bc6",
+  "role": "recovery_scene_reference",
+  "stateHash": "2a1a93b0b3e06a4953cb57eff0c7ce589e58e16550a9088318b718461931611c",
+  "stateManifest": {
+    "schemaVersion": 3,
+    "designId": "recovery_reference_mug",
+    "role": "recovery_scene_reference",
+    "design": {
+      "revision": "7680603e71366589f8d9f5df2cd380121e0e67bf6b22a39df729d7b8f82858aa",
+      "designSha256": "135d28c4294d86a3eaf1c7107e7e05b71e5aea88818fdd289218ec4f2e0f05b6",
+      "manifestSha256": "4db5117de895c19e28b1f9e17412a47995c649e77102339ff698172f748751d2",
+      "stepSha256": "c3b07199502cd7daeb0e9112ead8dd1ebe187f292bd12f298c5ffe6b2d7cfab7",
+      "pcbReleases": []
+    },
+    "brief": {
+      "path": "design/recovery_reference_mug/README.md",
+      "sha256": "a7add85e2d5c30923511694a451cddd2402a53ae89a5df99467691659c2d27bd"
+    },
+    "requirement": {
+      "artifactContractPath": "product/contract.json",
+      "artifactContractSha256": "bd9170b058a0ef0c72cdd25185828101b7e5bf802662484bcc1fba5fdc6a6254",
+      "designRequirementSha256": "7306264fe64121fd8774c5eec96be4ea60bddef2bb1e6725e7611262ea6cb674",
+      "inputs": []
+    },
+    "delivery": {
+      "target": "visual_review",
+      "formats": [
+        "step"
+      ]
+    },
+    "stateHash": "2a1a93b0b3e06a4953cb57eff0c7ce589e58e16550a9088318b718461931611c"
+  },
+  "buildArtifacts": {
+    "manifestSha256": "4db5117de895c19e28b1f9e17412a47995c649e77102339ff698172f748751d2",
+    "stepSha256": "c3b07199502cd7daeb0e9112ead8dd1ebe187f292bd12f298c5ffe6b2d7cfab7"
+  },
+  "exportAlgorithm": {
+    "version": 1,
+    "bootstrapSha256": "f4939328ef685300fcdaa250c860428f6b9e009d10931b20d36728e55e0029e4"
+  },
+  "sourceHashes": {
+    "reference_mug/reference_mug": "22d0e465fdb1945e7263ac4b444a148c327784756479436b0fd80634a15263ea"
+  },
+  "assetHashes": {},
+  "shapeHashes": {
+    "reference_mug": "3bc716656bc387f62a731fe41826dfdf5966e6a30390c03c3b69598034716c96"
+  },
+  "runtime": {
+    "manifestHash": "8a0cd23f094afa44a79f86ac54c5feb33d033d07b6b11b74486485fd7ba9fccc",
+    "pythonVersion": "3.12.13",
+    "build123dVersion": "0.10.0",
+    "ocpVersion": "7.8.1.1.post1",
+    "cadpyHash": "e8b3788bab31d790595e4c3306dda85dfe057c87a4fc64f7ef3eab254239b7ba"
+  },
+  "artifacts": [
+    {
+      "path": "manufacturing/recovery_reference_mug/releases/export-62a2db942ebaca85a21d1e816d16828a/model.step",
+      "role": "model/step",
+      "sha256": "c3b07199502cd7daeb0e9112ead8dd1ebe187f292bd12f298c5ffe6b2d7cfab7",
+      "sizeBytes": 61638
+    }
+  ],
+  "authority": {
+    "version": 1,
+    "algorithm": "hmac-sha256",
+    "keyId": "e3feb410afb165b7f160f3031c5c9e97",
+    "projectId": "3e199da3-6b19-4679-9f0d-b040fc192d39",
+    "receiptPath": "manufacturing/recovery_reference_mug/releases/export-62a2db942ebaca85a21d1e816d16828a/receipt.json",
+    "payloadSha256": "84c0d9774e092842471c0d94c4a86230343cb7175653cd332fcd52701db2884d",
+    "mac": "17f219c1123b984d7e6ff1d83e8788f5b35ce486b005683ecd2a166ee55bea8d"
+  },
+  "status": "handoff"
+}
