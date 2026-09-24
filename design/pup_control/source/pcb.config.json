@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "title": "Pup control 36x16",
+  "manufacturing": {
+    "name": "ordinary-2layer-fr4-1oz",
+    "layers": 2,
+    "copperThicknessOz": {
+      "outer": 1
+    },
+    "finishedThicknessMm": 1.6,
+    "defaultTraceWidthMm": 0.3,
+    "absoluteMinimumTraceWidthMm": 0.2,
+    "absoluteMinimumCopperClearanceMm": 0.15,
+    "preferredRoutingClearanceMm": 0.25,
+    "copperToBoardEdgeMm": 0.3,
+    "via": {
+      "diameterMm": 0.6,
+      "drillMm": 0.3
+    },
+    "waveSolderVia": {
+      "diameterMm": 0.8,
+      "drillMm": 0.4
+    }
+  },
+  "netClasses": {
+    "signal": {
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.25,
+      "clearanceMm": 0.25
+    },
+    "cpu_io": {
+      "nominalWidthMm": 0.25,
+      "minimumWidthMm": 0.25,
+      "clearanceMm": 0.25
+    },
+    "power": {
+      "nominalWidthMm": 0.5,
+      "minimumWidthMm": 0.25,
+      "clearanceMm": 0.25
+    },
+    "high_current": {
+      "nominalWidthMm": 0.5,
+      "minimumWidthMm": 0.4572,
+      "clearanceMm": 0.25
+    },
+    "ground": {
+      "nominalWidthMm": 0.5,
+      "minimumWidthMm": 0.25,
+      "clearanceMm": 0.25
+    },
+    "sensitive_analog": {
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.25,
+      "clearanceMm": 0.25
+    },
+    "clock_high_speed": {
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.25,
+      "clearanceMm": 0.25
+    },
+    "differential_pair": {
+      "nominalWidthMm": 0.25,
+      "minimumWidthMm": 0.2,
+      "clearanceMm": 0.25
+    }
+  },
+  "nets": {
+    "ADC_BAT": {
+      "class": "signal"
+    },
+    "AON_2V8": {
+      "class": "power"
+    },
+    "BASE_PERMIT": {
+      "class": "signal"
+    },
+    "BAT": {
+      "class": "power"
+    },
+    "BAT_MON": {
+      "class": "power"
+    },
+    "BOOST_FAULT_N": {
+      "class": "signal"
+    },
+    "BOOST_ILIM": {
+      "class": "signal"
+    },
+    "BOOST_IN": {
+      "class": "power"
+    },
+    "BOOST_OUT": {
+      "class": "power"
+    },
+    "BQ_ILIM": {
+      "class": "signal"
+    },
+    "BUTTON": {
+      "class": "signal"
+    },
+    "CE": {
+      "class": "signal"
+    },
+    "CHG_N": {
+      "class": "signal"
+    },
+    "CLK": {
+      "class": "signal"
+    },
+    "COLD_REF": {
+      "class": "signal"
+    },
+    "FAN_PWM": {
+      "class": "signal"
+    },
+    "FB": {
+      "class": "signal"
+    },
+    "FG": {
+      "class": "signal"
+    },
+    "GND": {
+      "class": "ground"
+    },
+    "HOT_REF": {
+      "class": "signal"
+    },
+    "ISET": {
+      "class": "signal"
+    },
+    "ITERM": {
+      "class": "signal"
+    },
+    "MCU_PWM": {
+      "class": "signal"
+    },
+    "MCU_RUN_ALLOW": {
+      "class": "signal"
+    },
+    "NRST": {
+      "class": "signal"
+    },
+    "PGOOD_N": {
+      "class": "signal"
+    },
+    "Q1_B": {
+      "class": "signal"
+    },
+    "Q2_B": {
+      "class": "signal"
+    },
+    "Q3_B": {
+      "class": "signal"
+    },
+    "RAW_VBUS": {
+      "class": "power"
+    },
+    "RUN_2V8": {
+      "class": "power"
+    },
+    "RUN_CLEAR_N": {
+      "class": "signal"
+    },
+    "RUN_Q": {
+      "class": "signal"
+    },
+    "SENSE_EN": {
+      "class": "signal"
+    },
+    "SW": {
+      "class": "power"
+    },
+    "SWCLK": {
+      "class": "signal"
+    },
+    "SWDIO": {
+      "class": "signal"
+    },
+    "SYS": {
+      "class": "power"
+    },
+    "TEMP_2V8": {
+      "class": "power"
+    },
+    "TEMP_OK": {
+      "class": "signal"
+    },
+    "TEMP_RESET_N": {
+      "class": "signal"
+    },
+    "TEMP_SENSE": {
+      "class": "signal"
+    },
+    "TMR": {
+      "class": "signal"
+    },
+    "TS": {
+      "class": "signal"
+    },
+    "TS_NORMAL": {
+      "class": "signal"
+    },
+    "USB_ABSENT": {
+      "class": "signal"
+    },
+    "USB_FLT_N": {
+      "class": "signal"
+    },
+    "USB_ILIM": {
+      "class": "signal"
+    },
+    "USB_ILIM_MID": {
+      "class": "signal"
+    },
+    "USB_LIMITED": {
+      "class": "power"
+    },
+    "UV_OK": {
+      "class": "signal"
+    }
+  },
+  "footprintExceptions": [],
+  "copperPours": {
+    "enabled": true,
+    "groundLayers": [
+      "top",
+      "bottom"
+    ],
+    "clearanceMm": 0.3,
+    "padMarginMm": 0.3,
+    "traceMarginMm": 0.3,
+    "boardEdgeMarginMm": 0.3,
+    "cutoutMarginMm": 0.5,
+    "removeIslands": true
+  },
+  "stitchingVias": [],
+  "keepouts": [],
+  "allowedOverlaps": [],
+  "allowedViaInPadComponents": [],
+  "pcbRuleExceptions": [],
+  "componentOrientations": [],
+  "bomBindings": [
+    {
+      "bomItemId": "battery_supervisor",
+      "designators": [
+        "U5"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "boost_inductor",
+      "designators": [
+        "L1"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "boost_input_limiter",
+      "designators": [
+        "U11"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "c_100nf",
+      "designators": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C25",
+        "C26",
+        "C27",
+        "C28"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "c_10uf",
+      "designators": [
+        "C15",
+        "C16",
+        "C19",
+        "C21",
+        "C22",
+        "C31",
+        "C32"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "c_1uf",
+      "designators": [
+        "C17",
+        "C18",
+        "C20",
+        "C29",
+        "C30",
+        "C33",
+        "C34",
+        "C35"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "c_22uf",
+      "designators": [
+        "C23",
+        "C24"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "charger",
+      "designators": [
+        "U1"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "fan_boost",
+      "designators": [
+        "U2"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "logic_ldo",
+      "designators": [
+        "U4",
+        "U12"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "mcu",
+      "designators": [
+        "U3"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "r_100k",
+      "designators": [
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R12",
+        "R14",
+        "R15",
+        "R16",
+        "R29",
+        "R30",
+        "R33",
+        "R37",
+        "R39",
+        "R40",
+        "R41",
+        "R42"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "r_10k",
+      "designators": [
+        "R11",
+        "R13",
+        "R17",
+        "R18",
+        "R19",
+        "R20",
+        "R21",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R28",
+        "R31",
+        "R38"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "r_15k",
+      "designators": [
+        "R22",
+        "R23"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "r_33k",
+      "designators": [
+        "R34"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "r_56k",
+      "designators": [
+        "R32"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "r_5k1",
+      "designators": [
+        "R43"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "r_68k1",
+      "designators": [
+        "R5"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "r_732k",
+      "designators": [
+        "R6"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "r_8k66",
+      "designators": [
+        "R3",
+        "R35",
+        "R36"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "r_8k87",
+      "designators": [
+        "R4"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "run_latch",
+      "designators": [
+        "U7"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "safety_and",
+      "designators": [
+        "U6",
+        "U16"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "signal_npn",
+      "designators": [
+        "Q1",
+        "Q2",
+        "Q3"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "switched_logic_power",
+      "designators": [
+        "U8",
+        "U9"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "temperature_supervisor",
+      "designators": [
+        "U13"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "temperature_window",
+      "designators": [
+        "U10"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "ts_switch",
+      "designators": [
+        "U15"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "usb_current_limiter",
+      "designators": [
+        "U14"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "user_switch",
+      "designators": [
+        "SW1"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "battery_connector",
+      "designators": [
+        "J2"
+      ],
+      "populate": true
+    }
+  ]
+}

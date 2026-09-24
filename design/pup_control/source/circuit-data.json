@@ -1,0 +1,1116 @@
+[
+  {
+    "ref": "U1",
+    "bom": "charger",
+    "kind": "chip",
+    "pins": {
+      "pin1": "TS",
+      "pin2": "BAT",
+      "pin3": "BAT",
+      "pin4": "CE",
+      "pin5": "GND",
+      "pin6": "GND",
+      "pin7": "PGOOD_N",
+      "pin8": "GND",
+      "pin9": "CHG_N",
+      "pin10": "SYS",
+      "pin11": "SYS",
+      "pin12": "BQ_ILIM",
+      "pin13": "USB_LIMITED",
+      "pin14": "TMR",
+      "pin15": "ITERM",
+      "pin16": "ISET",
+      "pin17": "GND"
+    }
+  },
+  {
+    "ref": "U2",
+    "bom": "fan_boost",
+    "kind": "chip",
+    "pins": {
+      "pin1": "FB",
+      "pin2": "RUN_Q",
+      "pin3": "BOOST_IN",
+      "pin4": "GND",
+      "pin5": "SW",
+      "pin6": "BOOST_OUT"
+    }
+  },
+  {
+    "ref": "U3",
+    "bom": "mcu",
+    "kind": "chip",
+    "pins": {
+      "pin19": "NC_PB7",
+      "pin20": "NC_PC14",
+      "pin1": "NC_PC15",
+      "pin2": "AON_2V8",
+      "pin3": "GND",
+      "pin4": "NRST",
+      "pin5": "BUTTON",
+      "pin6": "ADC_BAT",
+      "pin7": "SENSE_EN",
+      "pin8": "MCU_RUN_ALLOW",
+      "pin9": "CLK",
+      "pin10": "USB_ABSENT",
+      "pin11": "MCU_PWM",
+      "pin12": "FG",
+      "pin13": "BOOST_FAULT_N",
+      "pin14": "PGOOD_N",
+      "pin15": "CHG_N",
+      "pin16": "SWDIO",
+      "pin17": "SWCLK",
+      "pin18": "NC_PB6"
+    }
+  },
+  {
+    "ref": "U4",
+    "bom": "logic_ldo",
+    "kind": "chip",
+    "pins": {
+      "pin1": "SYS",
+      "pin2": "GND",
+      "pin3": "SYS",
+      "pin4": "NC",
+      "pin5": "AON_2V8"
+    }
+  },
+  {
+    "ref": "U12",
+    "bom": "logic_ldo",
+    "kind": "chip",
+    "pins": {
+      "pin1": "USB_LIMITED",
+      "pin2": "GND",
+      "pin3": "USB_LIMITED",
+      "pin4": "NC",
+      "pin5": "TEMP_2V8"
+    }
+  },
+  {
+    "ref": "U5",
+    "bom": "battery_supervisor",
+    "kind": "chip",
+    "pins": {
+      "pin1": "GND",
+      "pin2": "UV_OK",
+      "pin3": "BAT_MON"
+    }
+  },
+  {
+    "ref": "U6",
+    "bom": "safety_and",
+    "kind": "chip",
+    "pins": {
+      "pin1": "UV_OK",
+      "pin2": "GND",
+      "pin3": "USB_ABSENT",
+      "pin4": "BASE_PERMIT",
+      "pin5": "RUN_2V8",
+      "pin6": "MCU_RUN_ALLOW"
+    }
+  },
+  {
+    "ref": "U7",
+    "bom": "run_latch",
+    "kind": "chip",
+    "pins": {
+      "pin1": "CLK",
+      "pin2": "RUN_2V8",
+      "pin3": "NC",
+      "pin4": "GND",
+      "pin5": "RUN_Q",
+      "pin6": "RUN_CLEAR_N",
+      "pin7": "RUN_2V8",
+      "pin8": "RUN_2V8"
+    }
+  },
+  {
+    "ref": "U8",
+    "bom": "switched_logic_power",
+    "kind": "chip",
+    "pins": {
+      "pin1": "BAT",
+      "pin2": "GND",
+      "pin3": "SENSE_EN",
+      "pin4": "NC",
+      "pin5": "BAT_MON",
+      "pin6": "BAT_MON"
+    }
+  },
+  {
+    "ref": "U9",
+    "bom": "switched_logic_power",
+    "kind": "chip",
+    "pins": {
+      "pin1": "AON_2V8",
+      "pin2": "GND",
+      "pin3": "SENSE_EN",
+      "pin4": "NC",
+      "pin5": "RUN_2V8",
+      "pin6": "RUN_2V8"
+    }
+  },
+  {
+    "ref": "U10",
+    "bom": "temperature_window",
+    "kind": "chip",
+    "pins": {
+      "pin1": "TEMP_OK",
+      "pin2": "TEMP_SENSE",
+      "pin3": "COLD_REF",
+      "pin4": "GND",
+      "pin5": "TEMP_SENSE",
+      "pin6": "HOT_REF",
+      "pin7": "TEMP_OK",
+      "pin8": "TEMP_2V8"
+    }
+  },
+  {
+    "ref": "U11",
+    "bom": "boost_input_limiter",
+    "kind": "chip",
+    "pins": {
+      "pin1": "SYS",
+      "pin2": "GND",
+      "pin3": "RUN_Q",
+      "pin4": "BOOST_FAULT_N",
+      "pin5": "BOOST_ILIM",
+      "pin6": "BOOST_IN"
+    }
+  },
+  {
+    "ref": "U13",
+    "bom": "temperature_supervisor",
+    "kind": "chip",
+    "pins": {
+      "pin1": "GND",
+      "pin2": "TEMP_RESET_N",
+      "pin3": "TEMP_2V8"
+    }
+  },
+  {
+    "ref": "U14",
+    "bom": "usb_current_limiter",
+    "kind": "chip",
+    "pins": {
+      "pinA1": "RAW_VBUS",
+      "pinA2": "USB_FLT_N",
+      "pinB1": "RAW_VBUS",
+      "pinB2": "USB_LIMITED",
+      "pinC1": "GND",
+      "pinC2": "USB_ILIM"
+    }
+  },
+  {
+    "ref": "U15",
+    "bom": "ts_switch",
+    "kind": "chip",
+    "pins": {
+      "pin1": "TEMP_OK",
+      "pin2": "TS",
+      "pin3": "TS_NORMAL",
+      "pin4": "GND",
+      "pin5": "GND",
+      "pin6": "GND",
+      "pin7": "GND",
+      "pin8": "GND",
+      "pin9": "GND",
+      "pin10": "GND",
+      "pin11": "GND",
+      "pin12": "GND",
+      "pin13": "GND",
+      "pin14": "TEMP_2V8"
+    }
+  },
+  {
+    "ref": "U16",
+    "bom": "safety_and",
+    "kind": "chip",
+    "pins": {
+      "pin1": "BASE_PERMIT",
+      "pin2": "GND",
+      "pin3": "BOOST_FAULT_N",
+      "pin4": "RUN_CLEAR_N",
+      "pin5": "RUN_2V8",
+      "pin6": "RUN_2V8"
+    }
+  },
+  {
+    "ref": "Q1",
+    "bom": "signal_npn",
+    "kind": "chip",
+    "pins": {
+      "pin1": "Q1_B",
+      "pin2": "GND",
+      "pin3": "FAN_PWM"
+    }
+  },
+  {
+    "ref": "Q2",
+    "bom": "signal_npn",
+    "kind": "chip",
+    "pins": {
+      "pin1": "Q2_B",
+      "pin2": "GND",
+      "pin3": "USB_ABSENT"
+    }
+  },
+  {
+    "ref": "Q3",
+    "bom": "signal_npn",
+    "kind": "chip",
+    "pins": {
+      "pin1": "Q3_B",
+      "pin2": "GND",
+      "pin3": "CE"
+    }
+  },
+  {
+    "ref": "R3",
+    "bom": "r_8k66",
+    "kind": "resistor",
+    "value": "8.66k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "ISET",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R4",
+    "bom": "r_8k87",
+    "kind": "resistor",
+    "value": "8.87k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "ITERM",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R5",
+    "bom": "r_68k1",
+    "kind": "resistor",
+    "value": "68.1k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "TMR",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R6",
+    "bom": "r_732k",
+    "kind": "resistor",
+    "value": "732k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "BOOST_OUT",
+      "pin2": "FB"
+    }
+  },
+  {
+    "ref": "R7",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "FB",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R8",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "RUN_Q",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R9",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "MCU_RUN_ALLOW",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R10",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "CLK",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R11",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "MCU_PWM",
+      "pin2": "Q1_B"
+    }
+  },
+  {
+    "ref": "R12",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "Q1_B",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R13",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "RAW_VBUS",
+      "pin2": "Q2_B"
+    }
+  },
+  {
+    "ref": "R14",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "Q2_B",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R15",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "RUN_2V8",
+      "pin2": "USB_ABSENT"
+    }
+  },
+  {
+    "ref": "R16",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "AON_2V8",
+      "pin2": "BUTTON"
+    }
+  },
+  {
+    "ref": "R17",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "RUN_2V8",
+      "pin2": "FG"
+    }
+  },
+  {
+    "ref": "R18",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "BAT_MON",
+      "pin2": "ADC_BAT"
+    }
+  },
+  {
+    "ref": "R19",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "ADC_BAT",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R20",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "TEMP_2V8",
+      "pin2": "TEMP_SENSE"
+    }
+  },
+  {
+    "ref": "R21",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "TEMP_2V8",
+      "pin2": "COLD_REF"
+    }
+  },
+  {
+    "ref": "R22",
+    "bom": "r_15k",
+    "kind": "resistor",
+    "value": "15k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "COLD_REF",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R23",
+    "bom": "r_15k",
+    "kind": "resistor",
+    "value": "15k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "TEMP_2V8",
+      "pin2": "HOT_REF"
+    }
+  },
+  {
+    "ref": "R24",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "HOT_REF",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R25",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "TS_NORMAL",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R26",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "USB_LIMITED",
+      "pin2": "CE"
+    }
+  },
+  {
+    "ref": "R27",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "TEMP_RESET_N",
+      "pin2": "TEMP_OK"
+    }
+  },
+  {
+    "ref": "R28",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "TEMP_RESET_N",
+      "pin2": "Q3_B"
+    }
+  },
+  {
+    "ref": "R29",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "Q3_B",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R30",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "SENSE_EN",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R31",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "RUN_2V8",
+      "pin2": "BOOST_FAULT_N"
+    }
+  },
+  {
+    "ref": "R32",
+    "bom": "r_56k",
+    "kind": "resistor",
+    "value": "56k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "BOOST_ILIM",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R33",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "CE",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R34",
+    "bom": "r_33k",
+    "kind": "resistor",
+    "value": "33k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "TS",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R35",
+    "bom": "r_8k66",
+    "kind": "resistor",
+    "value": "8.66k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "USB_ILIM",
+      "pin2": "USB_ILIM_MID"
+    }
+  },
+  {
+    "ref": "R36",
+    "bom": "r_8k66",
+    "kind": "resistor",
+    "value": "8.66k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "USB_ILIM_MID",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R37",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "TEMP_OK",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R38",
+    "bom": "r_10k",
+    "kind": "resistor",
+    "value": "10k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "AON_2V8",
+      "pin2": "NRST"
+    }
+  },
+  {
+    "ref": "R39",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "SWCLK",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "R40",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "RUN_2V8",
+      "pin2": "PGOOD_N"
+    }
+  },
+  {
+    "ref": "R41",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "RUN_2V8",
+      "pin2": "CHG_N"
+    }
+  },
+  {
+    "ref": "R42",
+    "bom": "r_100k",
+    "kind": "resistor",
+    "value": "100k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "RAW_VBUS",
+      "pin2": "USB_FLT_N"
+    }
+  },
+  {
+    "ref": "R43",
+    "bom": "r_5k1",
+    "kind": "resistor",
+    "value": "5.1k",
+    "prop": "resistance",
+    "pins": {
+      "pin1": "BQ_ILIM",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C1",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "AON_2V8",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C2",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "SYS",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C3",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "BAT_MON",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C4",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "RUN_2V8",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C5",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "RUN_2V8",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C6",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "BAT",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C7",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "AON_2V8",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C8",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "TEMP_2V8",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C9",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "SYS",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C10",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "USB_LIMITED",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C11",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "ADC_BAT",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C12",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "TEMP_SENSE",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C13",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "RAW_VBUS",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C14",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "USB_LIMITED",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C15",
+    "bom": "c_10uf",
+    "kind": "capacitor",
+    "value": "10uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "AON_2V8",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C16",
+    "bom": "c_10uf",
+    "kind": "capacitor",
+    "value": "10uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "TEMP_2V8",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C17",
+    "bom": "c_1uf",
+    "kind": "capacitor",
+    "value": "1uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "BAT_MON",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C18",
+    "bom": "c_1uf",
+    "kind": "capacitor",
+    "value": "1uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "RUN_2V8",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C19",
+    "bom": "c_10uf",
+    "kind": "capacitor",
+    "value": "10uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "BAT",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C20",
+    "bom": "c_1uf",
+    "kind": "capacitor",
+    "value": "1uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "USB_LIMITED",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C21",
+    "bom": "c_10uf",
+    "kind": "capacitor",
+    "value": "10uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "SYS",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C22",
+    "bom": "c_10uf",
+    "kind": "capacitor",
+    "value": "10uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "BOOST_IN",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C23",
+    "bom": "c_22uf",
+    "kind": "capacitor",
+    "value": "22uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "BOOST_OUT",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C24",
+    "bom": "c_22uf",
+    "kind": "capacitor",
+    "value": "22uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "BOOST_OUT",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C25",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "TEMP_2V8",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C26",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "TEMP_2V8",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C27",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "RUN_2V8",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C28",
+    "bom": "c_100nf",
+    "kind": "capacitor",
+    "value": "100nF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "NRST",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C29",
+    "bom": "c_1uf",
+    "kind": "capacitor",
+    "value": "1uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "RAW_VBUS",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C30",
+    "bom": "c_1uf",
+    "kind": "capacitor",
+    "value": "1uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "USB_LIMITED",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C31",
+    "bom": "c_10uf",
+    "kind": "capacitor",
+    "value": "10uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "BAT",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C32",
+    "bom": "c_10uf",
+    "kind": "capacitor",
+    "value": "10uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "SYS",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C33",
+    "bom": "c_1uf",
+    "kind": "capacitor",
+    "value": "1uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "USB_LIMITED",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C34",
+    "bom": "c_1uf",
+    "kind": "capacitor",
+    "value": "1uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "SYS",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "C35",
+    "bom": "c_1uf",
+    "kind": "capacitor",
+    "value": "1uF",
+    "prop": "capacitance",
+    "pins": {
+      "pin1": "USB_LIMITED",
+      "pin2": "GND"
+    }
+  },
+  {
+    "ref": "L1",
+    "bom": "boost_inductor",
+    "kind": "inductor",
+    "value": "1uH",
+    "prop": "inductance",
+    "pins": {
+      "pin1": "BOOST_IN",
+      "pin2": "SW"
+    }
+  }
+]

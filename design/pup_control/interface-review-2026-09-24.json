@@ -1,0 +1,75 @@
+{
+  "date": "2026-09-24",
+  "status": "partial_repair_blocked_by_fixed_button_interface",
+  "preview_run": "9efd65b5-f709-476f-b775-37956eb84372",
+  "preview_passed": false,
+  "source_sha256": {
+    "main.tsx": "183c703e4dfaf402d61ebe242c79e2cb80fcf0d22f77351f401c0f77bbd696ef",
+    "layout.ts": "7781e3e73baca2ea076a61995d4845b738151f4636a40e758a87eae3d019a6b5",
+    "pcb.config.json": "134ec3ef37644d70cf3b16653fa5ad100d2990b3245fa4e091090c6ab3d7aa6d"
+  },
+  "J2": {
+    "part": "JST S2B-PH-SM4-TB(LF)(SN)",
+    "supplier": "C295747",
+    "evidence_url": "https://atta.szlcsc.com//upload/public/pdf/source/20210203/C295747_344B2E64535E381E727D98C302AB61C7.pdf",
+    "evidence_pages": [
+      1,
+      3
+    ],
+    "land_pattern": "2 mm signal pitch; 1 mm signal pad width; 1.5 by 3.4 mm anchor lands match manufacturer SM4 side-entry drawing",
+    "repair": "Bind source component to placement.J2; rotate 180 degrees so mating face points board +Y toward rear service side; shift center Y from 3.00 to 2.96 mm",
+    "placement_mm": [
+      12,
+      2.96
+    ],
+    "layer": "bottom",
+    "rotation_deg": 180,
+    "minimum_copper_edge_mm": 0.3149396,
+    "required_copper_edge_mm": 0.3,
+    "component_overlap_errors": 0,
+    "pin1_net": "BAT",
+    "pin2_net": "GND",
+    "anchors": "pins3/4 unconnected mechanical tabs",
+    "external_battery_harness_polarity": "not physically verified; cannot infer battery lead polarity from connector compatibility",
+    "assembled_cable_clearance": "not verified against an imported exact assembly model"
+  },
+  "SW1": {
+    "part": "Panasonic EVQP7A01P",
+    "supplier": "C79167",
+    "evidence_url": "https://atta.szlcsc.com//upload/public/pdf/source/20160718/1468827518725.pdf",
+    "evidence_pages": [
+      1,
+      2
+    ],
+    "land_pattern": "1.4 by 1.05 mm pads at x +/-1.8 and y +/-0.725 mm; consistent with supplier footprint",
+    "pins": {
+      "1/3": "BUTTON",
+      "2/4": "GND"
+    },
+    "edge_errors": 2,
+    "measured_edge_mm": 0.1500025,
+    "required_edge_mm": 0.3,
+    "reason": "Frozen button position and 5.9 mm notch edge conflict with verified land pattern",
+    "proposed_repair_not_applied": "Move switch 0.20 mm inward and move button drive contact 0.20 mm with it, or revise local notch after mechanical collision review",
+    "mechanical_effect_if_switch_only_moves": "Pretravel grows from 0.15 to 0.35 mm; 0.40 mm slider travel then leaves only 0.05 mm, below 0.20 mm switch stroke",
+    "awaiting_user_choice": "Permit local mechanical linkage revision or preserve Build72 and retain blocking conflict"
+  },
+  "remaining_work": [
+    "SW1 mechanical interface decision and corresponding layout repair",
+    "New routing check after placement gates pass",
+    "Unconnected nets, ground plane continuity, via-in-pad and USB_LIMITED trace-width repairs",
+    "Silkscreen/reference readability",
+    "Exact assembled harness polarity and clearance review"
+  ],
+  "visual_review": {
+    "scope": "current placement top, bottom and schematic PNGs",
+    "status": "partial",
+    "findings": [
+      "J2 mating-side orientation repaired",
+      "Dense silkscreen remains unacceptable",
+      "Current copper routing not reviewed after placement change because placement gate blocks routing"
+    ]
+  },
+  "manufacturing_release": false,
+  "cad_changed": false
+}
