@@ -153,11 +153,11 @@
         "cap_diameter_mm": 8.0,
         "nominal_travel_mm": 0.35,
         "pretravel_gap_mm": 0.15,
-        "switch_actuator_face_dog_local_y_mm": 24.6,
+        "switch_actuator_face_dog_local_y_mm": 24.4,
         "retention": "top/bottom clip-in cantilever arms plus removable U-clip/T-drive collar",
         "mechanical_clearance_mm": 0.4,
         "switch_travel_mm": 0.2,
-        "switch_drive": "centered keyed linear slider with +X T-arm to the fixed switch; PCB and switch remain at X=2.65",
+        "switch_drive": "Keyed slider and T-arm contact extended 0.20 mm inward together with switch; pretravel 0.15 mm; external button cap unchanged.",
         "button_center_dog_local_x_mm": 0.0,
         "button_center_dog_local_z_mm": -4.5,
         "switch_center_dog_local_x_mm": 2.65,
@@ -1051,7 +1051,7 @@
         5.5
       ],
       "button_notch_width_mm": 6.5,
-      "existing_connector_and_switch_placements": "unchanged; actual routing and fit not evaluated",
+      "existing_connector_and_switch_placements": "SW1 top (3,4.3) mm rotation180; J2 bottom (12,2.96) mm rotation180 toward rear service; local linkage revision authorized 2026-09-24.",
       "thermal": "charger exposed pad to GND copper with vias; check temperature rise and battery separation",
       "boost": "minimum switching loops; feedback away from SW; local bypass",
       "test_points": [
@@ -1272,5 +1272,22 @@
       ],
       "no_purchasing": true
     }
+  },
+  "authorized_button_linkage_revision": {
+    "source": "user",
+    "instruction": "允许局部调整按钮推杆和开关位置，保持外观及36×16毫米板尺寸，继续修复板边错误、布线并完成复查。",
+    "cad_revision": "26cc44d270cf8b84646b3d817e1e5b9cab74b6870a800bc531c9872f98c96662",
+    "switch_face_y_mm": 24.4,
+    "pushrod_contact_y_mm": 24.55,
+    "pretravel_mm": 0.15,
+    "nominal_button_travel_mm": 0.4,
+    "switch_stroke_mm": 0.2,
+    "outline_mm": [
+      36,
+      16
+    ],
+    "static_interference_pairs": 0,
+    "export_id": "export-ac7f3d7cd68ce3918f04710ff4d6f877",
+    "qualification": "Nominal static geometry checked; printed mechanism force, overtravel and tolerance stack require physical prototype."
   }
 }

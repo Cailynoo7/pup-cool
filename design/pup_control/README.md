@@ -1,21 +1,21 @@
-# Pup main controller — interface repair incomplete; do not fabricate
+# Pup main controller — edge repair complete, routing blocked
 
-36×16×1.6 mm notched two-layer control board. Top normal=dog+X; boardX=dogZ+7.5; boardY=dogY−18. Build72 CAD, board outline, switch placement and manufacturing rules remain unchanged.
+36×16×1.6 mm notched control board; four-layer engineering candidate, not released. Top normal=dog+X; boardX=dogZ+7.5; boardY=dogY−18. Exterior and board outline are unchanged.
 
-## Current validated repair
+## Verified interface repairs
 
-J2 uses the verified JST S2B-PH-SM4-TB(LF)(SN) footprint (C295747). Manufacturer SM4 side-entry drawings identify the mating face on the anchor side. The previous orientation faced into the board. It now faces +Y, toward the rear service side, at bottom-side (12,2.96) mm and 180 degrees. The component now reads placement.J2 instead of ignoring it through hardcoded coordinates. Signal pin1 remains BAT and pin2 GND; anchors3/4 remain mechanically connected only. Minimum copper-edge gap is 0.31494 mm against the unchanged 0.30 mm rule.
+J2 is the supplier-verified JST S2B-PH-SM4-TB(LF)(SN), bottom (12,2.96) mm, 180 degrees, mating toward rear +Y. Pin1 BAT, pin2 GND; mechanical anchors unconnected. Minimum copper-edge distance is 0.31494 mm against the unchanged 0.30 mm rule.
 
-Final preview 9efd65b5-f709-476f-b775-37956eb84372 has zero component overlap errors and two copper-edge errors, both SW1. The J2 pair is resolved. This is a validated local repair, not a passed whole-board check.
+The user authorized local switch/pushrod adjustment on 2026-09-24. SW1 now reads placement.SW1 at top (3,4.3) mm, 180 degrees. Its original Panasonic EVQP7A01P land pattern is retained. Edge clearance is 0.35000 mm. U13 and U7 moved inward 0.20 mm to preserve placement clearance. The CAD switch face moved to dog-local Y24.4 mm and the pushrod tip to Y24.55 mm, preserving 0.15 mm resting pretravel. All 105 static assembly pairs have zero interference. Exterior and mechanical board envelope remain unchanged. Full pressed travel, possible overtravel and tolerance/return behavior require a prototype.
 
-## Blocking switch interface
+## Routing and review
 
-The Panasonic EVQP7A01P land pattern matches the manufacturer drawing. SW1 pads2/4 remain only 0.1500 mm from the notch. Shrinking them is not justified. Moving the switch inward by 0.20 mm would yield about 0.35 mm edge clearance, but without a matching mechanical change the pretravel rises from0.15 to0.35 mm. Existing0.40 mm button travel would leave0.05 mm, less than the0.20 mm switch stroke. A user choice about the existing Build72 freeze is pending before that dependent repair. No CAD geometry was changed.
+Final check bf8c8567-9cf0-4f98-9380-2d3717388961 completed but failed: zero copper-edge errors; 84 normalized missing connections plus two fragmented ground pours (94 raw KiCad unconnected findings), six via-in-SMD-pad occurrences, five overlength power escape paths and 52 unresolved silkscreen references. There is no passed mainboard Build or fabrication release.
 
-## Remaining electrical and review work
+The four-layer default candidate reduced connectivity findings compared with the two-layer trial. Thickness, minimum 0.20 mm trace, 0.15 mm absolute clearance, 0.30 mm edge clearance and 0.6/0.3 mm vias are retained. Explicit narrow low-current signal rules and maximum 2 mm local power fanout rules do not authorize narrow power trunks. Current routing exceeds that 2 mm allowance on AON_2V8, BAT, BOOST_OUT, RAW_VBUS and USB_LIMITED.
 
-New routing check is blocked by those placement errors. Earlier routed copper is stale after J2 relocation; earlier unconnected counts are not evidence about this candidate. Ground return continuity, fine-pitch USB_LIMITED escape, via-in-pad findings and unconnected nets still need repair and fresh DRC. No mainboard Build or fabrication release is available.
+A source-defined U1 SYS bridge was rejected because the runtime accepts connectivity declarations only; the trial was removed. An attempted silkscreen visibility property had no effect and was removed. Restored source preview e59e074a-9665-4a36-9df7-0522ab537e34 passes placement. Repeating the router without resolving these limitations and congestion has not closed the remaining connections.
 
-Current placement top, bottom and schematic previews were inspected. Silkscreen remains crowded; full visual acceptance is not claimed. SW1 repeated contacts1/3 and2/4 match the manufacturer drawing. External battery harness polarity and populated assembly/cable clearance remain unverified. STM32 exposed-pad assembly review and previously recorded decoupling-placement concerns also remain open.
+Latest routed top/bottom and schematic overview were inspected. Silkscreen is visibly crowded and unacceptable. Inner-layer viewing failed in the runtime and is not signed off. Physical harness polarity, populated assembly/cable clearance, exposed-pad assembly and decoupling placement review remain open. The CAD board is a mechanical reference, not a released populated PCB.
 
-The interface review records exact supplier evidence and measured geometry. This board remains an engineering draft; do not order it or treat the CAD board placeholder as a released assembly.
+See the dated interface and routing reviews for source hashes, exact findings and supplier evidence. Do not fabricate this candidate.

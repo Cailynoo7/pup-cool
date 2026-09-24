@@ -1,7 +1,5 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 72,
-  "sourceHash": "cccd83a2ae46a3344dc22cb203a842b73045483945913d3eca9b83a1259f8e8e",
   "units": "mm",
   "coordinateFrame": "replicator-world-z-up",
   "targets": [
@@ -119,7 +117,7 @@
           "target": "control_board_assembly",
           "order": 0,
           "path": "design/pup_cup_recovery/source/parts/control_board_assembly/000-control_board_assembly.py",
-          "sha256": "0294162ec80b6de351c5eedb2ec9cc305712c3fbc7d996d9f9a8f77ddc1b3ed1"
+          "sha256": "cc0f1d0059e7069620e6066c49d4b2de31411806b57b9f79107e7017b6c19472"
         }
       ],
       "dependencies": []
@@ -235,7 +233,7 @@
       "target": "imports",
       "label": "Delta blower",
       "kind": "imported",
-      "shapeHash": "d8f4302795ac6ab0abb88d2c80bb339b7f668db138d724430445335890c1de30",
+      "shapeHash": "38cfcdc58068adaa798eaebcd47d4ac665e46fd422c09bc11715f95fd28c4aaa",
       "transform": {
         "positionMm": [
           -23.115288,
@@ -339,7 +337,7 @@
       "target": "button_cartridge",
       "label": "Flush curved back button",
       "kind": "generated",
-      "shapeHash": "eb5a722c53b88bb496b085f6d90411a52de99504fec09de0fef974acadea53cd",
+      "shapeHash": "b7d2c67aaffc2c9290d45b87c5e0cafc98abe682dd7453cd520de82d9fe1c59b",
       "transform": {
         "positionMm": [
           0,
@@ -365,7 +363,7 @@
       "target": "button_cartridge",
       "label": "T-drive clip",
       "kind": "generated",
-      "shapeHash": "0e9300ce6506ece55388d5fc2132e0355730c368c0e92d92bcbfcc40f9e0e89e",
+      "shapeHash": "8ad1cf4fe89e77eed0df3ea88c568a32d08768f22a579a3e1cb1681ff1fe1712",
       "transform": {
         "positionMm": [
           0,
@@ -443,7 +441,7 @@
       "target": "control_board_assembly",
       "label": "Switch actuator",
       "kind": "generated",
-      "shapeHash": "570fa5d4cdae085339f8999d15bcb796bbbd82597ff6040fbf7e06aee798b386",
+      "shapeHash": "5c68201814d359d4a1f928d87459c7f773f590f790bc5b82e6f8e7786f4ec7fb",
       "transform": {
         "positionMm": [
           0,
@@ -469,7 +467,7 @@
       "target": "control_board_assembly",
       "label": "Switch body",
       "kind": "generated",
-      "shapeHash": "8a5bb884145a984bf46ca79e397887b69ea1d4b6d90ffd55a8b3bf67bdb1c08c",
+      "shapeHash": "ce34d0a475315b8ef185b2f14637696b3bc7e60fb6d4dd3812662ef34aa2473b",
       "transform": {
         "positionMm": [
           0,
@@ -534,7 +532,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-21T03:40:23.158Z",
+  "updatedAt": "2026-09-24T13:44:27.570Z",
   "parameters": {
     "dog_shell": {
       "head_width": 46,
@@ -834,7 +832,7 @@
       "button_slider_neck_height": 2.5,
       "button_pretravel_gap": 0.15,
       "button_travel": 0.4,
-      "button_switch_face_y": 24.6,
+      "button_switch_face_y": 24.4,
       "drive_clip_outer_width": 5.2,
       "drive_clip_outer_height": 4.6,
       "drive_clip_inner_width": 3.2,
@@ -862,7 +860,7 @@
       "control_board_center_y": 18,
       "control_board_center_z": -7.5,
       "control_board_button_z": -4.5,
-      "control_board_switch_face_y": 24.6,
+      "control_board_switch_face_y": 24.4,
       "control_board_notch_width": 6.5,
       "control_board_notch_inner_y": 23.9,
       "control_board_lower_rear_relief_inner_y": 18.8,

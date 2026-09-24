@@ -219,7 +219,7 @@
             5.5
           ],
           "retention": "两条长边各留1.5 mm无器件压持带，由可拆内托架边缘压持；不预设安装孔",
-          "ports": "主板保留SW1、J2位置；J1保持外壳接口位置但焊在独立USB小板，不再要求直接焊主板。",
+          "ports": "主板SW1内移0.20mm并联动推杆；J2朝后侧维修口，板坐标(12,2.96)mm/180°。J1保持外壳接口位置并焊在独立USB小板。",
           "status": "mainboard_reservation_only_usb_daughterboard_fit_pending",
           "charging_operation_note": "本版USB存在即硬件停风；拔线不自动恢复。",
           "edge_retention": "长边压持仅用于无器件区；USB-C、侧按开关和JST PH插座所在板边设局部中断，不跨器件施压",
@@ -344,7 +344,7 @@
         "button_clearance_mm": 0.4,
         "effective_actuation_travel_mm": 0.35,
         "pretravel_gap_mm": 0.15,
-        "switch_actuator_face_dog_local_y_mm": 24.6,
+        "switch_actuator_face_dog_local_y_mm": 24.4,
         "mounting_side": "pcb_plus_x_face",
         "board_edge_notch_mm": {
           "width": 6.5,
@@ -2369,5 +2369,18 @@
       }
     }
   ],
-  "readiness_scope": "component choices and two-board architecture;not fabrication,fit,or100mA/20uA performance acceptance"
+  "readiness_scope": "component choices and two-board architecture;not fabrication,fit,or100mA/20uA performance acceptance",
+  "mainboard_routing_candidate": {
+    "layers": {
+      "value": 4,
+      "source": "default"
+    },
+    "status": "unreleased_engineering_candidate",
+    "outline_mm": [
+      36,
+      16
+    ],
+    "thickness_mm": 1.6,
+    "note": "Four-layer trial improves routing but check still fails; USB daughterboard stackup unchanged."
+  }
 }

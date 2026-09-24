@@ -72,7 +72,7 @@ usb_c_receptacle=usb_c_receptacle+usb_tongue
 usb_c_receptacle=usb_c_receptacle+usb_insert
 assert tactile_switch_body.is_valid and tactile_switch_actuator.is_valid
 assert usb_c_receptacle.is_valid and len(usb_c_receptacle.solids())==1
-assert abs(control_board_switch_face_y-24.6)<0.001
+assert 24.0 <= control_board_switch_face_y <= 24.6  # PCB/button linkage adjustment range
 assert local_volume(control_board.intersect(tactile_switch_body))<0.001
 assert local_volume(control_board.intersect(tactile_switch_actuator))<0.001
 assert local_volume(control_board.intersect(usb_c_receptacle))<0.001

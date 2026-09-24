@@ -3,7 +3,7 @@ export const outline = [{"x": -18, "y": -8}, {"x": 18, "y": -8}, {"x": 18, "y": 
 export const placement = {
   "SW1": {
     "pcbX": 3.0,
-    "pcbY": 4.5,
+    "pcbY": 4.3,
     "layer": "top",
     "pcbRotation": 180
   },
@@ -315,7 +315,7 @@ export const placement = {
   },
   "U13": {
     "pcbX": 3.65396,
-    "pcbY": 0.85587,
+    "pcbY": 0.65587,
     "layer": "top",
     "pcbRotation": 90
   },
@@ -327,7 +327,7 @@ export const placement = {
   },
   "U7": {
     "pcbX": 4.00711,
-    "pcbY": -3.51254,
+    "pcbY": -3.71254,
     "layer": "top",
     "pcbRotation": 0
   },

@@ -1,12 +1,13 @@
 {
   "date": "2026-09-24",
-  "status": "partial_repair_blocked_by_fixed_button_interface",
-  "preview_run": "9efd65b5-f709-476f-b775-37956eb84372",
-  "preview_passed": false,
+  "status": "mechanical_and_edge_repair_passed_routing_blocked",
+  "preview_run": "e59e074a-9665-4a36-9df7-0522ab537e34",
+  "preview_passed": true,
   "source_sha256": {
-    "main.tsx": "183c703e4dfaf402d61ebe242c79e2cb80fcf0d22f77351f401c0f77bbd696ef",
-    "layout.ts": "7781e3e73baca2ea076a61995d4845b738151f4636a40e758a87eae3d019a6b5",
-    "pcb.config.json": "134ec3ef37644d70cf3b16653fa5ad100d2990b3245fa4e091090c6ab3d7aa6d"
+    "design/pup_control/source/circuit-data.json": "161fae9e7818145e063ef2ace8a3618c762dc35c62257a509a9bb298513ff8b4",
+    "design/pup_control/source/layout.ts": "28b86ff29158da4e9c6a190c57d96eb4c220d545e453a93df774964210cb23b0",
+    "design/pup_control/source/main.tsx": "73bdf0d3132403ae0e93b887caa20b358d5f633383df688957eb2c53fe62a31c",
+    "design/pup_control/source/pcb.config.json": "9ec8c2df954e00336c3e5c8a85919400bf669f9ad390990e5406c141bbac581b"
   },
   "J2": {
     "part": "JST S2B-PH-SM4-TB(LF)(SN)",
@@ -46,30 +47,52 @@
       "1/3": "BUTTON",
       "2/4": "GND"
     },
-    "edge_errors": 2,
-    "measured_edge_mm": 0.1500025,
+    "edge_errors": 0,
+    "measured_edge_mm": 0.3500025,
     "required_edge_mm": 0.3,
-    "reason": "Frozen button position and 5.9 mm notch edge conflict with verified land pattern",
-    "proposed_repair_not_applied": "Move switch 0.20 mm inward and move button drive contact 0.20 mm with it, or revise local notch after mechanical collision review",
-    "mechanical_effect_if_switch_only_moves": "Pretravel grows from 0.15 to 0.35 mm; 0.40 mm slider travel then leaves only 0.05 mm, below 0.20 mm switch stroke",
-    "awaiting_user_choice": "Permit local mechanical linkage revision or preserve Build72 and retain blocking conflict"
+    "awaiting_user_choice": null,
+    "placement_mm": [
+      3,
+      4.3
+    ],
+    "repair_applied": "User authorized on 2026-09-24: switch shifted 0.20 mm inward and pushrod contact extended 0.20 mm; 0.15 mm pretravel preserved."
   },
   "remaining_work": [
-    "SW1 mechanical interface decision and corresponding layout repair",
-    "New routing check after placement gates pass",
-    "Unconnected nets, ground plane continuity, via-in-pad and USB_LIMITED trace-width repairs",
-    "Silkscreen/reference readability",
-    "Exact assembled harness polarity and clearance review"
+    "Routing and final DRC",
+    "Silkscreen readability",
+    "Physical harness polarity and populated-board assembly review"
   ],
   "visual_review": {
-    "scope": "current placement top, bottom and schematic PNGs",
-    "status": "partial",
+    "scope": "Latest routed top/bottom and restored-source schematic PNGs; CAD exterior and button detail views",
+    "status": "partial_not_accepted",
     "findings": [
-      "J2 mating-side orientation repaired",
+      "J2 mating orientation and SW1 edge clearance repaired",
       "Dense silkscreen remains unacceptable",
-      "Current copper routing not reviewed after placement change because placement gate blocks routing"
+      "84 normalized missing connections plus two fragmented pours remain",
+      "Inner-layer view failed in runtime; not visually verified",
+      "Physical harness polarity, populated assembly clearance and button motion/tolerances remain unverified"
     ]
   },
   "manufacturing_release": false,
-  "cad_changed": false
+  "cad_changed": true,
+  "cad_revision": "26cc44d270cf8b84646b3d817e1e5b9cab74b6870a800bc531c9872f98c96662",
+  "cad_export": "export-ac7f3d7cd68ce3918f04710ff4d6f877",
+  "static_interference": {
+    "objects": 15,
+    "pairs": 105,
+    "interference": 0
+  },
+  "last_check_run": "bf8c8567-9cf0-4f98-9380-2d3717388961",
+  "routing_results": {
+    "copper_edge_errors": 0,
+    "normalized_unconnected_findings": 84,
+    "fragmented_pours": 2,
+    "blocking_connectivity_findings": 86,
+    "raw_kicad_unconnected_findings": 94,
+    "via_in_smd_pad_occurrences": 6,
+    "unresolved_silkscreen_references": 52,
+    "power_escape_length_violations": 5,
+    "build_published": false,
+    "release_published": false
+  }
 }

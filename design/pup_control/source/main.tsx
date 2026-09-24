@@ -381,7 +381,7 @@ export default () => <board outline={outline} {...boardPropsFromRules()}>
 <inductor name="L1" footprint="jlcpcb:C5441341" {...placement.L1} schSectionName="Power" inductance="1uH"/>
 <trace from=".L1 > .pin1" to="net.BOOST_IN"/>
 <trace from=".L1 > .pin2" to="net.SW"/>
-<chip name="SW1" footprint="jlcpcb:C79167" pcbX={3} pcbY={4.5} layer="top" pcbRotation={180} schSectionName="Control"/>
+<chip name="SW1" footprint="jlcpcb:C79167" {...placement.SW1} schSectionName="Control"/>
 <chip name="J2" footprint="jlcpcb:C295747" {...placement.J2} schSectionName="Power"/>
 {/* EVQP7A datasheetp2: 1/1prime same pole,2/2prime opposite pole. */}
 <trace from=".SW1 > .pin1" to="net.BUTTON"/><trace from=".SW1 > .pin3" to="net.BUTTON"/>
