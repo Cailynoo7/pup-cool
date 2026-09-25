@@ -8,14 +8,16 @@ J2 is the supplier-verified JST S2B-PH-SM4-TB(LF)(SN), bottom (12,2.96) mm, 180 
 
 The user authorized local switch/pushrod adjustment on 2026-09-24. SW1 now reads placement.SW1 at top (3,4.3) mm, 180 degrees. Its original Panasonic EVQP7A01P land pattern is retained. Edge clearance is 0.35000 mm. U13 and U7 moved inward 0.20 mm to preserve placement clearance. The CAD switch face moved to dog-local Y24.4 mm and the pushrod tip to Y24.55 mm, preserving 0.15 mm resting pretravel. All 105 static assembly pairs have zero interference. Exterior and mechanical board envelope remain unchanged. Full pressed travel, possible overtravel and tolerance/return behavior require a prototype.
 
-## Routing and review
+## Routing and review — 2026-09-25
 
-Final check bf8c8567-9cf0-4f98-9380-2d3717388961 completed but failed: zero copper-edge errors; 84 normalized missing connections plus two fragmented ground pours (94 raw KiCad unconnected findings), six via-in-SMD-pad occurrences, five overlength power escape paths and 52 unresolved silkscreen references. There is no passed mainboard Build or fabrication release.
+Check 294c866f-d0df-447c-abf7-9a5018922409 completed but failed. Board measurement confirms 36×16×1.6 mm and four copper layers. No placement, mechanical interface or CAD geometry changed in this update.
 
-The four-layer default candidate reduced connectivity findings compared with the two-layer trial. Thickness, minimum 0.20 mm trace, 0.15 mm absolute clearance, 0.30 mm edge clearance and 0.6/0.3 mm vias are retained. Explicit narrow low-current signal rules and maximum 2 mm local power fanout rules do not authorize narrow power trunks. Current routing exceeds that 2 mm allowance on AON_2V8, BAT, BOOST_OUT, RAW_VBUS and USB_LIMITED.
+Source now hides 76 dense resistor/capacitor reference texts. Generated and KiCad silkscreen clearance gates have zero errors. Seven nonblocking silk-to-edge warnings remain on SW1/J2 outline segments; pin-1 marks and available body outlines remain. Assembly references remain in schematic/BOM data.
 
-A source-defined U1 SYS bridge was rejected because the runtime accepts connectivity declarations only; the trial was removed. An attempted silkscreen visibility property had no effect and was removed. Restored source preview e59e074a-9665-4a36-9df7-0522ab537e34 passes placement. Repeating the router without resolving these limitations and congestion has not closed the remaining connections.
+Final results: zero copper-edge errors, 84 normalized missing connections plus two fragmented ground pours (102 raw findings), two unintended via-in-SMD-pad occurrences (R29/SW1), six overlength power escape routes and one starved thermal at W_USB_G. No passed mainboard Build or manufacturing release exists. The router rerouted 50 named networks and retained USB_ILIM_MID.
 
-Latest routed top/bottom and schematic overview were inspected. Silkscreen is visibly crowded and unacceptable. Inner-layer viewing failed in the runtime and is not signed off. Physical harness polarity, populated assembly/cable clearance, exposed-pad assembly and decoupling placement review remain open. The CAD board is a mechanical reference, not a released populated PCB.
+The runtime now honors explicit 0.15 mm signal clearances and silkscreen visibility. It still rejects the same-net U1 SYS manual bridge at compile time; that trial was removed. SYS local escape remains absent from the emitted DSN class, and six other power nets remain narrow beyond the declared 2 mm local escape limit. These failures are recorded with concrete reproduction and acceptance checks in the dated routing review.
 
-See the dated interface and routing reviews for source hashes, exact findings and supplier evidence. Do not fabricate this candidate.
+Current top, bottom, schematic and both inner copper layers were visually inspected. The interactive inner-layer renderer still fails, but KiCad CLI PDF export provided a usable review. In1 GND is interrupted by routed channels; geometry review is not a connectivity pass. Physical harness polarity, populated assembly/cable clearance, exposed-pad assembly, decoupling and button-motion checks remain open. The CAD board remains a mechanical reference, not a released populated PCB.
+
+Do not fabricate this candidate. Continue local fanout/trunk support repair, connectivity and ground repair, unintended via-in-pad removal and SW1/J2 silk-edge cleanup before a fresh check.
