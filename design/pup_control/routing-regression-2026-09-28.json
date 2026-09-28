@@ -1,0 +1,280 @@
+{
+  "date": "2026-09-28",
+  "status": "failed_toolchain_acceptance",
+  "manual_trace": {
+    "run": "5a49456f-563f-47ce-8e32-c2465b7d78cb",
+    "preview": "failed",
+    "error": "TSCIRCUIT_ROUTED_COPPER_IN_SOURCE: source produced 1 routed copper element(s) for U1.pin10 -> U1.pin11. Declare connectivity only; routing is generated from the netlist.",
+    "source_delta": "<trace from=\".U1 > .pin10\" to=\".U1 > .pin11\" thickness=\"0.25mm\" pcbStraightLine />",
+    "trial_removed": true,
+    "check_preservation": "not_executed_compile_blocked",
+    "forced_reroute_preservation": "not_executed_compile_blocked"
+  },
+  "power": {
+    "requested_reroute_nets": [
+      "SYS",
+      "USB_LIMITED",
+      "AON_2V8",
+      "BAT",
+      "BOOST_IN",
+      "BOOST_OUT",
+      "RAW_VBUS"
+    ],
+    "dsn_sys_rule": "power_500_250: width500 clearance250 (micrometres)",
+    "declared_sys_escape": {
+      "widthMm": 0.25,
+      "clearanceMm": 0.15,
+      "maxLengthMm": 2,
+      "componentRefs": [
+        "U1"
+      ]
+    },
+    "check": "failed",
+    "run": "95b2616e-d5f3-4fc2-bb2e-028118cec6f7",
+    "escape_violations": [
+      {
+        "message": "AON_2V8 escape routing violates its declaration: minimum 0.25mm, longest narrow route 10.22mm; allowed 0.25mm for at most 2mm.",
+        "details": {
+          "longestEscapeMm": 10.216147090695603,
+          "narrowLengthsMm": {
+            "pcb_trace_routed_62": 10.216147090695603,
+            "pcb_trace_routed_63": 1.0016999999999996,
+            "pcb_trace_routed_64": 1.4833785882603605,
+            "pcb_trace_routed_65": 9.999999999998899e-05,
+            "pcb_trace_routed_66": 1.9449516703936518,
+            "pcb_trace_routed_67": 2.967749385979917,
+            "pcb_trace_routed_68": 1.4224805117319614,
+            "pcb_trace_routed_69": 3.5505422937281548,
+            "pcb_trace_routed_70": 6.48901999552144
+          },
+          "escape": {
+            "widthMm": 0.25,
+            "clearanceMm": 0.15,
+            "maxLengthMm": 2,
+            "componentRefs": [
+              "U3",
+              "U9"
+            ],
+            "rationale": "Verified supplier lands have approximately 0.20–0.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
+          }
+        }
+      },
+      {
+        "message": "BAT escape routing violates its declaration: minimum 0.25mm, longest narrow route 2.98mm; allowed 0.25mm for at most 2mm.",
+        "details": {
+          "longestEscapeMm": 2.9770192435859375,
+          "narrowLengthsMm": {
+            "pcb_trace_routed_38": 0.49990000000000023,
+            "pcb_trace_routed_39": 2.9770192435859375
+          },
+          "escape": {
+            "widthMm": 0.25,
+            "clearanceMm": 0.15,
+            "maxLengthMm": 2,
+            "componentRefs": [
+              "U1",
+              "U8"
+            ],
+            "rationale": "Verified supplier lands have approximately 0.20–0.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
+          }
+        }
+      },
+      {
+        "message": "BOOST_IN escape routing violates its declaration: minimum 0.25mm, longest narrow route 15.84mm; allowed 0.25mm for at most 2mm.",
+        "details": {
+          "longestEscapeMm": 15.838439147712474,
+          "narrowLengthsMm": {
+            "pcb_trace_routed_56": 15.838439147712474,
+            "pcb_trace_routed_57": 1.7274427124746197
+          },
+          "escape": {
+            "widthMm": 0.25,
+            "clearanceMm": 0.15,
+            "maxLengthMm": 2,
+            "componentRefs": [
+              "U2"
+            ],
+            "rationale": "Verified supplier lands have approximately 0.20–0.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
+          }
+        }
+      },
+      {
+        "message": "RAW_VBUS escape routing violates its declaration: minimum 0.2mm, longest narrow route 2.32mm; allowed 0.2mm for at most 2mm.",
+        "details": {
+          "longestEscapeMm": 2.3243555621292717,
+          "narrowLengthsMm": {
+            "pcb_trace_routed_54": 2.3243555621292717,
+            "pcb_trace_routed_55": 0.4000009999999996
+          },
+          "escape": {
+            "widthMm": 0.2,
+            "clearanceMm": 0.15,
+            "maxLengthMm": 2,
+            "componentRefs": [
+              "U14"
+            ],
+            "rationale": "Verified supplier lands have approximately 0.20–0.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
+          }
+        }
+      },
+      {
+        "message": "USB_LIMITED escape routing violates its declaration: minimum 0.2mm, longest narrow route 15.80mm; allowed 0.2mm for at most 2mm.",
+        "details": {
+          "longestEscapeMm": 15.79730975060204,
+          "narrowLengthsMm": {
+            "pcb_trace_routed_6": 4.289737937879545,
+            "pcb_trace_routed_7": 4.437006643853068,
+            "pcb_trace_routed_8": 4.8648432699438136,
+            "pcb_trace_routed_9": 11.902035848913192,
+            "pcb_trace_routed_10": 11.7655344115499,
+            "pcb_trace_routed_11": 15.79730975060204
+          },
+          "escape": {
+            "widthMm": 0.2,
+            "clearanceMm": 0.15,
+            "maxLengthMm": 2,
+            "componentRefs": [
+              "U1",
+              "U14"
+            ],
+            "rationale": "Verified supplier lands have approximately 0.20–0.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
+          }
+        }
+      }
+    ],
+    "resolved_reroute": {
+      "resolved": [
+        {
+          "requested": "SYS",
+          "nets": [
+            "SYS"
+          ]
+        },
+        {
+          "requested": "USB_LIMITED",
+          "nets": [
+            "USB_LIMITED"
+          ]
+        },
+        {
+          "requested": "AON_2V8",
+          "nets": [
+            "AON_2V8"
+          ]
+        },
+        {
+          "requested": "BAT",
+          "nets": [
+            "BAT"
+          ]
+        },
+        {
+          "requested": "BOOST_IN",
+          "nets": [
+            "BOOST_IN"
+          ]
+        },
+        {
+          "requested": "BOOST_OUT",
+          "nets": [
+            "BOOST_OUT"
+          ]
+        },
+        {
+          "requested": "RAW_VBUS",
+          "nets": [
+            "RAW_VBUS"
+          ]
+        }
+      ],
+      "nets": [
+        "AON_2V8",
+        "BAT",
+        "BOOST_IN",
+        "BOOST_OUT",
+        "RAW_VBUS",
+        "SYS",
+        "USB_LIMITED"
+      ]
+    },
+    "reused_copper": {
+      "reusedNets": [
+        "ADC_BAT",
+        "BOOST_ILIM",
+        "FAN_PWM",
+        "ITERM",
+        "MCU_RUN_ALLOW",
+        "Q2_B",
+        "TS_NORMAL",
+        "USB_ABSENT",
+        "USB_ILIM",
+        "USB_ILIM_MID"
+      ],
+      "dropped": [
+        {
+          "net": "BOOST_IN",
+          "reason": "forced_reroute"
+        }
+      ]
+    }
+  },
+  "source_sha256": {
+    "design/pup_control/source/main.tsx": "f6f8d3200336eced8420557529d03f48dbeb300f3b3437719b7276a8dc197e80",
+    "design/pup_control/source/pcb.config.json": "9ec8c2df954e00336c3e5c8a85919400bf669f9ad390990e5406c141bbac581b",
+    "design/pup_control/source/circuit-data.json": "161fae9e7818145e063ef2ace8a3618c762dc35c62257a509a9bb298513ff8b4",
+    "design/pup_control/source/layout.ts": "28b86ff29158da4e9c6a190c57d96eb4c220d545e453a93df774964210cb23b0",
+    "design/pup_control/source/lib/replicator-pcb.ts": "446c7d489653a9e6125a446821c4cda92ebc274c6c96a13ef1e8e8067856993c"
+  },
+  "layout_and_CAD_changed": false,
+  "fabrication_release": false,
+  "results": {
+    "unconnected_findings": 85,
+    "fragmented_ground_pours": 2,
+    "blocking_connectivity_findings": 87,
+    "raw_unconnected_findings": 101,
+    "power_escape_length_violations": 5,
+    "via_in_smd_pad_occurrences": 6,
+    "other_drc_errors": 1,
+    "nonblocking_warnings": 7
+  },
+  "errors": [
+    {
+      "code": "freerouting_unrouted_items",
+      "message": "Freerouting summary: started unrouted=unknown, final unrouted=78, 18 pass(es), score 822.67"
+    },
+    {
+      "code": "tscircuit_escape_rule_exceeded",
+      "message": "AON_2V8 escape routing violates its declaration: minimum 0.25mm, longest narrow route 10.22mm; allowed 0.25mm for at most 2mm."
+    },
+    {
+      "code": "tscircuit_escape_rule_exceeded",
+      "message": "BAT escape routing violates its declaration: minimum 0.25mm, longest narrow route 2.98mm; allowed 0.25mm for at most 2mm."
+    },
+    {
+      "code": "tscircuit_escape_rule_exceeded",
+      "message": "BOOST_IN escape routing violates its declaration: minimum 0.25mm, longest narrow route 15.84mm; allowed 0.25mm for at most 2mm."
+    },
+    {
+      "code": "tscircuit_escape_rule_exceeded",
+      "message": "RAW_VBUS escape routing violates its declaration: minimum 0.2mm, longest narrow route 2.32mm; allowed 0.2mm for at most 2mm."
+    },
+    {
+      "code": "tscircuit_escape_rule_exceeded",
+      "message": "USB_LIMITED escape routing violates its declaration: minimum 0.2mm, longest narrow route 15.80mm; allowed 0.2mm for at most 2mm."
+    },
+    {
+      "code": "tscircuit_undeclared_via_in_pad",
+      "message": "6 via-in-SMD-pad occurrence(s) lack an explicit reviewed process exception."
+    },
+    {
+      "code": "kicad_drc_blocking_violations",
+      "message": "Blocking KiCad DRC: 85 unconnected_items finding(s); sample near (90.7472, 96.1764), involving net TEMP_2V8, at components R20, C26. Found 1 DRC error(s), 7 warning(s) (0 blocking), 0 exclusion(s), and 87 blocking connectivity finding(s) from 101 raw KiCad unconnected finding(s), including 2 fragmented copper pour(s). Exact rescue-failure areas: F.Cu GND region 1 (2.0518 × 3.9494 mm) centered at (88.1953, -104.9938) near R43; F.Cu GND region 3 (3.4284 × 2.518 mm) centered at (105.4696, -105.7095) near R41; F.Cu GND region 4 (1.6103 × 1.7819 mm) centered at (108.7554, -105.3124) near C7."
+    }
+  ],
+  "visual_review": {
+    "outer_layers": "Current routed top and bottom inspected; fixed interface placement and silk appearance retained.",
+    "inner_layers": "Not re-reviewed for this failed routing result. Previous review does not sign off current copper.",
+    "overall": "partial_not_accepted"
+  },
+  "next_action": "Verify that the running compiler/router backend includes the fixes, then rerun the same acceptance cases. Current source manual bridge is still rejected and local power escape/trunk behavior still fails. No further identical rerun is justified."
+}

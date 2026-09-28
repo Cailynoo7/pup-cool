@@ -8,7 +8,13 @@ J2 is the supplier-verified JST S2B-PH-SM4-TB(LF)(SN), bottom (12,2.96) mm, 180 
 
 The user authorized local switch/pushrod adjustment on 2026-09-24. SW1 now reads placement.SW1 at top (3,4.3) mm, 180 degrees. Its original Panasonic EVQP7A01P land pattern is retained. Edge clearance is 0.35000 mm. U13 and U7 moved inward 0.20 mm to preserve placement clearance. The CAD switch face moved to dog-local Y24.4 mm and the pushrod tip to Y24.55 mm, preserving 0.15 mm resting pretravel. All 105 static assembly pairs have zero interference. Exterior and mechanical board envelope remain unchanged. Full pressed travel, possible overtravel and tolerance/return behavior require a prototype.
 
-## Routing and review — 2026-09-25
+## Latest regression — 2026-09-28
+
+The requested toolchain acceptance regression failed. Manual SYS bridge preview 5a49456f-563f-47ce-8e32-c2465b7d78cb still rejects source-owned routed copper; the trial was removed and PCB source is byte-identical to the prior committed design. Check 95b2616e-d5f3-4fc2-bb2e-028118cec6f7 explicitly rerouted SYS, USB_LIMITED, AON_2V8, BAT, BOOST_IN, BOOST_OUT and RAW_VBUS. SYS still exports the 0.50/0.25 mm whole-net class. Five networks still exceed their 2 mm narrow escape length: AON_2V8 10.22 mm, BAT 2.98 mm, BOOST_IN 15.84 mm, RAW_VBUS 2.32 mm and USB_LIMITED 15.80 mm.
+
+Current result has 85 normalized missing connections plus two fragmented pours, six via-in-SMD-pad findings and one other DRC error. Current outer views were inspected; inner copper was not re-reviewed and is not signed off. No geometry or manufacturing rules were changed, and no fabrication release was produced. Verify that the active backend actually includes the fixes before repeating these acceptance cases. The dated regression record contains exact evidence and the checks blocked at compilation.
+
+## Prior routing and review — 2026-09-25
 
 Check 294c866f-d0df-447c-abf7-9a5018922409 completed but failed. Board measurement confirms 36×16×1.6 mm and four copper layers. No placement, mechanical interface or CAD geometry changed in this update.
 
