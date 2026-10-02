@@ -79,7 +79,7 @@
           "U3",
           "U9"
         ],
-        "rationale": "Verified supplier lands have approximately 0.20\u20130.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
+        "rationale": "Verified supplier lands have approximately 0.20–0.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
       }
     },
     "BASE_PERMIT": {
@@ -95,7 +95,7 @@
           "U1",
           "U8"
         ],
-        "rationale": "Verified supplier lands have approximately 0.20\u20130.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
+        "rationale": "Verified supplier lands have approximately 0.20–0.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
       }
     },
     "BAT_MON": {
@@ -120,7 +120,7 @@
         "componentRefs": [
           "U2"
         ],
-        "rationale": "Verified supplier lands have approximately 0.20\u20130.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
+        "rationale": "Verified supplier lands have approximately 0.20–0.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
       }
     },
     "BOOST_OUT": {
@@ -132,7 +132,7 @@
         "componentRefs": [
           "U2"
         ],
-        "rationale": "Verified supplier lands have approximately 0.20\u20130.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
+        "rationale": "Verified supplier lands have approximately 0.20–0.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
       }
     },
     "BQ_ILIM": {
@@ -248,7 +248,7 @@
         "componentRefs": [
           "U14"
         ],
-        "rationale": "Verified supplier lands have approximately 0.20\u20130.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
+        "rationale": "Verified supplier lands have approximately 0.20–0.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
       }
     },
     "RUN_2V8": {
@@ -280,7 +280,7 @@
         "componentRefs": [
           "U2"
         ],
-        "rationale": "Verified supplier lands have approximately 0.20\u20130.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
+        "rationale": "Verified supplier lands have approximately 0.20–0.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
       }
     },
     "SWCLK": {
@@ -298,7 +298,7 @@
         "componentRefs": [
           "U1"
         ],
-        "rationale": "Verified supplier lands have approximately 0.20\u20130.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
+        "rationale": "Verified supplier lands have approximately 0.20–0.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
       }
     },
     "TEMP_2V8": {
@@ -360,7 +360,7 @@
           "U1",
           "U14"
         ],
-        "rationale": "Verified supplier lands have approximately 0.20\u20130.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
+        "rationale": "Verified supplier lands have approximately 0.20–0.23 mm inter-pad gaps, below the 0.25 mm preferred clearance. Local 2 mm fanout at the unchanged 0.15 mm manufacturing floor; trunk nominal and minimum rules retained."
       }
     },
     "UV_OK": {
@@ -672,6 +672,56 @@
         "J2"
       ],
       "populate": true
+    }
+  ],
+  "copperAreas": [
+    {
+      "name": "U1_SYS_PARALLEL_PINS",
+      "net": "SYS",
+      "layer": "bottom",
+      "polygonMm": [
+        [
+          -10.2,
+          -4.65
+        ],
+        [
+          -9.08,
+          -4.65
+        ],
+        [
+          -9.08,
+          -3.79
+        ],
+        [
+          -10.2,
+          -3.79
+        ]
+      ],
+      "rationale": "Join existing U1 OUT1/OUT2 (pins10/11) on SYS without changing net topology or vendor lands. Board-space pad centers (-9.5,-4.467899),(-9.5,-3.968027), width0.850011 height0.2800096 from current compiled supplier footprint. Local solid bridge extends outward; neighboring pins9/12 retain >=0.15 mm clearance. This replaces the unsupported source trace; verify actual fill, connectivity and trunk width in check."
+    },
+    {
+      "name": "U2_INPUT_TO_C22",
+      "net": "BOOST_IN",
+      "layer": "top",
+      "polygonMm": [
+        [
+          -15.05,
+          -1.5
+        ],
+        [
+          -12.55,
+          -1.5
+        ],
+        [
+          -12.55,
+          -0.5
+        ],
+        [
+          -15.05,
+          -0.5
+        ]
+      ],
+      "rationale": "Join U2 VIN pin3 at (-12.701639,-1.250014) to nearby input capacitor C22 pin1 at (-14.34616,-1.05), both BOOST_IN. Board-space geometry from current compiled supplier pads; retains >=0.15 mm to neighboring EN pin2. Local solid supply connection exempts the narrow VIN pad from trunk width selection; preserve 0.50 mm nominal routing and verify filled coverage."
     }
   ]
 }

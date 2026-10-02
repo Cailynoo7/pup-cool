@@ -1,0 +1,496 @@
+{
+  "date": "2026-10-02",
+  "status": "partial_local_copper_area_success_original_acceptance_not_met",
+  "manual_trace": {
+    "run": "96d45341-93be-4423-958c-1f50696ce25d",
+    "result": "rejected_by_current_documented_contract",
+    "message": "Hand-drawn copper in source is not supported and there is no way around this check: declare connectivity only, and Freerouting generates every track from the netlist.",
+    "trial_removed": true
+  },
+  "contract_change": "Current pcb-config reference explicitly states one routed width per net; escape does not restore wider trunks. copperAreas is the supported local power connection mechanism. Absence of prior escape-length error is not proof of prior 2mm acceptance.",
+  "checks": [
+    "bf2085d9-f544-439f-9493-db97f7e6c9a0",
+    "c9344343-5212-4803-b8ad-3e215e136dcb"
+  ],
+  "source_sha256": {
+    "design/pup_control/source/main.tsx": "f6f8d3200336eced8420557529d03f48dbeb300f3b3437719b7276a8dc197e80",
+    "design/pup_control/source/pcb.config.json": "6c64f8f0ba21b97d3763b8ad516d2a73fdc5804fafe040e5e464e659f6d4916a",
+    "design/pup_control/source/circuit-data.json": "161fae9e7818145e063ef2ace8a3618c762dc35c62257a509a9bb298513ff8b4",
+    "design/pup_control/source/layout.ts": "28b86ff29158da4e9c6a190c57d96eb4c220d545e453a93df774964210cb23b0",
+    "design/pup_control/source/lib/replicator-pcb.ts": "0b504b94740b4fd197fa3ba6e03920d24b13dfd35c47d69f88f295de8c137d9e"
+  },
+  "local_connections": [
+    {
+      "name": "U2_INPUT_TO_C22",
+      "net": "BOOST_IN",
+      "layer": "F.Cu",
+      "outlineAreaMm2": 2.5,
+      "filledAreaMm2": 2.434,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "C22",
+          "pad": "1",
+          "xMm": 85.6538,
+          "yMm": 101.05
+        },
+        {
+          "ref": "U2",
+          "pad": "3",
+          "xMm": 87.2984,
+          "yMm": 101.25
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [],
+      "filledShare": 0.974,
+      "lostPads": []
+    },
+    {
+      "name": "U1_SYS_PARALLEL_PINS",
+      "net": "SYS",
+      "layer": "B.Cu",
+      "outlineAreaMm2": 0.9632,
+      "filledAreaMm2": 0.9531,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "U1",
+          "pad": "10",
+          "xMm": 90.5,
+          "yMm": 104.4679
+        },
+        {
+          "ref": "U1",
+          "pad": "11",
+          "xMm": 90.5,
+          "yMm": 103.968
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [],
+      "filledShare": 0.99,
+      "lostPads": []
+    }
+  ],
+  "acceptance": {
+    "SYS": "Local pins10/11 connected in one 99% filled piece; all actual SYS track segments 0.50 mm. Copper area survived second check with SYS forced reroute. This does not mean whole SYS net is fully connected.",
+    "BOOST_IN": "U2 pin3/C22 pin1 joined in one 97.4% filled piece. DSN width now0.50 mm, but no BOOST_IN tracks in final actuals; remaining net is unrouted, so trunk acceptance is unverified.",
+    "other_power_nets": "AON_2V8/BAT/BOOST_OUT actual tracks0.25 mm; RAW_VBUS/USB_LIMITED0.20 mm, not restored to nominal0.50 mm. Overall original power acceptance fails."
+  },
+  "routing_actuals": {
+    "schemaVersion": 1,
+    "generatedAt": "2026-10-02T03:52:05.059Z",
+    "nets": [
+      {
+        "net": "ADC_BAT",
+        "class": "signal",
+        "declaredNominalMm": 0.3,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.3
+        ],
+        "narrowestMm": 0.3,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "AON_2V8",
+        "class": "power",
+        "declaredNominalMm": 0.5,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.25
+        ],
+        "narrowestMm": 0.25,
+        "relaxed": true,
+        "withinProcessFloor": true,
+        "declaredEscape": true
+      },
+      {
+        "net": "BAT",
+        "class": "power",
+        "declaredNominalMm": 0.5,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.25
+        ],
+        "narrowestMm": 0.25,
+        "relaxed": true,
+        "withinProcessFloor": true,
+        "declaredEscape": true
+      },
+      {
+        "net": "BAT_MON",
+        "class": "power",
+        "declaredNominalMm": 0.5,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.3
+        ],
+        "narrowestMm": 0.3,
+        "relaxed": true,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "BOOST_OUT",
+        "class": "power",
+        "declaredNominalMm": 0.5,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.25
+        ],
+        "narrowestMm": 0.25,
+        "relaxed": true,
+        "withinProcessFloor": true,
+        "declaredEscape": true
+      },
+      {
+        "net": "BUTTON",
+        "class": "signal",
+        "declaredNominalMm": 0.3,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.3
+        ],
+        "narrowestMm": 0.3,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "CLK",
+        "class": "signal",
+        "declaredNominalMm": 0.25,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.25
+        ],
+        "narrowestMm": 0.25,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "HOT_REF",
+        "class": "signal",
+        "declaredNominalMm": 0.3,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.3
+        ],
+        "narrowestMm": 0.3,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "ISET",
+        "class": "signal",
+        "declaredNominalMm": 0.25,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.25
+        ],
+        "narrowestMm": 0.25,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "ITERM",
+        "class": "signal",
+        "declaredNominalMm": 0.25,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.25
+        ],
+        "narrowestMm": 0.25,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "MCU_RUN_ALLOW",
+        "class": "signal",
+        "declaredNominalMm": 0.25,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.25
+        ],
+        "narrowestMm": 0.25,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "Q2_B",
+        "class": "signal",
+        "declaredNominalMm": 0.3,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.3
+        ],
+        "narrowestMm": 0.3,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "RAW_VBUS",
+        "class": "power",
+        "declaredNominalMm": 0.5,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.2
+        ],
+        "narrowestMm": 0.2,
+        "relaxed": true,
+        "withinProcessFloor": true,
+        "declaredEscape": true
+      },
+      {
+        "net": "RUN_2V8",
+        "class": "power",
+        "declaredNominalMm": 0.5,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.3
+        ],
+        "narrowestMm": 0.3,
+        "relaxed": true,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "RUN_Q",
+        "class": "signal",
+        "declaredNominalMm": 0.25,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.25
+        ],
+        "narrowestMm": 0.25,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "SW",
+        "class": "power",
+        "declaredNominalMm": 0.5,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.25
+        ],
+        "narrowestMm": 0.25,
+        "relaxed": true,
+        "withinProcessFloor": true,
+        "declaredEscape": true
+      },
+      {
+        "net": "SYS",
+        "class": "power",
+        "declaredNominalMm": 0.5,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.5
+        ],
+        "narrowestMm": 0.5,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": true
+      },
+      {
+        "net": "TEMP_2V8",
+        "class": "power",
+        "declaredNominalMm": 0.5,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.3
+        ],
+        "narrowestMm": 0.3,
+        "relaxed": true,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "TEMP_OK",
+        "class": "signal",
+        "declaredNominalMm": 0.3,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.3
+        ],
+        "narrowestMm": 0.3,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "TEMP_RESET_N",
+        "class": "signal",
+        "declaredNominalMm": 0.3,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.3
+        ],
+        "narrowestMm": 0.3,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "TEMP_SENSE",
+        "class": "signal",
+        "declaredNominalMm": 0.3,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.3
+        ],
+        "narrowestMm": 0.3,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "TMR",
+        "class": "signal",
+        "declaredNominalMm": 0.25,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.25
+        ],
+        "narrowestMm": 0.25,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "TS",
+        "class": "signal",
+        "declaredNominalMm": 0.25,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.25
+        ],
+        "narrowestMm": 0.25,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "TS_NORMAL",
+        "class": "signal",
+        "declaredNominalMm": 0.3,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.3
+        ],
+        "narrowestMm": 0.3,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "USB_ABSENT",
+        "class": "signal",
+        "declaredNominalMm": 0.3,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.3
+        ],
+        "narrowestMm": 0.3,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "USB_ILIM_MID",
+        "class": "signal",
+        "declaredNominalMm": 0.3,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.3
+        ],
+        "narrowestMm": 0.3,
+        "relaxed": false,
+        "withinProcessFloor": true,
+        "declaredEscape": false
+      },
+      {
+        "net": "USB_LIMITED",
+        "class": "power",
+        "declaredNominalMm": 0.5,
+        "declaredMinimumMm": 0.25,
+        "actualWidthsMm": [
+          0.2
+        ],
+        "narrowestMm": 0.2,
+        "relaxed": true,
+        "withinProcessFloor": true,
+        "declaredEscape": true
+      }
+    ],
+    "vias": {
+      "declaredDiameterMm": 0.6,
+      "declaredDrillMm": 0.3,
+      "actual": [
+        {
+          "count": 37,
+          "diameterMm": 0.6,
+          "drillMm": 0.3
+        }
+      ],
+      "matchesDeclared": true
+    },
+    "processFloorMm": 0.2
+  },
+  "results": {
+    "unconnected_findings": 90,
+    "fragmented_pours": 2,
+    "blocking_connectivity_findings": 92,
+    "raw_unconnected_findings": 103,
+    "via_in_smd_pad_occurrences": 2,
+    "other_drc_errors": 0,
+    "nonblocking_warnings": 7,
+    "old_escape_length_gate": "no longer emitted; not an acceptance pass"
+  },
+  "errors": [
+    {
+      "code": "freerouting_unrouted_items",
+      "message": "Freerouting summary: started unrouted=unknown, final unrouted=81, 21 pass(es), score 771.82"
+    },
+    {
+      "code": "tscircuit_undeclared_via_in_pad",
+      "message": "2 via-in-SMD-pad occurrence(s) lack an explicit reviewed process exception."
+    },
+    {
+      "code": "kicad_drc_blocking_violations",
+      "message": "Blocking KiCad DRC: 90 unconnected_items finding(s); sample near (92.3822, 98.8376), involving net TEMP_2V8, at component C26. Found 0 DRC error(s), 7 warning(s) (0 blocking), 0 exclusion(s), and 92 blocking connectivity finding(s) from 103 raw KiCad unconnected finding(s), including 2 fragmented copper pour(s). Exact rescue-failure areas: F.Cu GND region 4 (3.0002 × 3.528 mm) centered at (96.0989, -102.6383) near C26; F.Cu GND region 5 (5.634 × 5.7243 mm) centered at (109.4526, -100.7786) near C34; F.Cu GND region 6 (1.0358 × 2.5672 mm) centered at (112.71, -100.1319) near R9."
+    }
+  ],
+  "visual_review": {
+    "status": "reviewed_not_accepted",
+    "scope": "Current all-four-copper-layer KiCad PDF and schematic; first-check outer render comparison",
+    "findings": "Local SYS and input copper bridges remain; overall routing and ground connectivity incomplete. In1 has signal channels interrupting the plane; schematic grouping unchanged.",
+    "viewer_failure": "pcb.view focused routed render still fails design sandbox resolution; KiCad CLI PDF fallback used."
+  },
+  "source_migration": "pcb.run refreshed helper keepout props with allowPlacements:true; no physical placements were changed.",
+  "unchanged": [
+    "board outline36x16mm",
+    "thickness1.6mm",
+    "component placement",
+    "electrical topology",
+    "BOM",
+    "CAD"
+  ],
+  "next_work": [
+    "Apply evidenced copper-area/nearby-capacitor layout to remaining power pins; do not treat full-net narrowing as a passed local escape.",
+    "Complete BOOST_IN remaining connections and check all power actual widths.",
+    "Repair disconnected nets and GND pours, unintended via-in-pad and silk-edge warnings."
+  ],
+  "release": null
+}
