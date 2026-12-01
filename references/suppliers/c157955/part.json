@@ -1,0 +1,90 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T08:04:15.772Z",
+  "lcsc_code": "C157955",
+  "manufacturer": "JST",
+  "manufacturer_part_number": "PHR-2",
+  "description": "Connector Housing 2 Position 2mm Pitch Single Row PH Series PA66 -25°C~+85°C",
+  "category": "胶壳(线对板/线对线)",
+  "package": "P=2mm",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Pitch": "2mm",
+    "Flame Retardant Rating": "UL94V-0",
+    "Number of Rows": "1",
+    "With Wings": "Without Fins",
+    "Operating Temperature": "-25°C~+85°C",
+    "Reference Series": "PH",
+    "Holes Structure": "1x2P",
+    "Color": "White",
+    "Plastic Material": "PA66",
+    "Number of PINs Per Row": "2",
+    "With Locker": "Non-Latching"
+  },
+  "lcsc_stock": 3138,
+  "price_breaks": [
+    {
+      "quantity": 50,
+      "unitPrice": 0.0874,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0701,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0605,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0547,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 25000,
+      "unitPrice": 0.0497,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.047,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0145,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0117,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0101,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0091,
+      "currency": "USD"
+    },
+    {
+      "quantity": 25000,
+      "unitPrice": 0.0083,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0078,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/169303.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6c6fce4367275d84ec6a99bf09f1250f.pdf?productCode=C157955",
+  "datasheet_file": "references/suppliers/c157955/c157955-datasheet.pdf"
+}

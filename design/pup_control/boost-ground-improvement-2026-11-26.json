@@ -1,0 +1,1093 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-26",
+  "design": "pup_control",
+  "scope": "Screen and implement additive local ground-return improvements forU2/C22/C24 while preserving true pin attributes,connected copper,exterior,outline and interfaces; no STEP.",
+  "result": "additive_local_ground_improvements_implemented_and_geometrically_checked_not_production_qualified",
+  "baseline_run_id": "8a9278e7-b2dc-49f9-a175-022265840daa",
+  "final_run_id": "30b3236f-df80-4477-a9d6-84935ea9a830",
+  "evidence_basis": {
+    "previous_review": "design/pup_control/fullspeed-power-return-review-2026-11-26.json",
+    "datasheet": {
+      "id": "boost",
+      "path": "references/suppliers/c919459/c919459-datasheet.pdf",
+      "sha256": "3584f283b8c8ce7f495b9c969083fcc9fd37f3f0f7c041d022994d2d86f59f6b",
+      "url": "https://www.ti.com/cn/lit/ds/symlink/tps61023.pdf",
+      "physical_pages": [
+        5,
+        6,
+        14,
+        15,
+        16,
+        19,
+        20
+      ],
+      "finding": "5V typical efficiency curves are not guaranteed minima. GND, VIN and output caps must form a short local high-frequency loop over a ground plane. 4..1000uF effective output cap;10uF input generally sufficient. Normal design junction limit125C; 3.7A typical valley current is not a guaranteed maximum peak."
+    },
+    "interpretation": "TPS61023 local capacitors should be near both power and ground pins with a short switching return. These additive changes improve available return topology under the copper-preservation constraint; unchanged capacitor locations prevent a claim of an ideal local high-frequency layout."
+  },
+  "screening": {
+    "approach": "Read-only screening against the exact filled copper components, all6-layer tracks/vias, actual pad/paste bounds on both faces, source non-GND areas,drill-edge gaps and notchedoutline. Initial circular envelopes for rotated pads were refined usingpcb.measure actual physical bounds. No rule changes or via-in-pad exceptions.",
+    "targets_initial": [
+      {
+        "target": "U2-4",
+        "near_candidate_count": 0
+      },
+      {
+        "target": "C22-2",
+        "near_candidate_count": 0
+      },
+      {
+        "target": "C24-2",
+        "near_candidate_count": 0
+      }
+    ],
+    "targets_refined": [
+      {
+        "target": "U2-4",
+        "near_candidate_count": 0
+      },
+      {
+        "target": "C22-2",
+        "near_candidate_count": 0
+      },
+      {
+        "target": "C24-2",
+        "near_candidate_count": 0
+      }
+    ],
+    "parallel_candidates": [
+      {
+        "target": "U2-4",
+        "candidate_count": 0,
+        "nearest_candidates": []
+      },
+      {
+        "target": "C22-2",
+        "candidate_count": 12,
+        "nearest_candidates": [
+          {
+            "xMm": -8.0,
+            "yMm": 3.25,
+            "diameterMm": 0.35,
+            "drillMm": 0.2,
+            "minimum_other_net_track_clearance_mm": 0.2204,
+            "track_blocker": [
+              "CE",
+              "In3.Cu"
+            ],
+            "minimum_other_net_pad_clearance_mm": 0.5,
+            "pad_blocker": "Q2",
+            "minimum_paste_clearance_mm": 0.5,
+            "paste_neighbour": "Q2",
+            "minimum_drill_edge_gap_mm": 0.2525,
+            "minimum_other_via_clearance_mm": 0.6699,
+            "minimum_source_area_clearance_mm": 4.575,
+            "minimum_filled_other_zone_clearance_mm": 4.575,
+            "ground_zone_membership": [
+              [
+                13,
+                "F.Cu"
+              ],
+              [
+                32,
+                "B.Cu"
+              ],
+              [
+                51,
+                "In1.Cu"
+              ],
+              [
+                62,
+                "In4.Cu"
+              ]
+            ],
+            "distance_to_target_pad_center_mm": 1.7263
+          },
+          {
+            "xMm": -8.0,
+            "yMm": 3.15,
+            "diameterMm": 0.35,
+            "drillMm": 0.2,
+            "minimum_other_net_track_clearance_mm": 0.2911,
+            "track_blocker": [
+              "CE",
+              "In3.Cu"
+            ],
+            "minimum_other_net_pad_clearance_mm": 0.4,
+            "pad_blocker": "Q2",
+            "minimum_paste_clearance_mm": 0.4,
+            "paste_neighbour": "Q2",
+            "minimum_drill_edge_gap_mm": 0.2525,
+            "minimum_other_via_clearance_mm": 0.7699,
+            "minimum_source_area_clearance_mm": 4.475,
+            "minimum_filled_other_zone_clearance_mm": 4.475,
+            "ground_zone_membership": [
+              [
+                13,
+                "F.Cu"
+              ],
+              [
+                32,
+                "B.Cu"
+              ],
+              [
+                51,
+                "In1.Cu"
+              ],
+              [
+                62,
+                "In4.Cu"
+              ]
+            ],
+            "distance_to_target_pad_center_mm": 1.7464
+          }
+        ]
+      },
+      {
+        "target": "C24-2",
+        "candidate_count": 2,
+        "nearest_candidates": [
+          {
+            "xMm": -8.45,
+            "yMm": -7.5,
+            "diameterMm": 0.35,
+            "drillMm": 0.2,
+            "minimum_other_net_track_clearance_mm": 0.2304,
+            "track_blocker": [
+              "BQ_ILIM",
+              "B.Cu"
+            ],
+            "minimum_other_net_pad_clearance_mm": 0.45,
+            "pad_blocker": "R43",
+            "minimum_paste_clearance_mm": 0.05,
+            "paste_neighbour": "R43",
+            "minimum_drill_edge_gap_mm": 1.3288,
+            "minimum_other_via_clearance_mm": 1.3066,
+            "minimum_source_area_clearance_mm": 1.368,
+            "minimum_filled_other_zone_clearance_mm": 1.4085,
+            "ground_zone_membership": [
+              [
+                3,
+                "F.Cu"
+              ],
+              [
+                21,
+                "B.Cu"
+              ],
+              [
+                47,
+                "In1.Cu"
+              ],
+              [
+                58,
+                "In4.Cu"
+              ]
+            ],
+            "distance_to_target_pad_center_mm": 2.1471
+          },
+          {
+            "xMm": -12.15,
+            "yMm": -5.3,
+            "diameterMm": 0.35,
+            "drillMm": 0.2,
+            "minimum_other_net_track_clearance_mm": 0.2909,
+            "track_blocker": [
+              "BOOST_OUT",
+              "F.Cu"
+            ],
+            "minimum_other_net_pad_clearance_mm": 0.9184,
+            "pad_blocker": "C24",
+            "minimum_paste_clearance_mm": 0.9184,
+            "paste_neighbour": "C24",
+            "minimum_drill_edge_gap_mm": 0.2885,
+            "minimum_other_via_clearance_mm": 0.3659,
+            "minimum_source_area_clearance_mm": 0.9234,
+            "minimum_filled_other_zone_clearance_mm": 0.9234,
+            "ground_zone_membership": [
+              [
+                3,
+                "F.Cu"
+              ],
+              [
+                19,
+                "B.Cu"
+              ],
+              [
+                47,
+                "In1.Cu"
+              ],
+              [
+                57,
+                "In4.Cu"
+              ]
+            ],
+            "distance_to_target_pad_center_mm": 2.1633
+          }
+        ]
+      }
+    ],
+    "declined_options": [
+      "No safe nearer through-via was found by the sampled screens aroundU2/C22/C24. This is a screening result, not a proof that every possible coordinate is impossible.",
+      "Do not move existing routed pads,cut preserved copper,drill into SMD paste,alter the plane-layer allocation or shrink clearances to force a near via.",
+      "Unneeded parallelC22 vias were not added; use its existing0.6/0.3mm return as the endpoint of a new direct bridge instead."
+    ],
+    "via_screen": {
+      "xMm": -12.15,
+      "yMm": -5.3,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "minimum_other_net_track_clearance_mm": 0.2909,
+      "track_blocker": [
+        "BOOST_OUT",
+        "F.Cu"
+      ],
+      "minimum_other_net_pad_clearance_mm": 0.9184,
+      "pad_blocker": "C24",
+      "minimum_paste_clearance_mm": 0.9184,
+      "paste_neighbour": "C24",
+      "minimum_drill_edge_gap_mm": 0.2885,
+      "minimum_other_via_clearance_mm": 0.3659,
+      "minimum_source_area_clearance_mm": 0.9234,
+      "minimum_filled_other_zone_clearance_mm": 0.9234,
+      "ground_zone_membership": [
+        [
+          3,
+          "F.Cu"
+        ],
+        [
+          18,
+          "B.Cu"
+        ],
+        [
+          47,
+          "In1.Cu"
+        ],
+        [
+          57,
+          "In4.Cu"
+        ]
+      ]
+    },
+    "bridge_screen": [
+      {
+        "from": [
+          -11.6,
+          0.2
+        ],
+        "to": [
+          -11.2,
+          0.2
+        ],
+        "width_mm": 0.5,
+        "minimum_other_track_gap_mm": 1.1500000000000028,
+        "track_neighbour": "RAW_VBUS",
+        "minimum_other_through_copper_gap_mm": 1.3853653995809745,
+        "through_neighbour": "Q2_B",
+        "minimum_outline_gap_mm": 0.3500000000000001
+      },
+      {
+        "from": [
+          -11.2,
+          0.2
+        ],
+        "to": [
+          -8.5,
+          2.9
+        ],
+        "width_mm": 0.5,
+        "minimum_other_track_gap_mm": 1.1500000000000028,
+        "track_neighbour": "RAW_VBUS",
+        "minimum_other_through_copper_gap_mm": 0.4673687578574188,
+        "through_neighbour": "Q2_B",
+        "minimum_outline_gap_mm": 0.3863961030678933
+      },
+      {
+        "from": [
+          -8.5,
+          2.9
+        ],
+        "to": [
+          -8.5,
+          3.2
+        ],
+        "width_mm": 0.5,
+        "minimum_other_track_gap_mm": 2.0999999999999943,
+        "track_neighbour": "SYS",
+        "minimum_other_through_copper_gap_mm": 0.751345476465143,
+        "through_neighbour": "TEMP_SENSE",
+        "minimum_outline_gap_mm": 2.75
+      }
+    ],
+    "bridge_geometry_authoring": "The documented source traces contract was used after explicit polygon/segment clearance screening. pcb.trace was unavailable in this session; no runtime code was read or altered."
+  },
+  "implemented": {
+    "source_file": "design/pup_control/source/pcb.config.json",
+    "new_trace_declaration": {
+      "name": "BOOST_U2_C22_INNER2_GROUND_BRIDGE_20261126",
+      "net": "GND",
+      "layer": "inner2",
+      "widthMm": 0.5,
+      "points": [
+        "C14_LOCALIZED_GND_BRIDGE_20261108",
+        [
+          -11.2,
+          0.2
+        ],
+        [
+          -8.5,
+          2.9
+        ],
+        "GND_RETURN_Q2_pin2"
+      ],
+      "rationale": "Targeted additional GND return between existing via(-11.6,0.2) in the exact top U2-ground copper piece and existing via(-8.5,3.2) in the exact top C22-ground piece. Both existing vias and every previous track remain. Current In2.Cu has a clear local corridor; the proposed0.50mm bridge has >=0.20mm other-net copper clearance and >=0.30mm true notched-outline clearance across every leg, checked against the filled board4794ff67. The offset at(-11.2,0.2) avoids the re-entrant edge corner. No plane-layer, ground-pour, netlist, pin, placement, width floor or exception changes. Final fill/DRC and retained-copper audit must confirm a new direct return between the two actual via barrels. This adds a ground path, not a claim that capacitor placement or high-frequency performance is qualified."
+    },
+    "new_via_declaration": {
+      "name": "BOOST_C24_PARALLEL_GND_RETURN_20261126",
+      "net": "GND",
+      "xMm": -12.15,
+      "yMm": -5.3,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Additional parallel return beside the retained C24 ground copper and existing0.60/0.30mm via at(-11.95,-5.8); original vias remain. Screened against actual top/bottom pads,all6-layer copper,drills and source areas of check79d1bd59. The site is within the same exact F.Cu ground piece as C24-2 and shared In4 GND with the U2 existing return. Other-net track clearance>=0.290mm,paste separation>=0.918mm,and drill-edge gap>=0.288mm; source-area clear. Keep existing0.35/0.20mm manufacturing geometry; no via-in-pad or rule exception. This adds a second vertical ground connection near the existing return, not a shorter capacitor placement or an independently qualified high-frequency loop. Final DRC, actualGNDidentity,via count and old-copper preservation must verify."
+    },
+    "actual_added_copper": [
+      [
+        "via",
+        87.85,
+        105.3,
+        0.35,
+        0.2
+      ],
+      [
+        "track",
+        "In2.Cu",
+        0.5,
+        [
+          91.5,
+          96.8
+        ],
+        [
+          91.5,
+          97.1
+        ]
+      ],
+      [
+        "track",
+        "In2.Cu",
+        0.5,
+        [
+          88.4,
+          99.8
+        ],
+        [
+          88.8,
+          99.8
+        ]
+      ],
+      [
+        "track",
+        "In2.Cu",
+        0.5,
+        [
+          88.8,
+          99.8
+        ],
+        [
+          91.5,
+          97.1
+        ]
+      ]
+    ],
+    "ground_measurement": {
+      "layers": [
+        "In2.Cu"
+      ],
+      "lengthMm": 4.518,
+      "net": "GND",
+      "vias": 35,
+      "widthsMm": [
+        0.5
+      ]
+    },
+    "physical_effect": [
+      "A0.50mm-wide,4.518mm-long GND bridge onIn2.Cu directly joins the existing U2-ground-piece via(-11.6,0.2) to the existing C22-ground-piece via(-8.5,3.2). It uses3 track segments, clears the re-entrant board edge, and leaves every old segment in place.",
+      "One0.35/0.20mm GND via at(-12.15,-5.3) adds a parallel connection from the exact C24 top-ground piece into the inner ground copper shared with the existing U2 return. Original C24 vias remain.",
+      "No component moved, no electrical endpoint changed, no new component or interface was introduced."
+    ],
+    "limitations": [
+      "New via is not closer toC24 than every old via; this is a parallel return, not a shorter component separation.",
+      "U2 nearest ground-via distance and U2/C22/C24 pad separations remain unchanged. No quantified HF impedance,EMI,ripple,startup or thermal improvement is claimed without measurement.",
+      "The newIn2 ground strap is a discrete trace, not a new continuous ground plane."
+    ]
+  },
+  "filled_ground_membership": {
+    "U2.GND": [
+      {
+        "index": 10,
+        "layer": "F.Cu",
+        "bounds_board_mm": [
+          -12.191900000000004,
+          -9.145833999999994,
+          -3.694500000000005,
+          0.4994999999999976
+        ]
+      },
+      {
+        "index": 35,
+        "layer": "B.Cu",
+        "bounds_board_mm": [
+          -14.2864,
+          -9.228752,
+          -4.5946639999999945,
+          -1.0237999999999943
+        ]
+      },
+      {
+        "index": 52,
+        "layer": "In1.Cu",
+        "bounds_board_mm": [
+          -14.473500000000001,
+          -10.420900000000003,
+          -4.670590000000004,
+          -0.40289699999999584
+        ]
+      }
+    ],
+    "C22.GND": [
+      {
+        "index": 14,
+        "layer": "F.Cu",
+        "bounds_board_mm": [
+          -11.1995,
+          -1.5803999999999974,
+          0.6095969999999937,
+          7.6995000000000005
+        ]
+      },
+      {
+        "index": 51,
+        "layer": "In1.Cu",
+        "bounds_board_mm": [
+          -9.769900000000007,
+          17.6995,
+          -7.6995000000000005,
+          7.6995000000000005
+        ]
+      }
+    ],
+    "C24.GND": [
+      {
+        "index": 4,
+        "layer": "F.Cu",
+        "bounds_board_mm": [
+          -12.754666999999998,
+          -4.460781999999995,
+          -7.6995000000000005,
+          -4.823800000000006
+        ]
+      },
+      {
+        "index": 25,
+        "layer": "B.Cu",
+        "bounds_board_mm": [
+          -11.132416000000006,
+          -9.097950999999995,
+          -7.6995000000000005,
+          -4.884600000000006
+        ]
+      },
+      {
+        "index": 47,
+        "layer": "In1.Cu",
+        "bounds_board_mm": [
+          -17.6995,
+          -1.8100629999999995,
+          -7.6995000000000005,
+          0.4994999999999976
+        ]
+      }
+    ],
+    "U2_existing_via": [
+      {
+        "index": 10,
+        "layer": "F.Cu",
+        "bounds_board_mm": [
+          -12.191900000000004,
+          -9.145833999999994,
+          -3.694500000000005,
+          0.4994999999999976
+        ]
+      },
+      {
+        "index": 38,
+        "layer": "B.Cu",
+        "bounds_board_mm": [
+          -12.469616000000002,
+          -8.700500000000005,
+          -0.9019729999999981,
+          0.7884009999999932
+        ]
+      },
+      {
+        "index": 53,
+        "layer": "In1.Cu",
+        "bounds_board_mm": [
+          -14.024969999999996,
+          -11.115200000000002,
+          -0.666799999999995,
+          0.6186029999999931
+        ]
+      },
+      {
+        "index": 57,
+        "layer": "In4.Cu",
+        "bounds_board_mm": [
+          -17.6995,
+          -11.150499999999994,
+          -7.6995000000000005,
+          0.5833030000000008
+        ]
+      }
+    ],
+    "C22_existing_via": [
+      {
+        "index": 14,
+        "layer": "F.Cu",
+        "bounds_board_mm": [
+          -11.1995,
+          -1.5803999999999974,
+          0.6095969999999937,
+          7.6995000000000005
+        ]
+      },
+      {
+        "index": 37,
+        "layer": "B.Cu",
+        "bounds_board_mm": [
+          -9.711324000000005,
+          -3.4076100000000054,
+          -2.3245000000000005,
+          7.6995000000000005
+        ]
+      },
+      {
+        "index": 51,
+        "layer": "In1.Cu",
+        "bounds_board_mm": [
+          -9.769900000000007,
+          17.6995,
+          -7.6995000000000005,
+          7.6995000000000005
+        ]
+      },
+      {
+        "index": 62,
+        "layer": "In4.Cu",
+        "bounds_board_mm": [
+          -9.649500000000003,
+          17.6995,
+          -7.6995000000000005,
+          7.6995000000000005
+        ]
+      }
+    ],
+    "C24_new_via": [
+      {
+        "index": 4,
+        "layer": "F.Cu",
+        "bounds_board_mm": [
+          -12.754666999999998,
+          -4.460781999999995,
+          -7.6995000000000005,
+          -4.823800000000006
+        ]
+      },
+      {
+        "index": 24,
+        "layer": "B.Cu",
+        "bounds_board_mm": [
+          -13.719335000000001,
+          -11.475499999999997,
+          -7.6995000000000005,
+          -5.006276999999997
+        ]
+      },
+      {
+        "index": 47,
+        "layer": "In1.Cu",
+        "bounds_board_mm": [
+          -17.6995,
+          -1.8100629999999995,
+          -7.6995000000000005,
+          0.4994999999999976
+        ]
+      },
+      {
+        "index": 57,
+        "layer": "In4.Cu",
+        "bounds_board_mm": [
+          -17.6995,
+          -11.150499999999994,
+          -7.6995000000000005,
+          0.5833030000000008
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "role": "retained_inner2_bridge",
+      "run_id": "79d1bd59-70cc-4df6-aa9c-beac89fa07f5",
+      "open": {},
+      "drc": {
+        "errors": 0,
+        "warnings": 16
+      }
+    },
+    {
+      "role": "final",
+      "run_id": "30b3236f-df80-4477-a9d6-84935ea9a830",
+      "open": {},
+      "drc": {
+        "errors": 0,
+        "warnings": 16
+      }
+    }
+  ],
+  "final_validation": {
+    "profile": "check",
+    "status": "blocked",
+    "open_connections": 0,
+    "explicit_copper_fragmentation_diagnostics": 0,
+    "geometric_drc": {
+      "errors": 0,
+      "warnings": 16
+    },
+    "part_pin_conflicts": 8,
+    "native_non_part_pin_erc": {
+      "exitCode": 5,
+      "errorCount": 0,
+      "warningCount": 5,
+      "exclusionCount": 0
+    },
+    "router_summary": {
+      "startedUnroutedCount": 17,
+      "durationSeconds": 1.32,
+      "finalScore": 982.55,
+      "passCount": 2,
+      "finalUnroutedCount": 17,
+      "peakHeapMb": 224.11
+    },
+    "blocking_diagnostic_codes": [
+      "freerouting_unrouted_items",
+      "freerouting_unrouted_nets",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin"
+    ],
+    "interpretation": "Physical local improvements have no connectivity/geometric DRC regression. Overallcheck stillblocked by the existing8pin-model conflicts and17-item intermediate routing report contradicting final0opens. No gate waived; this is not a passed fabrication release."
+  },
+  "preservation": {
+    "prior_tracks": 815,
+    "prior_vias": 152,
+    "all_prior_967_track_via_items_retained": true,
+    "lost_track_via_items": {},
+    "new_track_count": 3,
+    "new_via_count": 1,
+    "final_tracks": 818,
+    "final_vias": 153,
+    "net_membership_unchanged": true,
+    "true_pin_attributes_unchanged": true,
+    "main_tsx_layout_and_component_data_unchanged": true,
+    "fixed_interface_count": 15,
+    "fixed_interface_actual_pad_geometry_unchanged": true,
+    "all_other_config_fields_unchanged": true,
+    "all_existing_trace_and_via_declarations_unchanged": true,
+    "CAD_assembly_and_existing_manufacturing_files_hash_unchanged": true,
+    "source_sha256": {
+      "design/pup_control/source/main.tsx": "487094a27ad0d653a97b6a397ee97c921404062a485093c94a32a7bbdc2e919a",
+      "design/pup_control/source/layout.ts": "77edb2a8d47c5d627b8002dd28d3776079db2a88d04e6689aebe626218f9d0b9",
+      "design/pup_control/source/circuit-data.json": "a2eaad5d6cecfc3d7ec20688c63f5de840704f90d0bdde111603eb3dac402ffa",
+      "design/pup_control/source/electrical-pins.json": "a841407cff3c39c61dfac5f0ea16bde6edd2974886ce85cb606959230439d342",
+      "design/pup_control/source/pcb.config.json": "743fa0c574c67ea79d00f49e0a6218444a15dfca939af5d88e0983cd02b393df"
+    },
+    "note": "Generated fill recomputed; no claim that filled-polygon vertex ordering/coordinates remain byte-identical."
+  },
+  "board": {
+    "copperLayerCount": 6,
+    "finishedThicknessMm": 1.6,
+    "footprintCount": 108,
+    "heightMm": 16,
+    "outlineMeasurement": "edge-cuts-centerline",
+    "renderBounds": {
+      "heightMm": 16.1,
+      "widthMm": 36.1
+    },
+    "widthMm": 36
+  },
+  "visual_review": {
+    "status": "performed_for_local_change_and_all6copperlayers",
+    "views": [
+      {
+        "view": "bridge",
+        "tool": "pcb.view",
+        "ok": true,
+        "designId": "pup_control",
+        "renderId": "1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc",
+        "source": "routed",
+        "freshness": "current",
+        "sourceSha256": "1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc",
+        "side": "top",
+        "viewpoint": "from_top",
+        "layers": [
+          "In2.Cu"
+        ],
+        "focusRefs": [
+          "U2",
+          "C22"
+        ],
+        "regionMm": {
+          "x": 82.89587116666667,
+          "y": -105.01870975,
+          "width": 14.083272666666673,
+          "height": 10.562454500000005
+        },
+        "imagePath": ".work/cache/visual-observations/pcb/643370c0-77b5-4519-82fb-e945a7d58ef7/top.png",
+        "warnings": [],
+        "viewSpec": {
+          "schemaVersion": 1,
+          "designId": "pup_control",
+          "source": "routed",
+          "sourceSvgPath": ".work/cache/visual-observations/pcb/643370c0-77b5-4519-82fb-e945a7d58ef7/top.svg",
+          "sourceSnapshotPath": ".work/cache/visual-observations/pcb/643370c0-77b5-4519-82fb-e945a7d58ef7/board-1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc.kicad_pcb",
+          "side": "top",
+          "layers": [
+            "In2.Cu"
+          ],
+          "focus": {
+            "refs": [
+              "U2",
+              "C22"
+            ],
+            "regionMm": {
+              "x": 82.89587116666667,
+              "y": -105.01870975,
+              "width": 14.083272666666673,
+              "height": 10.562454500000005
+            }
+          },
+          "zoom": {
+            "mode": "focus-fit"
+          }
+        }
+      },
+      {
+        "view": "C24top",
+        "tool": "pcb.view",
+        "ok": true,
+        "designId": "pup_control",
+        "renderId": "1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc",
+        "source": "routed",
+        "freshness": "current",
+        "sourceSha256": "1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc",
+        "side": "top",
+        "viewpoint": "from_top",
+        "layers": [
+          "F.Cu",
+          "F.SilkS",
+          "Edge.Cuts"
+        ],
+        "focusRefs": [
+          "U2",
+          "C24",
+          "C30"
+        ],
+        "regionMm": {
+          "x": 83.68482583333332,
+          "y": -108.262,
+          "width": 11.405333333333354,
+          "height": 8.554000000000016
+        },
+        "imagePath": ".work/cache/visual-observations/pcb/fa30708f-eed9-4612-8f2c-719b54175ce5/top.png",
+        "warnings": [],
+        "viewSpec": {
+          "schemaVersion": 1,
+          "designId": "pup_control",
+          "source": "routed",
+          "sourceSvgPath": ".work/cache/visual-observations/pcb/fa30708f-eed9-4612-8f2c-719b54175ce5/top.svg",
+          "sourceSnapshotPath": ".work/cache/visual-observations/pcb/fa30708f-eed9-4612-8f2c-719b54175ce5/board-1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc.kicad_pcb",
+          "side": "top",
+          "layers": [
+            "F.Cu",
+            "F.SilkS",
+            "Edge.Cuts"
+          ],
+          "focus": {
+            "refs": [
+              "U2",
+              "C24",
+              "C30"
+            ],
+            "regionMm": {
+              "x": 83.68482583333332,
+              "y": -108.262,
+              "width": 11.405333333333354,
+              "height": 8.554000000000016
+            }
+          },
+          "zoom": {
+            "mode": "focus-fit"
+          }
+        }
+      },
+      {
+        "view": "C24bottom",
+        "tool": "pcb.view",
+        "ok": true,
+        "designId": "pup_control",
+        "renderId": "1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc",
+        "source": "routed",
+        "freshness": "current",
+        "sourceSha256": "1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc",
+        "side": "bottom",
+        "viewpoint": "from_bottom",
+        "layers": [
+          "B.Cu",
+          "B.SilkS",
+          "Edge.Cuts"
+        ],
+        "focusRefs": [
+          "U2",
+          "C24",
+          "C30"
+        ],
+        "regionMm": {
+          "x": 83.68482583333332,
+          "y": -108.262,
+          "width": 11.405333333333354,
+          "height": 8.554000000000016
+        },
+        "imagePath": ".work/cache/visual-observations/pcb/68c84eb8-0434-4561-8b75-062d0e5c3776/bottom.png",
+        "warnings": [
+          "This bottom view is rendered from behind the board, so X is MIRRORED relative to circuit.json, the Gerbers and the drill file. Do not judge footprint chirality from it; use the drill and Gerber coordinates."
+        ],
+        "viewSpec": {
+          "schemaVersion": 1,
+          "designId": "pup_control",
+          "source": "routed",
+          "sourceSvgPath": ".work/cache/visual-observations/pcb/68c84eb8-0434-4561-8b75-062d0e5c3776/bottom.svg",
+          "sourceSnapshotPath": ".work/cache/visual-observations/pcb/68c84eb8-0434-4561-8b75-062d0e5c3776/board-1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc.kicad_pcb",
+          "side": "bottom",
+          "layers": [
+            "B.Cu",
+            "B.SilkS",
+            "Edge.Cuts"
+          ],
+          "focus": {
+            "refs": [
+              "U2",
+              "C24",
+              "C30"
+            ],
+            "regionMm": {
+              "x": 83.68482583333332,
+              "y": -108.262,
+              "width": 11.405333333333354,
+              "height": 8.554000000000016
+            }
+          },
+          "zoom": {
+            "mode": "focus-fit"
+          }
+        }
+      },
+      {
+        "view": "in1",
+        "tool": "pcb.view",
+        "ok": true,
+        "designId": "pup_control",
+        "renderId": "1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc",
+        "source": "routed",
+        "freshness": "current",
+        "sourceSha256": "1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc",
+        "side": "top",
+        "viewpoint": "from_top",
+        "layers": [
+          "In1.Cu"
+        ],
+        "focusRefs": [
+          "U2",
+          "C22",
+          "C24"
+        ],
+        "regionMm": {
+          "x": 79.88417416666667,
+          "y": -109.015,
+          "width": 20.10666666666668,
+          "height": 15.08000000000001
+        },
+        "imagePath": ".work/cache/visual-observations/pcb/8e27c7df-af5f-4085-b967-f6fb2d9da20d/top.png",
+        "warnings": [],
+        "viewSpec": {
+          "schemaVersion": 1,
+          "designId": "pup_control",
+          "source": "routed",
+          "sourceSvgPath": ".work/cache/visual-observations/pcb/8e27c7df-af5f-4085-b967-f6fb2d9da20d/top.svg",
+          "sourceSnapshotPath": ".work/cache/visual-observations/pcb/8e27c7df-af5f-4085-b967-f6fb2d9da20d/board-1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc.kicad_pcb",
+          "side": "top",
+          "layers": [
+            "In1.Cu"
+          ],
+          "focus": {
+            "refs": [
+              "U2",
+              "C22",
+              "C24"
+            ],
+            "regionMm": {
+              "x": 79.88417416666667,
+              "y": -109.015,
+              "width": 20.10666666666668,
+              "height": 15.08000000000001
+            }
+          },
+          "zoom": {
+            "mode": "focus-fit"
+          }
+        }
+      },
+      {
+        "view": "in3",
+        "tool": "pcb.view",
+        "ok": true,
+        "designId": "pup_control",
+        "renderId": "1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc",
+        "source": "routed",
+        "freshness": "current",
+        "sourceSha256": "1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc",
+        "side": "top",
+        "viewpoint": "from_top",
+        "layers": [
+          "In3.Cu"
+        ],
+        "focusRefs": [
+          "U2",
+          "C22",
+          "C24"
+        ],
+        "regionMm": {
+          "x": 79.88417416666667,
+          "y": -109.015,
+          "width": 20.10666666666668,
+          "height": 15.08000000000001
+        },
+        "imagePath": ".work/cache/visual-observations/pcb/768079d1-fa90-4706-a85c-6eb3d1c70a25/top.png",
+        "warnings": [],
+        "viewSpec": {
+          "schemaVersion": 1,
+          "designId": "pup_control",
+          "source": "routed",
+          "sourceSvgPath": ".work/cache/visual-observations/pcb/768079d1-fa90-4706-a85c-6eb3d1c70a25/top.svg",
+          "sourceSnapshotPath": ".work/cache/visual-observations/pcb/768079d1-fa90-4706-a85c-6eb3d1c70a25/board-1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc.kicad_pcb",
+          "side": "top",
+          "layers": [
+            "In3.Cu"
+          ],
+          "focus": {
+            "refs": [
+              "U2",
+              "C22",
+              "C24"
+            ],
+            "regionMm": {
+              "x": 79.88417416666667,
+              "y": -109.015,
+              "width": 20.10666666666668,
+              "height": 15.08000000000001
+            }
+          },
+          "zoom": {
+            "mode": "focus-fit"
+          }
+        }
+      },
+      {
+        "view": "in4",
+        "tool": "pcb.view",
+        "ok": true,
+        "designId": "pup_control",
+        "renderId": "1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc",
+        "source": "routed",
+        "freshness": "current",
+        "sourceSha256": "1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc",
+        "side": "top",
+        "viewpoint": "from_top",
+        "layers": [
+          "In4.Cu"
+        ],
+        "focusRefs": [
+          "U2",
+          "C22",
+          "C24"
+        ],
+        "regionMm": {
+          "x": 79.88417416666667,
+          "y": -109.015,
+          "width": 20.10666666666668,
+          "height": 15.08000000000001
+        },
+        "imagePath": ".work/cache/visual-observations/pcb/2b8ecf26-1dd7-4671-a943-c401ecd0ac50/top.png",
+        "warnings": [],
+        "viewSpec": {
+          "schemaVersion": 1,
+          "designId": "pup_control",
+          "source": "routed",
+          "sourceSvgPath": ".work/cache/visual-observations/pcb/2b8ecf26-1dd7-4671-a943-c401ecd0ac50/top.svg",
+          "sourceSnapshotPath": ".work/cache/visual-observations/pcb/2b8ecf26-1dd7-4671-a943-c401ecd0ac50/board-1816ae1f2456cee54d524c09376412a0c472ea79db44c09a18a3c9772c3ec2fc.kicad_pcb",
+          "side": "top",
+          "layers": [
+            "In4.Cu"
+          ],
+          "focus": {
+            "refs": [
+              "U2",
+              "C22",
+              "C24"
+            ],
+            "regionMm": {
+              "x": 79.88417416666667,
+              "y": -109.015,
+              "width": 20.10666666666668,
+              "height": 15.08000000000001
+            }
+          },
+          "zoom": {
+            "mode": "focus-fit"
+          }
+        }
+      }
+    ],
+    "automatic_artifacts_inspected": [
+      ".work/pcb/pup_control/previews/pcb-routed-top.png",
+      ".work/pcb/pup_control/previews/pcb-routed-bottom.png",
+      ".work/pcb/pup_control/previews/schematic.png"
+    ],
+    "note": "Top/bottom retain all placement and interfaces. Inner2 shows the new direct strap;C24 site visible on both faces and innerlayers. Schematic topology remains unchanged; legacy sparse grouping is not qualified as a new schematic layout improvement."
+  },
+  "not_performed": [
+    "STEP export",
+    "Fabrication or mechanical release",
+    "Git commit",
+    "Powered ripple,startup,EMI or closed-case thermal test"
+  ],
+  "next_work": [
+    "Apply the same preserve-copper local-return analysis toU1/C20/C21/C19 and its thermal pad.",
+    "Verify low-battery full-speed starting and closed-case temperatures; prior conditional supply budget remains conditional."
+  ]
+}

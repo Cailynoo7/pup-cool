@@ -1,0 +1,89 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:18:50.290Z",
+  "lcsc_code": "C2866750",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TMUX1511PWR",
+  "description": "4 Circuit IC SWITCH SPST 4.5Ω TSSOP-14",
+  "category": "模拟开关/多路复用器",
+  "package": "TSSOP-14",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Features": "Bidirectional analog channel;Power-off isolation;Fail-safe disconnect",
+    "Turn-on time": "60us",
+    "Turn-off time": "4us",
+    "Voltage - Supply": "1.5V~5.5V",
+    "Number of Channels": "4",
+    "Ron": "4.5Ω",
+    "Switch Circuit": "1:1",
+    "Operating Temperature": "-40°C~+125°C",
+    "Con": "3.3pF",
+    "Bandwidth": "3GHz"
+  },
+  "lcsc_stock": 25205,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 3.23,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.82,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.52,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.28,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 2.2,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 2.15,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.5347,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.4668,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.4172,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.3774,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3642,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.3559,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3071427.html",
+  "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tmux1511.pdf",
+  "datasheet_file": null
+}

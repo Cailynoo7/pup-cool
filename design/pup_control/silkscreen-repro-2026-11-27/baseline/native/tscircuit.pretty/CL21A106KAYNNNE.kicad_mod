@@ -1,0 +1,120 @@
+(footprint "CL21A106KAYNNNE"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -1 0)
+		(layer "F.SilkS")
+		(uuid "83e75da9-2d2e-4554-b1d7-9d3a3c6ec3a1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Val**"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(uuid "b5242890-a3aa-439a-85c6-5a9fa6f97c09")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9ba4b80f-5c23-4ee3-a632-32276d58098a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "25df5105-8f86-4a97-a37f-cf84c6b4eb2f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.261252 -0.885)
+		(end 0.261252 -0.885)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "aefc341c-c9da-4eb1-98ca-e43130e27341")
+	)
+	(fp_line
+		(start -0.261252 0.885)
+		(end 0.261252 0.885)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cd1a5521-bb83-4bef-8acd-0fc3655d1e11")
+	)
+	(fp_rect
+		(start -1.7 -0.98)
+		(end 1.7 0.98)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "edade288-c100-4d35-b16e-a5f04971c221")
+	)
+	(fp_rect
+		(start -1 -0.625)
+		(end 1 0.625)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "77f641a2-7398-4a08-8958-84cabfc2b48d")
+	)
+	(pad "1" smd rect
+		(at -0.95 0 270)
+		(size 1.45 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "01a81a38-31ad-43a9-82c5-960cc1dfe5e6")
+	)
+	(pad "2" smd rect
+		(at 0.95 0 270)
+		(size 1.45 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bd0b8167-108d-47e1-8a80-0c95f489f92e")
+	)
+	(embedded_fonts no)
+	(model "../../3dmodels/tscircuit.3dshapes/C_0805_2012Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

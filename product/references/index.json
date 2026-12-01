@@ -1,0 +1,649 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "file": "BFB0305LA-C.pdf",
+      "sha256": "0cccda7dea479101da1822c8e2a2dc27424a91bb7d3d68e1592bf9aafa9bb33a",
+      "bytes": 226410,
+      "addedAt": "2026-09-12T09:10:00.670Z",
+      "share": false
+    },
+    {
+      "file": "BSB0205HP-00EFG.STP",
+      "sha256": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a",
+      "bytes": 1233254,
+      "addedAt": "2026-09-12T12:42:07.791Z",
+      "share": false
+    },
+    {
+      "file": "BSB0205HP-00EFG.pdf",
+      "sha256": "b51b577f2a560273e6960766298b36b22d74ea3786793b08ac57b0d0ac11f4a0",
+      "bytes": 876750,
+      "addedAt": "2026-09-12T12:01:59.780Z",
+      "share": false
+    },
+    {
+      "file": "SUNON-UB3H3-500B-ed4.pdf",
+      "sha256": "2ca1d6c629b352d3e11a050c34fe98c186fb7e08863bb169e502bfd9bdf75320",
+      "bytes": 1477103,
+      "addedAt": "2026-09-12T11:44:00.134Z",
+      "share": false
+    },
+    {
+      "file": "SUNON-UB3H3-700-D01000931F-00-ed10.pdf",
+      "sha256": "0ed964487459d3813343ea51e2d242ed3c39ab6d3907734692fa0691e6167a9f",
+      "bytes": 358109,
+      "addedAt": "2026-09-12T11:06:49.474Z",
+      "share": false
+    },
+    {
+      "file": "battery-procurement/pkcell-lp801735-ac303128-20230329.pdf",
+      "sha256": "22706acd8a6ec6778695ffc494f465e2d67956eaeecf6e9260150c377adc6f88",
+      "bytes": 453530,
+      "addedAt": "2026-12-01T13:39:08.709Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c109022-datasheet.pdf",
+      "sha256": "24305a688f436ae9f1676394ff29bbe6da655550c31f778f79a1ffc7c58fd9a5",
+      "bytes": 1872178,
+      "addedAt": "2026-09-22T07:07:31.066Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c111356-datasheet.pdf",
+      "sha256": "5a10e6af6b9a214f937ffa3cf5e08cfd5f97075b6d39970aae68edc50ecfe459",
+      "bytes": 1200581,
+      "addedAt": "2026-09-22T11:07:54.558Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c111738-datasheet.pdf",
+      "sha256": "88e453700cea2b263cdb5b44fce1e883e0f6d3b975457f879ac1423eeea42071",
+      "bytes": 2091666,
+      "addedAt": "2026-09-22T03:08:46.003Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c126359-datasheet.pdf",
+      "sha256": "e7dbabb0611925227ccfc429c14c8833a7b1f2c755684444124446f20b22a229",
+      "bytes": 467972,
+      "addedAt": "2026-09-23T05:21:14.940Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c130053-datasheet.pdf",
+      "sha256": "c3d749f1e03c88130a4d48d5af6448bb524e7d18956bbf2a391fefdc0703fa3b",
+      "bytes": 933604,
+      "addedAt": "2026-09-22T06:21:38.549Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c132005-datasheet.pdf",
+      "sha256": "7e832fd12c301a48b186042be9e342acd189d5277ed6a12c24975f20cbbe3346",
+      "bytes": 742900,
+      "addedAt": "2026-09-22T06:51:31.387Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c141588-datasheet.pdf",
+      "sha256": "b35861567a32693dd5ec2f9d5062291e91d0cc717ccb1078a368f5ac6ee04d44",
+      "bytes": 200010,
+      "addedAt": "2026-09-22T02:03:31.294Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c141682-datasheet.pdf",
+      "sha256": "e7dbabb0611925227ccfc429c14c8833a7b1f2c755684444124446f20b22a229",
+      "bytes": 467972,
+      "addedAt": "2026-09-23T05:21:14.945Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c1509297-datasheet.pdf",
+      "sha256": "2e4edd01aa5645e52511092814e030cf6885f35729796869c9baabc5e524c649",
+      "bytes": 1437686,
+      "addedAt": "2026-09-22T08:41:53.601Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c16711-datasheet.pdf",
+      "sha256": "5f852a30287978af7972a48288cdf685fc62473ce4a566e08c9fc2107aae1f5a",
+      "bytes": 140751,
+      "addedAt": "2026-09-22T09:37:03.531Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c181551-datasheet.pdf",
+      "sha256": "3aef117fc51c49f7cb2be0ab8367312be26a9d801a05937f659710e1567275b4",
+      "bytes": 884864,
+      "addedAt": "2026-09-22T11:32:30.606Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c1855726-datasheet.pdf",
+      "sha256": "e467ee0ab3b375029282c9caeb604c65d9a72bad38594613f7af3fa5ebfc0a0d",
+      "bytes": 990708,
+      "addedAt": "2026-09-22T02:03:31.295Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c19653-datasheet.pdf",
+      "sha256": "508cd6b5f24c9f2587e6f005d2ff63287d0434f84c425061e8f63eda167fae06",
+      "bytes": 2367006,
+      "addedAt": "2026-09-22T08:41:53.605Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2046874-datasheet.pdf",
+      "sha256": "abe8d03d1ffc1fc4d47e0cf1f2a248f8db154c7f849b46e5dad609c471e00a95",
+      "bytes": 659311,
+      "addedAt": "2026-09-22T06:21:38.552Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c20526-datasheet.pdf",
+      "sha256": "6c2034cb0bd0d85be51c9c4f82aad838a688aa70c20de1a71681be8ec02b659b",
+      "bytes": 674831,
+      "addedAt": "2026-09-22T02:03:31.295Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c205966-datasheet.pdf",
+      "sha256": "85e51347cce9b4d027d3abd45e48893501e295002879c0663e303754b88e688f",
+      "bytes": 1307416,
+      "addedAt": "2026-09-22T10:45:37.911Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2149796-datasheet.pdf",
+      "sha256": "d86b87a56d653e6d07f1a6eba6bdb1e45d5e7775699b8a72262ef677d4166817",
+      "bytes": 1682406,
+      "addedAt": "2026-09-22T03:08:46.008Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2152201-datasheet.pdf",
+      "sha256": "abece6bb9a4753de26d937a2af3fb991386608a51aa20606e9f27935de6e9624",
+      "bytes": 299232,
+      "addedAt": "2026-09-22T09:00:32.875Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2673443-datasheet.pdf",
+      "sha256": "bd00b669364db226e97bc8f0a2b570dd8ec2f6a8bf87c3b87109bc4e27c79e0e",
+      "bytes": 2730117,
+      "addedAt": "2026-09-22T07:24:18.532Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2673506-datasheet.pdf",
+      "sha256": "452948b62c1c7637e67d6918e2f25b61a52af752ec53e4d540b95950a48fde61",
+      "bytes": 1748071,
+      "addedAt": "2026-09-22T08:41:53.615Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2680319-datasheet.pdf",
+      "sha256": "c69a7189173b89d8187849f067c35a2efbff8f73dea6825aa9fec86219f66dca",
+      "bytes": 1684419,
+      "addedAt": "2026-09-22T07:07:31.081Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2760466-datasheet.pdf",
+      "sha256": "a3633b61a9467efab520acf3a6dda1527a5279e566dc53fbabbb3efbb0491c9d",
+      "bytes": 4676015,
+      "addedAt": "2026-09-22T03:08:46.011Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2842395-datasheet.pdf",
+      "sha256": "455e0426f74907957963d73ee60676954e2f2b040489fda14da853444d69c05e",
+      "bytes": 3192400,
+      "addedAt": "2026-09-22T06:21:38.563Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2864500-datasheet.pdf",
+      "sha256": "d7a5cd0a467f0f97ba00431d174488fc368cdbf24ce37c891679688e618598f8",
+      "bytes": 1123037,
+      "addedAt": "2026-09-22T07:24:18.544Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2864821-datasheet.pdf",
+      "sha256": "d206381355830c12d0961bd48e8b7200accd352c8dfef16396f069697700e701",
+      "bytes": 1758295,
+      "addedAt": "2026-09-22T09:37:03.577Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2865059-datasheet.pdf",
+      "sha256": "15cea39fa1eb17a78c45282f5e880fa46bd0f92f8671f96f0820172803cee64d",
+      "bytes": 3619104,
+      "addedAt": "2026-09-22T06:21:38.568Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2866750-datasheet.pdf",
+      "sha256": "7499161beb70b7fcd069bdff2c05a69106508ed535b41aace7f1dbda5b99610e",
+      "bytes": 2819278,
+      "addedAt": "2026-09-22T07:07:31.098Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2870937-datasheet.pdf",
+      "sha256": "8739e728c99f32803300a9c6beb90c4e98406d23791378715ccda059f03655bb",
+      "bytes": 2165240,
+      "addedAt": "2026-09-22T06:21:38.571Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c2877173-datasheet.pdf",
+      "sha256": "9ba3414cea81045ddd17349babd42f8b44f5ed65d096ece868f3b014bb3e3f67",
+      "bytes": 2773193,
+      "addedAt": "2026-09-22T09:57:51.053Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c3230039-datasheet.pdf",
+      "sha256": "fe3db06ebdac012834f9b2b862e6b7140f4444c9d046f5ef67a90c1966345e8f",
+      "bytes": 1776790,
+      "addedAt": "2026-09-22T06:21:38.573Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c33002-datasheet.pdf",
+      "sha256": "93d2b46073af734474ecd540ca636d750c98fdb7c11a158cee27b926d5bdf3bb",
+      "bytes": 973271,
+      "addedAt": "2026-09-22T06:51:31.410Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c3662793-datasheet.pdf",
+      "sha256": "da23939616eb37a583dd460c305bb0419bb8c0db52ca695405ab5bedd15925f7",
+      "bytes": 5698497,
+      "addedAt": "2026-09-22T06:21:38.577Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c3688042-datasheet.pdf",
+      "sha256": "83687adcab214bdd50fe8ad32bad861b22b074a185be4cba258ad44f9c76dd50",
+      "bytes": 724476,
+      "addedAt": "2026-09-22T06:51:31.416Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c426705-datasheet.pdf",
+      "sha256": "3db133d57486306950ba1140ac13a8a0ea95509dcefb88db36c08423a819b163",
+      "bytes": 315592,
+      "addedAt": "2026-09-22T07:24:18.564Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c458778-datasheet.pdf",
+      "sha256": "544536818a486614f3bcd730a46976dfdfd011da8058498c5aca7a858aafbbe7",
+      "bytes": 322932,
+      "addedAt": "2026-09-22T07:24:18.565Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c462644-datasheet.pdf",
+      "sha256": "f02460b98a36fa5918e776e1b44771a081fa1bcdc56efd8f32a9249f7631b3a7",
+      "bytes": 232704,
+      "addedAt": "2026-09-22T07:07:31.113Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c471046-datasheet.pdf",
+      "sha256": "1604bced1d3c217851c3228b81b4fe8f8abc693478530bbb7fa634590627c9ab",
+      "bytes": 2394018,
+      "addedAt": "2026-09-22T10:45:37.962Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c473668-datasheet.pdf",
+      "sha256": "808f40fbceb9702466bcd228666b046fc984e96726a4993da46ab29f452aeb1f",
+      "bytes": 300370,
+      "addedAt": "2026-09-22T07:07:31.113Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c48260-datasheet.pdf",
+      "sha256": "0eb238cd96b82984b470c649f5c4b1b8c4a794c5c9b46ad327eb885a882ad990",
+      "bytes": 2673503,
+      "addedAt": "2026-09-22T02:03:31.297Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c485802-datasheet.pdf",
+      "sha256": "a18940237afc63cf6d1a0bb5e1c8c0b2c3274e01c47fa5f27e470a005072621b",
+      "bytes": 948524,
+      "addedAt": "2026-09-22T02:03:31.298Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c5208201-datasheet.pdf",
+      "sha256": "1b313997170d686b0a3a4609131d81016a5e8143a2ff3249ba35bbc761b91e19",
+      "bytes": 2982293,
+      "addedAt": "2026-09-22T06:51:31.422Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c5220176-datasheet.pdf",
+      "sha256": "7d38f085d24e6850154486874adc384da71e6ed76d90b73d4fd925d805ba5fd1",
+      "bytes": 3703078,
+      "addedAt": "2026-09-22T02:03:31.300Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c529281-datasheet.pdf",
+      "sha256": "ffd953703273b43844eae23cfbf31cfc801a3b9443f2c863d49dde62f5a9232b",
+      "bytes": 2242255,
+      "addedAt": "2026-09-22T02:03:31.301Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c54313-datasheet.pdf",
+      "sha256": "43e87bbb1254f71b16b0f972923f3b101aed7049b89207bf5b7e1213b1c99856",
+      "bytes": 3994928,
+      "addedAt": "2026-09-22T02:03:31.303Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c5441341-datasheet.pdf",
+      "sha256": "9764cf540f92fc19453469e99eb9d1a3d2ff1757c25c97e17be82e9a4854626e",
+      "bytes": 227869,
+      "addedAt": "2026-09-23T05:21:15.030Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c5452432-datasheet.pdf",
+      "sha256": "f9e1deb5c1e14f969c662326b700252bd69f93f404c68adba978f44455395509",
+      "bytes": 1356316,
+      "addedAt": "2026-09-22T02:03:31.304Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c580654-datasheet.pdf",
+      "sha256": "1e9e2567d15e569ecc95023a40e4fb99eb0288db842803ff78cd14fdd621d8ae",
+      "bytes": 458024,
+      "addedAt": "2026-09-22T06:51:31.432Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c581011-datasheet.pdf",
+      "sha256": "9aa2fb09f6933a8a1951cbd515ff7d55ba2d09b600f6ff1fbb142ad595556ce2",
+      "bytes": 163755,
+      "addedAt": "2026-09-22T09:57:51.089Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c581054-datasheet.pdf",
+      "sha256": "ddc7413e4b6e837f61345fcd8aef33f5656875c20ec4a9ca86229b0c186ca9cf",
+      "bytes": 765791,
+      "addedAt": "2026-09-22T09:57:51.089Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c61364-datasheet.pdf",
+      "sha256": "6cdb454c698a8ee859217824837aae04a2f91508d05b977b6c8348be80dbc275",
+      "bytes": 1092336,
+      "addedAt": "2026-09-22T09:37:03.625Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c657391-datasheet.pdf",
+      "sha256": "da7e5b537396e1b53eb5e8b1cd45fcb3076b3991978a98ecf381bdaee038ba9d",
+      "bytes": 396910,
+      "addedAt": "2026-09-22T07:24:18.587Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c690091-datasheet.pdf",
+      "sha256": "ce387f16d3075365b5f094881ef16880ff31da96e3daecb69312fc5fa14cffc3",
+      "bytes": 1295750,
+      "addedAt": "2026-09-22T11:07:54.690Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c702201-datasheet.pdf",
+      "sha256": "a18940237afc63cf6d1a0bb5e1c8c0b2c3274e01c47fa5f27e470a005072621b",
+      "bytes": 948524,
+      "addedAt": "2026-09-22T06:21:38.597Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c7722-datasheet.pdf",
+      "sha256": "d192004ca7a38ac473c8dbe7b25c810770423f671cbadea5f7ec81b3ca4afe0a",
+      "bytes": 2603045,
+      "addedAt": "2026-09-22T06:51:31.434Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c78118-datasheet.pdf",
+      "sha256": "0af6e8d94e12ca2f9cc5a0a61c03a6bf112ed66114fc5bb20b457bb4de935b05",
+      "bytes": 1396082,
+      "addedAt": "2026-09-22T11:32:30.705Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c7827-datasheet.pdf",
+      "sha256": "4bd500c538c846f6a84fb512eb0695dfc51c62e15fce5ed72a0349cd8c05b594",
+      "bytes": 3056924,
+      "addedAt": "2026-09-22T06:51:31.435Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c7835-datasheet.pdf",
+      "sha256": "62bd30d0f8b416336ea72951d7666eb932649939ed98297d5cc9ae20346b23da",
+      "bytes": 3416215,
+      "addedAt": "2026-09-22T06:51:31.437Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c7836-datasheet.pdf",
+      "sha256": "9a74fc8daf9ee80ca1704fc21baa1865787e9987f9d6305aa46c341f10751bde",
+      "bytes": 3329075,
+      "addedAt": "2026-09-22T07:24:18.603Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c79401-datasheet.pdf",
+      "sha256": "7dfb9962d107623f1d618a3e66a93484f12c724e3b5160cfa85c5d5297f248b0",
+      "bytes": 116400,
+      "addedAt": "2026-09-22T07:07:31.146Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c81488-datasheet.pdf",
+      "sha256": "e46f90824a350be0ec3fcfea619b388a736ddec3c986561a8819fa07b987a767",
+      "bytes": 319219,
+      "addedAt": "2026-09-22T09:00:32.961Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c840103-datasheet.pdf",
+      "sha256": "aecca0ce8bec40e26479b077b84fc5944f86347fb71acca0abbab69db82bd45b",
+      "bytes": 3087603,
+      "addedAt": "2026-09-22T11:07:54.712Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c840104-datasheet.pdf",
+      "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a",
+      "bytes": 1427201,
+      "addedAt": "2026-09-22T02:03:31.305Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c919459-datasheet.pdf",
+      "sha256": "3584f283b8c8ce7f495b9c969083fcc9fd37f3f0f7c041d022994d2d86f59f6b",
+      "bytes": 2642690,
+      "addedAt": "2026-09-22T02:03:31.306Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/c96333-datasheet.pdf",
+      "sha256": "a18940237afc63cf6d1a0bb5e1c8c0b2c3274e01c47fa5f27e470a005072621b",
+      "bytes": 948524,
+      "addedAt": "2026-09-22T09:37:03.650Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/cl10a105-page.txt",
+      "sha256": "7a6c1e2513e8f9309af8e242798d018c70ad3c63faf13385ddcca4a44a2d6edd",
+      "bytes": 176854,
+      "addedAt": "2026-09-23T05:37:24.272Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/cl21a106-page.txt",
+      "sha256": "72abbf59ab0c71271e9d7eb8d2b6e27c8a8ce17c6fbafe15e9ff7b98b5ad2622",
+      "bytes": 169887,
+      "addedAt": "2026-09-23T05:37:24.272Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/cl21a226-page.txt",
+      "sha256": "20fa2b1c81af17d46b2d947f2c3d22b99149822ad802e5a90abdb59b6507be84",
+      "bytes": 189338,
+      "addedAt": "2026-09-23T05:37:24.272Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/csd18504q5a-english.pdf",
+      "sha256": "034789b8fb4d281745514ee727e5a509c7abf9ab13f157dddaa77f456ea49052",
+      "bytes": 1101067,
+      "addedAt": "2026-09-22T11:24:51.799Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/ltc7001-revg-manufacturer.pdf",
+      "sha256": "2fc8d931da744f5d279e15e2dc8fb7e80feba17e22460c0210fdd29350b04815",
+      "bytes": 945090,
+      "addedAt": "2026-09-22T11:23:24.022Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/max4995-manufacturer.pdf",
+      "sha256": "195b3a1ee190261a327595edc56649a6bfbc96df48d34646ea37da4e8e481ef4",
+      "bytes": 1080032,
+      "addedAt": "2026-09-23T05:00:59.458Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/pkcell-3898-20161129.pdf",
+      "sha256": "659a6f7c440d80a67268723b5abdf3a0d9f27c96ca1a057e73ad89f6b8095818",
+      "bytes": 697026,
+      "addedAt": "2026-09-23T05:59:33.316Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/tps22946-manufacturer.pdf",
+      "sha256": "c3d749f1e03c88130a4d48d5af6448bb524e7d18956bbf2a391fefdc0703fa3b",
+      "bytes": 933604,
+      "addedAt": "2026-09-23T04:13:00.782Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/tps22950-manufacturer.pdf",
+      "sha256": "e0f4f5766ba30309af96287e20345b34b38986da59bb0e644bf5401e009c0c66",
+      "bytes": 1649886,
+      "addedAt": "2026-09-23T05:03:05.619Z",
+      "share": false
+    },
+    {
+      "file": "electrical-selection/typical-dc-bias-derived.png",
+      "sha256": "0bb8f64167d43784473be57d53eb20bef6b5cd7580dbb3a20bc39547af83c9af",
+      "bytes": 87928,
+      "addedAt": "2026-09-23T05:47:57.489Z",
+      "share": false
+    },
+    {
+      "file": "fufu-cup-pose.jpg",
+      "sha256": "6e6a5cbe56907ffff40708a275a49672f3331d3323d5a6735cf6fef4b5132c5b",
+      "bytes": 119269,
+      "addedAt": "2026-09-10T02:13:20.613Z",
+      "share": false
+    },
+    {
+      "file": "redline-build223-overlay-debug.png",
+      "sha256": "36ec460673d66c7f04a15cc700f79e651fcf26a5c5fbb47fc9d40c59bf42dc90",
+      "bytes": 367940,
+      "addedAt": "2026-09-14T06:48:19.752Z",
+      "share": false
+    },
+    {
+      "file": "redline-mask-debug.png",
+      "sha256": "e448433b293818da86dd6bbf80f0f5f18e4835776d2f922b9bb27e934def78dc",
+      "bytes": 17405,
+      "addedAt": "2026-09-14T06:39:19.146Z",
+      "share": false
+    },
+    {
+      "file": "rm0490-stm32c0.pdf",
+      "sha256": "b5af48dcab379c8e581a4c66ab08f5176312da4db8d7f898caa5adccf4cfd170",
+      "bytes": 11536384,
+      "addedAt": "2026-11-27T08:53:24.571Z",
+      "share": false
+    },
+    {
+      "file": "sunon-mini15.txt",
+      "sha256": "e0e939f62d145fc43f647a73ffa33e4903d94c51414a81a8e0fbd6f0f9b7958f",
+      "bytes": 16044,
+      "addedAt": "2026-09-12T10:47:00.069Z",
+      "share": false
+    },
+    {
+      "file": "sunon-mini17.txt",
+      "sha256": "9075c25e4cb3164c50df5a6bc920920d7f3e575b1e4eeebfc10ff61b98df5b65",
+      "bytes": 16043,
+      "addedAt": "2026-09-12T10:47:00.070Z",
+      "share": false
+    },
+    {
+      "file": "test-equipment/korad-ka-series.pdf",
+      "sha256": "30e27a0135eb1e857b6eb54d1710c4098312ce57a3d03be58e21b7cb2dfee77d",
+      "bytes": 709384,
+      "addedAt": "2026-09-22T14:07:00.531Z",
+      "share": false
+    },
+    {
+      "file": "test-equipment/korad-ka3005d-manual.pdf",
+      "sha256": "c1c142440824a6e8ac002f737cc26f4f6609fc2798b9d6f1ad93978b95f169ac",
+      "bytes": 164962,
+      "addedAt": "2026-09-22T14:07:00.531Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20260912T132926829Z-1-71ba0f06-af79-4598-a5e8-c98a33a40e97.png",
+      "sha256": "357d155a2e7002022e3a30338eeea86401124854ca5a0411a55dfee15f14d327",
+      "bytes": 295506,
+      "addedAt": "2026-09-12T13:29:59.485Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20260914T054602517Z-1-20260914133702-377-3.png",
+      "sha256": "8240239f38a3b2942d754bdda277f1e0211c12c56a6be7d356558468d3e72fbe",
+      "bytes": 329068,
+      "addedAt": "2026-09-14T05:46:43.722Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20260914T131644927Z-1-20260914133702-377-3.png",
+      "sha256": "8240239f38a3b2942d754bdda277f1e0211c12c56a6be7d356558468d3e72fbe",
+      "bytes": 329068,
+      "addedAt": "2026-09-14T13:17:27.802Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20260915T151937199Z-1-exec-9e7f27cc-754e-400e-a5d5-46f8420d4319.png",
+      "sha256": "b2e5103b064fbd7dc1b88171f9ac9b9a4e7ba869897fa36e9acff84eb37ea73e",
+      "bytes": 1863256,
+      "addedAt": "2026-09-15T15:19:37.386Z",
+      "share": false
+    }
+  ]
+}

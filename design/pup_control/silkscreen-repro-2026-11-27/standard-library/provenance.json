@@ -1,0 +1,9 @@
+{
+  "usage": "Unmodified installed KiCad library snapshots; comparison only, not replacement footprints.",
+  "version_from_kicad_cli": "10.0.5",
+  "files": {
+    "SW1": "Button_Switch_SMD.pretty/SW_SPST_EVQP7A.kicad_mod",
+    "J2": "Connector_JST.pretty/JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal.kicad_mod"
+  },
+  "supplier_derived_baseline": "Generated native footprint copies under baseline/native/tscircuit.pretty are comparison evidence, not verified vendor source."
+}

@@ -1,0 +1,4456 @@
+{
+  "date": "2026-11-11",
+  "scope": "Preserve CE,TEMP_SENSE,C6 branch; prioritize TEMP_2V8,UV_OK,FG regressions,then SYS/BAT main; preserve reusable copper,exterior,outline,interfaces,noSTEP.",
+  "status": "blocked",
+  "final_check": {
+    "run_id": "edbeae9b-8837-4112-8cb4-bd174ad1b33b",
+    "status": "blocked",
+    "missing": 20,
+    "explicit_pour_fragment_findings": 2,
+    "combined": 22,
+    "raw_unconnected": 22,
+    "other_DRC_errors": 0
+  },
+  "history": [
+    {
+      "run_id": "9db52d51-0fec-49cc-a75a-c2332d1f5cc5",
+      "status": "blocked",
+      "missing": 19,
+      "explicit_pour_fragment_findings": 1,
+      "combined": 20,
+      "raw_unconnected": 20,
+      "other_DRC_errors": 0
+    },
+    {
+      "run_id": "570ffffa-9d91-4473-9449-6dae646f32da",
+      "status": "blocked",
+      "missing": 21,
+      "explicit_pour_fragment_findings": 1,
+      "combined": 22,
+      "raw_unconnected": 22,
+      "other_DRC_errors": 0
+    },
+    {
+      "run_id": "7666be76-5c80-4ec9-85ca-12453cdbede1",
+      "status": "blocked",
+      "missing": 20,
+      "explicit_pour_fragment_findings": 2,
+      "combined": 22,
+      "raw_unconnected": 22,
+      "other_DRC_errors": 0
+    },
+    {
+      "run_id": "84eb3114-354f-4268-a1b4-1f4a5a7e0302",
+      "status": "blocked",
+      "missing": 23,
+      "explicit_pour_fragment_findings": 2,
+      "combined": 25,
+      "raw_unconnected": 27,
+      "other_DRC_errors": 0
+    },
+    {
+      "run_id": "be874dc8-5aae-4099-86f3-0f7069f4b0e1",
+      "status": "blocked",
+      "missing": 23,
+      "explicit_pour_fragment_findings": 2,
+      "combined": 25,
+      "raw_unconnected": 27,
+      "other_DRC_errors": 0
+    },
+    {
+      "run_id": "0f4c27c1-1ce8-4931-85b2-85bb63ce7f14",
+      "status": "blocked",
+      "missing": 18,
+      "explicit_pour_fragment_findings": 2,
+      "combined": 20,
+      "raw_unconnected": 21,
+      "other_DRC_errors": 0
+    },
+    {
+      "run_id": "edbeae9b-8837-4112-8cb4-bd174ad1b33b",
+      "status": "blocked",
+      "missing": 20,
+      "explicit_pour_fragment_findings": 2,
+      "combined": 22,
+      "raw_unconnected": 22,
+      "other_DRC_errors": 0
+    }
+  ],
+  "requirements_digest": "f7e57a1b8a1bf7f58d46e89f90549b69dc159fb42b0d01276ca215e14e94056e",
+  "placement_changes": {
+    "C33": {
+      "before": {
+        "pcbX": -0.2,
+        "pcbY": -6.4,
+        "pcbRotation": 0,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": -0.2,
+        "pcbY": -6.4,
+        "pcbRotation": 180,
+        "layer": "top"
+      }
+    },
+    "U12": {
+      "before": {
+        "pcbX": -0.95,
+        "pcbY": -5.7,
+        "pcbRotation": 90,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": -0.75,
+        "pcbY": -5.7,
+        "pcbRotation": 0,
+        "layer": "bottom"
+      }
+    },
+    "C16": {
+      "before": {
+        "pcbX": 1.9,
+        "pcbY": -6.25,
+        "pcbRotation": 90,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": 2.1,
+        "pcbY": -5.8,
+        "pcbRotation": 90,
+        "layer": "bottom"
+      }
+    },
+    "C10": {
+      "before": {
+        "pcbX": -7.800000000000001,
+        "pcbY": -6.800000000000001,
+        "pcbRotation": 90,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": -7.800000000000001,
+        "pcbY": -6.800000000000001,
+        "pcbRotation": 270,
+        "layer": "top"
+      }
+    },
+    "C8": {
+      "before": {
+        "pcbX": 0.65,
+        "pcbY": 0.05,
+        "pcbRotation": 180,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": -1.65,
+        "pcbY": 4.9,
+        "pcbRotation": 180,
+        "layer": "top"
+      }
+    },
+    "R24": {
+      "before": {
+        "pcbX": 6.8999999999999995,
+        "pcbY": 5.8,
+        "pcbRotation": 270,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": 6.8999999999999995,
+        "pcbY": 5.8,
+        "pcbRotation": 90,
+        "layer": "bottom"
+      }
+    }
+  },
+  "decisions": [
+    {
+      "before": {
+        "U12": {
+          "pcbX": -0.95,
+          "pcbY": -5.7,
+          "pcbRotation": 90,
+          "layer": "bottom"
+        },
+        "C16": {
+          "pcbX": 1.9,
+          "pcbY": -6.25,
+          "pcbRotation": 90,
+          "layer": "bottom"
+        },
+        "C8": {
+          "pcbX": 0.65,
+          "pcbY": 0.05,
+          "pcbRotation": 180,
+          "layer": "bottom"
+        }
+      },
+      "after": {
+        "U12": {
+          "pcbX": -0.75,
+          "pcbY": -5.7,
+          "pcbRotation": 0,
+          "layer": "bottom"
+        },
+        "C16": {
+          "pcbX": 2.1,
+          "pcbY": -5.8,
+          "pcbRotation": 90,
+          "layer": "bottom"
+        },
+        "C8": {
+          "pcbX": -2.05,
+          "pcbY": 4.85,
+          "pcbRotation": 180,
+          "layer": "top"
+        }
+      },
+      "reason": "ActualTEMP2V8breaksU12VOUTandC8. QuarterrotateU12andmoveeast.20mmtoleadsouth/eastofoppositeU15GNDpadrow. MoveC16east.20/north.45mmfornativecourtyardclearanceand>=.086mmoffexistingC16GNDviapaste; C8topinfreedformerR21site. NoCE/TEMP_SENSE/sourceGNDvia-pasteclashintheread-onlyscreen. NativecourtyardgapU12/C16~.020mmpositive; noallowed-overlapexception. ActualcompiledpadsandDRCmustverify.",
+      "reroute": [
+        "TEMP_2V8",
+        "USB_LIMITED"
+      ],
+      "protected": [
+        "CE",
+        "TEMP_SENSE",
+        "C6 BAT branch"
+      ],
+      "rules_unchanged": true
+    },
+    {
+      "before": {
+        "C10": {
+          "pcbX": -7.800000000000001,
+          "pcbY": -6.800000000000001,
+          "pcbRotation": 90,
+          "layer": "top"
+        },
+        "C8": {
+          "pcbX": -2.05,
+          "pcbY": 4.85,
+          "pcbRotation": 180,
+          "layer": "top"
+        }
+      },
+      "after": {
+        "C10": {
+          "pcbX": -7.800000000000001,
+          "pcbY": -6.800000000000001,
+          "pcbRotation": 270,
+          "layer": "top"
+        },
+        "C8": {
+          "pcbX": -1.65,
+          "pcbY": 4.9,
+          "pcbRotation": 180,
+          "layer": "top"
+        }
+      },
+      "reason": "Check1TEMP2V8closed,criticalCE/TEMP_SENSEandC6held,butUSB_LIMITEDnew4,COLDREFnew1andRUN_Qnew1. C8occupiedbaselineCOLD_REFtrack;shiftC8east.40/north.05clearsmeasuredoldcopper. C16newgroundlandoccupiesoldRUN_Qvia(1.52,-6.1364); newoffpadspaceexistsbetweenC16landsnear(1.52,-5.8),rerouteactualRUN_Q. FlipC10inputlandnorthnearcharger. R4westtrialrejectedbeforeeditsdueC30courtyard; preserveR4/C30ratherthanexpandunnecessarily. Checkcompiledpad/sourceGNDvia before routing. No ruleschanged.",
+      "reroute": [
+        "USB_LIMITED",
+        "RUN_Q",
+        "COLD_REF"
+      ]
+    },
+    {
+      "before": {
+        "U5": {
+          "pcbX": 8.1,
+          "pcbY": -5.65,
+          "pcbRotation": 0,
+          "layer": "top"
+        },
+        "C18": {
+          "pcbX": 10.6,
+          "pcbY": -3.6,
+          "pcbRotation": 90,
+          "layer": "top"
+        },
+        "R30": {
+          "pcbX": 12.4,
+          "pcbY": -2.45,
+          "pcbRotation": 90,
+          "layer": "top"
+        },
+        "R17": {
+          "pcbX": 9.05,
+          "pcbY": -2.9,
+          "pcbRotation": 90,
+          "layer": "top"
+        }
+      },
+      "after": {
+        "U5": {
+          "pcbX": 9.65,
+          "pcbY": -5.65,
+          "pcbRotation": 0,
+          "layer": "top"
+        },
+        "C18": {
+          "pcbX": 12.15,
+          "pcbY": -2.65,
+          "pcbRotation": 90,
+          "layer": "top"
+        },
+        "R30": {
+          "pcbX": 13.7,
+          "pcbY": -2.25,
+          "pcbRotation": 90,
+          "layer": "top"
+        },
+        "R17": {
+          "pcbX": 12.55,
+          "pcbY": -7.05,
+          "pcbRotation": 0,
+          "layer": "bottom"
+        }
+      },
+      "reason": "MoveU5east1.55mmtoescapeoldU9/C18padshadowwhilekeepingitsGNDlandclearoffixedGNDsourcevia; keeporientation0,notrepeatfailed180trial. C18east1.55/north.95andR30east1.30/north.20clearrequiredcourtyards. R17tomcu-bottomsouthrow(12.55,-7.05)withshorterMCUFGbranch,freeoldright-lowercrowdedpullupsite. Candidatebody/sourceGNDpaste/protectedCE/TEMP_SENSE/BATcopperclashesallnone; TEMP2V8toptrackstayoutsidechangedlands. ExactcompiledpadsandDRCauthority. RerouteactualUV/FGandcollateralbrokenUSB/RUN_Q/COLDREF.",
+      "reroute": [
+        "UV_OK",
+        "FG",
+        "BAT_MON",
+        "RUN_2V8",
+        "USB_LIMITED",
+        "RUN_Q",
+        "COLD_REF"
+      ]
+    },
+    {
+      "before": {
+        "U5": {
+          "pcbX": 9.65,
+          "pcbY": -5.65,
+          "pcbRotation": 0,
+          "layer": "top"
+        },
+        "C18": {
+          "pcbX": 12.15,
+          "pcbY": -2.65,
+          "pcbRotation": 90,
+          "layer": "top"
+        },
+        "R30": {
+          "pcbX": 13.7,
+          "pcbY": -2.25,
+          "pcbRotation": 90,
+          "layer": "top"
+        },
+        "R17": {
+          "pcbX": 12.55,
+          "pcbY": -7.05,
+          "pcbRotation": 0,
+          "layer": "bottom"
+        },
+        "C9": {
+          "pcbX": -8.4,
+          "pcbY": -0.6,
+          "pcbRotation": 90,
+          "layer": "top"
+        },
+        "C19": {
+          "pcbX": -7.05,
+          "pcbY": -0.7,
+          "pcbRotation": 180,
+          "layer": "bottom"
+        },
+        "C33": {
+          "pcbX": -0.2,
+          "pcbY": -6.4,
+          "pcbRotation": 0,
+          "layer": "top"
+        }
+      },
+      "after": {
+        "U5": {
+          "pcbX": 8.1,
+          "pcbY": -5.65,
+          "pcbRotation": 0,
+          "layer": "top"
+        },
+        "C18": {
+          "pcbX": 10.6,
+          "pcbY": -3.6,
+          "pcbRotation": 90,
+          "layer": "top"
+        },
+        "R30": {
+          "pcbX": 12.4,
+          "pcbY": -2.45,
+          "pcbRotation": 90,
+          "layer": "top"
+        },
+        "R17": {
+          "pcbX": 9.05,
+          "pcbY": -2.9,
+          "pcbRotation": 90,
+          "layer": "top"
+        },
+        "C9": {
+          "pcbX": -8.4,
+          "pcbY": -0.6,
+          "pcbRotation": 270,
+          "layer": "top"
+        },
+        "C19": {
+          "pcbX": -7.45,
+          "pcbY": -0.7,
+          "pcbRotation": 180,
+          "layer": "bottom"
+        },
+        "C33": {
+          "pcbX": -0.2,
+          "pcbY": -6.4,
+          "pcbRotation": 180,
+          "layer": "top"
+        }
+      },
+      "reason": "RejectrightU5/C18/R30/R17trial: UVandFGstill1each,andBOOST_FAULT_N3/CHG2/PGOOD2regressed. Restoreall4exactcheck2poses. SYScheck3onlyC9remainedisolated;flipC9SYSlandnorthtofreeoffpadspaceaboveC19BATland. C19west.4alignsBATlandwithnorthescape;separatepotentialoffpadthroughviasBAT(-8.4,.5),SYS(-9,.6)clearoppositeSMDshadowsandcanretainGNDvia(-7.8,.45). Thesearecandidatecircles,notexplicitviasorrouteproof. C33USBlandflippedeastopensalternativeexitnear(1.2,-5.65)withoutchangingpadgeometry; leaveTEMP2V8sourceparts/copperuntouched. CriticalCE/TEMP_SENSE/C6poseskept.",
+      "reroute": [
+        "SYS",
+        "BAT",
+        "USB_LIMITED",
+        "UV_OK",
+        "FG",
+        "RUN_2V8",
+        "BAT_MON",
+        "BOOST_FAULT_N",
+        "CHG_N",
+        "PGOOD_N"
+      ],
+      "rules_unchanged": true
+    },
+    {
+      "before": {
+        "C9": {
+          "pcbX": -8.4,
+          "pcbY": -0.6,
+          "pcbRotation": 270,
+          "layer": "top"
+        },
+        "C19": {
+          "pcbX": -7.45,
+          "pcbY": -0.7,
+          "pcbRotation": 180,
+          "layer": "bottom"
+        }
+      },
+      "after": {
+        "C9": {
+          "pcbX": -8.4,
+          "pcbY": -0.6,
+          "pcbRotation": 90,
+          "layer": "top"
+        },
+        "C19": {
+          "pcbX": -7.05,
+          "pcbY": -0.7,
+          "pcbRotation": 180,
+          "layer": "bottom"
+        }
+      },
+      "reason": "RejectC9/C19north-escapeplacement: SYSraw1to6,BAT1to2withnewJ2branchgap; restoreboth,keepC33flipwhichcloseditsUSBcapbranch. Read-only0.05gridcircleproofidentifiesUV_U6bestcandidate(9.35,.25)blockedbycompleteHOT_REF,andUV_U5candidate(9.1,-4.1)blockedbycompleteAON_2V8/failedFG. ReleaseonlyHOT_REFandAON_2V8asextraeligiblecompletednets. FGMCUandfanendpointcandidateshavezerocompletedcopperobstructions. KeepGND/CE/TEMP_SENSE/restoredTEMP2V8hard. Thisislasttargetedrepairafterrollbackandmeasuredrelease;donotrepeatidenticalroutingifUVsameendpointfailurepersists.",
+      "reroute": [
+        "UV_OK",
+        "FG",
+        "USB_LIMITED",
+        "RUN_Q",
+        "SYS",
+        "BAT",
+        "BOOST_FAULT_N",
+        "CHG_N",
+        "PGOOD_N",
+        "HOT_REF",
+        "AON_2V8"
+      ]
+    },
+    {
+      "before": {
+        "R24": {
+          "pcbX": 6.8999999999999995,
+          "pcbY": 5.8,
+          "pcbRotation": 270,
+          "layer": "bottom"
+        }
+      },
+      "after": {
+        "R24": {
+          "pcbX": 6.8999999999999995,
+          "pcbY": 5.8,
+          "pcbRotation": 90,
+          "layer": "bottom"
+        }
+      },
+      "reason": "Check5restoredFGandUSB_LIMITED;TEMP2V8,CE,TEMP_SENSEheld,butreleasedHOT_REFhas2newbranchbreaks. R24HOTlandcurrentlyfacesoppositeAONbulkC15powerpad;rotate180togiveHOTnorthescapeabovebottomNCfanregionandaroundC15groundcorner,candidate(6.9,7.0). SourceGNDviasandprotectedFG/CE/TEMP_SENSE/TEMP2V8via clearanceverified>=.15;landgeometryidentical,onlyHOT/GNDswap,DSNboth0.15clearance. NoTEMP2V8padmovesorforcedreroute. Lastlocalcorrection; UVsameendpointfailurestopifpersists.",
+      "reroute": [
+        "HOT_REF",
+        "UV_OK",
+        "BOOST_FAULT_N",
+        "CHG_N",
+        "RUN_Q",
+        "PGOOD_N"
+      ]
+    }
+  ],
+  "copper_preservation": {
+    "per_step": [
+      {
+        "check": "check1",
+        "run_id": "570ffffa-9d91-4473-9449-6dae646f32da",
+        "cache": {
+          "reusedNets": [
+            "ADC_BAT",
+            "AON_2V8",
+            "BASE_PERMIT",
+            "BAT_MON",
+            "BOOST_FAULT_N",
+            "BOOST_ILIM",
+            "BQ_ILIM",
+            "BUTTON",
+            "CE",
+            "CHG_N",
+            "CLK",
+            "FB",
+            "ISET",
+            "ITERM",
+            "MCU_RUN_ALLOW",
+            "Q2_B",
+            "Q3_B",
+            "RUN_2V8",
+            "RUN_CLEAR_N",
+            "SENSE_EN",
+            "SW",
+            "SWCLK",
+            "SWDIO",
+            "TEMP_OK",
+            "TEMP_RESET_N",
+            "TEMP_SENSE",
+            "TMR",
+            "TS",
+            "TS_NORMAL",
+            "USB_ABSENT",
+            "USB_FLT_N",
+            "USB_ILIM",
+            "USB_ILIM_MID"
+          ],
+          "dropped": [
+            {
+              "net": "COLD_REF",
+              "reason": "obstacle_moved_into_route"
+            },
+            {
+              "net": "GND",
+              "reason": "net_pads_moved"
+            },
+            {
+              "net": "RUN_Q",
+              "reason": "obstacle_moved_into_route"
+            },
+            {
+              "net": "USB_LIMITED",
+              "reason": "forced_reroute"
+            }
+          ]
+        },
+        "actual_reused_copper_comparison": {
+          "ADC_BAT": {
+            "old_items": 21,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "AON_2V8": {
+            "old_items": 48,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BASE_PERMIT": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BAT_MON": {
+            "old_items": 19,
+            "removed_original_items": 0,
+            "added_items": 2
+          },
+          "BOOST_FAULT_N": {
+            "old_items": 31,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BOOST_ILIM": {
+            "old_items": 4,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BQ_ILIM": {
+            "old_items": 3,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BUTTON": {
+            "old_items": 15,
+            "removed_original_items": 0,
+            "added_items": 2
+          },
+          "CE": {
+            "old_items": 23,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "CHG_N": {
+            "old_items": 19,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "CLK": {
+            "old_items": 23,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "FB": {
+            "old_items": 7,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "ISET": {
+            "old_items": 7,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "ITERM": {
+            "old_items": 3,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "MCU_RUN_ALLOW": {
+            "old_items": 18,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "Q2_B": {
+            "old_items": 12,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "Q3_B": {
+            "old_items": 15,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "RUN_2V8": {
+            "old_items": 64,
+            "removed_original_items": 0,
+            "added_items": 2
+          },
+          "RUN_CLEAR_N": {
+            "old_items": 13,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SENSE_EN": {
+            "old_items": 26,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SW": {
+            "old_items": 2,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SWCLK": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SWDIO": {
+            "old_items": 16,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_OK": {
+            "old_items": 26,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_RESET_N": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_SENSE": {
+            "old_items": 30,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TMR": {
+            "old_items": 16,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TS": {
+            "old_items": 13,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TS_NORMAL": {
+            "old_items": 5,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ABSENT": {
+            "old_items": 29,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_FLT_N": {
+            "old_items": 9,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ILIM": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ILIM_MID": {
+            "old_items": 6,
+            "removed_original_items": 0,
+            "added_items": 0
+          }
+        },
+        "all_reused_original_items_preserved": true
+      },
+      {
+        "check": "check2",
+        "run_id": "7666be76-5c80-4ec9-85ca-12453cdbede1",
+        "cache": {
+          "reusedNets": [
+            "ADC_BAT",
+            "AON_2V8",
+            "BASE_PERMIT",
+            "BAT_MON",
+            "BOOST_FAULT_N",
+            "BOOST_ILIM",
+            "BOOST_IN",
+            "BQ_ILIM",
+            "BUTTON",
+            "CE",
+            "CHG_N",
+            "CLK",
+            "FB",
+            "HOT_REF",
+            "ISET",
+            "ITERM",
+            "MCU_RUN_ALLOW",
+            "PGOOD_N",
+            "Q2_B",
+            "Q3_B",
+            "RUN_2V8",
+            "RUN_CLEAR_N",
+            "SENSE_EN",
+            "SW",
+            "SWCLK",
+            "SWDIO",
+            "TEMP_OK",
+            "TEMP_RESET_N",
+            "TEMP_SENSE",
+            "TMR",
+            "TS",
+            "TS_NORMAL",
+            "USB_ABSENT",
+            "USB_FLT_N",
+            "USB_ILIM",
+            "USB_ILIM_MID"
+          ],
+          "dropped": [
+            {
+              "net": "GND",
+              "reason": "net_pads_moved"
+            },
+            {
+              "net": "TEMP_2V8",
+              "reason": "net_pads_moved"
+            }
+          ]
+        },
+        "actual_reused_copper_comparison": {
+          "ADC_BAT": {
+            "old_items": 21,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "AON_2V8": {
+            "old_items": 48,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BASE_PERMIT": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BAT_MON": {
+            "old_items": 21,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BOOST_FAULT_N": {
+            "old_items": 31,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BOOST_ILIM": {
+            "old_items": 4,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BOOST_IN": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BQ_ILIM": {
+            "old_items": 3,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BUTTON": {
+            "old_items": 17,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "CE": {
+            "old_items": 23,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "CHG_N": {
+            "old_items": 19,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "CLK": {
+            "old_items": 23,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "FB": {
+            "old_items": 7,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "HOT_REF": {
+            "old_items": 22,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "ISET": {
+            "old_items": 7,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "ITERM": {
+            "old_items": 3,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "MCU_RUN_ALLOW": {
+            "old_items": 18,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "PGOOD_N": {
+            "old_items": 19,
+            "removed_original_items": 0,
+            "added_items": 4
+          },
+          "Q2_B": {
+            "old_items": 12,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "Q3_B": {
+            "old_items": 15,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "RUN_2V8": {
+            "old_items": 66,
+            "removed_original_items": 0,
+            "added_items": 6
+          },
+          "RUN_CLEAR_N": {
+            "old_items": 13,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SENSE_EN": {
+            "old_items": 26,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SW": {
+            "old_items": 2,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SWCLK": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SWDIO": {
+            "old_items": 16,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_OK": {
+            "old_items": 26,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_RESET_N": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_SENSE": {
+            "old_items": 30,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TMR": {
+            "old_items": 16,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TS": {
+            "old_items": 13,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TS_NORMAL": {
+            "old_items": 5,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ABSENT": {
+            "old_items": 29,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_FLT_N": {
+            "old_items": 9,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ILIM": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ILIM_MID": {
+            "old_items": 6,
+            "removed_original_items": 0,
+            "added_items": 0
+          }
+        },
+        "all_reused_original_items_preserved": true
+      },
+      {
+        "check": "check3",
+        "run_id": "84eb3114-354f-4268-a1b4-1f4a5a7e0302",
+        "cache": {
+          "reusedNets": [
+            "ADC_BAT",
+            "AON_2V8",
+            "BASE_PERMIT",
+            "BOOST_ILIM",
+            "BOOST_IN",
+            "BQ_ILIM",
+            "BUTTON",
+            "CE",
+            "FB",
+            "HOT_REF",
+            "ISET",
+            "ITERM",
+            "MCU_RUN_ALLOW",
+            "Q2_B",
+            "Q3_B",
+            "RUN_CLEAR_N",
+            "SW",
+            "SWCLK",
+            "TEMP_2V8",
+            "TEMP_OK",
+            "TEMP_RESET_N",
+            "TEMP_SENSE",
+            "TMR",
+            "TS",
+            "TS_NORMAL",
+            "USB_ABSENT",
+            "USB_FLT_N",
+            "USB_ILIM",
+            "USB_ILIM_MID"
+          ],
+          "dropped": [
+            {
+              "net": "BAT_MON",
+              "reason": "forced_reroute"
+            },
+            {
+              "net": "BOOST_FAULT_N",
+              "reason": "obstacle_moved_into_route"
+            },
+            {
+              "net": "CHG_N",
+              "reason": "obstacle_moved_into_route"
+            },
+            {
+              "net": "CLK",
+              "reason": "obstacle_moved_into_route"
+            },
+            {
+              "net": "GND",
+              "reason": "net_pads_moved"
+            },
+            {
+              "net": "PGOOD_N",
+              "reason": "obstacle_moved_into_route"
+            },
+            {
+              "net": "RUN_2V8",
+              "reason": "forced_reroute"
+            },
+            {
+              "net": "SENSE_EN",
+              "reason": "net_pads_moved"
+            },
+            {
+              "net": "SWDIO",
+              "reason": "obstacle_moved_into_route"
+            }
+          ]
+        },
+        "actual_reused_copper_comparison": {
+          "ADC_BAT": {
+            "old_items": 21,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "AON_2V8": {
+            "old_items": 48,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BASE_PERMIT": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BOOST_ILIM": {
+            "old_items": 4,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BOOST_IN": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BQ_ILIM": {
+            "old_items": 3,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BUTTON": {
+            "old_items": 17,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "CE": {
+            "old_items": 23,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "FB": {
+            "old_items": 7,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "HOT_REF": {
+            "old_items": 22,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "ISET": {
+            "old_items": 7,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "ITERM": {
+            "old_items": 3,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "MCU_RUN_ALLOW": {
+            "old_items": 18,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "Q2_B": {
+            "old_items": 12,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "Q3_B": {
+            "old_items": 15,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "RUN_CLEAR_N": {
+            "old_items": 13,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SW": {
+            "old_items": 2,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SWCLK": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_2V8": {
+            "old_items": 55,
+            "removed_original_items": 0,
+            "added_items": 3
+          },
+          "TEMP_OK": {
+            "old_items": 26,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_RESET_N": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_SENSE": {
+            "old_items": 30,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TMR": {
+            "old_items": 16,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TS": {
+            "old_items": 13,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TS_NORMAL": {
+            "old_items": 5,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ABSENT": {
+            "old_items": 29,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_FLT_N": {
+            "old_items": 9,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ILIM": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ILIM_MID": {
+            "old_items": 6,
+            "removed_original_items": 0,
+            "added_items": 0
+          }
+        },
+        "all_reused_original_items_preserved": true
+      },
+      {
+        "check": "check4",
+        "run_id": "be874dc8-5aae-4099-86f3-0f7069f4b0e1",
+        "cache": {
+          "reusedNets": [
+            "ADC_BAT",
+            "AON_2V8",
+            "BASE_PERMIT",
+            "BOOST_ILIM",
+            "BOOST_IN",
+            "BQ_ILIM",
+            "BUTTON",
+            "CE",
+            "COLD_REF",
+            "FB",
+            "HOT_REF",
+            "ISET",
+            "ITERM",
+            "MCU_RUN_ALLOW",
+            "Q2_B",
+            "Q3_B",
+            "RUN_CLEAR_N",
+            "SW",
+            "SWCLK",
+            "SWDIO",
+            "TEMP_2V8",
+            "TEMP_OK",
+            "TEMP_RESET_N",
+            "TEMP_SENSE",
+            "TMR",
+            "TS",
+            "TS_NORMAL",
+            "USB_ABSENT",
+            "USB_FLT_N",
+            "USB_ILIM",
+            "USB_ILIM_MID"
+          ],
+          "dropped": [
+            {
+              "net": "BAT_MON",
+              "reason": "forced_reroute"
+            },
+            {
+              "net": "CLK",
+              "reason": "obstacle_moved_into_route"
+            },
+            {
+              "net": "GND",
+              "reason": "net_pads_moved"
+            },
+            {
+              "net": "RUN_2V8",
+              "reason": "forced_reroute"
+            },
+            {
+              "net": "SENSE_EN",
+              "reason": "net_pads_moved"
+            }
+          ]
+        },
+        "actual_reused_copper_comparison": {
+          "ADC_BAT": {
+            "old_items": 21,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "AON_2V8": {
+            "old_items": 48,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BASE_PERMIT": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BOOST_ILIM": {
+            "old_items": 4,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BOOST_IN": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BQ_ILIM": {
+            "old_items": 3,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BUTTON": {
+            "old_items": 17,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "CE": {
+            "old_items": 23,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "COLD_REF": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "FB": {
+            "old_items": 7,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "HOT_REF": {
+            "old_items": 22,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "ISET": {
+            "old_items": 7,
+            "removed_original_items": 0,
+            "added_items": 1
+          },
+          "ITERM": {
+            "old_items": 3,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "MCU_RUN_ALLOW": {
+            "old_items": 18,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "Q2_B": {
+            "old_items": 12,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "Q3_B": {
+            "old_items": 15,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "RUN_CLEAR_N": {
+            "old_items": 13,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SW": {
+            "old_items": 2,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SWCLK": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SWDIO": {
+            "old_items": 6,
+            "removed_original_items": 0,
+            "added_items": 2
+          },
+          "TEMP_2V8": {
+            "old_items": 58,
+            "removed_original_items": 0,
+            "added_items": 1
+          },
+          "TEMP_OK": {
+            "old_items": 26,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_RESET_N": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_SENSE": {
+            "old_items": 30,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TMR": {
+            "old_items": 16,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TS": {
+            "old_items": 13,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TS_NORMAL": {
+            "old_items": 5,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ABSENT": {
+            "old_items": 29,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_FLT_N": {
+            "old_items": 9,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ILIM": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ILIM_MID": {
+            "old_items": 6,
+            "removed_original_items": 0,
+            "added_items": 0
+          }
+        },
+        "all_reused_original_items_preserved": true
+      },
+      {
+        "check": "check5",
+        "run_id": "0f4c27c1-1ce8-4931-85b2-85bb63ce7f14",
+        "cache": {
+          "reusedNets": [
+            "ADC_BAT",
+            "BASE_PERMIT",
+            "BAT_MON",
+            "BOOST_ILIM",
+            "BOOST_IN",
+            "BQ_ILIM",
+            "BUTTON",
+            "CE",
+            "CLK",
+            "COLD_REF",
+            "FB",
+            "ISET",
+            "ITERM",
+            "MCU_RUN_ALLOW",
+            "Q2_B",
+            "Q3_B",
+            "RUN_2V8",
+            "RUN_CLEAR_N",
+            "SENSE_EN",
+            "SW",
+            "SWCLK",
+            "SWDIO",
+            "TEMP_2V8",
+            "TEMP_OK",
+            "TEMP_RESET_N",
+            "TEMP_SENSE",
+            "TMR",
+            "TS",
+            "TS_NORMAL",
+            "USB_ABSENT",
+            "USB_FLT_N",
+            "USB_ILIM",
+            "USB_ILIM_MID"
+          ],
+          "dropped": [
+            {
+              "net": "AON_2V8",
+              "reason": "forced_reroute"
+            },
+            {
+              "net": "GND",
+              "reason": "net_pads_moved"
+            },
+            {
+              "net": "HOT_REF",
+              "reason": "forced_reroute"
+            }
+          ]
+        },
+        "actual_reused_copper_comparison": {
+          "ADC_BAT": {
+            "old_items": 21,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BASE_PERMIT": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BAT_MON": {
+            "old_items": 19,
+            "removed_original_items": 0,
+            "added_items": 2
+          },
+          "BOOST_ILIM": {
+            "old_items": 4,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BOOST_IN": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BQ_ILIM": {
+            "old_items": 3,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BUTTON": {
+            "old_items": 17,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "CE": {
+            "old_items": 23,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "CLK": {
+            "old_items": 16,
+            "removed_original_items": 0,
+            "added_items": 1
+          },
+          "COLD_REF": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "FB": {
+            "old_items": 7,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "ISET": {
+            "old_items": 8,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "ITERM": {
+            "old_items": 3,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "MCU_RUN_ALLOW": {
+            "old_items": 18,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "Q2_B": {
+            "old_items": 12,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "Q3_B": {
+            "old_items": 15,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "RUN_2V8": {
+            "old_items": 68,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "RUN_CLEAR_N": {
+            "old_items": 13,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SENSE_EN": {
+            "old_items": 22,
+            "removed_original_items": 0,
+            "added_items": 1
+          },
+          "SW": {
+            "old_items": 2,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SWCLK": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SWDIO": {
+            "old_items": 8,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_2V8": {
+            "old_items": 59,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_OK": {
+            "old_items": 26,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_RESET_N": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_SENSE": {
+            "old_items": 30,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TMR": {
+            "old_items": 16,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TS": {
+            "old_items": 13,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TS_NORMAL": {
+            "old_items": 5,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ABSENT": {
+            "old_items": 29,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_FLT_N": {
+            "old_items": 9,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ILIM": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ILIM_MID": {
+            "old_items": 6,
+            "removed_original_items": 0,
+            "added_items": 0
+          }
+        },
+        "all_reused_original_items_preserved": true
+      },
+      {
+        "check": "check6",
+        "run_id": "edbeae9b-8837-4112-8cb4-bd174ad1b33b",
+        "cache": {
+          "reusedNets": [
+            "ADC_BAT",
+            "AON_2V8",
+            "BASE_PERMIT",
+            "BAT_MON",
+            "BOOST_ILIM",
+            "BOOST_IN",
+            "BQ_ILIM",
+            "BUTTON",
+            "CE",
+            "CLK",
+            "COLD_REF",
+            "FB",
+            "FG",
+            "ISET",
+            "ITERM",
+            "MCU_RUN_ALLOW",
+            "Q2_B",
+            "Q3_B",
+            "RUN_2V8",
+            "RUN_CLEAR_N",
+            "SENSE_EN",
+            "SW",
+            "SWCLK",
+            "SWDIO",
+            "TEMP_2V8",
+            "TEMP_OK",
+            "TEMP_RESET_N",
+            "TEMP_SENSE",
+            "TMR",
+            "TS",
+            "TS_NORMAL",
+            "USB_ABSENT",
+            "USB_FLT_N",
+            "USB_ILIM",
+            "USB_ILIM_MID",
+            "USB_LIMITED"
+          ],
+          "dropped": [
+            {
+              "net": "GND",
+              "reason": "net_pads_moved"
+            }
+          ]
+        },
+        "actual_reused_copper_comparison": {
+          "ADC_BAT": {
+            "old_items": 21,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "AON_2V8": {
+            "old_items": 37,
+            "removed_original_items": 0,
+            "added_items": 1
+          },
+          "BASE_PERMIT": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BAT_MON": {
+            "old_items": 21,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BOOST_ILIM": {
+            "old_items": 4,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BOOST_IN": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BQ_ILIM": {
+            "old_items": 3,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "BUTTON": {
+            "old_items": 17,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "CE": {
+            "old_items": 23,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "CLK": {
+            "old_items": 17,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "COLD_REF": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "FB": {
+            "old_items": 7,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "FG": {
+            "old_items": 22,
+            "removed_original_items": 0,
+            "added_items": 1
+          },
+          "ISET": {
+            "old_items": 8,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "ITERM": {
+            "old_items": 3,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "MCU_RUN_ALLOW": {
+            "old_items": 18,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "Q2_B": {
+            "old_items": 12,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "Q3_B": {
+            "old_items": 15,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "RUN_2V8": {
+            "old_items": 68,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "RUN_CLEAR_N": {
+            "old_items": 13,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SENSE_EN": {
+            "old_items": 23,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SW": {
+            "old_items": 2,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SWCLK": {
+            "old_items": 14,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "SWDIO": {
+            "old_items": 8,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_2V8": {
+            "old_items": 59,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_OK": {
+            "old_items": 26,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_RESET_N": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TEMP_SENSE": {
+            "old_items": 30,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TMR": {
+            "old_items": 16,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TS": {
+            "old_items": 13,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "TS_NORMAL": {
+            "old_items": 5,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ABSENT": {
+            "old_items": 29,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_FLT_N": {
+            "old_items": 9,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ILIM": {
+            "old_items": 11,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_ILIM_MID": {
+            "old_items": 6,
+            "removed_original_items": 0,
+            "added_items": 0
+          },
+          "USB_LIMITED": {
+            "old_items": 49,
+            "removed_original_items": 0,
+            "added_items": 1
+          }
+        },
+        "all_reused_original_items_preserved": true
+      }
+    ],
+    "all_reused_original_items_preserved": true,
+    "baseline_original_items_retained_whole_turn_nets": [
+      "ADC_BAT",
+      "BASE_PERMIT",
+      "BOOST_ILIM",
+      "BQ_ILIM",
+      "BUTTON",
+      "CE",
+      "FB",
+      "ISET",
+      "ITERM",
+      "MCU_RUN_ALLOW",
+      "NRST",
+      "Q2_B",
+      "Q3_B",
+      "RUN_CLEAR_N",
+      "SW",
+      "SWCLK",
+      "TEMP_OK",
+      "TEMP_RESET_N",
+      "TEMP_SENSE",
+      "TMR",
+      "TS",
+      "TS_NORMAL",
+      "USB_ABSENT",
+      "USB_FLT_N",
+      "USB_ILIM",
+      "USB_ILIM_MID"
+    ],
+    "baseline_original_items_changed": {
+      "RUN_Q": {
+        "removed": 24,
+        "added": 0
+      },
+      "BOOST_IN": {
+        "removed": 14,
+        "added": 14
+      },
+      "BOOST_OUT": {
+        "removed": 3,
+        "added": 0
+      },
+      "RUN_2V8": {
+        "removed": 33,
+        "added": 37
+      },
+      "FG": {
+        "removed": 14,
+        "added": 23
+      },
+      "AON_2V8": {
+        "removed": 43,
+        "added": 33
+      },
+      "CLK": {
+        "removed": 22,
+        "added": 16
+      },
+      "USB_LIMITED": {
+        "removed": 44,
+        "added": 40
+      },
+      "TEMP_2V8": {
+        "removed": 32,
+        "added": 44
+      },
+      "COLD_REF": {
+        "removed": 13,
+        "added": 12
+      },
+      "SYS": {
+        "removed": 10,
+        "added": 19
+      },
+      "HOT_REF": {
+        "removed": 7,
+        "added": 10
+      },
+      "BAT_MON": {
+        "removed": 12,
+        "added": 14
+      },
+      "SENSE_EN": {
+        "removed": 24,
+        "added": 21
+      },
+      "RAW_VBUS": {
+        "removed": 4,
+        "added": 2
+      },
+      "BOOST_FAULT_N": {
+        "removed": 30,
+        "added": 18
+      },
+      "SWDIO": {
+        "removed": 14,
+        "added": 6
+      },
+      "PGOOD_N": {
+        "removed": 8,
+        "added": 11
+      },
+      "BAT": {
+        "removed": 11,
+        "added": 23
+      },
+      "CHG_N": {
+        "removed": 18,
+        "added": 10
+      }
+    },
+    "note": "Each reused original segment/via compared,not only cache label. GND pours refill and cannot be called copper-locked."
+  },
+  "current_raw_endpoints_by_net": {
+    "BAT": [
+      {
+        "raw_index": 20,
+        "endpoints": [
+          {
+            "description": "Zone 'makit_area_U8_BAT_INPUT_FANOUT' [BAT] on B.Cu, priority 1",
+            "pos": {
+              "x": 103.28362,
+              "y": 103.44741
+            },
+            "uuid": "e2036e86-91c5-4ae3-9ae9-71b0e96a2985"
+          },
+          {
+            "description": "Zone 'makit_area_U1_BAT_PARALLEL_PINS' [BAT] on B.Cu, priority 1",
+            "pos": {
+              "x": 92.52,
+              "y": 103.0
+            },
+            "uuid": "a8b16967-fa45-433b-bc2f-a98b573c5d92"
+          }
+        ]
+      }
+    ],
+    "BOOST_FAULT_N": [
+      {
+        "raw_index": 18,
+        "endpoints": [
+          {
+            "description": "Track [BOOST_FAULT_N] on In1.Cu, length 3.2261 mm",
+            "pos": {
+              "x": 102.8545,
+              "y": 96.408899
+            },
+            "uuid": "710cb2ea-1752-43c4-8f1a-99e0cb181825"
+          },
+          {
+            "description": "Pad 13 [BOOST_FAULT_N] of U3 on B.Cu",
+            "pos": {
+              "x": 112.299914,
+              "y": 104.25762
+            },
+            "uuid": "1d6d6380-09c4-df81-09e3-a47e1d8c287d"
+          }
+        ]
+      }
+    ],
+    "BOOST_IN": [
+      {
+        "raw_index": 3,
+        "endpoints": [
+          {
+            "description": "Track [BOOST_IN] on In2.Cu, length 3.6457 mm",
+            "pos": {
+              "x": 90.2166,
+              "y": 102.3802
+            },
+            "uuid": "f22e782c-c64e-4186-a23b-6a6bc9d1904c"
+          },
+          {
+            "description": "Pad 3 [BOOST_IN] of U2 on F.Cu",
+            "pos": {
+              "x": 90.599986,
+              "y": 102.235001
+            },
+            "uuid": "0c407c78-0139-0fc8-0eb2-9c081c2c2848"
+          }
+        ]
+      }
+    ],
+    "BOOST_OUT": [
+      {
+        "raw_index": 6,
+        "endpoints": [
+          {
+            "description": "Zone 'makit_area_U2_OUTPUT_FANOUT' [BOOST_OUT] on F.Cu, priority 1",
+            "pos": {
+              "x": 88.78,
+              "y": 103.085
+            },
+            "uuid": "3cbec906-7c76-4b94-be8e-69df2d48d86e"
+          },
+          {
+            "description": "Zone 'makit_area_U2_OUTPUT_FANOUT' [BOOST_OUT] on F.Cu, priority 1",
+            "pos": {
+              "x": 88.78,
+              "y": 103.085
+            },
+            "uuid": "3cbec906-7c76-4b94-be8e-69df2d48d86e"
+          }
+        ]
+      },
+      {
+        "raw_index": 7,
+        "endpoints": [
+          {
+            "description": "Pad 1 [BOOST_OUT] of C24 on F.Cu",
+            "pos": {
+              "x": 89.65,
+              "y": 104.6
+            },
+            "uuid": "6cc914c0-5ece-6f5f-2a65-f37e0a028863"
+          },
+          {
+            "description": "Track [BOOST_OUT] on F.Cu, length 1.0983 mm",
+            "pos": {
+              "x": 92.0,
+              "y": 105.175
+            },
+            "uuid": "f8d20574-657b-49de-9b69-c7dab6ec455a"
+          }
+        ]
+      },
+      {
+        "raw_index": 8,
+        "endpoints": [
+          {
+            "description": "Pad 1 [BOOST_OUT] of W_FAN_1 on B.Cu",
+            "pos": {
+              "x": 91.0,
+              "y": 94.65
+            },
+            "uuid": "1c9f9f90-4f51-41f0-7dfd-1bb04b4b7950"
+          },
+          {
+            "description": "Pad 6 [BOOST_OUT] of U2 on F.Cu",
+            "pos": {
+              "x": 89.100014,
+              "y": 103.234999
+            },
+            "uuid": "63805a4e-5606-ce0e-488d-41ce3b13b58e"
+          }
+        ]
+      }
+    ],
+    "CHG_N": [
+      {
+        "raw_index": 21,
+        "endpoints": [
+          {
+            "description": "Pad 9 [CHG_N] of U1 on B.Cu",
+            "pos": {
+              "x": 93.639935,
+              "y": 105.649997
+            },
+            "uuid": "0d01a14e-1a7b-2d8e-27f4-b9ce356e460e"
+          },
+          {
+            "description": "Pad 2 [CHG_N] of R41 on B.Cu",
+            "pos": {
+              "x": 102.867184,
+              "y": 96.55
+            },
+            "uuid": "5dab9d60-4860-fd7f-1192-67a26b85ccc3"
+          }
+        ]
+      }
+    ],
+    "GND": [
+      {
+        "raw_index": 4,
+        "endpoints": [
+          {
+            "description": "Zone 'makit_gnd_pour_top' [GND] on F.Cu, priority 0",
+            "pos": {
+              "x": 77.891666,
+              "y": 86.601666
+            },
+            "uuid": "2b114373-61ab-4b5d-9779-aed6ae982dd8"
+          },
+          {
+            "description": "Zone 'makit_gnd_pour_top' [GND] on F.Cu, priority 0",
+            "pos": {
+              "x": 77.891666,
+              "y": 86.601666
+            },
+            "uuid": "2b114373-61ab-4b5d-9779-aed6ae982dd8"
+          }
+        ]
+      },
+      {
+        "raw_index": 5,
+        "endpoints": [
+          {
+            "description": "Zone 'makit_gnd_pour_top' [GND] on F.Cu, priority 0",
+            "pos": {
+              "x": 77.891666,
+              "y": 86.601666
+            },
+            "uuid": "2b114373-61ab-4b5d-9779-aed6ae982dd8"
+          },
+          {
+            "description": "Zone 'makit_gnd_pour_bottom' [GND] on B.Cu, priority 0",
+            "pos": {
+              "x": 77.891666,
+              "y": 86.601666
+            },
+            "uuid": "4f7c4d37-18da-4833-8b7f-d90c4088ab59"
+          }
+        ]
+      }
+    ],
+    "HOT_REF": [
+      {
+        "raw_index": 16,
+        "endpoints": [
+          {
+            "description": "Track [HOT_REF] on B.Cu, length 3.2775 mm",
+            "pos": {
+              "x": 107.4467,
+              "y": 93.7672
+            },
+            "uuid": "02fce812-d739-4189-ad0e-5e74f9837ba6"
+          },
+          {
+            "description": "Pad 6 [HOT_REF] of U10 on B.Cu",
+            "pos": {
+              "x": 98.27512,
+              "y": 101.13106
+            },
+            "uuid": "5e9db76c-36a9-c8b4-340e-b72c6138c8f4"
+          }
+        ]
+      }
+    ],
+    "NRST": [
+      {
+        "raw_index": 9,
+        "endpoints": [
+          {
+            "description": "Pad 1 [NRST] of C28 on F.Cu",
+            "pos": {
+              "x": 114.5,
+              "y": 104.979884
+            },
+            "uuid": "76f96740-2f13-339f-2ae0-31827b2c695d"
+          },
+          {
+            "description": "Pad 4 [NRST] of U3 on B.Cu",
+            "pos": {
+              "x": 115.200086,
+              "y": 104.757746
+            },
+            "uuid": "4d65bd00-059e-2ebf-58a2-1a7e5459f9c3"
+          }
+        ]
+      },
+      {
+        "raw_index": 10,
+        "endpoints": [
+          {
+            "description": "Pad 4 [NRST] of U3 on B.Cu",
+            "pos": {
+              "x": 115.200086,
+              "y": 104.757746
+            },
+            "uuid": "4d65bd00-059e-2ebf-58a2-1a7e5459f9c3"
+          },
+          {
+            "description": "Pad 1 [NRST] of TP_NRST on F.Cu",
+            "pos": {
+              "x": 116.4,
+              "y": 95.4
+            },
+            "uuid": "54917e00-7814-27bf-6469-2e8240e684c3"
+          }
+        ]
+      }
+    ],
+    "PGOOD_N": [
+      {
+        "raw_index": 19,
+        "endpoints": [
+          {
+            "description": "Pad 7 [PGOOD_N] of U1 on B.Cu",
+            "pos": {
+              "x": 94.389997,
+              "y": 104.400063
+            },
+            "uuid": "2bcf2dc0-75e8-ce1f-17a0-c9fe46a73a23"
+          },
+          {
+            "description": "Track [PGOOD_N] on B.Cu, length 1.3224 mm",
+            "pos": {
+              "x": 103.6672,
+              "y": 105.7533
+            },
+            "uuid": "bcdf5ca1-478e-45ef-9fd8-508a9ec75ffe"
+          }
+        ]
+      }
+    ],
+    "RAW_VBUS": [
+      {
+        "raw_index": 17,
+        "endpoints": [
+          {
+            "description": "Pad 1 [RAW_VBUS] of C29 on B.Cu",
+            "pos": {
+              "x": 86.75,
+              "y": 101.475
+            },
+            "uuid": "1fcbc480-3228-863f-7be3-2f0229eee443"
+          },
+          {
+            "description": "Pad 1 [RAW_VBUS] of R42 on F.Cu",
+            "pos": {
+              "x": 89.1,
+              "y": 100.582816
+            },
+            "uuid": "09fcb06a-1d67-a32a-30d2-95ea443d88aa"
+          }
+        ]
+      }
+    ],
+    "RUN_Q": [
+      {
+        "raw_index": 0,
+        "endpoints": [
+          {
+            "description": "Pad 3 [RUN_Q] of U11 on F.Cu",
+            "pos": {
+              "x": 94.84996,
+              "y": 101.949096
+            },
+            "uuid": "2f28e784-3ca2-73c4-4a1c-000457958c44"
+          },
+          {
+            "description": "Zone 'makit_area_U2_RUN_Q_PIN_ESCAPE' [RUN_Q] on F.Cu, priority 1",
+            "pos": {
+              "x": 90.28,
+              "y": 102.875
+            },
+            "uuid": "52bb7576-b15a-4c73-b4a9-9d9d9f9be455"
+          }
+        ]
+      },
+      {
+        "raw_index": 1,
+        "endpoints": [
+          {
+            "description": "Pad 5 [RUN_Q] of U7 on F.Cu",
+            "pos": {
+              "x": 102.074894,
+              "y": 105.37499
+            },
+            "uuid": "2943d870-36bd-64b0-4436-f0f051b07d30"
+          },
+          {
+            "description": "Pad 1 [RUN_Q] of R8 on F.Cu",
+            "pos": {
+              "x": 105.45,
+              "y": 105.432816
+            },
+            "uuid": "5ad27b58-4767-8898-33fc-95d82091a318"
+          }
+        ]
+      },
+      {
+        "raw_index": 2,
+        "endpoints": [
+          {
+            "description": "Pad 5 [RUN_Q] of U7 on F.Cu",
+            "pos": {
+              "x": 102.074894,
+              "y": 105.37499
+            },
+            "uuid": "2943d870-36bd-64b0-4436-f0f051b07d30"
+          },
+          {
+            "description": "Pad 3 [RUN_Q] of U11 on F.Cu",
+            "pos": {
+              "x": 94.84996,
+              "y": 101.949096
+            },
+            "uuid": "2f28e784-3ca2-73c4-4a1c-000457958c44"
+          }
+        ]
+      }
+    ],
+    "SYS": [
+      {
+        "raw_index": 12,
+        "endpoints": [
+          {
+            "description": "Track [SYS] on F.Cu, length 0.9377 mm",
+            "pos": {
+              "x": 92.95,
+              "y": 101.9491
+            },
+            "uuid": "bf490c88-981e-4806-9112-41e6b4809e42"
+          },
+          {
+            "description": "Track [SYS] on In2.Cu, length 3.5702 mm",
+            "pos": {
+              "x": 98.2077,
+              "y": 97.765
+            },
+            "uuid": "702f775d-78e4-47da-82b5-dbefe703d238"
+          }
+        ]
+      },
+      {
+        "raw_index": 13,
+        "endpoints": [
+          {
+            "description": "Track [SYS] on F.Cu, length 0.9377 mm",
+            "pos": {
+              "x": 92.95,
+              "y": 101.9491
+            },
+            "uuid": "bf490c88-981e-4806-9112-41e6b4809e42"
+          },
+          {
+            "description": "Pad 10 [SYS] of U1 on B.Cu",
+            "pos": {
+              "x": 93.139809,
+              "y": 105.649997
+            },
+            "uuid": "44fd42fe-504a-3d22-1a6e-42be7ad93d62"
+          }
+        ]
+      },
+      {
+        "raw_index": 14,
+        "endpoints": [
+          {
+            "description": "Track [SYS] on B.Cu, length 0.6717 mm",
+            "pos": {
+              "x": 106.0799,
+              "y": 99.0
+            },
+            "uuid": "16ef75e3-4237-425f-98f5-8219afd47e81"
+          },
+          {
+            "description": "Pad 1 [SYS] of U4 on F.Cu",
+            "pos": {
+              "x": 106.550167,
+              "y": 99.550074
+            },
+            "uuid": "0e656ca0-6169-585f-4b92-bbe207712fdd"
+          }
+        ]
+      },
+      {
+        "raw_index": 15,
+        "endpoints": [
+          {
+            "description": "Track [SYS] on F.Cu, length 0.3786 mm",
+            "pos": {
+              "x": 108.4498,
+              "y": 99.5501
+            },
+            "uuid": "bc2daa1b-d2eb-4468-89df-1aa3a3bcfcf6"
+          },
+          {
+            "description": "Pad 1 [SYS] of C34 on F.Cu",
+            "pos": {
+              "x": 107.625,
+              "y": 103.2
+            },
+            "uuid": "1b929c8a-2efd-8f4a-4268-820a55d374ca"
+          }
+        ]
+      }
+    ],
+    "UV_OK": [
+      {
+        "raw_index": 11,
+        "endpoints": [
+          {
+            "description": "Pad 2 [UV_OK] of U5 on F.Cu",
+            "pos": {
+              "x": 109.099998,
+              "y": 104.70004
+            },
+            "uuid": "6d50b2e8-7aca-3f28-77bc-34986a42a858"
+          },
+          {
+            "description": "Pad 1 [UV_OK] of U6 on F.Cu",
+            "pos": {
+              "x": 109.900014,
+              "y": 99.239978
+            },
+            "uuid": "42bf41d0-5038-ce10-5db2-5a506b2be690"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_record_delta_by_net": {
+    "BAT": {
+      "before": 1,
+      "after": 1
+    },
+    "BOOST_FAULT_N": {
+      "before": 0,
+      "after": 1
+    },
+    "BOOST_IN": {
+      "before": 1,
+      "after": 1
+    },
+    "BOOST_OUT": {
+      "before": 2,
+      "after": 3
+    },
+    "CHG_N": {
+      "before": 0,
+      "after": 1
+    },
+    "FG": {
+      "before": 1,
+      "after": 0
+    },
+    "GND": {
+      "before": 1,
+      "after": 2
+    },
+    "HOT_REF": {
+      "before": 1,
+      "after": 1
+    },
+    "NRST": {
+      "before": 2,
+      "after": 2
+    },
+    "PGOOD_N": {
+      "before": 1,
+      "after": 1
+    },
+    "RAW_VBUS": {
+      "before": 1,
+      "after": 1
+    },
+    "RUN_2V8": {
+      "before": 1,
+      "after": 0
+    },
+    "RUN_Q": {
+      "before": 0,
+      "after": 3
+    },
+    "SYS": {
+      "before": 5,
+      "after": 4
+    },
+    "TEMP_2V8": {
+      "before": 2,
+      "after": 0
+    },
+    "UV_OK": {
+      "before": 1,
+      "after": 1
+    }
+  },
+  "source_GND_vias": [
+    {
+      "name": "GND_RETURN_U1_pin5",
+      "board_mm": [
+        -4.9,
+        -3.3
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 95.1,
+          "y": 103.3,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_U1_pin8",
+      "board_mm": [
+        -4.5,
+        -4.2
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 95.5,
+          "y": 104.2,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_U11_pin2",
+      "board_mm": [
+        -5.1,
+        -0.9
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 94.9,
+          "y": 100.9,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_U14_pin5",
+      "board_mm": [
+        -16.2,
+        -1.2
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 83.8,
+          "y": 101.2,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_U3_pin3",
+      "board_mm": [
+        16.2,
+        -4.4
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 116.2,
+          "y": 104.4,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_U4_pin2",
+      "board_mm": [
+        7.1,
+        -0.6
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 107.1,
+          "y": 100.6,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_U5_pin1",
+      "board_mm": [
+        8.3,
+        -7.3
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 108.3,
+          "y": 107.3,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_U6_pin2",
+      "board_mm": [
+        10.0,
+        -0.1
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 110.0,
+          "y": 100.1,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_U7_pin4",
+      "board_mm": [
+        1.4,
+        -2.3
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 101.4,
+          "y": 102.3,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_U8_pin2",
+      "board_mm": [
+        1.5,
+        -3.1
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 101.5,
+          "y": 103.1,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_U9_pin2",
+      "board_mm": [
+        10.25,
+        -2.03
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 110.25,
+          "y": 102.029999,
+          "diameter": 0.35,
+          "drill": 0.2
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_U10_pin4",
+      "board_mm": [
+        -0.5,
+        4.6
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 99.5,
+          "y": 95.4,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_U12_pin2",
+      "board_mm": [
+        -0.95,
+        -7.5
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 99.05,
+          "y": 107.5,
+          "diameter": 0.35,
+          "drill": 0.2
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_U13_pin1",
+      "board_mm": [
+        2.2,
+        1.0
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 102.2,
+          "y": 99.0,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_Q2_pin2",
+      "board_mm": [
+        -8.5,
+        3.2
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 91.5,
+          "y": 96.8,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_Q3_pin2",
+      "board_mm": [
+        -7.5,
+        2.2
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 92.5,
+          "y": 97.8,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_C23_pin2",
+      "board_mm": [
+        -6.9,
+        -7.2
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 93.1,
+          "y": 107.2,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "GND_RETURN_C24_pin2",
+      "board_mm": [
+        -11.95,
+        -5.8
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 88.05,
+          "y": 105.8,
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "USB_G_THERMAL_ISLAND_7",
+      "board_mm": [
+        -12.475,
+        -4.1
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 87.525,
+          "y": 104.099999,
+          "diameter": 0.5,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "USB_G_THERMAL_ISLAND_8",
+      "board_mm": [
+        -13.65,
+        -4.3
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 86.35,
+          "y": 104.3,
+          "diameter": 0.5,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "Q2_GND_OFF_PASTE_RETURN",
+      "board_mm": [
+        -10.9,
+        4.15
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 89.1,
+          "y": 95.85,
+          "diameter": 0.5,
+          "drill": 0.3
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "MEASURED_GND_FILL_BRIDGE_20",
+      "board_mm": [
+        8.4,
+        -2.65
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 108.4,
+          "y": 102.65,
+          "diameter": 0.35,
+          "drill": 0.2
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "C16_MEASURED_OFF_PASTE_RETURN",
+      "board_mm": [
+        2.9,
+        -7.5
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 102.9,
+          "y": 107.5,
+          "diameter": 0.35,
+          "drill": 0.2
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "HARNESS_GND_OFF_PASTE_RETURN",
+      "board_mm": [
+        -6.0,
+        6.4
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 94.0,
+          "y": 93.6,
+          "diameter": 0.35,
+          "drill": 0.2
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "R29_OFF_PASTE_GROUND_BRIDGE",
+      "board_mm": [
+        -3.25,
+        7.25
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 96.75,
+          "y": 92.75,
+          "diameter": 0.35,
+          "drill": 0.2
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "R4_DIAGNOSED_BOTTOM_GND_RETURN",
+      "board_mm": [
+        -9.79,
+        7.51
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 90.21,
+          "y": 92.49,
+          "diameter": 0.35,
+          "drill": 0.2
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "C9_LOCALIZED_GND_BRIDGE_20261108",
+      "board_mm": [
+        -7.8,
+        0.45
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 92.2,
+          "y": 99.55,
+          "diameter": 0.35,
+          "drill": 0.2
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "C14_LOCALIZED_GND_BRIDGE_20261108",
+      "board_mm": [
+        -11.6,
+        0.2
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 88.4,
+          "y": 99.8,
+          "diameter": 0.35,
+          "drill": 0.2
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "U16_LOCALIZED_GND_BRIDGE_20261108",
+      "board_mm": [
+        0.9,
+        2.3
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 100.9,
+          "y": 97.7,
+          "diameter": 0.35,
+          "drill": 0.2
+        }
+      ],
+      "correct": true
+    },
+    {
+      "name": "R24_LOCALIZED_GND_BRIDGE_20261108",
+      "board_mm": [
+        6.98,
+        7.51
+      ],
+      "actual": [
+        {
+          "net": "GND",
+          "x": 106.98,
+          "y": 92.49,
+          "diameter": 0.35,
+          "drill": 0.2
+        }
+      ],
+      "correct": true
+    }
+  ],
+  "all30_GND_vias_correct": true,
+  "ERC": {
+    "errors": 2,
+    "warnings": 1032,
+    "error_findings": [
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol #PWRschematic_net_label_91 Pin 1 [1, Power input, Line]",
+            "pos": {
+              "x": 6.52125,
+              "y": 3.03425
+            },
+            "uuid": "a380f6b1-f138-4627-802c-e58e54175803"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Input Power pin not driven by any Output Power pins",
+        "items": [
+          {
+            "description": "Symbol #PWRschematic_net_label_89 Pin 1 [1, Power input, Line]",
+            "pos": {
+              "x": 11.543275,
+              "y": 3.2135
+            },
+            "uuid": "b9f6481f-5c29-4645-95b9-c213fc5f0952"
+          }
+        ],
+        "severity": "error",
+        "type": "power_pin_not_driven"
+      }
+    ],
+    "warning_types": {
+      "endpoint_off_grid": 744,
+      "lib_symbol_issues": 201,
+      "same_local_global_label": 5,
+      "pin_to_pin": 8,
+      "unconnected_wire_endpoint": 74
+    }
+  },
+  "DRC_warning_types": {
+    "silk_edge_clearance": 7,
+    "hole_to_hole": 4,
+    "lib_footprint_mismatch": 92,
+    "silk_overlap": 1
+  },
+  "invariants": {
+    "fixed_refs": [
+      "SW1",
+      "J2",
+      "W_USB_P",
+      "W_USB_G",
+      "W_FAN_1",
+      "W_FAN_2",
+      "W_FAN_3",
+      "W_FAN_4",
+      "W_NTC_1",
+      "W_NTC_2",
+      "TP_GND",
+      "TP_AON_2V8",
+      "TP_SWDIO",
+      "TP_SWCLK",
+      "TP_NRST"
+    ],
+    "15_fixed_interfaces_unchanged": true,
+    "notched_outline_dimensions_mm": [
+      36,
+      16,
+      1.6
+    ],
+    "6_copper_layers": true,
+    "108_components_48_nets": true,
+    "BOM_identity_quantity_refdes_requirements_digest_unchanged": true,
+    "netlist_pin_attributes_source_bytes_unchanged": true,
+    "all_routing_rules_copper_areas_30_source_GND_vias_bytes_unchanged": true,
+    "all_other_design_sources_and_assembly_unchanged": true,
+    "CAD_changed": false,
+    "STEP_exported": false,
+    "fabrication_release_generated": false,
+    "actual_15_interface_pad_geometry_unchanged": true
+  },
+  "measurements": {
+    "success": true,
+    "design_id": "pup_control",
+    "measurements": {
+      "board": {
+        "copperLayerCount": 6,
+        "finishedThicknessMm": 1.6,
+        "footprintCount": 108,
+        "heightMm": 16,
+        "outlineMeasurement": "edge-cuts-centerline",
+        "renderBounds": {
+          "heightMm": 16.1,
+          "widthMm": 36.1
+        },
+        "widthMm": 36
+      },
+      "components": [
+        {
+          "bboxMm": {
+            "heightMm": 1.8902,
+            "widthMm": 1.1574
+          },
+          "minDifferentNetPadGapMm": 0.3402,
+          "minGapPads": [
+            "1",
+            "2"
+          ],
+          "orientationDeg": 270,
+          "padCount": 2,
+          "pads": [
+            {
+              "drillMm": 0,
+              "heightMm": 0.5,
+              "net": "USB_LIMITED",
+              "number": "1",
+              "widthMm": 0.54,
+              "xMm": 92.2,
+              "yMm": 106.3799
+            },
+            {
+              "drillMm": 0,
+              "heightMm": 0.5,
+              "net": "GND",
+              "number": "2",
+              "widthMm": 0.54,
+              "xMm": 92.2,
+              "yMm": 107.2201
+            }
+          ],
+          "ref": "C10",
+          "side": "top",
+          "value": "100nF",
+          "xMm": 92.2,
+          "yMm": 106.8
+        },
+        {
+          "bboxMm": {
+            "heightMm": 3.45,
+            "widthMm": 2.1
+          },
+          "minDifferentNetPadGapMm": 0.9,
+          "minGapPads": [
+            "1",
+            "2"
+          ],
+          "orientationDeg": 270,
+          "padCount": 2,
+          "pads": [
+            {
+              "drillMm": 0,
+              "heightMm": 1,
+              "net": "TEMP_2V8",
+              "number": "1",
+              "widthMm": 1.45,
+              "xMm": 102.1,
+              "yMm": 104.85
+            },
+            {
+              "drillMm": 0,
+              "heightMm": 1,
+              "net": "GND",
+              "number": "2",
+              "widthMm": 1.45,
+              "xMm": 102.1,
+              "yMm": 106.75
+            }
+          ],
+          "ref": "C16",
+          "side": "bottom",
+          "value": "10uF",
+          "xMm": 102.1,
+          "yMm": 105.8
+        },
+        {
+          "bboxMm": {
+            "heightMm": 1.51,
+            "widthMm": 3.01
+          },
+          "minDifferentNetPadGapMm": 0.65,
+          "minGapPads": [
+            "1",
+            "2"
+          ],
+          "orientationDeg": 180,
+          "padCount": 2,
+          "pads": [
+            {
+              "drillMm": 0,
+              "heightMm": 0.95,
+              "net": "USB_LIMITED",
+              "number": "1",
+              "widthMm": 0.9,
+              "xMm": 100.575,
+              "yMm": 106.4
+            },
+            {
+              "drillMm": 0,
+              "heightMm": 0.95,
+              "net": "GND",
+              "number": "2",
+              "widthMm": 0.9,
+              "xMm": 99.025,
+              "yMm": 106.4
+            }
+          ],
+          "ref": "C33",
+          "side": "top",
+          "value": "1uF",
+          "xMm": 99.8,
+          "yMm": 106.4
+        },
+        {
+          "bboxMm": {
+            "heightMm": 1.1574,
+            "widthMm": 1.8902
+          },
+          "minDifferentNetPadGapMm": 0.3402,
+          "minGapPads": [
+            "1",
+            "2"
+          ],
+          "orientationDeg": 0,
+          "padCount": 2,
+          "pads": [
+            {
+              "drillMm": 0,
+              "heightMm": 0.54,
+              "net": "BAT",
+              "number": "1",
+              "widthMm": 0.5,
+              "xMm": 104.8299,
+              "yMm": 103.1
+            },
+            {
+              "drillMm": 0,
+              "heightMm": 0.54,
+              "net": "GND",
+              "number": "2",
+              "widthMm": 0.5,
+              "xMm": 105.6701,
+              "yMm": 103.1
+            }
+          ],
+          "ref": "C6",
+          "side": "bottom",
+          "value": "100nF",
+          "xMm": 105.25,
+          "yMm": 103.1
+        },
+        {
+          "bboxMm": {
+            "heightMm": 1.1574,
+            "widthMm": 1.8902
+          },
+          "minDifferentNetPadGapMm": 0.3402,
+          "minGapPads": [
+            "1",
+            "2"
+          ],
+          "orientationDeg": 180,
+          "padCount": 2,
+          "pads": [
+            {
+              "drillMm": 0,
+              "heightMm": 0.54,
+              "net": "TEMP_2V8",
+              "number": "1",
+              "widthMm": 0.5,
+              "xMm": 98.7701,
+              "yMm": 95.1
+            },
+            {
+              "drillMm": 0,
+              "heightMm": 0.54,
+              "net": "GND",
+              "number": "2",
+              "widthMm": 0.5,
+              "xMm": 97.9299,
+              "yMm": 95.1
+            }
+          ],
+          "ref": "C8",
+          "side": "top",
+          "value": "100nF",
+          "xMm": 98.35,
+          "yMm": 95.1
+        },
+        {
+          "bboxMm": {
+            "heightMm": 1.9813,
+            "widthMm": 1.09
+          },
+          "minDifferentNetPadGapMm": 0.3,
+          "minGapPads": [
+            "1",
+            "2"
+          ],
+          "orientationDeg": 270,
+          "padCount": 2,
+          "pads": [
+            {
+              "drillMm": 0,
+              "heightMm": 0.5657,
+              "net": "HOT_REF",
+              "number": "1",
+              "widthMm": 0.54,
+              "xMm": 106.9,
+              "yMm": 93.7672
+            },
+            {
+              "drillMm": 0,
+              "heightMm": 0.5657,
+              "net": "GND",
+              "number": "2",
+              "widthMm": 0.54,
+              "xMm": 106.9,
+              "yMm": 94.6328
+            }
+          ],
+          "ref": "R24",
+          "side": "bottom",
+          "value": "10kΩ",
+          "xMm": 106.9,
+          "yMm": 94.2
+        },
+        {
+          "bboxMm": {
+            "heightMm": 3.45,
+            "widthMm": 3.7501
+          },
+          "minDifferentNetPadGapMm": 0.3497,
+          "minGapPads": [
+            "1",
+            "2"
+          ],
+          "orientationDeg": 180,
+          "padCount": 5,
+          "pads": [
+            {
+              "drillMm": 0,
+              "heightMm": 0.6,
+              "net": "USB_LIMITED",
+              "number": "1",
+              "widthMm": 1,
+              "xMm": 98.1499,
+              "yMm": 106.6498
+            },
+            {
+              "drillMm": 0,
+              "heightMm": 0.6,
+              "net": "GND",
+              "number": "2",
+              "widthMm": 1,
+              "xMm": 98.1499,
+              "yMm": 105.7001
+            },
+            {
+              "drillMm": 0,
+              "heightMm": 0.6,
+              "net": "USB_LIMITED",
+              "number": "3",
+              "widthMm": 1,
+              "xMm": 98.1499,
+              "yMm": 104.7502
+            },
+            {
+              "drillMm": 0,
+              "heightMm": 0.6,
+              "net": "",
+              "number": "4",
+              "widthMm": 1,
+              "xMm": 100.3501,
+              "yMm": 104.7499
+            },
+            {
+              "drillMm": 0,
+              "heightMm": 0.6,
+              "net": "TEMP_2V8",
+              "number": "5",
+              "widthMm": 1,
+              "xMm": 100.3501,
+              "yMm": 106.6501
+            }
+          ],
+          "ref": "U12",
+          "side": "bottom",
+          "value": "TPS7A0228PDBVR",
+          "xMm": 99.25,
+          "yMm": 105.7
+        }
+      ],
+      "drills": [
+        {
+          "count": 105,
+          "diameterMm": 0.2,
+          "plated": true
+        },
+        {
+          "count": 19,
+          "diameterMm": 0.3,
+          "plated": true
+        },
+        {
+          "count": 2,
+          "diameterMm": 1,
+          "plated": true
+        }
+      ],
+      "routing": {
+        "trackWidths": [
+          {
+            "net": "ADC_BAT",
+            "segments": 19,
+            "widthMm": 0.25
+          },
+          {
+            "net": "AON_2V8",
+            "segments": 32,
+            "widthMm": 0.25
+          },
+          {
+            "net": "BASE_PERMIT",
+            "segments": 9,
+            "widthMm": 0.25
+          },
+          {
+            "net": "BAT",
+            "segments": 23,
+            "widthMm": 0.5
+          },
+          {
+            "net": "BAT_MON",
+            "segments": 20,
+            "widthMm": 0.3
+          },
+          {
+            "net": "BOOST_FAULT_N",
+            "segments": 16,
+            "widthMm": 0.25
+          },
+          {
+            "net": "BOOST_ILIM",
+            "segments": 4,
+            "widthMm": 0.3
+          },
+          {
+            "net": "BOOST_IN",
+            "segments": 12,
+            "widthMm": 0.5
+          },
+          {
+            "net": "BOOST_OUT",
+            "segments": 3,
+            "widthMm": 0.5
+          },
+          {
+            "net": "BQ_ILIM",
+            "segments": 3,
+            "widthMm": 0.25
+          },
+          {
+            "net": "BUTTON",
+            "segments": 15,
+            "widthMm": 0.25
+          },
+          {
+            "net": "CE",
+            "segments": 20,
+            "widthMm": 0.25
+          },
+          {
+            "net": "CHG_N",
+            "segments": 9,
+            "widthMm": 0.25
+          },
+          {
+            "net": "CLK",
+            "segments": 14,
+            "widthMm": 0.25
+          },
+          {
+            "net": "COLD_REF",
+            "segments": 13,
+            "widthMm": 0.25
+          },
+          {
+            "net": "FB",
+            "segments": 7,
+            "widthMm": 0.25
+          },
+          {
+            "net": "FG",
+            "segments": 20,
+            "widthMm": 0.25
+          },
+          {
+            "net": "HOT_REF",
+            "segments": 9,
+            "widthMm": 0.25
+          },
+          {
+            "net": "ISET",
+            "segments": 8,
+            "widthMm": 0.25
+          },
+          {
+            "net": "ITERM",
+            "segments": 3,
+            "widthMm": 0.25
+          },
+          {
+            "net": "MCU_RUN_ALLOW",
+            "segments": 15,
+            "widthMm": 0.25
+          },
+          {
+            "net": "NRST",
+            "segments": 4,
+            "widthMm": 0.25
+          },
+          {
+            "net": "PGOOD_N",
+            "segments": 10,
+            "widthMm": 0.25
+          },
+          {
+            "net": "Q2_B",
+            "segments": 11,
+            "widthMm": 0.25
+          },
+          {
+            "net": "Q3_B",
+            "segments": 13,
+            "widthMm": 0.25
+          },
+          {
+            "net": "RAW_VBUS",
+            "segments": 4,
+            "widthMm": 0.5
+          },
+          {
+            "net": "RUN_2V8",
+            "segments": 60,
+            "widthMm": 0.3
+          },
+          {
+            "net": "RUN_CLEAR_N",
+            "segments": 11,
+            "widthMm": 0.25
+          },
+          {
+            "net": "SENSE_EN",
+            "segments": 19,
+            "widthMm": 0.25
+          },
+          {
+            "net": "SW",
+            "segments": 2,
+            "widthMm": 0.5
+          },
+          {
+            "net": "SWCLK",
+            "segments": 12,
+            "widthMm": 0.25
+          },
+          {
+            "net": "SWDIO",
+            "segments": 7,
+            "widthMm": 0.25
+          },
+          {
+            "net": "SYS",
+            "segments": 20,
+            "widthMm": 0.5
+          },
+          {
+            "net": "TEMP_2V8",
+            "segments": 54,
+            "widthMm": 0.3
+          },
+          {
+            "net": "TEMP_OK",
+            "segments": 23,
+            "widthMm": 0.25
+          },
+          {
+            "net": "TEMP_RESET_N",
+            "segments": 9,
+            "widthMm": 0.25
+          },
+          {
+            "net": "TEMP_SENSE",
+            "segments": 26,
+            "widthMm": 0.25
+          },
+          {
+            "net": "TMR",
+            "segments": 14,
+            "widthMm": 0.25
+          },
+          {
+            "net": "TS",
+            "segments": 11,
+            "widthMm": 0.25
+          },
+          {
+            "net": "TS_NORMAL",
+            "segments": 4,
+            "widthMm": 0.25
+          },
+          {
+            "net": "USB_ABSENT",
+            "segments": 25,
+            "widthMm": 0.25
+          },
+          {
+            "net": "USB_FLT_N",
+            "segments": 7,
+            "widthMm": 0.2
+          },
+          {
+            "net": "USB_ILIM",
+            "segments": 11,
+            "widthMm": 0.2
+          },
+          {
+            "net": "USB_ILIM_MID",
+            "segments": 5,
+            "widthMm": 0.3
+          },
+          {
+            "net": "USB_LIMITED",
+            "segments": 2,
+            "widthMm": 0.2808
+          },
+          {
+            "net": "USB_LIMITED",
+            "segments": 43,
+            "widthMm": 0.5
+          }
+        ],
+        "vias": [
+          {
+            "count": 105,
+            "diameterMm": 0.35,
+            "drillMm": 0.2
+          },
+          {
+            "count": 3,
+            "diameterMm": 0.5,
+            "drillMm": 0.3
+          },
+          {
+            "count": 16,
+            "diameterMm": 0.6,
+            "drillMm": 0.3
+          }
+        ]
+      }
+    }
+  },
+  "visual_review": [
+    {
+      "success": true,
+      "view_id": "a7e4b98d-7af2-4ea7-81cd-e006ec7b5b21",
+      "design_id": "pup_control",
+      "source": "routed",
+      "freshness": "current",
+      "side": "top",
+      "viewpoint": "from_top",
+      "layers_resolved": [
+        "F.Cu",
+        "Edge.Cuts"
+      ],
+      "focus_refs": [],
+      "region_mm": {
+        "x": 81.95,
+        "y": -113.53750000000001,
+        "width": 36.1,
+        "height": 27.075000000000003
+      },
+      "board_bbox_mm": {
+        "x": 82,
+        "y": -108,
+        "width": 36,
+        "height": 16
+      },
+      "image_path": "<project>/.work/cache/visual-observations/pcb/a7e4b98d-7af2-4ea7-81cd-e006ec7b5b21/top.png",
+      "svg_path": "<project>/.work/cache/visual-observations/pcb/a7e4b98d-7af2-4ea7-81cd-e006ec7b5b21/top.svg",
+      "warnings": [],
+      "view_spec": {
+        "schemaVersion": 1,
+        "designId": "pup_control",
+        "source": "routed",
+        "sourceSvgPath": ".work/cache/visual-observations/pcb/a7e4b98d-7af2-4ea7-81cd-e006ec7b5b21/top.svg",
+        "sourceSnapshotPath": ".work/cache/visual-observations/pcb/a7e4b98d-7af2-4ea7-81cd-e006ec7b5b21/board-0cf42505331aa157437a81cebf0310342e2c9cfd545b240f80e8ae3ce5e5cd9f.kicad_pcb",
+        "side": "top",
+        "layers": [
+          "F.Cu",
+          "Edge.Cuts"
+        ],
+        "focus": {
+          "refs": [],
+          "regionMm": {
+            "x": 81.95,
+            "y": -113.53750000000001,
+            "width": 36.1,
+            "height": 27.075000000000003
+          }
+        },
+        "zoom": {
+          "mode": "artifact-fit"
+        }
+      },
+      "artifacts": [
+        {
+          "type": "render_tcv",
+          "path": "<project>/.work/cache/visual-observations/pcb/a7e4b98d-7af2-4ea7-81cd-e006ec7b5b21/top.png",
+          "relative_path": ".work/cache/visual-observations/pcb/a7e4b98d-7af2-4ea7-81cd-e006ec7b5b21/top.png",
+          "view": "top-routed",
+          "observation_role": "focused-view"
+        }
+      ]
+    },
+    {
+      "success": true,
+      "view_id": "d1c123ab-3046-4afa-8e67-dff740bdb073",
+      "design_id": "pup_control",
+      "source": "routed",
+      "freshness": "current",
+      "side": "bottom",
+      "viewpoint": "from_bottom",
+      "layers_resolved": [
+        "B.Cu",
+        "Edge.Cuts"
+      ],
+      "focus_refs": [],
+      "region_mm": {
+        "x": 81.95,
+        "y": -113.53750000000001,
+        "width": 36.1,
+        "height": 27.075000000000003
+      },
+      "board_bbox_mm": {
+        "x": 82,
+        "y": -108,
+        "width": 36,
+        "height": 16
+      },
+      "image_path": "<project>/.work/cache/visual-observations/pcb/d1c123ab-3046-4afa-8e67-dff740bdb073/bottom.png",
+      "svg_path": "<project>/.work/cache/visual-observations/pcb/d1c123ab-3046-4afa-8e67-dff740bdb073/bottom.svg",
+      "warnings": [
+        "This bottom view is rendered from behind the board, so X is MIRRORED relative to circuit.json, the Gerbers and the drill file. Do not judge footprint chirality from it; use the drill and Gerber coordinates."
+      ],
+      "view_spec": {
+        "schemaVersion": 1,
+        "designId": "pup_control",
+        "source": "routed",
+        "sourceSvgPath": ".work/cache/visual-observations/pcb/d1c123ab-3046-4afa-8e67-dff740bdb073/bottom.svg",
+        "sourceSnapshotPath": ".work/cache/visual-observations/pcb/d1c123ab-3046-4afa-8e67-dff740bdb073/board-0cf42505331aa157437a81cebf0310342e2c9cfd545b240f80e8ae3ce5e5cd9f.kicad_pcb",
+        "side": "bottom",
+        "layers": [
+          "B.Cu",
+          "Edge.Cuts"
+        ],
+        "focus": {
+          "refs": [],
+          "regionMm": {
+            "x": 81.95,
+            "y": -113.53750000000001,
+            "width": 36.1,
+            "height": 27.075000000000003
+          }
+        },
+        "zoom": {
+          "mode": "artifact-fit"
+        }
+      },
+      "artifacts": [
+        {
+          "type": "render_tcv",
+          "path": "<project>/.work/cache/visual-observations/pcb/d1c123ab-3046-4afa-8e67-dff740bdb073/bottom.png",
+          "relative_path": ".work/cache/visual-observations/pcb/d1c123ab-3046-4afa-8e67-dff740bdb073/bottom.png",
+          "view": "bottom-routed",
+          "observation_role": "focused-view"
+        }
+      ]
+    },
+    {
+      "success": true,
+      "view_id": "8d2c3533-2c8d-4f61-94ab-aaded131035b",
+      "design_id": "pup_control",
+      "source": "routed",
+      "freshness": "current",
+      "side": "top",
+      "viewpoint": "from_top",
+      "layers_resolved": [
+        "In1.Cu",
+        "Edge.Cuts"
+      ],
+      "focus_refs": [],
+      "region_mm": {
+        "x": 81.95,
+        "y": -113.53750000000001,
+        "width": 36.1,
+        "height": 27.075000000000003
+      },
+      "board_bbox_mm": {
+        "x": 82,
+        "y": -108,
+        "width": 36,
+        "height": 16
+      },
+      "image_path": "<project>/.work/cache/visual-observations/pcb/8d2c3533-2c8d-4f61-94ab-aaded131035b/top.png",
+      "svg_path": "<project>/.work/cache/visual-observations/pcb/8d2c3533-2c8d-4f61-94ab-aaded131035b/top.svg",
+      "warnings": [],
+      "view_spec": {
+        "schemaVersion": 1,
+        "designId": "pup_control",
+        "source": "routed",
+        "sourceSvgPath": ".work/cache/visual-observations/pcb/8d2c3533-2c8d-4f61-94ab-aaded131035b/top.svg",
+        "sourceSnapshotPath": ".work/cache/visual-observations/pcb/8d2c3533-2c8d-4f61-94ab-aaded131035b/board-0cf42505331aa157437a81cebf0310342e2c9cfd545b240f80e8ae3ce5e5cd9f.kicad_pcb",
+        "side": "top",
+        "layers": [
+          "In1.Cu",
+          "Edge.Cuts"
+        ],
+        "focus": {
+          "refs": [],
+          "regionMm": {
+            "x": 81.95,
+            "y": -113.53750000000001,
+            "width": 36.1,
+            "height": 27.075000000000003
+          }
+        },
+        "zoom": {
+          "mode": "artifact-fit"
+        }
+      },
+      "artifacts": [
+        {
+          "type": "render_tcv",
+          "path": "<project>/.work/cache/visual-observations/pcb/8d2c3533-2c8d-4f61-94ab-aaded131035b/top.png",
+          "relative_path": ".work/cache/visual-observations/pcb/8d2c3533-2c8d-4f61-94ab-aaded131035b/top.png",
+          "view": "top-routed",
+          "observation_role": "focused-view"
+        }
+      ]
+    },
+    {
+      "success": true,
+      "view_id": "c60a283d-6e51-4d96-b435-019b70ce9ece",
+      "design_id": "pup_control",
+      "source": "routed",
+      "freshness": "current",
+      "side": "top",
+      "viewpoint": "from_top",
+      "layers_resolved": [
+        "In2.Cu",
+        "Edge.Cuts"
+      ],
+      "focus_refs": [],
+      "region_mm": {
+        "x": 81.95,
+        "y": -113.53750000000001,
+        "width": 36.1,
+        "height": 27.075000000000003
+      },
+      "board_bbox_mm": {
+        "x": 82,
+        "y": -108,
+        "width": 36,
+        "height": 16
+      },
+      "image_path": "<project>/.work/cache/visual-observations/pcb/c60a283d-6e51-4d96-b435-019b70ce9ece/top.png",
+      "svg_path": "<project>/.work/cache/visual-observations/pcb/c60a283d-6e51-4d96-b435-019b70ce9ece/top.svg",
+      "warnings": [],
+      "view_spec": {
+        "schemaVersion": 1,
+        "designId": "pup_control",
+        "source": "routed",
+        "sourceSvgPath": ".work/cache/visual-observations/pcb/c60a283d-6e51-4d96-b435-019b70ce9ece/top.svg",
+        "sourceSnapshotPath": ".work/cache/visual-observations/pcb/c60a283d-6e51-4d96-b435-019b70ce9ece/board-0cf42505331aa157437a81cebf0310342e2c9cfd545b240f80e8ae3ce5e5cd9f.kicad_pcb",
+        "side": "top",
+        "layers": [
+          "In2.Cu",
+          "Edge.Cuts"
+        ],
+        "focus": {
+          "refs": [],
+          "regionMm": {
+            "x": 81.95,
+            "y": -113.53750000000001,
+            "width": 36.1,
+            "height": 27.075000000000003
+          }
+        },
+        "zoom": {
+          "mode": "artifact-fit"
+        }
+      },
+      "artifacts": [
+        {
+          "type": "render_tcv",
+          "path": "<project>/.work/cache/visual-observations/pcb/c60a283d-6e51-4d96-b435-019b70ce9ece/top.png",
+          "relative_path": ".work/cache/visual-observations/pcb/c60a283d-6e51-4d96-b435-019b70ce9ece/top.png",
+          "view": "top-routed",
+          "observation_role": "focused-view"
+        }
+      ]
+    },
+    {
+      "success": true,
+      "view_id": "6a715108-f677-43c9-a65e-7ed70db83c8b",
+      "design_id": "pup_control",
+      "source": "routed",
+      "freshness": "current",
+      "side": "top",
+      "viewpoint": "from_top",
+      "layers_resolved": [
+        "In3.Cu",
+        "Edge.Cuts"
+      ],
+      "focus_refs": [],
+      "region_mm": {
+        "x": 81.95,
+        "y": -113.53750000000001,
+        "width": 36.1,
+        "height": 27.075000000000003
+      },
+      "board_bbox_mm": {
+        "x": 82,
+        "y": -108,
+        "width": 36,
+        "height": 16
+      },
+      "image_path": "<project>/.work/cache/visual-observations/pcb/6a715108-f677-43c9-a65e-7ed70db83c8b/top.png",
+      "svg_path": "<project>/.work/cache/visual-observations/pcb/6a715108-f677-43c9-a65e-7ed70db83c8b/top.svg",
+      "warnings": [],
+      "view_spec": {
+        "schemaVersion": 1,
+        "designId": "pup_control",
+        "source": "routed",
+        "sourceSvgPath": ".work/cache/visual-observations/pcb/6a715108-f677-43c9-a65e-7ed70db83c8b/top.svg",
+        "sourceSnapshotPath": ".work/cache/visual-observations/pcb/6a715108-f677-43c9-a65e-7ed70db83c8b/board-0cf42505331aa157437a81cebf0310342e2c9cfd545b240f80e8ae3ce5e5cd9f.kicad_pcb",
+        "side": "top",
+        "layers": [
+          "In3.Cu",
+          "Edge.Cuts"
+        ],
+        "focus": {
+          "refs": [],
+          "regionMm": {
+            "x": 81.95,
+            "y": -113.53750000000001,
+            "width": 36.1,
+            "height": 27.075000000000003
+          }
+        },
+        "zoom": {
+          "mode": "artifact-fit"
+        }
+      },
+      "artifacts": [
+        {
+          "type": "render_tcv",
+          "path": "<project>/.work/cache/visual-observations/pcb/6a715108-f677-43c9-a65e-7ed70db83c8b/top.png",
+          "relative_path": ".work/cache/visual-observations/pcb/6a715108-f677-43c9-a65e-7ed70db83c8b/top.png",
+          "view": "top-routed",
+          "observation_role": "focused-view"
+        }
+      ]
+    },
+    {
+      "success": true,
+      "view_id": "542f5b66-0078-478c-a8ba-aed543e96786",
+      "design_id": "pup_control",
+      "source": "routed",
+      "freshness": "current",
+      "side": "top",
+      "viewpoint": "from_top",
+      "layers_resolved": [
+        "In4.Cu",
+        "Edge.Cuts"
+      ],
+      "focus_refs": [],
+      "region_mm": {
+        "x": 81.95,
+        "y": -113.53750000000001,
+        "width": 36.1,
+        "height": 27.075000000000003
+      },
+      "board_bbox_mm": {
+        "x": 82,
+        "y": -108,
+        "width": 36,
+        "height": 16
+      },
+      "image_path": "<project>/.work/cache/visual-observations/pcb/542f5b66-0078-478c-a8ba-aed543e96786/top.png",
+      "svg_path": "<project>/.work/cache/visual-observations/pcb/542f5b66-0078-478c-a8ba-aed543e96786/top.svg",
+      "warnings": [],
+      "view_spec": {
+        "schemaVersion": 1,
+        "designId": "pup_control",
+        "source": "routed",
+        "sourceSvgPath": ".work/cache/visual-observations/pcb/542f5b66-0078-478c-a8ba-aed543e96786/top.svg",
+        "sourceSnapshotPath": ".work/cache/visual-observations/pcb/542f5b66-0078-478c-a8ba-aed543e96786/board-0cf42505331aa157437a81cebf0310342e2c9cfd545b240f80e8ae3ce5e5cd9f.kicad_pcb",
+        "side": "top",
+        "layers": [
+          "In4.Cu",
+          "Edge.Cuts"
+        ],
+        "focus": {
+          "refs": [],
+          "regionMm": {
+            "x": 81.95,
+            "y": -113.53750000000001,
+            "width": 36.1,
+            "height": 27.075000000000003
+          }
+        },
+        "zoom": {
+          "mode": "artifact-fit"
+        }
+      },
+      "artifacts": [
+        {
+          "type": "render_tcv",
+          "path": "<project>/.work/cache/visual-observations/pcb/542f5b66-0078-478c-a8ba-aed543e96786/top.png",
+          "relative_path": ".work/cache/visual-observations/pcb/542f5b66-0078-478c-a8ba-aed543e96786/top.png",
+          "view": "top-routed",
+          "observation_role": "focused-view"
+        }
+      ]
+    }
+  ],
+  "copper_area_fill_evidence": [
+    {
+      "name": "U2_VIN_LOCAL_FANOUT",
+      "net": "BOOST_IN",
+      "layer": "F.Cu",
+      "outlineAreaMm2": 0.7084,
+      "filledAreaMm2": 0.5843,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "U2",
+          "pad": "3",
+          "xMm": 90.6,
+          "yMm": 102.235
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [
+        "TS"
+      ],
+      "filledShare": 0.825,
+      "lostPads": []
+    },
+    {
+      "name": "U2_RUN_Q_PIN_ESCAPE",
+      "net": "RUN_Q",
+      "layer": "F.Cu",
+      "outlineAreaMm2": 0.4716,
+      "filledAreaMm2": 0.4471,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "U2",
+          "pad": "2",
+          "xMm": 90.6,
+          "yMm": 102.7351
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [],
+      "filledShare": 0.948,
+      "lostPads": []
+    },
+    {
+      "name": "U15_TS_NORMAL_PIN_ESCAPE",
+      "net": "TS_NORMAL",
+      "layer": "F.Cu",
+      "outlineAreaMm2": 0.8755,
+      "filledAreaMm2": 0.7517,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "U15",
+          "pad": "3",
+          "xMm": 97.75,
+          "yMm": 104.5001
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [
+        "TS"
+      ],
+      "filledShare": 0.859,
+      "lostPads": []
+    },
+    {
+      "name": "U2_SWITCH_FANOUT",
+      "net": "SW",
+      "layer": "F.Cu",
+      "outlineAreaMm2": 1.7325,
+      "filledAreaMm2": 1.7217,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "U2",
+          "pad": "5",
+          "xMm": 89.1,
+          "yMm": 102.7351
+        },
+        {
+          "ref": "L1",
+          "pad": "2",
+          "xMm": 87.2349,
+          "yMm": 101.55
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [],
+      "filledShare": 0.994,
+      "lostPads": []
+    },
+    {
+      "name": "U14_LIMITED_OUTPUT_FANOUT",
+      "net": "USB_LIMITED",
+      "layer": "B.Cu",
+      "outlineAreaMm2": 1.9523,
+      "filledAreaMm2": 1.7598,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "C14",
+          "pad": "1",
+          "xMm": 87.0799,
+          "yMm": 99.8
+        },
+        {
+          "ref": "U14",
+          "pad": "4",
+          "xMm": 84.8,
+          "yMm": 100.8001
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [
+        "USB_FLT_N"
+      ],
+      "filledShare": 0.901,
+      "lostPads": []
+    },
+    {
+      "name": "U14_RAW_INPUT_TO_C13",
+      "net": "RAW_VBUS",
+      "layer": "B.Cu",
+      "outlineAreaMm2": 2.808,
+      "filledAreaMm2": 2.673,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "C29",
+          "pad": "1",
+          "xMm": 86.75,
+          "yMm": 101.475
+        },
+        {
+          "ref": "C13",
+          "pad": "1",
+          "xMm": 85.2201,
+          "yMm": 102.7
+        },
+        {
+          "ref": "U14",
+          "pad": "1",
+          "xMm": 85.2001,
+          "yMm": 101.1999
+        },
+        {
+          "ref": "U14",
+          "pad": "3",
+          "xMm": 84.8,
+          "yMm": 101.1999
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [],
+      "filledShare": 0.952,
+      "lostPads": []
+    },
+    {
+      "name": "U9_RUN_PARALLEL_OUTPUT_ESCAPE",
+      "net": "RUN_2V8",
+      "layer": "B.Cu",
+      "outlineAreaMm2": 1.11,
+      "filledAreaMm2": 1.0911,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "U9",
+          "pad": "5",
+          "xMm": 110.25,
+          "yMm": 104.85
+        },
+        {
+          "ref": "U9",
+          "pad": "6",
+          "xMm": 109.6,
+          "yMm": 104.85
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [],
+      "filledShare": 0.983,
+      "lostPads": []
+    },
+    {
+      "name": "U3_AON_SUPPLY_FANOUT",
+      "net": "AON_2V8",
+      "layer": "B.Cu",
+      "outlineAreaMm2": 1.221,
+      "filledAreaMm2": 1.0824,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "U3",
+          "pad": "2",
+          "xMm": 115.2001,
+          "yMm": 103.7577
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [
+        "GND"
+      ],
+      "filledShare": 0.886,
+      "lostPads": []
+    },
+    {
+      "name": "U1_SYS_PARALLEL_PINS",
+      "net": "SYS",
+      "layer": "B.Cu",
+      "outlineAreaMm2": 0.9563,
+      "filledAreaMm2": 0.9293,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "U1",
+          "pad": "10",
+          "xMm": 93.1398,
+          "yMm": 105.65
+        },
+        {
+          "ref": "U1",
+          "pad": "11",
+          "xMm": 92.6399,
+          "yMm": 105.65
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [],
+      "filledShare": 0.972,
+      "lostPads": []
+    },
+    {
+      "name": "U1_BAT_PARALLEL_PINS",
+      "net": "BAT",
+      "layer": "B.Cu",
+      "outlineAreaMm2": 1.61,
+      "filledAreaMm2": 1.5787,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "U1",
+          "pad": "2",
+          "xMm": 92.6399,
+          "yMm": 102.65
+        },
+        {
+          "ref": "U1",
+          "pad": "3",
+          "xMm": 93.1398,
+          "yMm": 102.65
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [],
+      "filledShare": 0.981,
+      "lostPads": []
+    },
+    {
+      "name": "U8_BAT_INPUT_FANOUT",
+      "net": "BAT",
+      "layer": "B.Cu",
+      "outlineAreaMm2": 0.64,
+      "filledAreaMm2": 0.6011,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "U8",
+          "pad": "1",
+          "xMm": 103.55,
+          "yMm": 103
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [],
+      "filledShare": 0.939,
+      "lostPads": []
+    },
+    {
+      "name": "U14_FAULT_SIGNAL_FANOUT",
+      "net": "USB_FLT_N",
+      "layer": "B.Cu",
+      "outlineAreaMm2": 0.3162,
+      "filledAreaMm2": 0.3036,
+      "filledPieces": 1,
+      "coveredPads": [
+        {
+          "ref": "U14",
+          "pad": "2",
+          "xMm": 85.2001,
+          "yMm": 100.8001
+        }
+      ],
+      "uncoveredPads": [],
+      "crossingNets": [],
+      "filledShare": 0.96,
+      "lostPads": []
+    }
+  ],
+  "source_sha256": {
+    "main.tsx": "f7f827d6623c136c6dcfcac0252fd89e1426e040e3fddc591b50b112cfca3bd4",
+    "pcb.config.json": "28d4f88258b783bc53533130cfa16a9a4e115e08460b94e867d586e89c091f60",
+    "circuit-data.json": "a2eaad5d6cecfc3d7ec20688c63f5de840704f90d0bdde111603eb3dac402ffa",
+    "layout.ts": "12e143fa73d3e51ff5fa7c516ad8cb5372aff721c1a67cccc41a01600f0c3d88",
+    "electrical-pins.json": "013f0fb70a647f9e7a33e9885a528ea06363352c186d361c3316a6bcd753fe54",
+    "lib/replicator-pcb.ts": "0b504b94740b4fd197fa3ba6e03920d24b13dfd35c47d69f88f295de8c137d9e",
+    "lib/makit-pcb.ts": "6dc1adeae8706c136ba878f8060dee85b992f133c3078882a99a58c72b1564b7"
+  },
+  "remaining_limits": [
+    "Only currentfilled-board DRC proves closure; cached or routed flags alone do not.",
+    "Not full-height populated enclosure,harness,current,thermal,battery/protection orfirmware acceptance.",
+    "No repeated identical-layout rerouting after unchanged failures."
+  ],
+  "next_repair_order": [
+    "锁定已接通的 CE、TEMP_SENSE、C6 支路、TEMP_2V8、FG 和 USB_LIMITED；以每轮实际铜线/过孔几何比对决定复用。",
+    "扩大保护/控制功能区的协同布局，处理 UV_OK 的 U5.2↔U6.1 原断点，以及本轮新增 RUN_Q 三处、BOOST_FAULT_N 的 U3.13、CHG_N 的 U1.9↔R41.2；HOT_REF 原有 U10.6 支路仍未接通。避免相同布局重复自动布线。",
+    "控制出口稳定后处理 SYS 的四条实际断点，再桥接 U8/U1 两片 BAT 铜区；保留 C6 已恢复支路，不以破坏旧连接换取主干局部接通。",
+    "最后关闭 BOOST_IN/BOOST_OUT、RAW_VBUS、PGOOD_N、NRST 及 GND 余项；重新填铜并复核地回流、实铜连接、导轨间隙和独立 ERC/DRC。全部通过前不放行，不导出 STEP。"
+  ],
+  "final_assessment": {
+    "restored_nets": [
+      "TEMP_2V8",
+      "FG",
+      "RUN_2V8"
+    ],
+    "temporary_USB_LIMITED_regression_restored": true,
+    "protected": [
+      "CE",
+      "TEMP_SENSE",
+      "C6 branch"
+    ],
+    "unresolved_requested_priority": {
+      "UV_OK": "Same U5.2 to U6.1 endpoints across multiple meaningful layout repairs"
+    },
+    "newly_failed_nets_since_turn_start": {
+      "RUN_Q": 3,
+      "BOOST_FAULT_N": 1,
+      "CHG_N": 1
+    },
+    "HOT_REF": "Already one missing record at turn start; still one at U10.6, not a new failed net",
+    "SYS_records_before_after": [
+      5,
+      4
+    ],
+    "BAT_records_before_after": [
+      1,
+      1
+    ],
+    "overall_before_after": {
+      "missing": [
+        19,
+        20
+      ],
+      "explicit_fragment_findings": [
+        1,
+        2
+      ]
+    },
+    "overall_improved": false,
+    "retained_changed_refs": [
+      "C33",
+      "U12",
+      "C16",
+      "C10",
+      "C8",
+      "R24"
+    ],
+    "rejected_trials": "Restored U5,C18,R30,R17,C9,C19 to original poses after routing regressions; only six measured layout changes retained.",
+    "stopping_reason": "UV_OK remains the identical direct endpoint failure after coordinated group rearrangement and selective AON_2V8/HOT_REF copper release. Further same-scope reroutes stopped; broader regional control/protection rearrangement needed.",
+    "copper_retention": "Every per-step reused original segment and via retained; 26 non-GND nets retain all turn-start copper. Other selected nets were intentionally rerouted for local repairs.",
+    "visual_review": "Inspected six final routed copper layers; narrow/slit return paths remain and do not establish continuous ground. Bottom view is mirrored. DRC endpoint evidence governs connectivity.",
+    "not_ready_for_fabrication": true
+  }
+}

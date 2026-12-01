@@ -48,7 +48,7 @@
       "source": "user"
     },
     "controls": {
-      "value": "背部单个多功能按键；短按低/中/高循环，长按开关机",
+      "value": "背部单个按键用于开关机；仅一档全速吹风，取消低/中/高切换。",
       "source": "user"
     },
     "battery_system": {
@@ -60,7 +60,7 @@
       "source": "research"
     },
     "stability": {
-      "value": "新夹片与前爪配合柔性防滑接触面；运行时不得滑落，需在目标杯口范围内验证静态接触与最高档运行稳定性。",
+      "value": "新夹片与前爪配合柔性防滑接触面；运行时不得滑落，需在目标杯口范围内验证静态接触与全速单档运行稳定性。",
       "source": "default"
     },
     "surface_temperature": {
@@ -110,11 +110,11 @@
       "source": "default"
     },
     "acceptance_airflow": {
-      "value": "标称80 mm杯口上，嘴部射流轴线落点位于杯中心附近液面区域，三档可明显区分",
+      "value": "标称80mm杯口上，全速单档的嘴部射流轴线指向杯中心附近液面区域；在最低允许电池电压及新启动条件下验证起转、噪声、供电和实际降温，不以100%控制量等同100%标称风量。",
       "source": "default"
     },
     "acceptance_controls": {
-      "value": "长按1.5秒开关机；开机后短按依次低/中/高/低循环",
+      "value": "长按1.5秒开关机；开机仅全速运行，短按不切换风速。长按时长沿用既有默认。",
       "source": "default"
     },
     "platform_pose": {
@@ -146,6 +146,31 @@
     },
     "cup_mount_structure": {
       "value": "采用参考图腹前夹片配合短胖搭沿前爪的挂杯方式，允许重新设计夹持结构。",
+      "source": "user"
+    },
+    "fan_speed_modes": {
+      "value": 1,
+      "source": "user"
+    },
+    "fan_active_duty_percent": {
+      "value": 100,
+      "source": "user"
+    },
+    "pcb_outline_mm": {
+      "value": {
+        "width": 36,
+        "height": 16,
+        "thickness": 1.6,
+        "outline": "保留现有板边缺口及固定接口位置"
+      },
+      "source": "user"
+    },
+    "redesign_mechanical_scope": {
+      "value": "保持恢复版小狗现有外观、挂杯关系和主板/按钮/USB-C/电池接口位置；本次电路简化不授权改变板框、导轨或外壳。",
+      "source": "user"
+    },
+    "STEP_export_policy": {
+      "value": "按用户要求不导出最新STEP。",
       "source": "user"
     }
   },

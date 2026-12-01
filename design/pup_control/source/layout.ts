@@ -1,5 +1,8 @@
 export const outline = [{"x": -18, "y": -8}, {"x": 18, "y": -8}, {"x": 18, "y": 8}, {"x": 6.25, "y": 8}, {"x": 6.25, "y": 5.9}, {"x": -0.25, "y": 5.9}, {"x": -0.25, "y": 8}, {"x": -11.5, "y": 8}, {"x": -11.5, "y": 0.8}, {"x": -18, "y": 0.8}];
-// Functional candidate: local bypass pairs and grouped service pads; unchanged outline and rules.
+// Functional routing repair: fixed board outline, SW1 and cable interfaces.
+// Boost: L1 faces U2 SW; separate input and output capacitor rows.
+// USB protection/limit, charge-program resistors, reset/CE and battery sensing are grouped by pin connectivity.
+// End-guide bands come from the restored enclosure; fixed interfaces and net topology are preserved.
 export const placement = {
   "SW1": {
     "pcbX": 3.0,
@@ -92,580 +95,562 @@ export const placement = {
     "pcbRotation": 0
   },
   "U15": {
-    "pcbX": -1.0,
-    "pcbY": -2.0,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": -1.5999999999999999,
+    "pcbY": -1.7,
+    "pcbRotation": 0,
+    "layer": "top"
   },
   "R34": {
-    "pcbX": -1.0,
-    "pcbY": 3.4676,
-    "layer": "top",
-    "pcbRotation": 90
+    "pcbX": -3.2,
+    "pcbY": -6.85,
+    "pcbRotation": 0,
+    "layer": "top"
   },
   "C26": {
-    "pcbX": -4.78996,
-    "pcbY": -2.0,
-    "layer": "top",
-    "pcbRotation": 180
+    "pcbX": -4.4,
+    "pcbY": -0.7,
+    "pcbRotation": 90,
+    "layer": "bottom"
   },
   "U3": {
-    "pcbX": 13.0,
-    "pcbY": -4.24539,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbX": 13.75,
+    "pcbY": -4.25,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "C1": {
-    "pcbX": 16.5514,
-    "pcbY": -4.24539,
-    "layer": "bottom",
-    "pcbRotation": 180
+    "pcbX": 14.7,
+    "pcbY": -3.8,
+    "pcbRotation": 180,
+    "layer": "top"
   },
   "C11": {
-    "pcbX": 16.5514,
-    "pcbY": -5.24539,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbX": 15.6,
+    "pcbY": -6.35,
+    "pcbRotation": 270,
+    "layer": "top"
   },
   "C28": {
-    "pcbX": 16.5514,
-    "pcbY": -3.24539,
-    "layer": "bottom",
-    "pcbRotation": 180
+    "pcbX": 14.5,
+    "pcbY": -5.4,
+    "pcbRotation": 270,
+    "layer": "top"
   },
   "U1": {
-    "pcbX": -8.0,
-    "pcbY": -4.21809,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbX": -7.11,
+    "pcbY": -4.15,
+    "pcbRotation": 90,
+    "layer": "bottom"
   },
   "C19": {
-    "pcbX": -8.0,
-    "pcbY": -0.98721,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbX": -7.05,
+    "pcbY": -0.7,
+    "pcbRotation": 180,
+    "layer": "bottom"
   },
   "C21": {
-    "pcbX": -4.31193,
-    "pcbY": -4.21809,
-    "layer": "bottom",
-    "pcbRotation": 90
+    "pcbX": -3.69,
+    "pcbY": -6.15,
+    "pcbRotation": 270,
+    "layer": "bottom"
   },
   "R5": {
-    "pcbX": -10.97452,
-    "pcbY": -1.17809,
-    "layer": "bottom",
-    "pcbRotation": 270
+    "pcbX": -6.95,
+    "pcbY": 7.1,
+    "pcbRotation": 180,
+    "layer": "bottom"
   },
   "R43": {
-    "pcbX": -10.97452,
-    "pcbY": -4.2929,
-    "layer": "bottom",
-    "pcbRotation": 90
+    "pcbX": -8.65,
+    "pcbY": -7.1,
+    "pcbRotation": 180,
+    "layer": "bottom"
   },
   "R4": {
-    "pcbX": -8.0,
-    "pcbY": 1.86191,
-    "layer": "bottom",
-    "pcbRotation": 270
+    "pcbX": -10.06,
+    "pcbY": -4.7,
+    "pcbRotation": 90,
+    "layer": "bottom"
   },
   "R3": {
-    "pcbX": -6.46,
-    "pcbY": 1.55279,
-    "layer": "bottom",
-    "pcbRotation": 270
+    "pcbX": -10.05,
+    "pcbY": -1.65,
+    "pcbRotation": 90,
+    "layer": "bottom"
   },
   "C20": {
-    "pcbX": -4.74,
-    "pcbY": -1.23721,
-    "layer": "bottom",
-    "pcbRotation": 180
+    "pcbX": -11.8,
+    "pcbY": -7,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "C33": {
-    "pcbX": -9.54,
-    "pcbY": 1.86191,
-    "layer": "bottom",
-    "pcbRotation": 270
+    "pcbX": -0.2,
+    "pcbY": -6.4,
+    "pcbRotation": 180,
+    "layer": "top"
   },
   "L1": {
-    "pcbX": -8.03656,
-    "pcbY": -2.0,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": -13.95,
+    "pcbY": -1.55,
+    "pcbRotation": 0,
+    "layer": "top"
   },
   "U12": {
-    "pcbX": -1.55324,
-    "pcbY": -3.89284,
-    "layer": "bottom",
-    "pcbRotation": 90
+    "pcbX": -0.75,
+    "pcbY": -5.7,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "C16": {
-    "pcbX": 1.27988,
-    "pcbY": -3.89284,
-    "layer": "bottom",
-    "pcbRotation": 90
+    "pcbX": 2.1,
+    "pcbY": -5.8,
+    "pcbRotation": 90,
+    "layer": "bottom"
   },
   "C35": {
-    "pcbX": 3.06988,
-    "pcbY": -3.89284,
-    "layer": "bottom",
-    "pcbRotation": 270
+    "pcbX": 0.5,
+    "pcbY": -2.35,
+    "pcbRotation": 270,
+    "layer": "bottom"
   },
   "C10": {
-    "pcbX": -4.78996,
-    "pcbY": -3.89284,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": -7.800000000000001,
+    "pcbY": -6.800000000000001,
+    "pcbRotation": 270,
+    "layer": "top"
   },
   "U11": {
-    "pcbX": -5.65396,
-    "pcbY": 2.5436,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": -6.1,
+    "pcbY": -0.8,
+    "pcbRotation": 0,
+    "layer": "top"
   },
   "C32": {
-    "pcbX": -2.81996,
-    "pcbY": 3.6876,
-    "layer": "top",
-    "pcbRotation": 270
+    "pcbX": -5.2,
+    "pcbY": 6.25,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "R32": {
-    "pcbX": -9.29276,
-    "pcbY": 2.5436,
-    "layer": "top",
-    "pcbRotation": 180
+    "pcbX": -6.5,
+    "pcbY": 3.0,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "C9": {
-    "pcbX": -5.65396,
-    "pcbY": 5.46,
-    "layer": "top",
-    "pcbRotation": 90
+    "pcbX": -8.4,
+    "pcbY": -0.6,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "U10": {
-    "pcbX": -1.3552,
-    "pcbY": 1.4514,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbX": -2.05,
+    "pcbY": 1.0,
+    "pcbRotation": 180,
+    "layer": "bottom"
   },
   "R23": {
-    "pcbX": -3.99,
-    "pcbY": 1.4514,
-    "layer": "bottom",
-    "pcbRotation": 270
+    "pcbX": 9.5,
+    "pcbY": -1.1,
+    "pcbRotation": 180,
+    "layer": "top"
   },
   "R22": {
-    "pcbX": 5.35988,
-    "pcbY": 1.4514,
-    "layer": "bottom",
-    "pcbRotation": 180
+    "pcbX": -3.4,
+    "pcbY": 3.8,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "C12": {
-    "pcbX": -4.17,
-    "pcbY": 3.58254,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbX": -1.35,
+    "pcbY": -2.8,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "C8": {
-    "pcbX": -0.26,
-    "pcbY": 5.01,
-    "layer": "bottom",
-    "pcbRotation": 0
-  },
-  "Q1": {
-    "pcbX": 5.65388,
-    "pcbY": -1.1072,
-    "layer": "bottom",
-    "pcbRotation": 90
+    "pcbX": -1.65,
+    "pcbY": 4.9,
+    "pcbRotation": 180,
+    "layer": "top"
   },
   "Q3": {
-    "pcbX": -13.53313,
-    "pcbY": -1.364,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbX": -5.8,
+    "pcbY": 2.1,
+    "pcbRotation": 90,
+    "layer": "bottom"
   },
   "U5": {
-    "pcbX": 7.5744,
-    "pcbY": -4.0,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 14.35,
+    "pcbY": -1.25,
+    "pcbRotation": 0,
+    "layer": "top"
   },
   "C3": {
-    "pcbX": 7.5744,
-    "pcbY": -1.686,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 14.6,
+    "pcbY": 1.0,
+    "pcbRotation": 180,
+    "layer": "top"
   },
   "U9": {
-    "pcbX": 9.21812,
-    "pcbY": -3.40211,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbX": 10.25,
+    "pcbY": -3.9,
+    "pcbRotation": 270,
+    "layer": "bottom"
   },
   "C18": {
-    "pcbX": 6.69788,
-    "pcbY": -4.4666,
-    "layer": "bottom",
-    "pcbRotation": 270
+    "pcbX": 10.6,
+    "pcbY": -3.6,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "C7": {
-    "pcbX": 9.21812,
-    "pcbY": -5.52561,
-    "layer": "bottom",
-    "pcbRotation": 180
+    "pcbX": 8.0,
+    "pcbY": -4.1,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "U13": {
-    "pcbX": 3.65396,
-    "pcbY": 0.65587,
-    "layer": "top",
-    "pcbRotation": 90
+    "pcbX": 3.05,
+    "pcbY": 0.85,
+    "pcbRotation": 180,
+    "layer": "top"
   },
   "C25": {
-    "pcbX": 5.96796,
-    "pcbY": 0.85587,
-    "layer": "top",
-    "pcbRotation": 90
+    "pcbX": 3.0,
+    "pcbY": 1.4000000000000001,
+    "pcbRotation": 90,
+    "layer": "bottom"
   },
   "U7": {
-    "pcbX": 4.00711,
-    "pcbY": -3.71254,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 3.05,
+    "pcbY": -3.55,
+    "pcbRotation": 180,
+    "layer": "top"
   },
   "C5": {
-    "pcbX": 6.7358,
-    "pcbY": -0.686,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 3.8,
+    "pcbY": -6.75,
+    "pcbRotation": 0,
+    "layer": "top"
   },
   "U16": {
-    "pcbX": 2.12748,
-    "pcbY": 3.0,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbX": 1.0,
+    "pcbY": 2.5,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "C27": {
-    "pcbX": 2.12748,
-    "pcbY": 5.0092,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbX": -0.35,
+    "pcbY": 3.3,
+    "pcbRotation": 270,
+    "layer": "top"
   },
   "U8": {
-    "pcbX": 2.21638,
-    "pcbY": -0.40259,
-    "layer": "bottom",
-    "pcbRotation": 90
+    "pcbX": 2.9,
+    "pcbY": -2.05,
+    "pcbRotation": 90,
+    "layer": "bottom"
   },
   "C17": {
-    "pcbX": 4.60988,
-    "pcbY": 3.7414,
-    "layer": "bottom",
-    "pcbRotation": 270
+    "pcbX": 4.4,
+    "pcbY": 1.4,
+    "pcbRotation": 270,
+    "layer": "bottom"
   },
   "C6": {
-    "pcbX": 4.78988,
-    "pcbY": -3.4466,
-    "layer": "bottom",
-    "pcbRotation": 180
+    "pcbX": 5.25,
+    "pcbY": -3.1,
+    "pcbRotation": 180,
+    "layer": "bottom"
   },
   "U4": {
-    "pcbX": 8.35358,
-    "pcbY": 1.62711,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 7.5,
+    "pcbY": 1.55,
+    "pcbRotation": 270,
+    "layer": "top"
   },
   "C15": {
-    "pcbX": 7.72,
-    "pcbY": 4.3858,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 8.0,
+    "pcbY": 6.24,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "C34": {
-    "pcbX": 10.0444,
-    "pcbY": -0.956,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 6.85,
+    "pcbY": -3.2,
+    "pcbRotation": 0,
+    "layer": "top"
   },
   "C2": {
-    "pcbX": 8.35358,
-    "pcbY": 5.9058,
-    "layer": "top",
-    "pcbRotation": 180
+    "pcbX": 6.5,
+    "pcbY": 1.0,
+    "pcbRotation": 180,
+    "layer": "bottom"
   },
   "U6": {
-    "pcbX": 12.51956,
-    "pcbY": 1.5772,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 10.55,
+    "pcbY": 1.6,
+    "pcbRotation": 0,
+    "layer": "top"
   },
   "C4": {
-    "pcbX": 12.51956,
-    "pcbY": 5.9058,
-    "layer": "top",
-    "pcbRotation": 180
+    "pcbX": 8.1,
+    "pcbY": 3.97,
+    "pcbRotation": 180,
+    "layer": "top"
   },
   "Q2": {
-    "pcbX": 15.69036,
-    "pcbY": -3.0,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": -9.5,
+    "pcbY": 2.25,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "U2": {
-    "pcbX": -12.20164,
-    "pcbY": -2.0,
-    "layer": "top",
-    "pcbRotation": 90
+    "pcbX": -10.15,
+    "pcbY": -2.735,
+    "pcbRotation": 0,
+    "layer": "top"
   },
   "C22": {
-    "pcbX": -14.34616,
-    "pcbY": -2.0,
-    "layer": "top",
-    "pcbRotation": 270
+    "pcbX": -9.7,
+    "pcbY": 2.6,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "C24": {
-    "pcbX": -16.38616,
-    "pcbY": -2.0,
-    "layer": "top",
-    "pcbRotation": 90
+    "pcbX": -10.35,
+    "pcbY": -5.55,
+    "pcbRotation": 270,
+    "layer": "top"
   },
   "C23": {
-    "pcbX": -10.18,
-    "pcbY": -5.41284,
-    "layer": "top",
-    "pcbRotation": 180
+    "pcbX": -5.7,
+    "pcbY": -6.2,
+    "pcbRotation": 270,
+    "layer": "top"
   },
   "R6": {
-    "pcbX": -6.92,
-    "pcbY": -5.16284,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": -8,
+    "pcbY": -4.35,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "U14": {
-    "pcbX": -16.34833,
+    "pcbX": -15.2,
     "pcbY": -1.0,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "C29": {
-    "pcbX": 6.14988,
-    "pcbY": 3.7414,
-    "layer": "bottom",
-    "pcbRotation": 270
+    "pcbX": -13.25,
+    "pcbY": -2.25,
+    "pcbRotation": 90,
+    "layer": "bottom"
   },
   "R35": {
-    "pcbX": 10.9338,
-    "pcbY": -5.584,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": -14.95,
+    "pcbY": -7.0,
+    "pcbRotation": 180,
+    "layer": "bottom"
   },
   "C30": {
-    "pcbX": 10.1838,
-    "pcbY": -3.246,
-    "layer": "top",
-    "pcbRotation": 90
+    "pcbX": -11.55,
+    "pcbY": -2.2,
+    "pcbRotation": 90,
+    "layer": "bottom"
   },
   "R36": {
-    "pcbX": 11.7238,
-    "pcbY": -3.246,
-    "layer": "top",
-    "pcbRotation": 90
+    "pcbX": -14.8,
+    "pcbY": -7.2,
+    "pcbRotation": 180,
+    "layer": "top"
   },
   "C13": {
-    "pcbX": -16.34833,
-    "pcbY": -2.6282,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbX": -15.2,
+    "pcbY": -2.7,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "C14": {
-    "pcbX": -17.04,
-    "pcbY": -4.0782,
-    "layer": "bottom",
-    "pcbRotation": 90
+    "pcbX": -12.5,
+    "pcbY": 0.2,
+    "pcbRotation": 180,
+    "layer": "bottom"
   },
   "C31": {
-    "pcbX": 15.64176,
-    "pcbY": 3.0,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 4.9,
+    "pcbY": -4.75,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "R40": {
-    "pcbX": 16.8894,
-    "pcbY": -1.77539,
-    "layer": "bottom",
-    "pcbRotation": 90
+    "pcbX": 4.1,
+    "pcbY": -6.3,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "R42": {
-    "pcbX": -10.18,
-    "pcbY": 3.89191,
-    "layer": "bottom",
-    "pcbRotation": 180
+    "pcbX": -10.9,
+    "pcbY": -0.15,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "R9": {
-    "pcbX": 12.5344,
-    "pcbY": -0.696,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 12.9,
+    "pcbY": -5.15,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "R38": {
-    "pcbX": 4.95788,
-    "pcbY": -4.4566,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbX": 15.2,
+    "pcbY": 5.7,
+    "pcbRotation": 0,
+    "layer": "top"
   },
   "R41": {
-    "pcbX": 4.95788,
-    "pcbY": -5.92284,
-    "layer": "bottom",
-    "pcbRotation": 180
-  },
-  "R12": {
-    "pcbX": 16.8894,
-    "pcbY": 0.16461,
-    "layer": "bottom",
-    "pcbRotation": 270
+    "pcbX": 3.3,
+    "pcbY": 3.45,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "R14": {
-    "pcbX": 13.39176,
-    "pcbY": -3.0,
-    "layer": "top",
-    "pcbRotation": 90
+    "pcbX": -10.600000000000001,
+    "pcbY": 5.4,
+    "pcbRotation": 270,
+    "layer": "bottom"
   },
   "R25": {
-    "pcbX": -4.34996,
-    "pcbY": -0.53,
-    "layer": "top",
-    "pcbRotation": 90
+    "pcbX": -3.35,
+    "pcbY": -3.15,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "R21": {
-    "pcbX": -6.09,
-    "pcbY": 3.89191,
-    "layer": "bottom",
-    "pcbRotation": 0
+    "pcbX": -1.7,
+    "pcbY": 3.3,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "R39": {
-    "pcbX": 16.8894,
-    "pcbY": 2.10461,
-    "layer": "bottom",
-    "pcbRotation": 270
+    "pcbX": 13.5,
+    "pcbY": 2.65,
+    "pcbRotation": 270,
+    "layer": "top"
   },
   "R33": {
-    "pcbX": -8.03,
-    "pcbY": 3.89191,
-    "layer": "bottom",
-    "pcbRotation": 180
+    "pcbX": -7.2,
+    "pcbY": 6.5,
+    "pcbRotation": 0,
+    "layer": "top"
   },
   "R31": {
-    "pcbX": 16.8894,
-    "pcbY": 4.04461,
-    "layer": "bottom",
-    "pcbRotation": 90
+    "pcbX": 1.05,
+    "pcbY": 4.6,
+    "pcbRotation": 180,
+    "layer": "bottom"
   },
   "R16": {
-    "pcbX": 13.0038,
-    "pcbY": -4.94,
-    "layer": "top",
-    "pcbRotation": 270
+    "pcbX": 12.4,
+    "pcbY": 1.5,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "R27": {
-    "pcbX": -4.34996,
-    "pcbY": -5.36284,
-    "layer": "top",
-    "pcbRotation": 90
-  },
-  "R11": {
-    "pcbX": -10.4,
-    "pcbY": 5.37191,
-    "layer": "bottom",
-    "pcbRotation": 90
+    "pcbX": -1.85,
+    "pcbY": 6.05,
+    "pcbRotation": 180,
+    "layer": "top"
   },
   "R37": {
-    "pcbX": -1.57,
-    "pcbY": 5.9376,
-    "layer": "top",
-    "pcbRotation": 180
+    "pcbX": -3.4,
+    "pcbY": 6.9,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "R10": {
-    "pcbX": 10.27358,
-    "pcbY": 5.9158,
-    "layer": "top",
-    "pcbRotation": 180
+    "pcbX": 11.7,
+    "pcbY": 5.7,
+    "pcbRotation": 0,
+    "layer": "top"
   },
   "R19": {
-    "pcbX": 14.4838,
-    "pcbY": -5.324,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 10.8,
+    "pcbY": -6.75,
+    "pcbRotation": 90,
+    "layer": "bottom"
   },
   "R24": {
-    "pcbX": -3.51,
-    "pcbY": 5.9376,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 6.8999999999999995,
+    "pcbY": 5.8,
+    "pcbRotation": 90,
+    "layer": "bottom"
   },
   "R18": {
-    "pcbX": 16.4238,
-    "pcbY": -5.324,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 8.85,
+    "pcbY": -6.4,
+    "pcbRotation": 180,
+    "layer": "bottom"
   },
   "R17": {
-    "pcbX": 14.43956,
-    "pcbY": 5.65,
-    "layer": "top",
-    "pcbRotation": 180
+    "pcbX": 9.05,
+    "pcbY": -2.9,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "R15": {
-    "pcbX": 16.37956,
-    "pcbY": 5.65,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 6.35,
+    "pcbY": -6.4,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "R8": {
-    "pcbX": -12.20164,
-    "pcbY": -0.12952,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 5.45,
+    "pcbY": -5.0,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "R26": {
-    "pcbX": -8.74276,
-    "pcbY": 0.8066,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": -12.3,
+    "pcbY": -6.8,
+    "pcbRotation": 0,
+    "layer": "top"
   },
   "R29": {
-    "pcbX": -17.05,
-    "pcbY": -4.71,
-    "layer": "top",
-    "pcbRotation": 270
+    "pcbX": -4.1,
+    "pcbY": 6.75,
+    "pcbRotation": 180,
+    "layer": "bottom"
   },
   "R30": {
-    "pcbX": 14.41176,
-    "pcbY": -0.216,
-    "layer": "top",
-    "pcbRotation": 90
+    "pcbX": 8.05,
+    "pcbY": -5.65,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "R20": {
-    "pcbX": -8.74276,
-    "pcbY": 3.8236,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": 3.1,
+    "pcbY": 4.7,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "R28": {
-    "pcbX": 14.87176,
-    "pcbY": 1.264,
-    "layer": "top",
-    "pcbRotation": 0
+    "pcbX": -2.0,
+    "pcbY": 6.75,
+    "pcbRotation": 0,
+    "layer": "bottom"
   },
   "R13": {
-    "pcbX": 15.69036,
-    "pcbY": -0.216,
-    "layer": "top",
-    "pcbRotation": 270
+    "pcbX": -9.7,
+    "pcbY": -0.5,
+    "pcbRotation": 90,
+    "layer": "top"
   },
   "R7": {
-    "pcbX": 16.71036,
-    "pcbY": -0.216,
-    "layer": "top",
-    "pcbRotation": 90
+    "pcbX": -6.3,
+    "pcbY": -3.275,
+    "pcbRotation": 0,
+    "layer": "top"
   }
 } as const;
 export const interfaces = [
@@ -711,7 +696,7 @@ export const interfaces = [
   },
   {
     "ref": "W_FAN_4",
-    "net": "FAN_PWM",
+    "net": null,
     "hole": false,
     "width": 1.7,
     "height": 1.5,
@@ -747,7 +732,7 @@ export const interfaces = [
     "hole": false,
     "width": 1,
     "height": 1,
-    "section": "Programming"
+    "section": "MCU and power"
   },
   {
     "ref": "TP_SWDIO",
@@ -773,4 +758,10 @@ export const interfaces = [
     "height": 1,
     "section": "Programming"
   }
+] as const;
+
+// Component-body reservations: existing shell end guides, not a copper exclusion.
+export const retentionBands = [
+  { xMin: -18, xMax: -16.5, yMin: -7.5, yMax: 3.5 },
+  { xMin: 16.5, xMax: 18, yMin: -7.5, yMax: 3.5 },
 ] as const;

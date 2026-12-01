@@ -1,0 +1,71 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:18:13.767Z",
+  "lcsc_code": "C25744",
+  "manufacturer": "UNI-ROYAL(厚声)",
+  "manufacturer_part_number": "0402WGF1002TCE",
+  "description": "10kΩ ±1% 62.5mW 0402 Thick Film Resistor",
+  "category": "贴片电阻",
+  "package": "0402",
+  "jlcpcb_part_class": "basic",
+  "parameters": {
+    "Resistance": "10kΩ",
+    "Power(Watts)": "62.5mW",
+    "Voltage Rating": "50V",
+    "Type": "Thick Film Resistor",
+    "Temperature Coefficient": "±100ppm/°C",
+    "Tolerance": "±1%",
+    "Operating Temperature": "-55°C~+155°C"
+  },
+  "lcsc_stock": 57672,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0055,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.004,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0033,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0029,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0026,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.001,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0007,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0006,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0005,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/26487.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744",
+  "datasheet_file": null
+}

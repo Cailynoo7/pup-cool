@@ -1,0 +1,9 @@
+CAD eval at revision 78d7d25, nothing committed: {"value":null,"eval_ms":1,"parts_run":[],"parts_from_cache":["dog_shell","battery_pack"]}
+```text
+BATTERY_FRAME -5.5 16.5 -8.3 -5
+BATTERY_2MM_GUARD_OUTSIDE 2.0320580201337183e-06
+J2_2MM_GUARD_OUTSIDE 0 J2_CLEARANCE 0.3
+PCB_SLOT 1.9000000000000001 PCB_GUIDE_WALL 1.2 BATTERY_GUIDE_WALL 1.2
+ACTUAL_BATTERY -5.5 -8.3
+BATTERY_GUIDE_OVERLAP 0 PCB_GUIDE_OVERLAP 0
+```

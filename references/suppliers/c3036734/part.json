@@ -1,0 +1,23 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:38:15.838Z",
+  "lcsc_code": "C3036734",
+  "manufacturer": "KAMCY(康胜)",
+  "manufacturer_part_number": "602030-300mAh-3.7V",
+  "description": "KAMCY(康胜) 聚合物锂电池 3.7V 300mAh 1个",
+  "category": "聚合物锂电池",
+  "package": "-",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {},
+  "lcsc_stock": 17,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 4.74,
+      "currency": "CNY"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3588019.html",
+  "datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20220902/E6C0B393C778827DC3414537781CFD1F.pdf",
+  "datasheet_file": "references/suppliers/c3036734/c3036734-datasheet.pdf"
+}

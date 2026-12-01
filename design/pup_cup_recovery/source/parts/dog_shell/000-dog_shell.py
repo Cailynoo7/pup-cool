@@ -271,4 +271,6 @@ print('SOLVED_POSE',solved_angle,solved_y,solved_z,'DELTA_X',solved_angle-BASELI
 # Preserve the legacy frame; all current Workbench placements remain unchanged.
 contact_mount=foot_pose
 print('SURFACE_SOFTENING',rigid_shell_torso_section_roundness,rigid_shell_joint_softening)
+dog_finish_color=srgb('#F6E3D5')
+shell.color=dog_finish_color
 publish('rigid_shell',shell,'Softened torso and limb roots')

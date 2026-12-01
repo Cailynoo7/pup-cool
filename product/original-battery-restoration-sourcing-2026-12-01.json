@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-01",
+  "scope": "用户恢复原电池版本及原外壳；取消C5154897扩容方案，不重选其他型号",
+  "identity": {
+    "manufacturer": "PKCELL",
+    "mpn": "LIPO 801735",
+    "supplier": "Adafruit Industries",
+    "supplier_part_number": "3898",
+    "vendor_name": "Lithium Ion Polymer Battery Ideal For Feathers - 3.7V 400mAh",
+    "quantity": 1
+  },
+  "official_page": {
+    "url": "https://www.adafruit.com/product/3898",
+    "observed_stock": "In stock",
+    "unit_price_usd": 6.95,
+    "domestic_stock_confirmed": false,
+    "shipping_to_China_confirmed": false,
+    "meta": {
+      "ok": true,
+      "url": "https://www.adafruit.com/product/3898",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 106558,
+      "response_slice_sha256": "ed22526bd5e11455b7ff5368a47a7f8024c45d39f95ff5beac7117aa121380ce",
+      "byte_offset": 0,
+      "byte_truncated": false,
+      "next_byte_offset": null,
+      "response_total_bytes": null,
+      "representation_sha256": "a0736405dd5795593176ceefb44a065c44d526cdc5ba62f8f80ffc8eafa24977",
+      "format": "text",
+      "offset": 0,
+      "total_chars": 8256,
+      "truncated": false,
+      "next_offset": null,
+      "max_chars": 12000
+    }
+  },
+  "dimensions": {
+    "vendor_approx_mm": [
+      7.8,
+      17,
+      36
+    ],
+    "preinstalled_lead_length_mm": 25,
+    "preinstalled_connector": "genuine 2-pin JST-PH",
+    "receipt_note": "补充核对原2016图纸第8页：MAX8.2×17.5×37mm。此前商品页约尺寸不能保证批次适配，现保持原壳，采购暂停至原配置批次尺寸/极性和交付确认。",
+    "original_drawing_max_mm": [
+      8.2,
+      17.5,
+      37
+    ],
+    "original_drawing_physical_page": 8,
+    "fit_qualified": false
+  },
+  "electrical": {
+    "capacity_mah": 400,
+    "nominal_v": 3.7,
+    "charge_cutoff_v": 4.2,
+    "discharge_cutoff_v": 3,
+    "maximum_charge_current_a": 0.4,
+    "maximum_continuous_discharge_a": 0.6,
+    "charge_temperature_c": [
+      0,
+      45
+    ],
+    "discharge_temperature_c": [
+      -20,
+      60
+    ],
+    "startup_peak_qualified": false,
+    "source_pdf": "product/references/electrical-selection/pkcell-3898-20161129.pdf",
+    "physical_page": 2,
+    "sha256": "659a6f7c440d80a67268723b5abdf3a0d9f27c96ca1a057e73ad89f6b8095818"
+  },
+  "procurement_disposition": {
+    "buy": "目标仍为原Adafruit3898受保护包1件，但暂停下单，先核同原配置批次尺寸、PH极性和大陆交付。",
+    "do_not_buy_for_current_variant": [
+      "C5154897 / FLY.602540.450",
+      "C157955 PHR-2增补插壳",
+      "C111515 SPH-002T-P0.5S增补端子",
+      "C515方案专用4×70mm UL1571增补线束"
+    ],
+    "qualification": "上述增补件仅为撤销方案的采购取消，不取消板上J2或外贴TH1；原包自带PH插头。国内现货/运输未确认，未宣称采购齐套。"
+  },
+  "delivery_followup_review": "product/adafruit3898-delivery-review-2026-12-01.json"
+}

@@ -1,0 +1,23 @@
+{
+  "evidence_class": "Historical observed HTTP errors; not re-requested during packaging.",
+  "observed_date": "2026-11-27",
+  "method": "GET",
+  "client": "Python standard-library urllib.request.urlopen(url, timeout=25); default headers; no explicit authentication or cookies",
+  "requests": [
+    {
+      "part": "C79167 EVQP7A01P",
+      "url": "https://easyeda.com/api/products/C79167/components?version=6.4.19.5",
+      "result": "HTTP403"
+    },
+    {
+      "part": "C295747 S2B-PH-SM4-TB(LF)(SN)",
+      "url": "https://easyeda.com/api/products/C295747/components?version=6.4.19.5",
+      "result": "HTTP403"
+    }
+  ],
+  "exception": "urllib.error.HTTPError: HTTP Error 403: Forbidden",
+  "response_headers_retained": false,
+  "response_body_retained": false,
+  "interpretation": "Endpoint access was refused in this environment. This does not establish that the footprint is missing or that the vendor does not publish it.",
+  "not_requested": "C1525: no original-footprint endpoint response is claimed."
+}

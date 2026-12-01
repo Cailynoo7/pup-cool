@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-01",
+  "scope": "只核对原电池采购和交付，不更改外壳/主板/铜线/接口/固件，不采用更大电池",
+  "identity": {
+    "bom_id": "battery",
+    "supplier_part_number": "3898",
+    "manufacturer": "PKCELL",
+    "mpn": "LIPO 801735",
+    "quantity": 1
+  },
+  "status": "no_confirmed_single_unit_mainland_delivery_and_original_envelope_fit",
+  "recommended_followup": "PKCELL深圳原厂先询原配置、尺寸筛选样品；仅线索，不是已确认国内现货",
+  "all_battery_purchase_gates_passed": false,
+  "dimensions": {
+    "axis_order": "thickness_width_length",
+    "frozen_cad_reference_mm": [
+      7.8,
+      17.0,
+      36.0
+    ],
+    "adafruit_product_page_approx_mm": [
+      7.8,
+      17.0,
+      36.0
+    ],
+    "original_2016_drawing_max_mm": [
+      8.2,
+      17.5,
+      37.0
+    ],
+    "difference_from_reference_mm": [
+      0.4,
+      0.5,
+      1.0
+    ],
+    "original_source_url": "https://cdn-shop.adafruit.com/product-files/3898/3898_specsheet_LP801735_400mAh_3.7V_20161129.pdf",
+    "original_physical_page": 8,
+    "original_local_pdf": "product/references/electrical-selection/pkcell-3898-20161129.pdf",
+    "original_pdf_sha256": "659a6f7c440d80a67268723b5abdf3a0d9f27c96ca1a057e73ad89f6b8095818",
+    "original_termination": {
+      "connector": "genuine JST-PHR-2P reverse plug per drawing",
+      "wire": "UL1007 24AWG red/black",
+      "length_mm": 25,
+      "tolerance_mm": 5,
+      "pcm_ic": "R5402N101KD",
+      "mosfet": "8205"
+    },
+    "newer_named_variant_not_approved": {
+      "code": "AC303128",
+      "drawing_date": "2023-03-29",
+      "source_url": "https://www.batterypkcell.com/uploads/LP801735-400mAh-3.7V-AC303128-20230329.pdf",
+      "local_pdf": "product/references/battery-procurement/pkcell-lp801735-ac303128-20230329.pdf",
+      "sha256": "22706acd8a6ec6778695ffc494f465e2d67956eaeecf6e9260150c377adc6f88",
+      "physical_page": 9,
+      "drawing_max_mm": [
+        8.3,
+        17.5,
+        38.0
+      ],
+      "lead_length_mm": 75,
+      "lead_tolerance_mm": 5,
+      "wire": "UL1571 24AWG",
+      "pcm_ic": "DW01",
+      "mosfet": "8205",
+      "approved_substitute": false,
+      "note": "同801735名称的不同成品代码，尺寸/引线/保护IC不同，不自动等同Adafruit3898原2016版。"
+    },
+    "interpretation": "原商品页约尺寸不是制造最大包络，旧CAD检查仅证明参考模型；不能据此保证所有原型号批次都装得下。保留原壳，不以压缩软包、去胶带/PCM或改插头解决。",
+    "disposition": "hold_order_until_same_original_pack_lot_dimensions_polarity_and_delivery_confirmed",
+    "screening_limit_mm": [
+      7.8,
+      17.0,
+      36.0
+    ],
+    "screening_limit_basis": "保守保持冻结CAD参考包络的采购筛选条件，不是新测得的仓体净空，也不是原厂承诺；供应商若无法保证则不能放行该批次。",
+    "lot_qualified": false,
+    "physical_assembly_verified": false
+  },
+  "channels": [
+    {
+      "channel": "PKCELL深圳原厂",
+      "priority": 1,
+      "url": "https://www.batterypkcell.com/contact-us/",
+      "phone": "+8613902465537",
+      "evidence_type": "official_contact_page_read_200",
+      "status": "sample_inquiry_only_exact_original_configuration_and_delivery_unconfirmed",
+      "domestic_stock_confirmed": false,
+      "mainland_delivery_confirmed": false,
+      "unit_sample_moq_confirmed": false,
+      "price": null,
+      "note": "原厂支持询价及样品；样品是否可提供取决于型号、库存及要求。未联系原厂，无1–2件报价或原2016版库存证明。不能以询样入口当零售现货。"
+    },
+    {
+      "channel": "PKCELL制造商Made-in-China店",
+      "url": "https://pkcellpower.en.made-in-china.com/product/vzwUodTyLEhc/China-Pkcell-Lithium-Battery-Lipo-801735-400mAh-3-7V-Li-Polymer-Battery-Packwith-PCM.html",
+      "evidence_type": "manufacturer_store_read_200",
+      "status": "bulk_customizable_listing_not_exact_original_pack",
+      "listed_price_usd": 1.0,
+      "listed_moq": 1000,
+      "single_unit_price_confirmed": false,
+      "domestic_stock_confirmed": false,
+      "note": "页面标题801735，但属性出现103450/401230，尺寸可定制、PCM可有可无、线端可定制；仅为原厂销售线索，不可直接作为3898同配置证明。样品价格、数量和大陆交付须单独询问。"
+    },
+    {
+      "channel": "Adafruit官网",
+      "url": "https://www.adafruit.com/product/3898",
+      "evidence_type": "official_product_read_200",
+      "status": "us_vendor_stock_mainland_shipping_unconfirmed",
+      "observed_stock": "In stock",
+      "observed_unit_price_usd": 6.95,
+      "domestic_stock_confirmed": false,
+      "mainland_delivery_confirmed": false,
+      "shipping_policy": "https://www.adafruit.com/shipping",
+      "destination_list": "https://www.adafruit.com/shipping_locations",
+      "note": "从美国纽约发货；公开目的地列表未列中国大陆，香港/台湾条目不是大陆交付证明。政策不向转运仓/酒店发货；不推荐普通转运路线。电池运输选项按目的地和内容限制，未进入结账或下单。"
+    },
+    {
+      "channel": "DigiKey",
+      "supplier_part_number": "1528-2731-ND",
+      "url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/3898/9685336",
+      "china_url": "https://www.digikey.cn/zh/products/detail/adafruit-industries-llc/3898/9685336",
+      "evidence_type": "primary_supplier_search_snapshot_direct_fetch_403",
+      "status": "overseas_catalog_ground_only_mainland_delivery_unconfirmed",
+      "search_snapshot_stock": 2268,
+      "search_snapshot_age": "search engine reports crawled approximately 2 months ago; not live stock",
+      "search_snapshot_unit_price_usd": 6.95,
+      "catalog_max_mm_thickness_width_length": [
+        8.2,
+        17.5,
+        37.0
+      ],
+      "ground_shipping_only": true,
+      "domestic_stock_confirmed": false,
+      "mainland_delivery_confirmed": false,
+      "direct_fetch_status": 403,
+      "note": "中国站存在目录URL不证明电池可跨境交付；海外地面运输限制及最大尺寸都未闭合，不作为可下单国内现货。"
+    },
+    {
+      "channel": "Mouser",
+      "supplier_part_number": "485-3898",
+      "url": "https://www.mouser.com/en/ProductDetail/485-3898",
+      "china_url": "https://www.mouser.cn/ProductDetail/Adafruit/3898",
+      "evidence_type": "primary_supplier_search_snapshot_china_direct_fetch_403",
+      "status": "catalog_only_mainland_supply_unconfirmed",
+      "direct_fetch_status": 403,
+      "domestic_stock_confirmed": false,
+      "mainland_delivery_confirmed": false,
+      "note": "全球目录可查；香港站摘要显示所在地区不出售（仅香港上下文）。中国站读取403，无大陆库存/可交货确认。"
+    }
+  ],
+  "release_checks": [
+    "原厂确认与Adafruit3898原受保护400mAh成品包相同配置/可追溯批次，非普通裸芯或AC303128新变种",
+    "完整成品含PCM、封边、胶带及侧贴引线的最大厚宽长，有量具照片/批次最大值；保守筛选≤7.8×17×36mm，禁止挤压软包",
+    "预装原PHR-2P和25±5mm引线；提供插头锁扣观察方向、每穴正负极标注与电压实测，复核现有J2，不以颜色/反向二字猜测",
+    "保留原600mA连续放电及400mA最大充电额定；确认保护阈值/延时和启动峰值能力，不把保护触发电流当连续能力",
+    "书面确认1–2件样品报价、起订量、实际库存或生产交期、中国大陆电池运输承运方式及运费；不把海外库存当国内可交付",
+    "样品无应力试装PH/TH1和完整拆装路径通过；启动电流/最低电池电压和闭壳温升通过原台架验收后才作整机性能结论"
+  ],
+  "electrical_qualification": {
+    "original_ratings_source": "https://cdn-shop.adafruit.com/product-files/3898/3898_specsheet_LP801735_400mAh_3.7V_20161129.pdf",
+    "physical_page": 2,
+    "continuous_discharge_a": 0.6,
+    "maximum_charge_a": 0.4,
+    "charge_temperature_c": [
+      0,
+      45
+    ],
+    "discharge_temperature_c": [
+      -20,
+      60
+    ],
+    "full_speed_startup_peak_verified": false,
+    "closed_shell_temperature_verified": false,
+    "note": "本次采购研究不替代全速启动、温升或PH/TH1试装验收。"
+  },
+  "rfq_draft_unsent": "您好，我们需采购Adafruit货号3898对应的PKCELL LIPO801735、3.7V/400mAh原受保护成品包，先询1–2件样品，用于小型全速单档风机。现有外壳和板端JST-PH接口固定，不接受更大电池、裸芯、拆保护板或挤压软包。\n\n请先确认是否仍可供应原2016图纸配置（R5402N101KD/8205保护板、预装真品JST-PHR-2P反向插头、UL1007 24AWG红黑线25±5mm），并说明与Adafruit3898的对应关系及批次。我们已知原图允许最大8.2×17.5×37mm，现有CAD参考仅7.8×17×36mm，因此不能仅凭“801735”下单。请确认是否有原配置批次/筛选样品可保证完整成品厚×宽×长≤7.8×17×36mm（含保护板、封边、胶带和侧贴引线），提供非挤压测量照片、最大值及测量状态；若无法满足，请明确答复，不改成更大规格或AC303128变种。\n\n需保留600mA连续放电、最大400mA充电额定（本板充电约100mA），请提供对应批次保护阈值、延时及短时启动电流能力资料。请给出插头锁扣视角每穴正负极图和实测电压，不通过改线改变接口。\n\n请分别报1–2件样品费用、起订量、库存/生产交期、国内含税与运输费用，并确认可用的中国大陆锂电池运输承运方式。样品到货需先未通电试装及台架测试；当前只是询样规格，不是下单或采购承诺。",
+  "supplier_contacted": false,
+  "orders_placed": false,
+  "rejected_approaches": [
+    "C5154897已撤销，不恢复扩容",
+    "通用801735或仅同容量裸芯",
+    "AC303128自动代换",
+    "商家可定制页面当原包现货",
+    "未经证实的中间商库存/大陆交付",
+    "Adafruit普通转运仓路线"
+  ],
+  "cad_changed": false,
+  "pcb_changed": false,
+  "firmware_changed": false,
+  "step_exported": false,
+  "validation": {
+    "bom_rows": 56,
+    "csv_rows": 56,
+    "both_csv_identical": true,
+    "all_item_identities_quantities_and_image_urls_unchanged": true,
+    "non_battery_items_unchanged": true,
+    "requirements_digest_unchanged": true,
+    "frozen_cad_envelope_unchanged": true,
+    "changed_preexisting_files": [
+      "product/purchase-list.csv",
+      "product/bom.json",
+      "product/bom.csv",
+      "product/purchase-list.md",
+      "product/domestic-source-leads-2026-12-01.json",
+      "product/original-battery-restoration-sourcing-2026-12-01.json",
+      "product/references/index.json",
+      "product/gallery/index.json"
+    ],
+    "app_maintained_indexes_observed_changed": [
+      "product/references/index.json",
+      "product/gallery/index.json"
+    ],
+    "all_preexisting_design_firmware_manufacturing_printing_requirements_constraints_assembly_files_unchanged": true,
+    "native_mainboard_sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+    "bom_ready": false,
+    "reason": "Original battery lot maximum envelope and polarity require qualification; hardware is unchanged."
+  }
+}

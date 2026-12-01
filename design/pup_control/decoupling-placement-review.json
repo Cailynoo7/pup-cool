@@ -1,0 +1,224 @@
+{
+  "status": "placement_preview_passed_routing_blocked",
+  "measure": "component center distance, not electrical loop length",
+  "pairs": [
+    {
+      "cap": "C1",
+      "load": "U3",
+      "center_distance_mm": 3.551,
+      "same_side": true
+    },
+    {
+      "cap": "C2",
+      "load": "U4",
+      "center_distance_mm": 4.279,
+      "same_side": true
+    },
+    {
+      "cap": "C3",
+      "load": "U5",
+      "center_distance_mm": 2.314,
+      "same_side": true
+    },
+    {
+      "cap": "C4",
+      "load": "U6",
+      "center_distance_mm": 4.329,
+      "same_side": true
+    },
+    {
+      "cap": "C5",
+      "load": "U7",
+      "center_distance_mm": 3.929,
+      "same_side": true
+    },
+    {
+      "cap": "C6",
+      "load": "U8",
+      "center_distance_mm": 3.986,
+      "same_side": true
+    },
+    {
+      "cap": "C7",
+      "load": "U9",
+      "center_distance_mm": 2.124,
+      "same_side": true
+    },
+    {
+      "cap": "C8",
+      "load": "U10",
+      "center_distance_mm": 3.723,
+      "same_side": true
+    },
+    {
+      "cap": "C9",
+      "load": "U11",
+      "center_distance_mm": 2.916,
+      "same_side": true
+    },
+    {
+      "cap": "C10",
+      "load": "U12",
+      "center_distance_mm": 3.237,
+      "same_side": false
+    },
+    {
+      "cap": "C11",
+      "load": "U3",
+      "center_distance_mm": 3.69,
+      "same_side": true
+    },
+    {
+      "cap": "C12",
+      "load": "U10",
+      "center_distance_mm": 3.531,
+      "same_side": true
+    },
+    {
+      "cap": "C13",
+      "load": "U14",
+      "center_distance_mm": 1.628,
+      "same_side": true
+    },
+    {
+      "cap": "C14",
+      "load": "U14",
+      "center_distance_mm": 3.155,
+      "same_side": true
+    },
+    {
+      "cap": "C15",
+      "load": "U4",
+      "center_distance_mm": 2.831,
+      "same_side": true
+    },
+    {
+      "cap": "C16",
+      "load": "U12",
+      "center_distance_mm": 2.833,
+      "same_side": true
+    },
+    {
+      "cap": "C17",
+      "load": "U8",
+      "center_distance_mm": 4.786,
+      "same_side": true
+    },
+    {
+      "cap": "C18",
+      "load": "U9",
+      "center_distance_mm": 2.736,
+      "same_side": true
+    },
+    {
+      "cap": "C19",
+      "load": "U1",
+      "center_distance_mm": 3.231,
+      "same_side": true
+    },
+    {
+      "cap": "C20",
+      "load": "U1",
+      "center_distance_mm": 4.417,
+      "same_side": true
+    },
+    {
+      "cap": "C21",
+      "load": "U1",
+      "center_distance_mm": 3.688,
+      "same_side": true
+    },
+    {
+      "cap": "C22",
+      "load": "U2",
+      "center_distance_mm": 2.145,
+      "same_side": true
+    },
+    {
+      "cap": "C23",
+      "load": "U2",
+      "center_distance_mm": 3.967,
+      "same_side": true
+    },
+    {
+      "cap": "C24",
+      "load": "U2",
+      "center_distance_mm": 4.185,
+      "same_side": true
+    },
+    {
+      "cap": "C25",
+      "load": "U13",
+      "center_distance_mm": 2.314,
+      "same_side": true
+    },
+    {
+      "cap": "C26",
+      "load": "U15",
+      "center_distance_mm": 3.79,
+      "same_side": true
+    },
+    {
+      "cap": "C27",
+      "load": "U16",
+      "center_distance_mm": 2.009,
+      "same_side": true
+    },
+    {
+      "cap": "C28",
+      "load": "U3",
+      "center_distance_mm": 3.69,
+      "same_side": true
+    },
+    {
+      "cap": "C29",
+      "load": "U14",
+      "center_distance_mm": 22.992,
+      "same_side": true
+    },
+    {
+      "cap": "C30",
+      "load": "U14",
+      "center_distance_mm": 26.627,
+      "same_side": false
+    },
+    {
+      "cap": "C31",
+      "load": "J2",
+      "center_distance_mm": 3.642,
+      "same_side": false
+    },
+    {
+      "cap": "C32",
+      "load": "U11",
+      "center_distance_mm": 3.056,
+      "same_side": true
+    },
+    {
+      "cap": "C33",
+      "load": "U1",
+      "center_distance_mm": 6.272,
+      "same_side": true
+    },
+    {
+      "cap": "C34",
+      "load": "U4",
+      "center_distance_mm": 3.087,
+      "same_side": true
+    },
+    {
+      "cap": "C35",
+      "load": "U12",
+      "center_distance_mm": 4.623,
+      "same_side": true
+    }
+  ],
+  "layout_sha256": "3347cd93a5dc0942107d507c25918b18222a1a849af37a52c1164623a684eba5",
+  "not_verified": [
+    "Shortest supply-pad/ground return loops",
+    "C10 remains opposite U12",
+    "C29/C30 remain distant from U14",
+    "SW1/J2 fixed interface edge conflicts",
+    "Fine pitch auto-routing exceptions remain unaccepted"
+  ]
+}

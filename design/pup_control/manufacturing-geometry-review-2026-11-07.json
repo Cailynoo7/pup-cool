@@ -1,0 +1,94 @@
+{
+  "date": "2026-11-07",
+  "board_component_count": 111,
+  "via_design": {
+    "previous_mm": {
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    "new_mm": {
+      "diameter": 0.5,
+      "drill": 0.3
+    },
+    "source": "default",
+    "annular_ring_radial_mm": 0.1,
+    "scope": "All autorouted through vias, a density-driven board-wide exception. Explicit GND stitching vias remain0.6/0.3mm.",
+    "reason": "Fixed36x16mm notched four-layer board with many0.50/0.65mm-pitch IC rows. Multiple placement/fanout repairs and complete reroutes still strand fine-pitch connections. A0.6mm via plus0.15mm clearance cannot stand side-by-side on0.65mm pitch;0.5mm plus0.15mm opens that channel without reducing the0.30mm drill floor, trace widths or copper clearances. This is routing-density feedback, not a way to suppress island diagnostics."
+  },
+  "supplier_evidence": {
+    "source": "research",
+    "url": "https://jlcpcb.com/capabilities/Capab",
+    "accessed": "2026-11-07",
+    "fact": "Multilayer via capability0.15/0.25mm; via diameter at least0.1mm above hole diameter,0.15mm preferred.0.50/0.30mm exceeds both differences and keeps0.30mm drilling."
+  },
+  "unchanged": [
+    "36x16mm notched outline",
+    "1.6mm thickness",
+    "1oz outer/0.5oz inner copper",
+    "0.15mm absolute copper clearance",
+    "0.30mm copper-edge clearance",
+    "component identities and electrical nets",
+    "SW1/J2/cable service interfaces"
+  ],
+  "not_verified": [
+    "Fabrication acceptance of a final routed board",
+    "Populated assembly clearance against enclosure"
+  ],
+  "unsupported_intent_removed": "The source copperpour unbroken/useThermalReliefs trial did not reserve In1: check7376c90f still routed26 non-ground track segments there. Both trial props were removed; no continuous-plane claim.",
+  "layer_trial": {
+    "value": 6,
+    "source": "default",
+    "previous": 4,
+    "reason": "Four-layer functional-placement/power-fanout iterations left72-75 router connections and87 final missing connections. Two additional internal signal layers are the next density repair before changing the fixed outline or topology. Mainboard layer count was already source=default in BOM; no user4-layer requirement exists.",
+    "unchanged_geometry": "36x16mm notched outline,1.6mm finished thickness,all fixed interfaces and enclosure exterior",
+    "cost": "Unquoted six-layer engineering candidate; no purchase authorized."
+  },
+  "finepitch_via_trial": {
+    "source": "default",
+    "date": "2026-11-07",
+    "diameter_mm": 0.35,
+    "drill_mm": 0.2,
+    "annulus_mm": 0.075,
+    "reference": "https://jlcpcb.com/capabilities/Capab",
+    "vendor_evidence": "Multilayer preferred minimum via drill0.2mm; via diameter should exceed drill by0.1mm (0.15mm preferred).0.2/0.25mm drill with diameter<0.45mm costs extra.0.35/0.20mm meets the preferred diameter difference.",
+    "rationale": "0.35mm pad plus unchanged0.15mm clearance permits0.50mm pitch fanout. This replaces the previous0.5/0.3mm auto-via trial; explicit local return vias retain0.6/0.3 and0.5/0.3mm. All copper floors and board geometry stay fixed.",
+    "not_verified": "Electrical/thermal current capacity of small power-net vias, final fabrication cost and full manufacturing process acceptance; no fabrication release authorized or generated."
+  },
+  "current_ce_ground_candidate": {
+    "run_id": "7f08efb5-4d25-4198-ad59-905e07f1bc34",
+    "board": {
+      "width_mm": 36,
+      "height_mm": 16,
+      "thickness_mm": 1.6,
+      "copper_layers": 6,
+      "footprints": 111,
+      "actual_vias": [
+        {
+          "diameter_mm": 0.35,
+          "drill_mm": 0.2,
+          "count": 74
+        },
+        {
+          "diameter_mm": 0.5,
+          "drill_mm": 0.3,
+          "count": 3
+        },
+        {
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "count": 18
+        }
+      ]
+    },
+    "declared_ground_vias": 28,
+    "process_floors_unchanged": {
+      "trace_mm": 0.2,
+      "clearance_mm": 0.15,
+      "copper_edge_mm": 0.3
+    },
+    "via_in_smd_pad_findings": 0,
+    "other_drc_errors": 0,
+    "release_generated": false,
+    "warning": "No new process-profile reductions or gate exceptions. Mixed actual via sizes retained; small power-via ampacity and bridge solder-mask/process compatibility still need review. Connectivity remains blocked."
+  }
+}

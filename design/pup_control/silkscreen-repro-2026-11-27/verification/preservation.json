@@ -1,0 +1,22 @@
+{
+  "existing_files_checked": 800,
+  "roots": [
+    "design",
+    "product",
+    "manufacturing",
+    "references",
+    ".work/pcb/pup_control"
+  ],
+  "changed_existing_files": [],
+  "missing_existing_files": [],
+  "checks": "All pre-existing files in these roots were SHA-256 compared against the snapshot taken before package construction. This includes existing source, copper, native geometry and old support package. New package and new independent DRC report are additions only.",
+  "critical_before_sha256": {
+    "design/pup_control/source/main.tsx": "40c99ad2aa01c4befd683b13d857e38bd17b8175fea5102a6bed5537c7aedead",
+    "design/pup_control/source/pcb.config.json": "06a2edc62727ed356a25fa58adbf2ed7d2ffa6208fbb9a0dcbb5fc257628a673",
+    "design/pup_control/source/layout.ts": "77edb2a8d47c5d627b8002dd28d3776079db2a88d04e6689aebe626218f9d0b9",
+    "design/pup_control/source/electrical-pins.json": "a841407cff3c39c61dfac5f0ea16bde6edd2974886ce85cb606959230439d342",
+    ".work/pcb/pup_control/generated/current/state.json": "355afb5ec629e8a993083ea52a241a3edcff9a5f5524806738482802d3fd6d02",
+    ".work/pcb/pup_control/kicad/pup_control.kicad_pcb": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+    ".work/pcb/pup_control/reports/kicad-drc.json": "4cb2e2c8f3d5ffc652248ae0d2b44bf029699d455ed8a714dc95ca53a873954c"
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "kind": "acceptance_specification_not_pipeline_status",
+  "date": "2026-11-27",
+  "design": "pup_control",
+  "scope": {
+    "request": {
+      "value": "Define silk-only acceptance; preserve pads, pin mapping, copper, board and interfaces; no board edit or STEP export.",
+      "source": "user"
+    },
+    "candidate_repair_performed": false
+  },
+  "baseline": {
+    "run_id": "3436df24-5eeb-46ee-aa26-e024e31d8bc8",
+    "native_KiCad_version": "10.0.5",
+    "recorded_pipeline_status": "blocked",
+    "recorded_counts": {
+      "run_id": "3436df24-5eeb-46ee-aa26-e024e31d8bc8",
+      "angle_gate_errors": 0,
+      "final_unconnected": 0,
+      "geometry_DRC_errors": 0,
+      "silk_findings_remaining": 9,
+      "warning_count": 22,
+      "pipeline_status": "blocked",
+      "board_sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+      "DRC_sha256": "4cb2e2c8f3d5ffc652248ae0d2b44bf029699d455ed8a714dc95ca53a873954c"
+    },
+    "final_open_endpoints": {},
+    "violations_by_type": {
+      "silk_edge_clearance": 7,
+      "lib_footprint_mismatch": 13,
+      "silk_overlap": 2
+    },
+    "schematic_parity_count_separate": 13,
+    "existing_pipeline_errors": [
+      {
+        "code": "freerouting_unrouted_items",
+        "message": "Freerouting summary: started unrouted=68, final unrouted=61, 34.29s, 4 pass(es), score 958.94"
+      },
+      {
+        "code": "freerouting_unrouted_nets",
+        "message": "Incomplete nets (0 unrouted, 1 partial): BAT (partial, fine_pitch)."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U1-2 (BAT_1) and J2-1 (BAT) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U1-3 (BAT_2) and J2-1 (BAT) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U15-5 (S2) and J2-2 (GND) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U15-6 (D2) and J2-2 (GND) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U15-12 (S4) and J2-2 (GND) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U15-11 (D4) and J2-2 (GND) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U15-9 (S3) and J2-2 (GND) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U15-8 (D3) and J2-2 (GND) are two outputs wired to the same net."
+      }
+    ],
+    "frozen_file_sha256": {
+      "design/pup_control/source/main.tsx": "40c99ad2aa01c4befd683b13d857e38bd17b8175fea5102a6bed5537c7aedead",
+      "design/pup_control/source/pcb.config.json": "06a2edc62727ed356a25fa58adbf2ed7d2ffa6208fbb9a0dcbb5fc257628a673",
+      "design/pup_control/source/circuit-data.json": "81d8e80f49a8235ad52d243b6d6d526003213189f1bcb28447874e142ff28678",
+      "design/pup_control/source/layout.ts": "77edb2a8d47c5d627b8002dd28d3776079db2a88d04e6689aebe626218f9d0b9",
+      "design/pup_control/source/electrical-pins.json": "a841407cff3c39c61dfac5f0ea16bde6edd2974886ce85cb606959230439d342",
+      "design/pup_control/source/lib/replicator-pcb.ts": "0b504b94740b4fd197fa3ba6e03920d24b13dfd35c47d69f88f295de8c137d9e",
+      "design/pup_control/source/lib/makit-pcb.ts": "6dc1adeae8706c136ba878f8060dee85b992f133c3078882a99a58c72b1564b7",
+      "design/pup_control/source/lib/footprints/XiaoEsp32S3.tsx": "c113fd7db0fcc60e62238a1b13be8b708466ab02d288b250c132e6e51df22d10",
+      "design/pup_control/source/lib/footprints/HotSwapKeySwitch.tsx": "23efcaa7d00248643dee070907b808dda1b2c6aa6d40dff7637a14c4c6fc86d2",
+      "design/pup_control/source/lib/footprints/EspressifEsp32Modules.tsx": "253ce6bf661478f1fd5b70f467ca1104ed7790d3d3598c80782f05c40db220b6",
+      "design/pup_control/source/lib/footprints/BuiltinCoreBoardModels.ts": "366f52407487e960027ddd6e367e98c48810620678e861797fd7f627a0a2a1c9",
+      "design/pup_control/source/lib/footprints/DevelopmentBoards.tsx": "508dcbe3ff68c3ea9a684036e0bfe959e98d1350825b8cdc14939ddb47b1b04b",
+      "design/pup_control/source/lib/footprints/board-models.json": "9f06ccd72c1d094c582eb21ab62d365d717436dd467ac46bf898e155ac9ec5d7",
+      "design/pup_control/source/lib/footprints/index.ts": "cb268058ebeb06c3b6bed04654dca9c7b7f75233e89f9a7c49d4b5505addb855",
+      ".work/pcb/pup_control/kicad/pup_control.kicad_pcb": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+      ".work/pcb/pup_control/kicad/pup_control.kicad_pro": "8b1c2015f56032b124d2627e9a4baad0305a31b96d3efe13b629b893d5a31602",
+      ".work/pcb/pup_control/kicad/pup_control.kicad_sch": "cd4d452abadf28d7148fabdf0267c88734c81aedf0deb27a6974cee3bd084546",
+      ".work/pcb/pup_control/reports/kicad-drc.json": "4cb2e2c8f3d5ffc652248ae0d2b44bf029699d455ed8a714dc95ca53a873954c",
+      ".work/pcb/pup_control/generated/current/state.json": "355afb5ec629e8a993083ea52a241a3edcff9a5f5524806738482802d3fd6d02",
+      "design/pup_control/silkscreen-repro-2026-11-27.zip": "3f9132e50f6a70588e1b3a9de81ca5dfc02c56c7210515fbbd582268aa5e6d8a"
+    }
+  },
+  "allowed_target_layers": {
+    "SW1": [
+      "F.SilkS"
+    ],
+    "J2": [
+      "B.SilkS"
+    ],
+    "C3": [
+      "F.SilkS"
+    ],
+    "C11": [
+      "F.SilkS"
+    ],
+    "C28": [
+      "F.SilkS"
+    ],
+    "U5": [
+      "F.SilkS"
+    ]
+  },
+  "graphical_edits": "Only conflict body-outline segments; preserve all other semantics and markers; prefer C3-only edit for C3/U5 conflict.",
+  "target_findings": {
+    "coordinates": "Native KiCad board millimetres; preserve original report coordinates.",
+    "findings": [
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            },
+            "uuid": "7bd74f02-1440-4fc3-ac0c-9044b2a83a81"
+          },
+          {
+            "description": "Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 101.244702,
+              "y": 94.149991
+            },
+            "uuid": "eb483469-4a8a-4c2a-a140-f968b40dd496"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            },
+            "uuid": "7bd74f02-1440-4fc3-ac0c-9044b2a83a81"
+          },
+          {
+            "description": "Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 102.1447,
+              "y": 93.500005
+            },
+            "uuid": "ce91334e-752d-481b-9292-e63ce0c1fb32"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            },
+            "uuid": "7bd74f02-1440-4fc3-ac0c-9044b2a83a81"
+          },
+          {
+            "description": "Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 102.1447,
+              "y": 94.149991
+            },
+            "uuid": "c9a68440-e97b-4953-be3f-f55418393fa8"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            },
+            "uuid": "7bd74f02-1440-4fc3-ac0c-9044b2a83a81"
+          },
+          {
+            "description": "Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 103.844697,
+              "y": 94.149991
+            },
+            "uuid": "1389117e-bb54-4d84-9371-8f8998c9c921"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            },
+            "uuid": "7bd74f02-1440-4fc3-ac0c-9044b2a83a81"
+          },
+          {
+            "description": "Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 104.744695,
+              "y": 94.149991
+            },
+            "uuid": "df57d061-f4cd-40de-91a9-431446d61d50"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            },
+            "uuid": "7bd74f02-1440-4fc3-ac0c-9044b2a83a81"
+          },
+          {
+            "description": "Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 104.744695,
+              "y": 94.169879
+            },
+            "uuid": "a92f182f-0863-4540-9b17-bcb107fe82ba"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 118.0,
+              "y": 92.0
+            },
+            "uuid": "edfb5661-f9b5-4353-969d-8bdfc4349823"
+          },
+          {
+            "description": "Segment of J2 on B.Silkscreen",
+            "pos": {
+              "x": 114.399995,
+              "y": 92.115003
+            },
+            "uuid": "27cd6619-b2df-414e-8220-f8b619f20e01"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Silkscreen clearance",
+        "items": [
+          {
+            "description": "Segment of C11 on F.Silkscreen",
+            "pos": {
+              "x": 115.097535,
+              "y": 105.628615
+            },
+            "uuid": "820eff01-4185-46df-96ea-06e9bb6899ad"
+          },
+          {
+            "description": "Segment of C28 on F.Silkscreen",
+            "pos": {
+              "x": 115.00249,
+              "y": 106.121385
+            },
+            "uuid": "c509b2bc-3035-4181-9362-436d6cbf8548"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_overlap"
+      },
+      {
+        "description": "Silkscreen clearance",
+        "items": [
+          {
+            "description": "Segment of C3 on F.Silkscreen",
+            "pos": {
+              "x": 113.878615,
+              "y": 99.50249
+            },
+            "uuid": "35a6eb5b-2f1b-4a06-9981-ea3f60abe5bc"
+          },
+          {
+            "description": "Segment of U5 on F.Silkscreen",
+            "pos": {
+              "x": 115.056154,
+              "y": 99.625822
+            },
+            "uuid": "e01088f4-4e6c-4c84-a132-097aa7c74ea7"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_overlap"
+      }
+    ]
+  },
+  "critical_pin_to_net": {
+    "SW1": {
+      "1": "BUTTON",
+      "2": "GND",
+      "3": "BUTTON",
+      "4": "GND"
+    },
+    "J2": {
+      "1": "BAT",
+      "2": "GND",
+      "3": null,
+      "4": null
+    },
+    "C3": {
+      "1": "BAT_MON",
+      "2": "GND"
+    },
+    "C11": {
+      "1": "ADC_BAT",
+      "2": "GND"
+    },
+    "C28": {
+      "1": "NRST",
+      "2": "GND"
+    },
+    "U5": {
+      "1": "GND",
+      "2": "UV_OK",
+      "3": "BAT_MON"
+    }
+  },
+  "no_net_definition": "null denotes an existing physical mechanical pad without an assigned net; keep number, shape and no-net status.",
+  "comparison": {
+    "native_geometry_units": "integer nanometres",
+    "allowed_physical_delta_nm": 0,
+    "ignore_only": [
+      "UUID",
+      "serialization order",
+      "generated timestamp",
+      "numeric net IDs when the same named connectivity is independently established",
+      "polygon traversal start/direction and ordering with identical filled physical geometry"
+    ],
+    "reject": [
+      "changed physical pad geometry or grouping",
+      "changed pin mapping or true electrical types",
+      "changed track/via/zone/filled copper geometry",
+      "changed placement/board/interfaces/rules",
+      "missing before/after geometry or ambiguous provenance"
+    ]
+  },
+  "silk_rules_from_existing_source": {
+    "evidence": "design/pup_control/source/lib/replicator-pcb.ts: silkscreenRules",
+    "min_line_width_mm": {
+      "value": 0.15,
+      "source": "research"
+    },
+    "min_pad_copper_clearance_mm": {
+      "value": 0.15,
+      "source": "research"
+    },
+    "min_mask_opening_clearance_mm": {
+      "value": 0.15,
+      "source": "default",
+      "reason": "Explicitly apply existing pad-clearance target to the actual exposed opening as well."
+    },
+    "min_new_text_height_mm": {
+      "value": 1.0,
+      "source": "research"
+    }
+  },
+  "additional_working_rules": {
+    "min_board_edge_clearance_mm": {
+      "value": 0.2,
+      "source": "default"
+    },
+    "min_inter_body_silk_clearance_mm": {
+      "value": 0.15,
+      "source": "default"
+    },
+    "scope": "Changed graphics in target regions; printed stroke outer edges, including caps and width; no current rule/source modification.",
+    "supplier_capability_verified": false
+  },
+  "current_native_DRC_min_silk_clearance_mm": 0.0,
+  "minimum_evidence": [
+    "source and native-geometry differences",
+    "exact part native-source provenance or effective documented API",
+    "full pad/port/net comparison",
+    "tracks/vias/zones/filled-copper comparison",
+    "fresh baseline and after compiled graphics with run IDs",
+    "candidate DRC and angle report",
+    "outer-edge clearances and images",
+    "top and from-bottom enlarged visual comparison",
+    "unchanged rules and fingerprint table",
+    "individual disposition of all nine target warnings and all other baseline findings"
+  ],
+  "criteria": [
+    {
+      "id": "S01",
+      "topic": "Baseline",
+      "pass_condition": "Same baseline/source hashes, tool versions and checking options; rebuild evidence baseline if stale."
+    },
+    {
+      "id": "S02",
+      "topic": "Provenance",
+      "pass_condition": "Exact supplier native top-side footprint with URL/version/acquisition/hash/licence record, or demonstrated effective documented source graphic API; HTTP403 is not asset retrieval."
+    },
+    {
+      "id": "S03",
+      "topic": "Allowed delta",
+      "pass_condition": "Only target-layer body-outline graphics; existing identity/direction markers, text, non-target silk, fabrication/courtyard/model geometry unchanged."
+    },
+    {
+      "id": "S04",
+      "topic": "Identity and placement",
+      "pass_condition": "All component identities, quantities, placement frames, sides, orientation, interfaces, outline, holes, stackup and keepouts unchanged."
+    },
+    {
+      "id": "S05",
+      "topic": "Physical pads",
+      "pass_condition": "Every physical pad number/type/shape/count/full local and placed geometry/layers/drill/mask/paste/zone attributes unchanged."
+    },
+    {
+      "id": "S06",
+      "topic": "Logical mapping",
+      "pass_condition": "All named pins/electrical types/source_port-to-pcb_port-to-all-physical-shapes mappings/net names and no-net states unchanged; never merge SW1 numbering or connect J2 anchors."
+    },
+    {
+      "id": "S07",
+      "topic": "Copper",
+      "pass_condition": "All tracks/arcs/widths/layers/nets/locks, vias/drills/spans, zones/cutouts/connection parameters and final filled copper geometry unchanged; counts or net lengths alone insufficient."
+    },
+    {
+      "id": "S08",
+      "topic": "Rules",
+      "pass_condition": "No DRC severity/threshold/exclusion, source topology, current rule, routing-policy or bypass changes."
+    },
+    {
+      "id": "S09",
+      "topic": "Measurable effect",
+      "pass_condition": "Retain baseline and after compilation artifacts, run IDs, graphic delta and outer-edge minimum distances; configuration acceptance alone insufficient."
+    },
+    {
+      "id": "S10",
+      "topic": "Visual",
+      "pass_condition": "Top, bottom and enlarged target before/after views; correct J2 bottom chirality, visible retained identity/pin1/mating markers and source-based geometry."
+    },
+    {
+      "id": "S11",
+      "topic": "Independent regression",
+      "pass_condition": "Fresh same-candidate compiled output and native DRC; final opens=0, geometry errors=0, angle findings=0; target nine silk findings=0, no new electrical/manufacturing/silk finding."
+    },
+    {
+      "id": "S12",
+      "topic": "Decision boundary",
+      "pass_condition": "All conditions required for silk-only acceptance; no whole-board release claim; original eight ERC and two routing contradictions stay separate; no STEP export."
+    }
+  ],
+  "decision_rule": "Conjunction of S01 through S12; any protected change or missing required evidence prevents acceptance. This specification itself evaluates no repair candidate.",
+  "whole_board_constraints": "Old pipeline errors cannot be suppressed or bypassed; no manufacturing release or STEP export is part of this scope."
+}

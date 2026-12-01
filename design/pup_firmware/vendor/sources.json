@@ -1,0 +1,91 @@
+{
+  "observed_date": "2026-11-27",
+  "version_binding": "CMSIS5tag5.9.0; ST main files pinned by exact content SHA256. Archives/API attempts failed; individual official raw files used.",
+  "files": [
+    {
+      "file": "stm32c0xx-hal-driver/LICENSE.md",
+      "url": "https://raw.githubusercontent.com/STMicroelectronics/stm32c0xx-hal-driver/main/LICENSE.md",
+      "sha256": "14bf2a8b98212acf846a56de59be6b5ad75bdba05acad6145ad13c37fe5632aa"
+    },
+    {
+      "file": "stm32c0xx-hal-driver/Inc/stm32c0xx_ll_rcc.h",
+      "url": "https://raw.githubusercontent.com/STMicroelectronics/stm32c0xx-hal-driver/main/Inc/stm32c0xx_ll_rcc.h",
+      "sha256": "b44ed35b2e8dfe24fe7735069c874a086cd4fa4981d5422c628742d383f2de15"
+    },
+    {
+      "file": "stm32c0xx-hal-driver/Inc/stm32c0xx_ll_system.h",
+      "url": "https://raw.githubusercontent.com/STMicroelectronics/stm32c0xx-hal-driver/main/Inc/stm32c0xx_ll_system.h",
+      "sha256": "93bead01fcfbf189816be2aa40fe1dc5bd2fcd8a97dbdf83f0ff1f3f35eabd86"
+    },
+    {
+      "file": "stm32c0xx-hal-driver/Inc/stm32c0xx_ll_adc.h",
+      "url": "https://raw.githubusercontent.com/STMicroelectronics/stm32c0xx-hal-driver/main/Inc/stm32c0xx_ll_adc.h",
+      "sha256": "dac5ca61e359b3b0b043daeab686ab09d15f48d445c5de70312c8596ff71d605"
+    },
+    {
+      "file": "CMSIS/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/LICENSE.txt",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "file": "CMSIS/Core/Include/cmsis_compiler.h",
+      "url": "https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/cmsis_compiler.h",
+      "sha256": "b51963d271c1571ca3463654c76aa7ea50c4eac5d0a2710df10414ac64d9e0f8"
+    },
+    {
+      "file": "CMSIS/Core/Include/mpu_armv7.h",
+      "url": "https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/mpu_armv7.h",
+      "sha256": "29206b52ee02290ed6f5a5415ebd4187de802cf176d9b3cb844390d8e5571372"
+    },
+    {
+      "file": "CMSIS/Core/Include/cmsis_gcc.h",
+      "url": "https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/cmsis_gcc.h",
+      "sha256": "43bfd1fe69fbbc2ca70aaf7d43cc3e20f16e0c7f66e1bdef9b51af6dc14b2617"
+    },
+    {
+      "file": "CMSIS/Core/Include/cmsis_version.h",
+      "url": "https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/cmsis_version.h",
+      "sha256": "184c19fd3ee73632edf35a0b4d49cd48be75fbf49e6ccb19d9db05fa83bea4b3"
+    },
+    {
+      "file": "CMSIS/Core/Include/core_cm0plus.h",
+      "url": "https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/core_cm0plus.h",
+      "sha256": "a09fa9c6b8b21d1920bce15b98aa56182b027e9278cca0b154812bac2aea3cfa"
+    },
+    {
+      "file": "cmsis-device-c0/LICENSE.md",
+      "url": "https://raw.githubusercontent.com/STMicroelectronics/cmsis-device-c0/main/LICENSE.md",
+      "sha256": "eed2371e9f6cd0bdfd7ffa3151931c7c904a14e9faa1524af34e62fa17bc135b"
+    },
+    {
+      "file": "cmsis-device-c0/Include/system_stm32c0xx.h",
+      "url": "https://raw.githubusercontent.com/STMicroelectronics/cmsis-device-c0/main/Include/system_stm32c0xx.h",
+      "sha256": "d64e9f7d68d622e037bba98eabbf03b4083814dfdecd091c1beebc616b94cfa0"
+    },
+    {
+      "file": "cmsis-device-c0/Include/stm32c0xx.h",
+      "url": "https://raw.githubusercontent.com/STMicroelectronics/cmsis-device-c0/main/Include/stm32c0xx.h",
+      "sha256": "c71d6090e31d69fd0b6f4008c34bee31480be7554970eb28f3c4da1a1457d4ca"
+    },
+    {
+      "file": "cmsis-device-c0/Include/stm32c011xx.h",
+      "url": "https://raw.githubusercontent.com/STMicroelectronics/cmsis-device-c0/main/Include/stm32c011xx.h",
+      "sha256": "30bb4ccb5a560228684041d7968788407e12be8fdd44da4c8b2f2ead3147be3a"
+    },
+    {
+      "file": "stm32c0xx-hal-driver/Inc/stm32c0xx_ll_pwr.h",
+      "url": "https://raw.githubusercontent.com/STMicroelectronics/stm32c0xx-hal-driver/main/Inc/stm32c0xx_ll_pwr.h",
+      "sha256": "8e236863a33c6d3c628b430433a42715ae1fc7b86a0136cda8439b86b6315f23"
+    },
+    {
+      "file": "stm32c0xx-hal-driver/Src/stm32c0xx_hal_pwr_ex.c",
+      "url": "https://raw.githubusercontent.com/STMicroelectronics/stm32c0xx-hal-driver/main/Src/stm32c0xx_hal_pwr_ex.c",
+      "sha256": "3d62f118d6dcd0bb7f5a4b5b83f4adbcfe28a887349ed9b828ce05f2cf5883d9"
+    },
+    {
+      "file": "stm32c0xx-hal-driver/Src/stm32c0xx_hal_pwr.c",
+      "url": "https://raw.githubusercontent.com/STMicroelectronics/stm32c0xx-hal-driver/main/Src/stm32c0xx_hal_pwr.c",
+      "sha256": "2f2b2b7e6ecfeb027ebb4718a11291a0c9d0345a82f23c9311bcd5ae041b037a"
+    }
+  ]
+}

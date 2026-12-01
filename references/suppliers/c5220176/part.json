@@ -1,0 +1,83 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:17:34.749Z",
+  "lcsc_code": "C5220176",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS7A0228PDBVR",
+  "description": "Linear Voltage Regulator IC Positive Fixed 1 Output 200mA SOT-23-5",
+  "category": "线性稳压器(LDO)",
+  "package": "SOT-23-5",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Output Voltage": "2.8V",
+    "Number of Outputs": "1",
+    "Operating Temperature": "-40°C~+125°C@(Tj)",
+    "Supply Current (Iq)": "25nA",
+    "Output Configuration": "Positive",
+    "Output Current": "200mA",
+    "Operating Voltage": "6V",
+    "Output Type": "Fixed",
+    "Features": "Enable control;Output discharge;Over Current Protection;Input under-voltage protection;Thermal shutdown"
+  },
+  "lcsc_stock": 513,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 4.56,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 3.64,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 3.19,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.73,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 2.46,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.7536,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.6016,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.5272,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.4512,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.4066,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.3834,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/5916023.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6cf66299339917aa914fb7b772607d1e.pdf?productCode=C5220176",
+  "datasheet_file": null
+}

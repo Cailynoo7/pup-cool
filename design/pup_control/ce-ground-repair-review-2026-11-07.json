@@ -1,0 +1,3530 @@
+{
+  "date": "2026-11-07",
+  "scope": "Continue CE/BAT, ground and remaining55 connections; keep exterior/outline/fixed interfaces; no latest STEP or release",
+  "query_start": {
+    "run_id": "223a6f02-5fb7-4bf7-a4aa-42ff60721902",
+    "normalized_missing_connections": 55,
+    "fragmented_pours": 2,
+    "via_in_pad": 0,
+    "other_drc_errors": 0
+  },
+  "source_sha256": {
+    "main.tsx": "99e202202d05209fb95741c15836cb1f098cb3f5ad81948e9149e90f7aa6ac3a",
+    "layout.ts": "6b74a0d36d75fe62bb47645c4ca0c75a2442f84cd0b659fc84360fda0fc219e5",
+    "pcb.config.json": "48642495b0bb8d3603bcd32d4e501f110dba003f5773993483de6b9eda443977"
+  },
+  "pose_comparison_to_query_start": {
+    "changes": {
+      "C19": {
+        "before": {
+          "pcbX": -7.05,
+          "pcbY": -0.7,
+          "pcbRotation": 0,
+          "layer": "bottom"
+        },
+        "after": {
+          "pcbX": -7.05,
+          "pcbY": -0.7,
+          "pcbRotation": 180,
+          "layer": "bottom"
+        }
+      },
+      "R3": {
+        "before": {
+          "pcbX": -10.0,
+          "pcbY": -3.15,
+          "pcbRotation": 90,
+          "layer": "bottom"
+        },
+        "after": {
+          "pcbX": -10.05,
+          "pcbY": -3.15,
+          "pcbRotation": 90,
+          "layer": "bottom"
+        }
+      },
+      "U12": {
+        "before": {
+          "pcbX": -0.95,
+          "pcbY": -5.75,
+          "pcbRotation": 90,
+          "layer": "bottom"
+        },
+        "after": {
+          "pcbX": -0.95,
+          "pcbY": -5.7,
+          "pcbRotation": 90,
+          "layer": "bottom"
+        }
+      },
+      "C24": {
+        "before": {
+          "pcbX": -10.2,
+          "pcbY": -5.55,
+          "pcbRotation": 270,
+          "layer": "top"
+        },
+        "after": {
+          "pcbX": -10.35,
+          "pcbY": -5.55,
+          "pcbRotation": 270,
+          "layer": "top"
+        }
+      },
+      "C30": {
+        "before": {
+          "pcbX": -11.5,
+          "pcbY": -2.2,
+          "pcbRotation": 90,
+          "layer": "bottom"
+        },
+        "after": {
+          "pcbX": -11.55,
+          "pcbY": -2.2,
+          "pcbRotation": 90,
+          "layer": "bottom"
+        }
+      },
+      "R42": {
+        "before": {
+          "pcbX": -11.6,
+          "pcbY": 0,
+          "pcbRotation": 0,
+          "layer": "bottom"
+        },
+        "after": {
+          "pcbX": -11.6,
+          "pcbY": -0.23,
+          "pcbRotation": 0,
+          "layer": "bottom"
+        }
+      },
+      "R10": {
+        "before": {
+          "pcbX": 7.0,
+          "pcbY": -0.95,
+          "pcbRotation": 180,
+          "layer": "top"
+        },
+        "after": {
+          "pcbX": 10.2,
+          "pcbY": 3.6,
+          "pcbRotation": 0,
+          "layer": "top"
+        }
+      },
+      "R29": {
+        "before": {
+          "pcbX": -4.35,
+          "pcbY": 6.75,
+          "pcbRotation": 0,
+          "layer": "bottom"
+        },
+        "after": {
+          "pcbX": -4.1,
+          "pcbY": 6.75,
+          "pcbRotation": 180,
+          "layer": "bottom"
+        }
+      }
+    },
+    "fixed_changes": {},
+    "outline_unchanged": true,
+    "main_tsx_identical": true
+  },
+  "source_owned_copper_areas": 19,
+  "source_owned_ground_vias": 28,
+  "current_check": {
+    "run_id": "7f08efb5-4d25-4198-ad59-905e07f1bc34",
+    "profile": "check",
+    "summary": "check blocked with 3 error(s).",
+    "source_sha256": {
+      "main.tsx": "99e202202d05209fb95741c15836cb1f098cb3f5ad81948e9149e90f7aa6ac3a",
+      "layout.ts": "6b74a0d36d75fe62bb47645c4ca0c75a2442f84cd0b659fc84360fda0fc219e5",
+      "pcb.config.json": "48642495b0bb8d3603bcd32d4e501f110dba003f5773993483de6b9eda443977"
+    },
+    "errors": [
+      {
+        "code": "freerouting_unrouted_items",
+        "message": "Freerouting summary: started unrouted=unknown, final unrouted=34, 36 pass(es), score 930.06",
+        "details": {
+          "passCount": 36,
+          "finalScore": 930.06,
+          "finalUnroutedCount": 34,
+          "peakHeapMb": 576.47
+        }
+      },
+      {
+        "code": "freerouting_unrouted_nets",
+        "message": "Incomplete nets (12 unrouted, 12 partial): AON_2V8 (partial, fine_pitch), BAT (partial, fine_pitch), BOOST_FAULT_N (unrouted, congestion_or_constraint), BOOST_OUT (unrouted, fine_pitch), CHG_N (unrouted, congestion_or_constraint), COLD_REF (unrouted, congestion_or_constraint), FAN_PWM (unrouted, congestion_or_constraint), FG (unrouted, congestion_or_constraint), HOT_REF (partial, congestion_or_constraint), ITERM (unrouted, congestion_or_constraint), PGOOD_N (unrouted, congestion_or_constraint), Q3_B (unrouted, congestion_or_constraint), RAW_VBUS (partial, fine_pitch), RUN_CLEAR_N (unrouted, congestion_or_constraint), RUN_Q (partial, congestion_or_constraint), SENSE_EN (partial, congestion_or_constraint), SYS (partial, congestion_or_constraint), TEMP_2V8 (partial, fine_pitch), TEMP_OK (partial, congestion_or_constraint), TEMP_RESET_N (unrouted, congestion_or_constraint), TEMP_SENSE (partial, congestion_or_constraint), USB_ABSENT (partial, fine_pitch), USB_LIMITED (partial, fine_pitch), UV_OK (unrouted, congestion_or_constraint).",
+        "details": {
+          "unroutedNets": [
+            {
+              "net": "AON_2V8",
+              "pinCount": 9,
+              "pinRefs": [
+                "C15-1",
+                "C1-1",
+                "R38-1",
+                "TP_AON_2V8-1",
+                "U4-5",
+                "R16-1",
+                "U3-2",
+                "C7-1",
+                "U9-1"
+              ],
+              "classification": "fine_pitch",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "C7",
+                  "pin": "1",
+                  "xMm": 108.48,
+                  "yMm": 104.1
+                },
+                {
+                  "ref": "U9",
+                  "pin": "1",
+                  "xMm": 109.600014,
+                  "yMm": 102.95004
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "R30",
+                  "xMm": 112.4,
+                  "yMm": 102.45
+                },
+                {
+                  "ref": "R17",
+                  "xMm": 109.05,
+                  "yMm": 102.9
+                },
+                {
+                  "ref": "C18",
+                  "xMm": 110.6,
+                  "yMm": 103.6
+                },
+                {
+                  "ref": "R23",
+                  "xMm": 109.5,
+                  "yMm": 101.1
+                },
+                {
+                  "ref": "J2",
+                  "xMm": 112,
+                  "yMm": 96.94
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "AON_2V8: 2 of 9 pads stranded (C7-1, U9-1); blocked near R30, R17, C18, R23, J2 — move them or reroute."
+            },
+            {
+              "net": "BAT",
+              "pinCount": 7,
+              "pinRefs": [
+                "C31-1",
+                "J2-1",
+                "U8-1",
+                "U1-2",
+                "U1-3",
+                "C6-1",
+                "C19-1"
+              ],
+              "classification": "fine_pitch",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "U1",
+                  "pin": "2",
+                  "xMm": 92.699937,
+                  "yMm": 102.55
+                },
+                {
+                  "ref": "U1",
+                  "pin": "3",
+                  "xMm": 93.199809,
+                  "yMm": 102.55
+                },
+                {
+                  "ref": "C19",
+                  "pin": "1",
+                  "xMm": 92,
+                  "yMm": 100.7
+                },
+                {
+                  "ref": "J2",
+                  "pin": "1",
+                  "xMm": 111.000002,
+                  "yMm": 99.86506
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "R8",
+                  "xMm": 105.35,
+                  "yMm": 101.5
+                },
+                {
+                  "ref": "R26",
+                  "xMm": 106.95,
+                  "yMm": 101.95
+                },
+                {
+                  "ref": "U7",
+                  "xMm": 103.05,
+                  "yMm": 103.55
+                },
+                {
+                  "ref": "C34",
+                  "xMm": 106.85,
+                  "yMm": 103.2
+                },
+                {
+                  "ref": "U6",
+                  "xMm": 110.55,
+                  "yMm": 98.4
+                },
+                {
+                  "ref": "R23",
+                  "xMm": 109.5,
+                  "yMm": 101.1
+                },
+                {
+                  "ref": "U4",
+                  "xMm": 107.5,
+                  "yMm": 98.45
+                },
+                {
+                  "ref": "Q1",
+                  "xMm": 105.9,
+                  "yMm": 101.85
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "BAT: 4 of 7 pads stranded (U1-2, U1-3, C19-1, J2-1); blocked near R8, R26, U7, C34, U6, R23, U4, Q1 — move them or reroute."
+            },
+            {
+              "net": "BOOST_FAULT_N",
+              "pinCount": 4,
+              "pinRefs": [
+                "U11-4",
+                "R31-2",
+                "U3-13",
+                "U16-3"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "unrouted",
+              "endpoints": [
+                {
+                  "ref": "U11",
+                  "pin": "4",
+                  "xMm": 94.84996000000001,
+                  "yMm": 99.6509
+                },
+                {
+                  "ref": "R31",
+                  "pin": "2",
+                  "xMm": 101.56,
+                  "yMm": 95.4
+                },
+                {
+                  "ref": "U3",
+                  "pin": "13",
+                  "xMm": 112.29991,
+                  "yMm": 104.25762
+                },
+                {
+                  "ref": "U16",
+                  "pin": "3",
+                  "xMm": 100.350014,
+                  "yMm": 98.339978
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "R9",
+                  "xMm": 112.9,
+                  "yMm": 105.15
+                },
+                {
+                  "ref": "R8",
+                  "xMm": 105.35,
+                  "yMm": 101.5
+                },
+                {
+                  "ref": "R17",
+                  "xMm": 109.05,
+                  "yMm": 102.9
+                },
+                {
+                  "ref": "R26",
+                  "xMm": 106.95,
+                  "yMm": 101.95
+                },
+                {
+                  "ref": "U7",
+                  "xMm": 103.05,
+                  "yMm": 103.55
+                },
+                {
+                  "ref": "U15",
+                  "xMm": 98.4,
+                  "yMm": 101.7
+                },
+                {
+                  "ref": "C34",
+                  "xMm": 106.85,
+                  "yMm": 103.2
+                },
+                {
+                  "ref": "C18",
+                  "xMm": 110.6,
+                  "yMm": 103.6
+                },
+                {
+                  "ref": "C35",
+                  "xMm": 100.5,
+                  "yMm": 102.35
+                },
+                {
+                  "ref": "C26",
+                  "xMm": 95.7,
+                  "yMm": 100.65
+                },
+                {
+                  "ref": "C7",
+                  "xMm": 108,
+                  "yMm": 104.1
+                },
+                {
+                  "ref": "U10",
+                  "xMm": 97.95,
+                  "yMm": 98.7
+                },
+                {
+                  "ref": "Q3",
+                  "xMm": 94.2,
+                  "yMm": 98
+                },
+                {
+                  "ref": "C8",
+                  "xMm": 100.65,
+                  "yMm": 99.95
+                },
+                {
+                  "ref": "U8",
+                  "xMm": 102.9,
+                  "yMm": 102.05
+                },
+                {
+                  "ref": "U9",
+                  "xMm": 110.25,
+                  "yMm": 103.9
+                },
+                {
+                  "ref": "Q1",
+                  "xMm": 105.9,
+                  "yMm": 101.85
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "BOOST_FAULT_N: path from U11 (94.8, 99.7) to U3 (112.3, 104.3) is blocked near R9, R8, R17, R26, U7, U15, C34, C18, C35, C26, C7, U10, Q3, C8, U8, U9, Q1 — move them or the test point."
+            },
+            {
+              "net": "BOOST_OUT",
+              "pinCount": 5,
+              "pinRefs": [
+                "U2-6",
+                "R6-1",
+                "C23-1",
+                "C24-1",
+                "W_FAN_1-1"
+              ],
+              "classification": "fine_pitch",
+              "routing": "unrouted",
+              "endpoints": [
+                {
+                  "ref": "U2",
+                  "pin": "6",
+                  "xMm": 89.10001399999999,
+                  "yMm": 103.234999
+                },
+                {
+                  "ref": "R6",
+                  "pin": "1",
+                  "xMm": 92,
+                  "yMm": 105.175
+                },
+                {
+                  "ref": "C23",
+                  "pin": "1",
+                  "xMm": 94.3,
+                  "yMm": 104.55
+                },
+                {
+                  "ref": "C24",
+                  "pin": "1",
+                  "xMm": 89.65,
+                  "yMm": 104.6
+                },
+                {
+                  "ref": "W_FAN_1",
+                  "pin": "1",
+                  "xMm": 91,
+                  "yMm": 94.65
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "C22",
+                  "xMm": 90.3,
+                  "yMm": 97.4
+                },
+                {
+                  "ref": "C9",
+                  "xMm": 91.7,
+                  "yMm": 101.6
+                },
+                {
+                  "ref": "W_NTC_1",
+                  "xMm": 90.3,
+                  "yMm": 94.7
+                },
+                {
+                  "ref": "R13",
+                  "xMm": 90.3,
+                  "yMm": 100
+                },
+                {
+                  "ref": "C19",
+                  "xMm": 92.95,
+                  "yMm": 100.7
+                },
+                {
+                  "ref": "Q2",
+                  "xMm": 90.5,
+                  "yMm": 97.75
+                },
+                {
+                  "ref": "U1",
+                  "xMm": 92.95,
+                  "yMm": 104.05
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "BOOST_OUT: path from R6 (92.0, 105.2) to W_FAN_1 (91.0, 94.7) is blocked near C22, C9, W_NTC_1, R13, C19, Q2, U1 — move them or the test point."
+            },
+            {
+              "net": "CHG_N",
+              "pinCount": 3,
+              "pinRefs": [
+                "R41-2",
+                "U3-15",
+                "U1-9"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "unrouted",
+              "endpoints": [
+                {
+                  "ref": "R41",
+                  "pin": "2",
+                  "xMm": 102.08999999999999,
+                  "yMm": 100.05
+                },
+                {
+                  "ref": "U3",
+                  "pin": "15",
+                  "xMm": 112.24513,
+                  "yMm": 103.264617
+                },
+                {
+                  "ref": "U1",
+                  "pin": "9",
+                  "xMm": 93.699935,
+                  "yMm": 105.55
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "R30",
+                  "xMm": 112.4,
+                  "yMm": 102.45
+                },
+                {
+                  "ref": "R17",
+                  "xMm": 109.05,
+                  "yMm": 102.9
+                },
+                {
+                  "ref": "R12",
+                  "xMm": 105.7,
+                  "yMm": 105.25
+                },
+                {
+                  "ref": "U7",
+                  "xMm": 103.05,
+                  "yMm": 103.55
+                },
+                {
+                  "ref": "U15",
+                  "xMm": 98.4,
+                  "yMm": 101.7
+                },
+                {
+                  "ref": "C34",
+                  "xMm": 106.85,
+                  "yMm": 103.2
+                },
+                {
+                  "ref": "C18",
+                  "xMm": 110.6,
+                  "yMm": 103.6
+                },
+                {
+                  "ref": "U5",
+                  "xMm": 108.1,
+                  "yMm": 105.65
+                },
+                {
+                  "ref": "C23",
+                  "xMm": 94.3,
+                  "yMm": 105.5
+                },
+                {
+                  "ref": "C31",
+                  "xMm": 104.9,
+                  "yMm": 104.8
+                },
+                {
+                  "ref": "C7",
+                  "xMm": 108,
+                  "yMm": 104.1
+                },
+                {
+                  "ref": "C6",
+                  "xMm": 102.25,
+                  "yMm": 104.05
+                },
+                {
+                  "ref": "C16",
+                  "xMm": 101.9,
+                  "yMm": 106.25
+                },
+                {
+                  "ref": "C21",
+                  "xMm": 96.15,
+                  "yMm": 106.15
+                },
+                {
+                  "ref": "U12",
+                  "xMm": 99.05,
+                  "yMm": 105.7
+                },
+                {
+                  "ref": "U9",
+                  "xMm": 110.25,
+                  "yMm": 103.9
+                },
+                {
+                  "ref": "Q1",
+                  "xMm": 105.9,
+                  "yMm": 101.85
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "CHG_N: path from U3 (112.2, 103.3) to U1 (93.7, 105.6) is blocked near R30, R17, R12, U7, U15, C34, C18, U5, C23, C31, C7, C6, C16, C21, U12, U9, Q1 — move them or the test point."
+            },
+            {
+              "net": "COLD_REF",
+              "pinCount": 3,
+              "pinRefs": [
+                "R21-2",
+                "R22-1",
+                "U10-3"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "unrouted",
+              "endpoints": [
+                {
+                  "ref": "R21",
+                  "pin": "2",
+                  "xMm": 98.46000000000001,
+                  "yMm": 95.2
+                },
+                {
+                  "ref": "R22",
+                  "pin": "1",
+                  "xMm": 94.8,
+                  "yMm": 94.825
+                },
+                {
+                  "ref": "U10",
+                  "pin": "3",
+                  "xMm": 98.27512,
+                  "yMm": 96.56894
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "C12",
+                  "xMm": 98.2,
+                  "yMm": 96.85
+                },
+                {
+                  "ref": "R37",
+                  "xMm": 96.15,
+                  "yMm": 93.5
+                },
+                {
+                  "ref": "C32",
+                  "xMm": 96,
+                  "yMm": 96.7
+                },
+                {
+                  "ref": "W_FAN_3",
+                  "xMm": 95.6,
+                  "yMm": 94.65
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "COLD_REF: path from R22 (94.8, 94.8) to U10 (98.3, 96.6) is blocked near C12, R37, C32, W_FAN_3 — move them or the test point."
+            },
+            {
+              "net": "FAN_PWM",
+              "pinCount": 2,
+              "pinRefs": [
+                "W_FAN_4-1",
+                "Q1-3"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "unrouted",
+              "endpoints": [
+                {
+                  "ref": "W_FAN_4",
+                  "pin": "1",
+                  "xMm": 97.9,
+                  "yMm": 94.65
+                },
+                {
+                  "ref": "Q1",
+                  "pin": "3",
+                  "xMm": 105.9,
+                  "yMm": 100.85000199999999
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "C12",
+                  "xMm": 98.2,
+                  "yMm": 96.85
+                },
+                {
+                  "ref": "C27",
+                  "xMm": 99.75,
+                  "yMm": 96.7
+                },
+                {
+                  "ref": "R8",
+                  "xMm": 105.35,
+                  "yMm": 101.5
+                },
+                {
+                  "ref": "R21",
+                  "xMm": 97.95,
+                  "yMm": 95.2
+                },
+                {
+                  "ref": "SW1",
+                  "xMm": 103,
+                  "yMm": 95.7
+                },
+                {
+                  "ref": "R27",
+                  "xMm": 98.15,
+                  "yMm": 93.95
+                },
+                {
+                  "ref": "U13",
+                  "xMm": 103.05,
+                  "yMm": 99.15
+                },
+                {
+                  "ref": "R41",
+                  "xMm": 102.6,
+                  "yMm": 100.05
+                },
+                {
+                  "ref": "C17",
+                  "xMm": 104.4,
+                  "yMm": 98.6
+                },
+                {
+                  "ref": "R31",
+                  "xMm": 101.05,
+                  "yMm": 95.4
+                },
+                {
+                  "ref": "C25",
+                  "xMm": 103,
+                  "yMm": 98.6
+                },
+                {
+                  "ref": "U10",
+                  "xMm": 97.95,
+                  "yMm": 98.7
+                },
+                {
+                  "ref": "C2",
+                  "xMm": 106.5,
+                  "yMm": 99.1
+                },
+                {
+                  "ref": "U16",
+                  "xMm": 101,
+                  "yMm": 97.5
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "FAN_PWM: path from W_FAN_4 (97.9, 94.7) to Q1 (105.9, 100.9) is blocked near C12, C27, R8, R21, SW1, R27, U13, R41, C17, R31, C25, U10, C2, U16 — move them or the test point."
+            },
+            {
+              "net": "FG",
+              "pinCount": 3,
+              "pinRefs": [
+                "R17-2",
+                "U3-12",
+                "W_FAN_3-1"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "unrouted",
+              "endpoints": [
+                {
+                  "ref": "R17",
+                  "pin": "2",
+                  "xMm": 109.05,
+                  "yMm": 102.39
+                },
+                {
+                  "ref": "U3",
+                  "pin": "12",
+                  "xMm": 112.29991,
+                  "yMm": 104.757746
+                },
+                {
+                  "ref": "W_FAN_3",
+                  "pin": "1",
+                  "xMm": 95.6,
+                  "yMm": 94.65
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "C12",
+                  "xMm": 98.2,
+                  "yMm": 96.85
+                },
+                {
+                  "ref": "C27",
+                  "xMm": 99.75,
+                  "yMm": 96.7
+                },
+                {
+                  "ref": "R37",
+                  "xMm": 96.15,
+                  "yMm": 93.5
+                },
+                {
+                  "ref": "R9",
+                  "xMm": 112.9,
+                  "yMm": 105.15
+                },
+                {
+                  "ref": "R8",
+                  "xMm": 105.35,
+                  "yMm": 101.5
+                },
+                {
+                  "ref": "R21",
+                  "xMm": 97.95,
+                  "yMm": 95.2
+                },
+                {
+                  "ref": "R26",
+                  "xMm": 106.95,
+                  "yMm": 101.95
+                },
+                {
+                  "ref": "R22",
+                  "xMm": 94.8,
+                  "yMm": 94
+                },
+                {
+                  "ref": "C32",
+                  "xMm": 96,
+                  "yMm": 96.7
+                },
+                {
+                  "ref": "U15",
+                  "xMm": 98.4,
+                  "yMm": 101.7
+                },
+                {
+                  "ref": "C34",
+                  "xMm": 106.85,
+                  "yMm": 103.2
+                },
+                {
+                  "ref": "C18",
+                  "xMm": 110.6,
+                  "yMm": 103.6
+                },
+                {
+                  "ref": "R23",
+                  "xMm": 109.5,
+                  "yMm": 101.1
+                },
+                {
+                  "ref": "R11",
+                  "xMm": 111.1,
+                  "yMm": 105.65
+                },
+                {
+                  "ref": "U13",
+                  "xMm": 103.05,
+                  "yMm": 99.15
+                },
+                {
+                  "ref": "R41",
+                  "xMm": 102.6,
+                  "yMm": 100.05
+                },
+                {
+                  "ref": "C17",
+                  "xMm": 104.4,
+                  "yMm": 98.6
+                },
+                {
+                  "ref": "W_FAN_4",
+                  "xMm": 97.9,
+                  "yMm": 94.65
+                },
+                {
+                  "ref": "C25",
+                  "xMm": 103,
+                  "yMm": 98.6
+                },
+                {
+                  "ref": "U10",
+                  "xMm": 97.95,
+                  "yMm": 98.7
+                },
+                {
+                  "ref": "U9",
+                  "xMm": 110.25,
+                  "yMm": 103.9
+                },
+                {
+                  "ref": "U16",
+                  "xMm": 101,
+                  "yMm": 97.5
+                },
+                {
+                  "ref": "Q1",
+                  "xMm": 105.9,
+                  "yMm": 101.85
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "FG: path from U3 (112.3, 104.8) to W_FAN_3 (95.6, 94.7) is blocked near C12, C27, R37, R9, R8, R21, R26, R22, C32, U15, C34, C18, R23, R11, U13, R41, C17, W_FAN_4, C25, U10, U9, U16, Q1 — move them or the test point."
+            },
+            {
+              "net": "HOT_REF",
+              "pinCount": 3,
+              "pinRefs": [
+                "R23-2",
+                "U10-6",
+                "R24-1"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "R23",
+                  "pin": "2",
+                  "xMm": 108.675,
+                  "yMm": 101.1
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "C15",
+                  "xMm": 107.3,
+                  "yMm": 94.85
+                },
+                {
+                  "ref": "U4",
+                  "xMm": 107.5,
+                  "yMm": 98.45
+                },
+                {
+                  "ref": "J2",
+                  "xMm": 112,
+                  "yMm": 96.94
+                },
+                {
+                  "ref": "R4",
+                  "xMm": 106.1,
+                  "yMm": 96.65
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "HOT_REF: 1 of 3 pads stranded (R23-2); blocked near C15, U4, J2, R4 — move them or reroute."
+            },
+            {
+              "net": "ITERM",
+              "pinCount": 2,
+              "pinRefs": [
+                "U1-15",
+                "R4-1"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "unrouted",
+              "endpoints": [
+                {
+                  "ref": "U1",
+                  "pin": "15",
+                  "xMm": 91.45,
+                  "yMm": 103.800191
+                },
+                {
+                  "ref": "R4",
+                  "pin": "1",
+                  "xMm": 106.1,
+                  "yMm": 97.47500000000001
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "U2",
+                  "xMm": 89.85,
+                  "yMm": 102.735
+                },
+                {
+                  "ref": "R7",
+                  "xMm": 93.7,
+                  "yMm": 103.275
+                },
+                {
+                  "ref": "R6",
+                  "xMm": 92,
+                  "yMm": 104.35
+                },
+                {
+                  "ref": "U15",
+                  "xMm": 98.4,
+                  "yMm": 101.7
+                },
+                {
+                  "ref": "U4",
+                  "xMm": 107.5,
+                  "yMm": 98.45
+                },
+                {
+                  "ref": "U13",
+                  "xMm": 103.05,
+                  "yMm": 99.15
+                },
+                {
+                  "ref": "U11",
+                  "xMm": 93.9,
+                  "yMm": 100.8
+                },
+                {
+                  "ref": "R41",
+                  "xMm": 102.6,
+                  "yMm": 100.05
+                },
+                {
+                  "ref": "C17",
+                  "xMm": 104.4,
+                  "yMm": 98.6
+                },
+                {
+                  "ref": "C25",
+                  "xMm": 103,
+                  "yMm": 98.6
+                },
+                {
+                  "ref": "C26",
+                  "xMm": 95.7,
+                  "yMm": 100.65
+                },
+                {
+                  "ref": "U10",
+                  "xMm": 97.95,
+                  "yMm": 98.7
+                },
+                {
+                  "ref": "C8",
+                  "xMm": 100.65,
+                  "yMm": 99.95
+                },
+                {
+                  "ref": "C2",
+                  "xMm": 106.5,
+                  "yMm": 99.1
+                },
+                {
+                  "ref": "U16",
+                  "xMm": 101,
+                  "yMm": 97.5
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "ITERM: path from U1 (91.5, 103.8) to R4 (106.1, 97.5) is blocked near U2, R7, R6, U15, U4, U13, U11, R41, C17, C25, C26, U10, C8, C2, U16 — move them or the test point."
+            },
+            {
+              "net": "PGOOD_N",
+              "pinCount": 3,
+              "pinRefs": [
+                "U3-14",
+                "R40-2",
+                "U1-7"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "unrouted",
+              "endpoints": [
+                {
+                  "ref": "U3",
+                  "pin": "14",
+                  "xMm": 112.29991,
+                  "yMm": 103.757748
+                },
+                {
+                  "ref": "R40",
+                  "pin": "2",
+                  "xMm": 103.58999999999999,
+                  "yMm": 106.3
+                },
+                {
+                  "ref": "U1",
+                  "pin": "7",
+                  "xMm": 94.45,
+                  "yMm": 104.300063
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "R9",
+                  "xMm": 112.9,
+                  "yMm": 105.15
+                },
+                {
+                  "ref": "R30",
+                  "xMm": 112.4,
+                  "yMm": 102.45
+                },
+                {
+                  "ref": "R17",
+                  "xMm": 109.05,
+                  "yMm": 102.9
+                },
+                {
+                  "ref": "R12",
+                  "xMm": 105.7,
+                  "yMm": 105.25
+                },
+                {
+                  "ref": "U7",
+                  "xMm": 103.05,
+                  "yMm": 103.55
+                },
+                {
+                  "ref": "U15",
+                  "xMm": 98.4,
+                  "yMm": 101.7
+                },
+                {
+                  "ref": "C34",
+                  "xMm": 106.85,
+                  "yMm": 103.2
+                },
+                {
+                  "ref": "C18",
+                  "xMm": 110.6,
+                  "yMm": 103.6
+                },
+                {
+                  "ref": "U5",
+                  "xMm": 108.1,
+                  "yMm": 105.65
+                },
+                {
+                  "ref": "C23",
+                  "xMm": 94.3,
+                  "yMm": 105.5
+                },
+                {
+                  "ref": "R20",
+                  "xMm": 98.9,
+                  "yMm": 102.9
+                },
+                {
+                  "ref": "C35",
+                  "xMm": 100.5,
+                  "yMm": 102.35
+                },
+                {
+                  "ref": "C31",
+                  "xMm": 104.9,
+                  "yMm": 104.8
+                },
+                {
+                  "ref": "C7",
+                  "xMm": 108,
+                  "yMm": 104.1
+                },
+                {
+                  "ref": "C6",
+                  "xMm": 102.25,
+                  "yMm": 104.05
+                },
+                {
+                  "ref": "C21",
+                  "xMm": 96.15,
+                  "yMm": 106.15
+                },
+                {
+                  "ref": "U8",
+                  "xMm": 102.9,
+                  "yMm": 102.05
+                },
+                {
+                  "ref": "U12",
+                  "xMm": 99.05,
+                  "yMm": 105.7
+                },
+                {
+                  "ref": "U9",
+                  "xMm": 110.25,
+                  "yMm": 103.9
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "PGOOD_N: path from U3 (112.3, 103.8) to U1 (94.5, 104.3) is blocked near R9, R30, R17, R12, U7, U15, C34, C18, U5, C23, R20, C35, C31, C7, C6, C21, U8, U12, U9 — move them or the test point."
+            },
+            {
+              "net": "Q3_B",
+              "pinCount": 3,
+              "pinRefs": [
+                "R28-2",
+                "R29-1",
+                "Q3-1"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "unrouted",
+              "endpoints": [
+                {
+                  "ref": "R28",
+                  "pin": "2",
+                  "xMm": 97.49,
+                  "yMm": 93.25
+                },
+                {
+                  "ref": "R29",
+                  "pin": "1",
+                  "xMm": 95.39,
+                  "yMm": 93.25
+                },
+                {
+                  "ref": "Q3",
+                  "pin": "1",
+                  "xMm": 93.200002,
+                  "yMm": 98.94996
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "R37",
+                  "xMm": 96.15,
+                  "yMm": 93.5
+                },
+                {
+                  "ref": "R21",
+                  "xMm": 97.95,
+                  "yMm": 95.2
+                },
+                {
+                  "ref": "R32",
+                  "xMm": 93.5,
+                  "yMm": 97
+                },
+                {
+                  "ref": "R22",
+                  "xMm": 94.8,
+                  "yMm": 94
+                },
+                {
+                  "ref": "C32",
+                  "xMm": 96,
+                  "yMm": 96.7
+                },
+                {
+                  "ref": "R27",
+                  "xMm": 98.15,
+                  "yMm": 93.95
+                },
+                {
+                  "ref": "U11",
+                  "xMm": 93.9,
+                  "yMm": 100.8
+                },
+                {
+                  "ref": "W_FAN_4",
+                  "xMm": 97.9,
+                  "yMm": 94.65
+                },
+                {
+                  "ref": "W_FAN_3",
+                  "xMm": 95.6,
+                  "yMm": 94.65
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "Q3_B: path from R28 (97.5, 93.3) to Q3 (93.2, 98.9) is blocked near R37, R21, R32, R22, C32, R27, U11, W_FAN_4, W_FAN_3 — move them or the test point."
+            },
+            {
+              "net": "RAW_VBUS",
+              "pinCount": 7,
+              "pinRefs": [
+                "W_USB_P-1",
+                "R42-1",
+                "C13-1",
+                "U14-1",
+                "U14-3",
+                "R13-1",
+                "C29-1"
+              ],
+              "classification": "fine_pitch",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "R42",
+                  "pin": "1",
+                  "xMm": 88.91000000000001,
+                  "yMm": 100.23
+                },
+                {
+                  "ref": "R13",
+                  "pin": "1",
+                  "xMm": 89.78999999999999,
+                  "yMm": 100
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "L1",
+                  "xMm": 86.05,
+                  "yMm": 101.55
+                },
+                {
+                  "ref": "C14",
+                  "xMm": 86.5,
+                  "yMm": 99.85
+                },
+                {
+                  "ref": "C30",
+                  "xMm": 88.45,
+                  "yMm": 102.2
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "RAW_VBUS: 2 of 7 pads stranded (R42-1, R13-1); blocked near L1, C14, C30 — move them or reroute."
+            },
+            {
+              "net": "RUN_CLEAR_N",
+              "pinCount": 2,
+              "pinRefs": [
+                "U7-6",
+                "U16-4"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "unrouted",
+              "endpoints": [
+                {
+                  "ref": "U7",
+                  "pin": "6",
+                  "xMm": 102.72488,
+                  "yMm": 105.37499
+                },
+                {
+                  "ref": "U16",
+                  "pin": "4",
+                  "xMm": 100.350014,
+                  "yMm": 96.660022
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "C27",
+                  "xMm": 99.75,
+                  "yMm": 96.7
+                },
+                {
+                  "ref": "U15",
+                  "xMm": 98.4,
+                  "yMm": 101.7
+                },
+                {
+                  "ref": "SW1",
+                  "xMm": 103,
+                  "yMm": 95.7
+                },
+                {
+                  "ref": "U13",
+                  "xMm": 103.05,
+                  "yMm": 99.15
+                },
+                {
+                  "ref": "R41",
+                  "xMm": 102.6,
+                  "yMm": 100.05
+                },
+                {
+                  "ref": "R40",
+                  "xMm": 104.1,
+                  "yMm": 106.3
+                },
+                {
+                  "ref": "C35",
+                  "xMm": 100.5,
+                  "yMm": 102.35
+                },
+                {
+                  "ref": "C6",
+                  "xMm": 102.25,
+                  "yMm": 104.05
+                },
+                {
+                  "ref": "C16",
+                  "xMm": 101.9,
+                  "yMm": 106.25
+                },
+                {
+                  "ref": "C8",
+                  "xMm": 100.65,
+                  "yMm": 99.95
+                },
+                {
+                  "ref": "U8",
+                  "xMm": 102.9,
+                  "yMm": 102.05
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "RUN_CLEAR_N: path from U7 (102.7, 105.4) to U16 (100.4, 96.7) is blocked near C27, U15, SW1, U13, R41, R40, C35, C6, C16, C8, U8 — move them or the test point."
+            },
+            {
+              "net": "RUN_Q",
+              "pinCount": 4,
+              "pinRefs": [
+                "U2-2",
+                "U7-5",
+                "R8-1",
+                "U11-3"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "R8",
+                  "pin": "1",
+                  "xMm": 105.35,
+                  "yMm": 102.01
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "C34",
+                  "xMm": 106.85,
+                  "yMm": 103.2
+                },
+                {
+                  "ref": "C31",
+                  "xMm": 104.9,
+                  "yMm": 104.8
+                },
+                {
+                  "ref": "C6",
+                  "xMm": 102.25,
+                  "yMm": 104.05
+                },
+                {
+                  "ref": "C16",
+                  "xMm": 101.9,
+                  "yMm": 106.25
+                },
+                {
+                  "ref": "U8",
+                  "xMm": 102.9,
+                  "yMm": 102.05
+                },
+                {
+                  "ref": "Q1",
+                  "xMm": 105.9,
+                  "yMm": 101.85
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "RUN_Q: 1 of 4 pads stranded (R8-1); blocked near C34, C31, C6, C16, U8, Q1 — move them or reroute."
+            },
+            {
+              "net": "SENSE_EN",
+              "pinCount": 4,
+              "pinRefs": [
+                "R30-1",
+                "U3-7",
+                "U8-3",
+                "U9-3"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "U8",
+                  "pin": "3",
+                  "xMm": 102.25001400000001,
+                  "yMm": 102.99996
+                },
+                {
+                  "ref": "U9",
+                  "pin": "3",
+                  "xMm": 110.899986,
+                  "yMm": 102.95004
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "C18",
+                  "xMm": 110.6,
+                  "yMm": 103.6
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "SENSE_EN: 2 of 4 pads stranded (U8-3, U9-3); blocked near C18 — move them or reroute."
+            },
+            {
+              "net": "SYS",
+              "pinCount": 10,
+              "pinRefs": [
+                "C9-1",
+                "C32-1",
+                "C34-1",
+                "U4-1",
+                "U4-3",
+                "U11-1",
+                "C2-1",
+                "U1-10",
+                "U1-11",
+                "C21-1"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "U1",
+                  "pin": "10",
+                  "xMm": 93.199809,
+                  "yMm": 105.55
+                },
+                {
+                  "ref": "U1",
+                  "pin": "11",
+                  "xMm": 92.699937,
+                  "yMm": 105.55
+                },
+                {
+                  "ref": "C21",
+                  "pin": "1",
+                  "xMm": 96.15,
+                  "yMm": 105.2
+                },
+                {
+                  "ref": "C9",
+                  "pin": "1",
+                  "xMm": 91.7,
+                  "yMm": 102.08
+                },
+                {
+                  "ref": "U11",
+                  "pin": "1",
+                  "xMm": 92.95004,
+                  "yMm": 101.9491
+                },
+                {
+                  "ref": "C32",
+                  "pin": "1",
+                  "xMm": 95.05,
+                  "yMm": 96.7
+                },
+                {
+                  "ref": "C34",
+                  "pin": "1",
+                  "xMm": 106.07499999999999,
+                  "yMm": 103.2
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "R8",
+                  "xMm": 105.35,
+                  "yMm": 101.5
+                },
+                {
+                  "ref": "R26",
+                  "xMm": 106.95,
+                  "yMm": 101.95
+                },
+                {
+                  "ref": "Q1",
+                  "xMm": 105.9,
+                  "yMm": 101.85
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "SYS: 7 of 10 pads stranded (U1-10, U1-11, C21-1, C9-1, U11-1, C32-1, C34-1); blocked near R8, R26, Q1 — move them or reroute."
+            },
+            {
+              "net": "TEMP_2V8",
+              "pinCount": 11,
+              "pinRefs": [
+                "R21-1",
+                "U15-14",
+                "R23-1",
+                "U13-3",
+                "C25-1",
+                "C26-1",
+                "R20-1",
+                "U10-8",
+                "C16-1",
+                "C8-1",
+                "U12-5"
+              ],
+              "classification": "fine_pitch",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "C16",
+                  "pin": "1",
+                  "xMm": 101.9,
+                  "yMm": 105.3
+                },
+                {
+                  "ref": "U12",
+                  "pin": "5",
+                  "xMm": 100.000087,
+                  "yMm": 104.59993
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "C35",
+                  "xMm": 100.5,
+                  "yMm": 102.35
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "TEMP_2V8: 2 of 11 pads stranded (C16-1, U12-5); blocked near C35 — move them or reroute."
+            },
+            {
+              "net": "TEMP_OK",
+              "pinCount": 5,
+              "pinRefs": [
+                "R37-1",
+                "U15-1",
+                "R27-2",
+                "U10-1",
+                "U10-7"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "U10",
+                  "pin": "1",
+                  "xMm": 96.974894,
+                  "yMm": 96.56894
+                },
+                {
+                  "ref": "U10",
+                  "pin": "7",
+                  "xMm": 97.625134,
+                  "yMm": 100.83106000000001
+                },
+                {
+                  "ref": "U15",
+                  "pin": "1",
+                  "xMm": 96.45004,
+                  "yMm": 104.5001
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "R21",
+                  "xMm": 97.95,
+                  "yMm": 95.2
+                },
+                {
+                  "ref": "C32",
+                  "xMm": 96,
+                  "yMm": 96.7
+                },
+                {
+                  "ref": "R29",
+                  "xMm": 95.9,
+                  "yMm": 93.25
+                },
+                {
+                  "ref": "W_FAN_3",
+                  "xMm": 95.6,
+                  "yMm": 94.65
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "TEMP_OK: 3 of 5 pads stranded (U10-1, U10-7, U15-1); blocked near R21, C32, R29, W_FAN_3 — move them or reroute."
+            },
+            {
+              "net": "TEMP_RESET_N",
+              "pinCount": 3,
+              "pinRefs": [
+                "R27-1",
+                "U13-2",
+                "R28-1"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "unrouted",
+              "endpoints": [
+                {
+                  "ref": "R27",
+                  "pin": "1",
+                  "xMm": 98.66000000000001,
+                  "yMm": 93.95
+                },
+                {
+                  "ref": "U13",
+                  "pin": "2",
+                  "xMm": 102.01495,
+                  "yMm": 100.09996000000001
+                },
+                {
+                  "ref": "R28",
+                  "pin": "1",
+                  "xMm": 98.51,
+                  "yMm": 93.25
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "C27",
+                  "xMm": 99.75,
+                  "yMm": 96.7
+                },
+                {
+                  "ref": "R21",
+                  "xMm": 97.95,
+                  "yMm": 95.2
+                },
+                {
+                  "ref": "U15",
+                  "xMm": 98.4,
+                  "yMm": 101.7
+                },
+                {
+                  "ref": "SW1",
+                  "xMm": 103,
+                  "yMm": 95.7
+                },
+                {
+                  "ref": "R41",
+                  "xMm": 102.6,
+                  "yMm": 100.05
+                },
+                {
+                  "ref": "R31",
+                  "xMm": 101.05,
+                  "yMm": 95.4
+                },
+                {
+                  "ref": "W_FAN_4",
+                  "xMm": 97.9,
+                  "yMm": 94.65
+                },
+                {
+                  "ref": "C25",
+                  "xMm": 103,
+                  "yMm": 98.6
+                },
+                {
+                  "ref": "U10",
+                  "xMm": 97.95,
+                  "yMm": 98.7
+                },
+                {
+                  "ref": "C8",
+                  "xMm": 100.65,
+                  "yMm": 99.95
+                },
+                {
+                  "ref": "U16",
+                  "xMm": 101,
+                  "yMm": 97.5
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "TEMP_RESET_N: path from U13 (102.0, 100.1) to R28 (98.5, 93.3) is blocked near C27, R21, U15, SW1, R41, R31, W_FAN_4, C25, U10, C8, U16 — move them or the test point."
+            },
+            {
+              "net": "TEMP_SENSE",
+              "pinCount": 5,
+              "pinRefs": [
+                "C12-1",
+                "W_NTC_1-1",
+                "R20-2",
+                "U10-2",
+                "U10-5"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "C12",
+                  "pin": "1",
+                  "xMm": 98.2,
+                  "yMm": 96.36999999999999
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "C32",
+                  "xMm": 96,
+                  "yMm": 96.7
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "TEMP_SENSE: 1 of 5 pads stranded (C12-1); blocked near C32 — move them or reroute."
+            },
+            {
+              "net": "USB_ABSENT",
+              "pinCount": 4,
+              "pinRefs": [
+                "U6-3",
+                "Q2-3",
+                "U3-10",
+                "R15-2"
+              ],
+              "classification": "fine_pitch",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "Q2",
+                  "pin": "3",
+                  "xMm": 91.499998,
+                  "yMm": 97.75
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "C5",
+                  "xMm": 103.8,
+                  "yMm": 106.75
+                },
+                {
+                  "ref": "R32",
+                  "xMm": 93.5,
+                  "yMm": 97
+                },
+                {
+                  "ref": "R12",
+                  "xMm": 105.7,
+                  "yMm": 105.25
+                },
+                {
+                  "ref": "U7",
+                  "xMm": 103.05,
+                  "yMm": 103.55
+                },
+                {
+                  "ref": "U15",
+                  "xMm": 98.4,
+                  "yMm": 101.7
+                },
+                {
+                  "ref": "U11",
+                  "xMm": 93.9,
+                  "yMm": 100.8
+                },
+                {
+                  "ref": "R20",
+                  "xMm": 98.9,
+                  "yMm": 102.9
+                },
+                {
+                  "ref": "R40",
+                  "xMm": 104.1,
+                  "yMm": 106.3
+                },
+                {
+                  "ref": "C35",
+                  "xMm": 100.5,
+                  "yMm": 102.35
+                },
+                {
+                  "ref": "C31",
+                  "xMm": 104.9,
+                  "yMm": 104.8
+                },
+                {
+                  "ref": "C19",
+                  "xMm": 92.95,
+                  "yMm": 100.7
+                },
+                {
+                  "ref": "C26",
+                  "xMm": 95.7,
+                  "yMm": 100.65
+                },
+                {
+                  "ref": "C6",
+                  "xMm": 102.25,
+                  "yMm": 104.05
+                },
+                {
+                  "ref": "U10",
+                  "xMm": 97.95,
+                  "yMm": 98.7
+                },
+                {
+                  "ref": "Q3",
+                  "xMm": 94.2,
+                  "yMm": 98
+                },
+                {
+                  "ref": "C16",
+                  "xMm": 101.9,
+                  "yMm": 106.25
+                },
+                {
+                  "ref": "U8",
+                  "xMm": 102.9,
+                  "yMm": 102.05
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "USB_ABSENT: 1 of 4 pads stranded (Q2-3); blocked near C5, R32, R12, U7, U15, U11, R20, R40, C35, C31, C19, C26, C6, U10, Q3, C16, U8 — move them or reroute."
+            },
+            {
+              "net": "USB_LIMITED",
+              "pinCount": 11,
+              "pinRefs": [
+                "C10-1",
+                "C33-1",
+                "R26-1",
+                "C35-1",
+                "C30-1",
+                "U14-4",
+                "U1-13",
+                "C14-1",
+                "U12-1",
+                "U12-3",
+                "C20-1"
+              ],
+              "classification": "fine_pitch",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "C10",
+                  "pin": "1",
+                  "xMm": 92.2,
+                  "yMm": 107.28
+                },
+                {
+                  "ref": "U1",
+                  "pin": "13",
+                  "xMm": 91.45,
+                  "yMm": 104.800189
+                },
+                {
+                  "ref": "C20",
+                  "pin": "1",
+                  "xMm": 88.97500000000001,
+                  "yMm": 107
+                },
+                {
+                  "ref": "U14",
+                  "pin": "4",
+                  "xMm": 84.8,
+                  "yMm": 100.800102
+                },
+                {
+                  "ref": "C14",
+                  "pin": "1",
+                  "xMm": 86.02,
+                  "yMm": 99.85
+                },
+                {
+                  "ref": "R26",
+                  "pin": "1",
+                  "xMm": 106.44,
+                  "yMm": 101.95
+                },
+                {
+                  "ref": "C30",
+                  "pin": "1",
+                  "xMm": 88.45,
+                  "yMm": 101.425
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "R34",
+                  "xMm": 96.8,
+                  "yMm": 106.85
+                },
+                {
+                  "ref": "C23",
+                  "xMm": 94.3,
+                  "yMm": 105.5
+                },
+                {
+                  "ref": "C21",
+                  "xMm": 96.15,
+                  "yMm": 106.15
+                },
+                {
+                  "ref": "R43",
+                  "xMm": 91.35,
+                  "yMm": 107
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "USB_LIMITED: 7 of 11 pads stranded (C10-1, U1-13, C20-1, U14-4, C14-1, R26-1, C30-1); blocked near R34, C23, C21, R43 — move them or reroute."
+            },
+            {
+              "net": "UV_OK",
+              "pinCount": 2,
+              "pinRefs": [
+                "U6-1",
+                "U5-2"
+              ],
+              "classification": "congestion_or_constraint",
+              "routing": "unrouted",
+              "endpoints": [
+                {
+                  "ref": "U6",
+                  "pin": "1",
+                  "xMm": 109.900014,
+                  "yMm": 99.23997800000001
+                },
+                {
+                  "ref": "U5",
+                  "pin": "2",
+                  "xMm": 109.099998,
+                  "yMm": 104.70004
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "R17",
+                  "xMm": 109.05,
+                  "yMm": 102.9
+                },
+                {
+                  "ref": "R23",
+                  "xMm": 109.5,
+                  "yMm": 101.1
+                },
+                {
+                  "ref": "C7",
+                  "xMm": 108,
+                  "yMm": 104.1
+                },
+                {
+                  "ref": "C3",
+                  "xMm": 107.65,
+                  "yMm": 105.3
+                },
+                {
+                  "ref": "J2",
+                  "xMm": 112,
+                  "yMm": 96.94
+                },
+                {
+                  "ref": "U9",
+                  "xMm": 110.25,
+                  "yMm": 103.9
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "UV_OK: path from U6 (109.9, 99.2) to U5 (109.1, 104.7) is blocked near R17, R23, C7, C3, J2, U9 — move them or the test point."
+            }
+          ]
+        }
+      },
+      {
+        "code": "kicad_drc_blocking_violations",
+        "message": "Blocking KiCad DRC: 47 unconnected_items finding(s); sample near (113.75, 100.26), involving nets AON_2V8, GND, at component U9. Found 0 DRC error(s), 11 warning(s) (0 blocking), 0 exclusion(s), and 49 blocking connectivity finding(s) from 49 raw KiCad unconnected finding(s), including 2 fragmented copper pour(s). Exact rescue-failure area: B.Cu GND region 11 (2.024 × 2.3896 mm) centered at (89.8125, -93.4953) near R14.",
+        "details": {
+          "exitCode": 5,
+          "failure_class": "pour_connectivity",
+          "errorCount": 0,
+          "blockingWarningCount": 0,
+          "blockingWarningTypes": [],
+          "rawUnconnectedCount": 49,
+          "unconnectedCount": 49,
+          "pourFragmentationCount": 2,
+          "blockingFindingGroups": [
+            {
+              "type": "unconnected_items",
+              "count": 47,
+              "severities": [
+                "error"
+              ],
+              "samples": [
+                {
+                  "description": "Missing connection between items",
+                  "items": [
+                    {
+                      "description": "Track [AON_2V8] on F.Cu, length 0.7217 mm",
+                      "pos": {
+                        "x": 113.75,
+                        "y": 100.26
+                      },
+                      "netName": "AON_2V8"
+                    },
+                    {
+                      "description": "Pad 1 [AON_2V8] of U9 on B.Cu",
+                      "pos": {
+                        "x": 109.600014,
+                        "y": 102.95004
+                      },
+                      "netName": "AON_2V8",
+                      "componentRef": "U9"
+                    }
+                  ]
+                },
+                {
+                  "description": "Missing connection between items",
+                  "items": [
+                    {
+                      "description": "Zone 'makit_gnd_pour_bottom' [GND] on B.Cu, priority 0",
+                      "pos": {
+                        "x": 77.641666,
+                        "y": 86.341666
+                      },
+                      "netName": "GND"
+                    },
+                    {
+                      "description": "Zone 'makit_gnd_pour_inner1' [GND] on In1.Cu, priority 0",
+                      "pos": {
+                        "x": 77.641666,
+                        "y": 86.341666
+                      },
+                      "netName": "GND"
+                    }
+                  ]
+                }
+              ],
+              "omittedSampleCount": 45
+            },
+            {
+              "type": "zone_pour_fragmentation",
+              "count": 2,
+              "severities": [
+                "error"
+              ],
+              "samples": [
+                {
+                  "description": "Copper pour zone 'makit_area_U4_SYS_PARALLEL_INPUTS_C2' [SYS] on F.Cu is split into 2 disconnected filled regions; non-largest filled regions: region 2: 1.075 mm², bbox (8.05, 0.05, 0.85, 1.277) mm, representative point (8.4751, 0.6886)",
+                  "items": [
+                    {
+                      "description": "region 2: 1.075 mm², bbox (8.05, 0.05, 0.85, 1.277) mm, representative point (8.4751, 0.6886)",
+                      "pos": {
+                        "x": 8.4751,
+                        "y": 0.6886
+                      }
+                    }
+                  ],
+                  "pourFragmentation": {
+                    "zoneName": "makit_area_U4_SYS_PARALLEL_INPUTS_C2",
+                    "netName": "SYS",
+                    "layer": "F.Cu",
+                    "zoneUuid": "6932119d-fa06-45b7-bd02-31c2e6c14a47",
+                    "regionCount": 2,
+                    "regions": [
+                      {
+                        "areaMm2": 1.674,
+                        "bboxMm": {
+                          "x": 6.1,
+                          "y": 0.05,
+                          "width": 1.2007,
+                          "height": 1.8
+                        },
+                        "centroidMm": {
+                          "x": 6.577,
+                          "y": 1.006
+                        },
+                        "representativePointMm": {
+                          "x": 6.577,
+                          "y": 1.006
+                        },
+                        "regionIndex": 1,
+                        "isLargestRegion": true
+                      },
+                      {
+                        "areaMm2": 1.075,
+                        "bboxMm": {
+                          "x": 8.05,
+                          "y": 0.05,
+                          "width": 0.85,
+                          "height": 1.277
+                        },
+                        "centroidMm": {
+                          "x": 8.4751,
+                          "y": 0.6886
+                        },
+                        "representativePointMm": {
+                          "x": 8.4751,
+                          "y": 0.6886
+                        },
+                        "regionIndex": 2,
+                        "isLargestRegion": false
+                      }
+                    ]
+                  }
+                },
+                {
+                  "description": "Copper pour zone 'makit_area_U1_BQ_ILIM_TO_R43' [BQ_ILIM] on B.Cu is split into 2 disconnected filled regions; non-largest filled regions: region 2: 0.4872 mm², bbox (-8.2495, -6.3, 0.6211, 1.18) mm, representative point (-7.8623, -5.7879)",
+                  "items": [
+                    {
+                      "description": "region 2: 0.4872 mm², bbox (-8.2495, -6.3, 0.6211, 1.18) mm, representative point (-7.8623, -5.7879)",
+                      "pos": {
+                        "x": -7.8623,
+                        "y": -5.7879
+                      }
+                    }
+                  ],
+                  "pourFragmentation": {
+                    "zoneName": "makit_area_U1_BQ_ILIM_TO_R43",
+                    "netName": "BQ_ILIM",
+                    "layer": "B.Cu",
+                    "zoneUuid": "4f50ef04-dae3-486f-ac8c-2bab716c62ca",
+                    "regionCount": 2,
+                    "regions": [
+                      {
+                        "areaMm2": 0.8968,
+                        "bboxMm": {
+                          "x": -9.8,
+                          "y": -7.3,
+                          "width": 0.7495,
+                          "height": 1.35
+                        },
+                        "centroidMm": {
+                          "x": -9.4622,
+                          "y": -6.6068
+                        },
+                        "representativePointMm": {
+                          "x": -9.4622,
+                          "y": -6.6068
+                        },
+                        "regionIndex": 1,
+                        "isLargestRegion": true
+                      },
+                      {
+                        "areaMm2": 0.4872,
+                        "bboxMm": {
+                          "x": -8.2495,
+                          "y": -6.3,
+                          "width": 0.6211,
+                          "height": 1.18
+                        },
+                        "centroidMm": {
+                          "x": -7.8623,
+                          "y": -5.7879
+                        },
+                        "representativePointMm": {
+                          "x": -7.8623,
+                          "y": -5.7879
+                        },
+                        "regionIndex": 2,
+                        "isLargestRegion": false
+                      }
+                    ]
+                  }
+                }
+              ],
+              "omittedSampleCount": 0
+            }
+          ],
+          "omittedBlockingFindingCount": 45,
+          "omittedBlockingGroupCount": 0,
+          "groundPourRescueRegions": [
+            {
+              "regionIndex": 11,
+              "zoneName": "makit_gnd_pour_bottom",
+              "layer": "B.Cu",
+              "netName": "GND",
+              "regionMm": {
+                "x": 88.8005,
+                "y": -94.6901,
+                "width": 2.024,
+                "height": 2.3896
+              },
+              "centerMm": {
+                "x": 89.8125,
+                "y": -93.4953
+              },
+              "nearestRef": "R14",
+              "nearestRefDistanceMm": 1.1792
+            }
+          ],
+          "regionMm": {
+            "x": 88.8005,
+            "y": -94.6901,
+            "width": 2.024,
+            "height": 2.3896
+          },
+          "centerMm": {
+            "x": 89.8125,
+            "y": -93.4953
+          },
+          "viewHint": {
+            "source": "routed",
+            "side": "bottom",
+            "layers": [
+              "B.Cu",
+              "Edge.Cuts"
+            ],
+            "focus": {
+              "region_mm": {
+                "x": 88.8005,
+                "y": -94.6901,
+                "width": 2.024,
+                "height": 2.3896
+              }
+            }
+          },
+          "afterUpstreamFailure": "freerouting"
+        }
+      }
+    ],
+    "normalized_missing_connections": 47,
+    "fragmented_pours": 2,
+    "other_drc_errors": 0,
+    "raw_unconnected_findings": 49,
+    "via_in_pad": 0,
+    "fragmented_zones": [
+      {
+        "name": "makit_area_U4_SYS_PARALLEL_INPUTS_C2",
+        "net": "SYS",
+        "pieces": 2
+      },
+      {
+        "name": "makit_area_U1_BQ_ILIM_TO_R43",
+        "net": "BQ_ILIM",
+        "pieces": 2
+      }
+    ],
+    "copper_areas": [
+      {
+        "name": "U2_SWITCH_FANOUT",
+        "net": "SW",
+        "layer": "F.Cu",
+        "outlineAreaMm2": 1.7325,
+        "filledAreaMm2": 1.7191,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U2",
+            "pad": "5",
+            "xMm": 89.1,
+            "yMm": 102.7351
+          },
+          {
+            "ref": "L1",
+            "pad": "2",
+            "xMm": 86.05,
+            "yMm": 102.7349
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [],
+        "filledShare": 0.992,
+        "lostPads": []
+      },
+      {
+        "name": "U2_OUTPUT_FANOUT",
+        "net": "BOOST_OUT",
+        "layer": "F.Cu",
+        "outlineAreaMm2": 6.889,
+        "filledAreaMm2": 6.785,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U2",
+            "pad": "6",
+            "xMm": 89.1,
+            "yMm": 103.235
+          },
+          {
+            "ref": "R6",
+            "pad": "1",
+            "xMm": 92,
+            "yMm": 105.175
+          },
+          {
+            "ref": "C23",
+            "pad": "1",
+            "xMm": 94.3,
+            "yMm": 104.55
+          },
+          {
+            "ref": "C24",
+            "pad": "1",
+            "xMm": 89.65,
+            "yMm": 104.6
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [
+          "TMR"
+        ],
+        "filledShare": 0.985,
+        "lostPads": []
+      },
+      {
+        "name": "BOOST_INPUT_CAP_INDUCTOR_U11",
+        "net": "BOOST_IN",
+        "layer": "F.Cu",
+        "outlineAreaMm2": 7.9393,
+        "filledAreaMm2": 7.8138,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U2",
+            "pad": "3",
+            "xMm": 90.6,
+            "yMm": 102.235
+          },
+          {
+            "ref": "C22",
+            "pad": "1",
+            "xMm": 90.3,
+            "yMm": 98.35
+          },
+          {
+            "ref": "L1",
+            "pad": "1",
+            "xMm": 86.05,
+            "yMm": 100.3651
+          },
+          {
+            "ref": "U11",
+            "pad": "6",
+            "xMm": 92.95,
+            "yMm": 99.6509
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [
+          "TS"
+        ],
+        "filledShare": 0.984,
+        "lostPads": []
+      },
+      {
+        "name": "U4_SYS_PARALLEL_INPUTS_C2",
+        "net": "SYS",
+        "layer": "F.Cu",
+        "outlineAreaMm2": 3.665,
+        "filledAreaMm2": 2.749,
+        "filledPieces": 2,
+        "coveredPads": [
+          {
+            "ref": "U4",
+            "pad": "1",
+            "xMm": 106.5502,
+            "yMm": 99.5501
+          },
+          {
+            "ref": "U4",
+            "pad": "3",
+            "xMm": 108.4498,
+            "yMm": 99.5501
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [
+          "RUN_2V8"
+        ],
+        "filledShare": 0.75,
+        "lostPads": []
+      },
+      {
+        "name": "U2_RUN_Q_PIN_ESCAPE",
+        "net": "RUN_Q",
+        "layer": "F.Cu",
+        "outlineAreaMm2": 0.4716,
+        "filledAreaMm2": 0.4576,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U2",
+            "pad": "2",
+            "xMm": 90.6,
+            "yMm": 102.7351
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [],
+        "filledShare": 0.97,
+        "lostPads": []
+      },
+      {
+        "name": "U15_TS_NORMAL_PIN_ESCAPE",
+        "net": "TS_NORMAL",
+        "layer": "F.Cu",
+        "outlineAreaMm2": 0.8755,
+        "filledAreaMm2": 0.7517,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U15",
+            "pad": "3",
+            "xMm": 97.75,
+            "yMm": 104.5001
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [
+          "TS"
+        ],
+        "filledShare": 0.859,
+        "lostPads": []
+      },
+      {
+        "name": "U8_BAT_INPUT_FANOUT",
+        "net": "BAT",
+        "layer": "B.Cu",
+        "outlineAreaMm2": 0.64,
+        "filledAreaMm2": 0.4718,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U8",
+            "pad": "1",
+            "xMm": 103.55,
+            "yMm": 103
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [
+          "RUN_2V8"
+        ],
+        "filledShare": 0.737,
+        "lostPads": []
+      },
+      {
+        "name": "U3_AON_SUPPLY_FANOUT",
+        "net": "AON_2V8",
+        "layer": "B.Cu",
+        "outlineAreaMm2": 1.221,
+        "filledAreaMm2": 1.0824,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U3",
+            "pad": "2",
+            "xMm": 115.2001,
+            "yMm": 103.7577
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [
+          "GND"
+        ],
+        "filledShare": 0.886,
+        "lostPads": []
+      },
+      {
+        "name": "U1_BQ_ILIM_TO_R43",
+        "net": "BQ_ILIM",
+        "layer": "B.Cu",
+        "outlineAreaMm2": 1.7118,
+        "filledAreaMm2": 1.3839,
+        "filledPieces": 2,
+        "coveredPads": [
+          {
+            "ref": "R43",
+            "pad": "1",
+            "xMm": 90.525,
+            "yMm": 107
+          },
+          {
+            "ref": "U1",
+            "pad": "12",
+            "xMm": 92.1998,
+            "yMm": 105.55
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [
+          "USB_LIMITED"
+        ],
+        "filledShare": 0.808,
+        "lostPads": []
+      },
+      {
+        "name": "U14_RAW_INPUT_TO_C13",
+        "net": "RAW_VBUS",
+        "layer": "B.Cu",
+        "outlineAreaMm2": 2.808,
+        "filledAreaMm2": 2.7243,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "C13",
+            "pad": "1",
+            "xMm": 85.28,
+            "yMm": 102.7
+          },
+          {
+            "ref": "U14",
+            "pad": "1",
+            "xMm": 85.2001,
+            "yMm": 101.1999
+          },
+          {
+            "ref": "U14",
+            "pad": "3",
+            "xMm": 84.8,
+            "yMm": 101.1999
+          },
+          {
+            "ref": "C29",
+            "pad": "1",
+            "xMm": 86.75,
+            "yMm": 101.475
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [],
+        "filledShare": 0.97,
+        "lostPads": []
+      },
+      {
+        "name": "U14_LIMITED_OUTPUT_FANOUT",
+        "net": "USB_LIMITED",
+        "layer": "B.Cu",
+        "outlineAreaMm2": 1.6273,
+        "filledAreaMm2": 1.5828,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U14",
+            "pad": "4",
+            "xMm": 84.8,
+            "yMm": 100.8001
+          },
+          {
+            "ref": "C14",
+            "pad": "1",
+            "xMm": 86.02,
+            "yMm": 99.85
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [],
+        "filledShare": 0.973,
+        "lostPads": []
+      },
+      {
+        "name": "U12_USB_PARALLEL_INPUTS_C35",
+        "net": "USB_LIMITED",
+        "layer": "B.Cu",
+        "outlineAreaMm2": 6.3125,
+        "filledAreaMm2": 5.2042,
+        "filledPieces": 2,
+        "coveredPads": [
+          {
+            "ref": "C35",
+            "pad": "1",
+            "xMm": 100.5,
+            "yMm": 103.125
+          },
+          {
+            "ref": "U12",
+            "pad": "1",
+            "xMm": 99.9998,
+            "yMm": 106.8001
+          },
+          {
+            "ref": "U12",
+            "pad": "3",
+            "xMm": 98.1002,
+            "yMm": 106.8001
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [
+          "TEMP_2V8",
+          "TS_NORMAL"
+        ],
+        "filledShare": 0.824,
+        "lostPads": []
+      },
+      {
+        "name": "U1_BAT_PARALLEL_PINS",
+        "net": "BAT",
+        "layer": "B.Cu",
+        "outlineAreaMm2": 1.8487,
+        "filledAreaMm2": 1.8127,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U1",
+            "pad": "2",
+            "xMm": 92.6999,
+            "yMm": 102.55
+          },
+          {
+            "ref": "U1",
+            "pad": "3",
+            "xMm": 93.1998,
+            "yMm": 102.55
+          },
+          {
+            "ref": "C19",
+            "pad": "1",
+            "xMm": 92,
+            "yMm": 100.7
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [],
+        "filledShare": 0.981,
+        "lostPads": []
+      },
+      {
+        "name": "U1_USB_INPUT_FANOUT",
+        "net": "USB_LIMITED",
+        "layer": "B.Cu",
+        "outlineAreaMm2": 2.7746,
+        "filledAreaMm2": 2.6292,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U1",
+            "pad": "13",
+            "xMm": 91.45,
+            "yMm": 104.8002
+          },
+          {
+            "ref": "C20",
+            "pad": "1",
+            "xMm": 88.975,
+            "yMm": 107
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [
+          "TMR"
+        ],
+        "filledShare": 0.948,
+        "lostPads": []
+      },
+      {
+        "name": "U9_AON_INPUT_FANOUT",
+        "net": "AON_2V8",
+        "layer": "B.Cu",
+        "outlineAreaMm2": 1.5395,
+        "filledAreaMm2": 1.5208,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "C7",
+            "pad": "1",
+            "xMm": 108.48,
+            "yMm": 104.1
+          },
+          {
+            "ref": "U9",
+            "pad": "1",
+            "xMm": 109.6,
+            "yMm": 102.95
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [],
+        "filledShare": 0.988,
+        "lostPads": []
+      },
+      {
+        "name": "U1_SYS_PARALLEL_PINS",
+        "net": "SYS",
+        "layer": "B.Cu",
+        "outlineAreaMm2": 3.3723,
+        "filledAreaMm2": 3.2479,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U1",
+            "pad": "10",
+            "xMm": 93.1998,
+            "yMm": 105.55
+          },
+          {
+            "ref": "U1",
+            "pad": "11",
+            "xMm": 92.6999,
+            "yMm": 105.55
+          },
+          {
+            "ref": "C21",
+            "pad": "1",
+            "xMm": 96.15,
+            "yMm": 105.2
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [],
+        "filledShare": 0.963,
+        "lostPads": []
+      },
+      {
+        "name": "U12_TEMP_OUTPUT_TO_C16",
+        "net": "TEMP_2V8",
+        "layer": "B.Cu",
+        "outlineAreaMm2": 2.425,
+        "filledAreaMm2": 2.4073,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "C16",
+            "pad": "1",
+            "xMm": 101.9,
+            "yMm": 105.3
+          },
+          {
+            "ref": "U12",
+            "pad": "5",
+            "xMm": 100.0001,
+            "yMm": 104.5999
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [],
+        "filledShare": 0.993,
+        "lostPads": []
+      },
+      {
+        "name": "U9_RUN_PARALLEL_OUTPUT_ESCAPE",
+        "net": "RUN_2V8",
+        "layer": "B.Cu",
+        "outlineAreaMm2": 1.11,
+        "filledAreaMm2": 1.0332,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U9",
+            "pad": "5",
+            "xMm": 110.25,
+            "yMm": 104.85
+          },
+          {
+            "ref": "U9",
+            "pad": "6",
+            "xMm": 109.6,
+            "yMm": 104.85
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [],
+        "filledShare": 0.931,
+        "lostPads": []
+      },
+      {
+        "name": "U14_FAULT_SIGNAL_FANOUT",
+        "net": "USB_FLT_N",
+        "layer": "B.Cu",
+        "outlineAreaMm2": 0.3162,
+        "filledAreaMm2": 0.3036,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U14",
+            "pad": "2",
+            "xMm": 85.2001,
+            "yMm": 100.8001
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [],
+        "filledShare": 0.96,
+        "lostPads": []
+      }
+    ],
+    "raw_missing_by_net": {
+      "AON_2V8": 1,
+      "GND": 1,
+      "USB_LIMITED": 6,
+      "TEMP_SENSE": 1,
+      "RUN_Q": 1,
+      "BOOST_OUT": 1,
+      "SYS": 6,
+      "TEMP_OK": 2,
+      "SENSE_EN": 2,
+      "RUN_2V8": 1,
+      "TEMP_2V8": 1,
+      "COLD_REF": 2,
+      "RUN_CLEAR_N": 1,
+      "UV_OK": 1,
+      "USB_ABSENT": 1,
+      "NRST": 1,
+      "HOT_REF": 1,
+      "TEMP_RESET_N": 2,
+      "FG": 2,
+      "BOOST_FAULT_N": 3,
+      "Q3_B": 2,
+      "RAW_VBUS": 1,
+      "CHG_N": 2,
+      "FAN_PWM": 1,
+      "BAT": 2,
+      "PGOOD_N": 2,
+      "BQ_ILIM": 1,
+      "ITERM": 1
+    },
+    "routed_copper_reuse": {
+      "reusedNets": [],
+      "dropped": [
+        {
+          "net": "ADC_BAT",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BAT_MON",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BOOST_FAULT_N",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BOOST_ILIM",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BOOST_OUT",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BUTTON",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "CE",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "CLK",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "FB",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "FG",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "GND",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "ISET",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "MCU_PWM",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "MCU_RUN_ALLOW",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "NRST",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "Q1_B",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "Q2_B",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "RAW_VBUS",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "RUN_2V8",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "SW",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "SWDIO",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "TEMP_2V8",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "TMR",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "TS",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "TS_NORMAL",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "USB_ABSENT",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "USB_FLT_N",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "USB_ILIM",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "USB_ILIM_MID",
+          "reason": "forced_reroute"
+        }
+      ]
+    },
+    "router_summary": {
+      "passCount": 36,
+      "finalScore": 930.06,
+      "finalUnroutedCount": 34,
+      "peakHeapMb": 576.47
+    }
+  },
+  "checks": [
+    {
+      "run_id": "79683deb-e954-4c60-a4fb-37da177528d9",
+      "normalized_missing_connections": 54,
+      "fragmented_pours": 1,
+      "via_in_pad": 0,
+      "other_drc_errors": 0,
+      "hypothesis": "C19 reverse and west BAT neck; BAT area1 piece98.4%, no crossing signal"
+    },
+    {
+      "run_id": "5b6a065d-c6a4-43f1-afd7-682a137ec3fc",
+      "normalized_missing_connections": 59,
+      "fragmented_pours": 3,
+      "via_in_pad": 1,
+      "other_drc_errors": 0,
+      "hypothesis": "R42 top trial and local power areas; GND stitching vias and signal crossings severed several new areas; C16 auto-via in paste"
+    },
+    {
+      "run_id": "b1e0e031-58c9-4056-adfc-fb70a4007820",
+      "normalized_missing_connections": 49,
+      "fragmented_pours": 2,
+      "via_in_pad": 0,
+      "other_drc_errors": 0,
+      "raw_unconnected_findings": 54,
+      "raw_missing_by_net": {
+        "AON_2V8": 2,
+        "GND": 4,
+        "USB_LIMITED": 7,
+        "TEMP_SENSE": 2,
+        "BOOST_IN": 3,
+        "BOOST_OUT": 1,
+        "SYS": 5,
+        "TEMP_OK": 3,
+        "MCU_RUN_ALLOW": 2,
+        "RUN_2V8": 1,
+        "COLD_REF": 2,
+        "CLK": 1,
+        "RUN_CLEAR_N": 1,
+        "UV_OK": 1,
+        "NRST": 1,
+        "HOT_REF": 1,
+        "Q1_B": 1,
+        "TEMP_RESET_N": 2,
+        "BAT_MON": 3,
+        "Q2_B": 1,
+        "Q3_B": 1,
+        "CHG_N": 2,
+        "FAN_PWM": 1,
+        "BAT": 2,
+        "PGOOD_N": 2,
+        "BQ_ILIM": 1,
+        "ITERM": 1
+      }
+    },
+    {
+      "run_id": "6afa15dc-1718-46e4-90f4-4aca9d42d70c",
+      "normalized_missing_connections": 43,
+      "fragmented_pours": 2,
+      "via_in_pad": 2,
+      "other_drc_errors": 1,
+      "raw_unconnected_findings": 46,
+      "raw_missing_by_net": {
+        "AON_2V8": 1,
+        "GND": 4,
+        "USB_LIMITED": 6,
+        "TEMP_SENSE": 1,
+        "SYS": 6,
+        "TEMP_OK": 3,
+        "TS": 1,
+        "RUN_2V8": 2,
+        "COLD_REF": 2,
+        "SWCLK": 1,
+        "RUN_CLEAR_N": 1,
+        "UV_OK": 1,
+        "NRST": 1,
+        "HOT_REF": 2,
+        "ADC_BAT": 2,
+        "TEMP_RESET_N": 2,
+        "Q2_B": 1,
+        "Q3_B": 1,
+        "CHG_N": 2,
+        "FAN_PWM": 1,
+        "BAT": 2,
+        "PGOOD_N": 1,
+        "ISET": 1,
+        "BQ_ILIM": 1
+      }
+    },
+    {
+      "run_id": "043709ec-b10c-4a41-b20c-b4999a8c335e",
+      "normalized_missing_connections": 48,
+      "fragmented_pours": 4,
+      "via_in_pad": 1,
+      "other_drc_errors": 0,
+      "raw_unconnected_findings": 52,
+      "raw_missing_by_net": {
+        "AON_2V8": 2,
+        "GND": 4,
+        "USB_LIMITED": 7,
+        "TEMP_SENSE": 3,
+        "RUN_Q": 1,
+        "BOOST_OUT": 1,
+        "SYS": 6,
+        "TEMP_OK": 1,
+        "MCU_RUN_ALLOW": 1,
+        "SENSE_EN": 1,
+        "RUN_2V8": 2,
+        "TEMP_2V8": 1,
+        "COLD_REF": 2,
+        "RUN_CLEAR_N": 1,
+        "UV_OK": 1,
+        "NRST": 1,
+        "HOT_REF": 1,
+        "TEMP_RESET_N": 2,
+        "BOOST_FAULT_N": 1,
+        "Q3_B": 1,
+        "RAW_VBUS": 1,
+        "CHG_N": 2,
+        "FAN_PWM": 1,
+        "BAT": 3,
+        "PGOOD_N": 2,
+        "TMR": 1,
+        "BQ_ILIM": 1,
+        "ITERM": 1
+      }
+    },
+    {
+      "run_id": "2409ddb0-657b-45d7-b2b3-99ac3976df19",
+      "normalized_missing_connections": 39,
+      "fragmented_pours": 4,
+      "via_in_pad": 0,
+      "other_drc_errors": 0,
+      "raw_unconnected_findings": 45,
+      "raw_missing_by_net": {
+        "AON_2V8": 3,
+        "GND": 5,
+        "USB_LIMITED": 6,
+        "TEMP_SENSE": 2,
+        "RUN_Q": 1,
+        "SYS": 6,
+        "TEMP_OK": 1,
+        "TS": 1,
+        "RUN_2V8": 1,
+        "COLD_REF": 2,
+        "SWCLK": 1,
+        "UV_OK": 1,
+        "BASE_PERMIT": 1,
+        "HOT_REF": 1,
+        "ADC_BAT": 1,
+        "TEMP_RESET_N": 2,
+        "FG": 1,
+        "Q2_B": 1,
+        "Q3_B": 1,
+        "RAW_VBUS": 1,
+        "CHG_N": 1,
+        "FAN_PWM": 1,
+        "BAT": 1,
+        "PGOOD_N": 1,
+        "ISET": 1,
+        "BQ_ILIM": 1
+      }
+    },
+    {
+      "run_id": "e50c6af4-ed8d-4751-a32f-862a729a4934",
+      "normalized_missing_connections": 45,
+      "fragmented_pours": 3,
+      "via_in_pad": 1,
+      "other_drc_errors": 0,
+      "raw_unconnected_findings": 50,
+      "raw_missing_by_net": {
+        "AON_2V8": 4,
+        "GND": 5,
+        "USB_LIMITED": 6,
+        "TEMP_SENSE": 2,
+        "BOOST_OUT": 1,
+        "SYS": 6,
+        "TEMP_OK": 1,
+        "TS": 1,
+        "RUN_2V8": 3,
+        "COLD_REF": 2,
+        "UV_OK": 1,
+        "BASE_PERMIT": 1,
+        "HOT_REF": 2,
+        "TEMP_RESET_N": 2,
+        "FG": 2,
+        "Q2_B": 1,
+        "Q3_B": 1,
+        "RAW_VBUS": 1,
+        "CHG_N": 2,
+        "FAN_PWM": 1,
+        "BAT": 1,
+        "PGOOD_N": 2,
+        "ISET": 1,
+        "BQ_ILIM": 1
+      }
+    },
+    {
+      "run_id": "cc483aaa-dddd-4826-9c6a-e24338bd7dce",
+      "normalized_missing_connections": 58,
+      "fragmented_pours": 3,
+      "via_in_pad": 0,
+      "other_drc_errors": 0,
+      "raw_unconnected_findings": 61,
+      "raw_missing_by_net": {
+        "AON_2V8": 2,
+        "GND": 2,
+        "USB_LIMITED": 6,
+        "TEMP_SENSE": 1,
+        "RUN_Q": 2,
+        "BOOST_OUT": 1,
+        "TEMP_OK": 3,
+        "RUN_2V8": 4,
+        "TEMP_2V8": 2,
+        "COLD_REF": 2,
+        "SWCLK": 1,
+        "SYS": 6,
+        "UV_OK": 1,
+        "NRST": 2,
+        "BUTTON": 2,
+        "HOT_REF": 2,
+        "TEMP_RESET_N": 2,
+        "FG": 2,
+        "CE": 2,
+        "BAT_MON": 2,
+        "BOOST_FAULT_N": 1,
+        "SWDIO": 1,
+        "Q3_B": 2,
+        "RAW_VBUS": 1,
+        "CHG_N": 2,
+        "FAN_PWM": 1,
+        "BAT": 2,
+        "PGOOD_N": 1,
+        "TMR": 1,
+        "BQ_ILIM": 1,
+        "ITERM": 1
+      }
+    },
+    {
+      "run_id": "6108b4c1-d7e0-4b8e-b7f1-69f1575b5854",
+      "normalized_missing_connections": 51,
+      "fragmented_pours": 6,
+      "via_in_pad": 0,
+      "other_drc_errors": 0,
+      "raw_unconnected_findings": 57,
+      "raw_missing_by_net": {
+        "AON_2V8": 2,
+        "GND": 3,
+        "USB_LIMITED": 7,
+        "TEMP_2V8": 3,
+        "TEMP_SENSE": 3,
+        "RUN_Q": 3,
+        "BOOST_IN": 1,
+        "BOOST_OUT": 1,
+        "TEMP_OK": 2,
+        "SENSE_EN": 3,
+        "RUN_2V8": 2,
+        "COLD_REF": 2,
+        "RUN_CLEAR_N": 1,
+        "SYS": 6,
+        "UV_OK": 1,
+        "NRST": 1,
+        "HOT_REF": 1,
+        "TEMP_RESET_N": 2,
+        "CE": 2,
+        "Q3_B": 2,
+        "RAW_VBUS": 1,
+        "CHG_N": 2,
+        "FAN_PWM": 1,
+        "BAT": 1,
+        "PGOOD_N": 2,
+        "ISET": 1,
+        "BQ_ILIM": 1
+      }
+    },
+    {
+      "run_id": "3cead81d-f984-4091-b9f8-9523f7a6b57a",
+      "normalized_missing_connections": 40,
+      "fragmented_pours": 8,
+      "via_in_pad": 1,
+      "other_drc_errors": 0,
+      "raw_unconnected_findings": 49,
+      "raw_missing_by_net": {
+        "AON_2V8": 2,
+        "GND": 4,
+        "USB_LIMITED": 7,
+        "TEMP_2V8": 1,
+        "TEMP_SENSE": 2,
+        "RUN_Q": 1,
+        "BOOST_IN": 1,
+        "BOOST_OUT": 1,
+        "TEMP_OK": 1,
+        "SENSE_EN": 2,
+        "RUN_2V8": 2,
+        "COLD_REF": 2,
+        "RUN_CLEAR_N": 1,
+        "SYS": 6,
+        "UV_OK": 1,
+        "NRST": 1,
+        "HOT_REF": 1,
+        "TEMP_RESET_N": 2,
+        "Q3_B": 2,
+        "RAW_VBUS": 1,
+        "CHG_N": 2,
+        "FAN_PWM": 1,
+        "BAT": 2,
+        "PGOOD_N": 1,
+        "ISET": 1,
+        "BQ_ILIM": 1
+      }
+    },
+    {
+      "run_id": "bdf0828c-f265-4765-8f11-6f552d785228",
+      "normalized_missing_connections": 44,
+      "fragmented_pours": 3,
+      "via_in_pad": 1,
+      "other_drc_errors": 0,
+      "raw_unconnected_findings": 47,
+      "raw_missing_by_net": {
+        "AON_2V8": 2,
+        "GND": 2,
+        "USB_LIMITED": 7,
+        "TEMP_SENSE": 3,
+        "RUN_Q": 2,
+        "BOOST_OUT": 1,
+        "SYS": 4,
+        "TEMP_OK": 3,
+        "SENSE_EN": 3,
+        "RUN_2V8": 1,
+        "COLD_REF": 2,
+        "SWCLK": 1,
+        "RUN_CLEAR_N": 1,
+        "UV_OK": 1,
+        "BASE_PERMIT": 1,
+        "NRST": 1,
+        "HOT_REF": 2,
+        "TEMP_RESET_N": 2,
+        "Q3_B": 1,
+        "CHG_N": 2,
+        "FAN_PWM": 1,
+        "BAT": 2,
+        "PGOOD_N": 1,
+        "ITERM": 1
+      }
+    },
+    {
+      "run_id": "7f08efb5-4d25-4198-ad59-905e07f1bc34",
+      "normalized_missing_connections": 47,
+      "fragmented_pours": 2,
+      "via_in_pad": 0,
+      "other_drc_errors": 0,
+      "raw_unconnected_findings": 49,
+      "raw_missing_by_net": {
+        "AON_2V8": 1,
+        "GND": 1,
+        "USB_LIMITED": 6,
+        "TEMP_SENSE": 1,
+        "RUN_Q": 1,
+        "BOOST_OUT": 1,
+        "SYS": 6,
+        "TEMP_OK": 2,
+        "SENSE_EN": 2,
+        "RUN_2V8": 1,
+        "TEMP_2V8": 1,
+        "COLD_REF": 2,
+        "RUN_CLEAR_N": 1,
+        "UV_OK": 1,
+        "USB_ABSENT": 1,
+        "NRST": 1,
+        "HOT_REF": 1,
+        "TEMP_RESET_N": 2,
+        "FG": 2,
+        "BOOST_FAULT_N": 3,
+        "Q3_B": 2,
+        "RAW_VBUS": 1,
+        "CHG_N": 2,
+        "FAN_PWM": 1,
+        "BAT": 2,
+        "PGOOD_N": 2,
+        "BQ_ILIM": 1,
+        "ITERM": 1
+      }
+    }
+  ],
+  "electrical_identity_and_main_tsx_unchanged": true,
+  "process_floors_unchanged": {
+    "trace_mm": 0.2,
+    "clearance_mm": 0.15,
+    "copper_edge_mm": 0.3
+  },
+  "nominal_low_current_signal_refinement": {
+    "source": "default",
+    "nets": [
+      "COLD_REF",
+      "HOT_REF",
+      "TEMP_SENSE",
+      "TS_NORMAL",
+      "Q2_B",
+      "Q3_B",
+      "UV_OK"
+    ],
+    "width_mm": 0.25,
+    "rationale": "Same0.25mm small-signal nominal used by CPU nets; source10k/15k reference/base/bias resistor values and CMOS supervisor role support low currents. Power widths and manufacturing floors unchanged. Not a release."
+  },
+  "guide_screen": {
+    "component_count": 111,
+    "intersections": [],
+    "method": "Current compiled rotated courtyard/body bounds checked against exact restored-shell end-guide bands;0.4mm diagnostic extrusions against CAD26cc44d. Full component heights/harness insertion remain unverified."
+  },
+  "STEP_export_performed": false,
+  "fabrication_release_generated": false,
+  "visual_review": {
+    "run_id": "7f08efb5-4d25-4198-ad59-905e07f1bc34",
+    "views": [
+      "F.Cu/F.SilkS top",
+      "B.Cu/B.SilkS bottom",
+      "In1.Cu",
+      "In2.Cu",
+      "In3.Cu",
+      "In4.Cu",
+      "schematic"
+    ],
+    "images": [
+      ".work/cache/visual-observations/pcb/6796a6b3-3b68-44e6-bdab-3ba0b1460ced/top.png",
+      ".work/cache/visual-observations/pcb/50f4de7c-fcda-4751-b49e-d63e8223feed/bottom.png",
+      ".work/cache/visual-observations/pcb/a6f9e4fb-420a-476a-b98c-bde497e7eb80/top.png",
+      ".work/cache/visual-observations/pcb/e6e371d6-3295-4380-909e-ba326cc55e86/top.png",
+      ".work/cache/visual-observations/pcb/d1f8e594-6e81-4858-a252-e3ade8e1b34d/top.png",
+      ".work/cache/visual-observations/pcb/ed158dd3-9f96-4c74-a93a-964c7579d9e1/top.png",
+      ".work/pcb/pup_control/previews/schematic.png"
+    ],
+    "finding": "Dense outer pin escapes; broad In1/In4 ground with routing channels, sparse In2/In3 routing. U1 BAT neck is continuous; appearance is not connectivity acceptance. Schematic viewed for unchanged topology; no new electrical signoff."
+  },
+  "retained_source_decision": "Candidate6 source restored after later C9/R20 relocations and extra TS/ISET/SENSE escapes gave no stable improvement; final source adds measured off-paste R29 GND annulus bridge. Candidate6 transient39 missing count could not be reproduced and is not current acceptance.",
+  "implementation_limit": {
+    "non_ground_via_trial": {
+      "run_id": "fc7ce063-00dd-4a37-8622-682d257025a5",
+      "net": "COLD_REF",
+      "result": "Rejected: stitching-via entry must connect to a network classified as ground. Trial removed; no ground reclassification."
+    },
+    "source_signal_trace_overrides": "Existing runtime rejects source copper-trace overrides. No bypass or output editing performed. Cannot lock individual signal via waypoints using the supported source controls.",
+    "repeated_rerouting": "12 completed checks show changing residual connectivity; rerouting connected signals can sever other local copper. Runtime completed normally; connectivity validation remains failed."
+  },
+  "evidence_limits": {
+    "supplier_part_lookup": "2026-11-07: live TLV7042DGKR/C2760466 and STM32C011F4U6TR/C5456188 lookup hit supplier bot check; no identity or package substituted.",
+    "TI_official": "https://www.ti.com/lit/gpn/TLV7042 PDF fetch failed net::ERR_CONNECTION_CLOSED. Search metadata does not verify a replacement land pattern.",
+    "ST_official": "Official product page timed out. No new official pad geometry verified.",
+    "decision": "Existing footprints retained. No claim that present footprints are incorrect or oversized."
+  },
+  "current_board": {
+    "width_mm": 36,
+    "height_mm": 16,
+    "thickness_mm": 1.6,
+    "copper_layers": 6,
+    "footprints": 111,
+    "actual_vias": [
+      {
+        "diameter_mm": 0.35,
+        "drill_mm": 0.2,
+        "count": 74
+      },
+      {
+        "diameter_mm": 0.5,
+        "drill_mm": 0.3,
+        "count": 3
+      },
+      {
+        "diameter_mm": 0.6,
+        "drill_mm": 0.3,
+        "count": 18
+      }
+    ]
+  },
+  "current_connectivity_interpretation": {
+    "CE_and_TS_raw_missing_findings": 0,
+    "U1_BAT_area": {
+      "filled_share": 0.981,
+      "pieces": 1,
+      "crossing_nets": []
+    },
+    "whole_BAT_raw_missing_findings": 2,
+    "GND_raw_missing_findings": 1,
+    "normalized_fragmented_zone_nets": [
+      "SYS",
+      "BQ_ILIM"
+    ],
+    "warning": "Other local area splitting can be visible in copper analysis without being a separately normalized fragmented-zone blocker. BOOST_OUT has one missing trunk connection despite a continuous local area.",
+    "acceptance": "blocked"
+  },
+  "remaining_process_and_assembly_limits": [
+    "Full actual-height populated board and harness insertion unverified",
+    "111 rotated courtyard/body bounds checked only with0.4mm diagnostic extrusions; no guide intersections",
+    "Small power-via current/thermal capacity, near-paste return bridge manufacturability and process cost unverified",
+    "Existing C10 decoupling distance needs electrical review",
+    "Current R20 bottom land and C9 return escape remain constrained; their trial relocations were not retained"
+  ]
+}

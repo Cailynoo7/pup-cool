@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-26",
+  "design": "pup_control",
+  "result": "same_position_R8_10k_shutdown_margin_improvement_implemented_transients_not_qualified",
+  "accepted_for_fabrication": false,
+  "baseline_run_id": "2be4ae7d-bf57-4de9-aab6-5febf4ade003",
+  "final_run_id": "960f6e4d-4913-45a7-9b62-b4013e31b554",
+  "scope": "R8value/supplier reassignment only; noSTEP/release, no layout/copper/pinattribute changes.",
+  "device_evidence": [
+    {
+      "ref": "U7",
+      "mpn": "SN74LVC1G74DCTR",
+      "path": "references/suppliers/c840104/c840104-datasheet.pdf",
+      "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a",
+      "physical_pages": [
+        7,
+        10
+      ],
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf"
+    },
+    {
+      "ref": "U11",
+      "mpn": "TPS2553DBVR-1",
+      "path": "references/suppliers/c111738/c111738-datasheet.pdf",
+      "sha256": "88e453700cea2b263cdb5b44fce1e883e0f6d3b975457f879ac1423eeea42071",
+      "physical_pages": [
+        7
+      ],
+      "url": "https://www.ti.com/lit/ds/symlink/tps2553-1.pdf"
+    },
+    {
+      "ref": "U2",
+      "mpn": "TPS61023DRLR",
+      "path": "references/suppliers/c919459/c919459-datasheet.pdf",
+      "sha256": "3584f283b8c8ce7f495b9c969083fcc9fd37f3f0f7c041d022994d2d86f59f6b",
+      "physical_pages": [
+        3,
+        5
+      ],
+      "url": "https://www.ti.com/lit/ds/symlink/tps61023.pdf"
+    },
+    {
+      "ref": "R8",
+      "mpn": "0402WGF1002TCE",
+      "path": "references/suppliers/c25744/c25744-datasheet.pdf",
+      "sha256": "11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef",
+      "physical_pages": [
+        4,
+        5,
+        6
+      ],
+      "url": "https://item.szlcsc.com/26487.html"
+    }
+  ],
+  "candidate_screen": [
+    {
+      "value_ohm": 100000,
+      "decision": "reject_keep_existing",
+      "conditional_voltage_V": 1.071105,
+      "reason": "Already fails known leakage screen against0.35V; no copper change but insufficient offmargin."
+    },
+    {
+      "value_ohm": 33000,
+      "decision": "reject_intermediate",
+      "conditional_voltage_V": 0.35346465,
+      "reason": "Conditional0.3535V still above0.35V before U2/PCB unknownleakage; existing33kBOMpart is0603, incompatible with retainedR8package."
+    },
+    {
+      "value_ohm": 10000,
+      "decision": "selected_implemented",
+      "mpn": "0402WGF1002TCE",
+      "lcsc": "C25744",
+      "package": "0402",
+      "reason": "Existing exactBasicBOMpart with matching actualpads;10x stronger sink conductance and0.2429V conditional lowmargin; modest runningcurrent; no newdevice or topology."
+    },
+    {
+      "value_ohm": 4700,
+      "decision": "not_selected_no_procurement_claim",
+      "reason": "Lower impedance offers more leakage headroom but doubles run pull-down current relative10k, needs a newly selected supplier row and still cannot certify unspecified U2/partialpower behavior; not needed for the known budget. No exactMPN assumed."
+    }
+  ],
+  "off_state_budget": {
+    "temperature_screen_C": [
+      -40,
+      125
+    ],
+    "reference_C": 25,
+    "initial_tolerance_fraction": 0.01,
+    "TCR_ppm_per_C": 100,
+    "interpretation": "Engineering resistor screen at100C maximum excursion from25C; not a product ambient rating or aging/solder/lifetime guarantee. Leakage corners have their own datasheet test conditions.",
+    "resistance_min_ohm": 9801.0,
+    "resistance_max_ohm": 10201.0,
+    "known_conditional_leakage_budget_uA": 10.5,
+    "known_budget_conditions": [
+      "U7Ioff +/-10uA atVCC0 andVI/VO5.5V, not an I-Vcurve or guarantee for0<VCC<1.65V.",
+      "U11IEN +/-0.5uA atVEN0/6.5V; conservative sum for screening, not a full-ramp current bound.",
+      "U2 ENleakage maximum not specified in reviewed table; PCB contamination/leakage and transient charge injection not bounded."
+    ],
+    "old_100k_known_budget_voltage_V": 1.071105,
+    "new_10k_known_budget_voltage_V": 0.1071105,
+    "U2_falling_low_threshold_min_V": 0.35,
+    "U2_threshold_conditions": "VIN>1.8V orVOUT>2.2V",
+    "conditional_low_margin_V": 0.24288949999999998,
+    "maximum_total_source_current_at_0_35V_uA": 34.31036172924223,
+    "remaining_unallocated_source_current_budget_uA": 23.81036172924223,
+    "qualification": "Known-budget improvement only; unallocated23.81uA is a ceiling to verify, not assumed evidence. No guarantee claimed for every power ramp or fault."
+  },
+  "running_state_screen": {
+    "rail_nominal_V": 2.8,
+    "old_pull_current_uA": 28,
+    "new_pull_current_uA": 280,
+    "added_nominal_current_uA": 252,
+    "power_nominal_mW": 0.784,
+    "additional_screen_voltage_V": 3.0,
+    "screen_current_max_uA": 306.09121518212424,
+    "screen_power_max_mW": 0.9182736455463728,
+    "resistor_rating_mW_at_70C": 62.5,
+    "resistor_derated_rating_mW_at_125C": 22.058823529411764,
+    "U7_drive_screen": "U7table providesVOH>=1.9V atVCC2.3V,IOH-8mA; intended2.8Vrun rail and <=0.307mA resistor load are comfortably below that drive-test current. This is an engineering drive screen, not a newdatasheetguarantee for arbitraryrail ramps. ENhigh needs1.2V(U2),1.1V(U11).",
+    "standby_note": "Resistor adds no ideal pullcurrent whenRUN_Q=0. Do not claim totaldevice20uA standby or completeoffmargin; offleakage and partialsupply still unqualified."
+  },
+  "implemented": {
+    "ref": "R8",
+    "from": {
+      "resistance_ohm": 100000,
+      "mpn": "0402WGF1003TCE",
+      "lcsc": "C25741",
+      "bom": "r_100k"
+    },
+    "to": {
+      "resistance_ohm": 10000,
+      "mpn": "0402WGF1002TCE",
+      "lcsc": "C25744",
+      "bom": "r_10k",
+      "tolerance_percent": 1,
+      "package": "0402"
+    },
+    "endpoints": [
+      "U7-5 RUN_Q",
+      "R8-1 RUN_Q",
+      "R8-2 GND",
+      "U2-2 EN",
+      "U11-3 EN"
+    ],
+    "actual_geometry": {
+      "bboxMm": {
+        "heightMm": 1.9813,
+        "widthMm": 1.09
+      },
+      "minDifferentNetPadGapMm": 0.3,
+      "minGapPads": [
+        "1",
+        "2"
+      ],
+      "orientationDeg": 90,
+      "padCount": 2,
+      "pads": [
+        {
+          "drillMm": 0,
+          "heightMm": 0.5657,
+          "net": "RUN_Q",
+          "number": "1",
+          "widthMm": 0.54,
+          "xMm": 105.45,
+          "yMm": 105.4328
+        },
+        {
+          "drillMm": 0,
+          "heightMm": 0.5657,
+          "net": "GND",
+          "number": "2",
+          "widthMm": 0.54,
+          "xMm": 105.45,
+          "yMm": 104.5672
+        }
+      ],
+      "ref": "R8",
+      "side": "top",
+      "xMm": 105.45,
+      "yMm": 105
+    },
+    "no_added_devices": true,
+    "bom_quantities": {
+      "r_10k": 14,
+      "r_100k": 14
+    }
+  },
+  "preservation": {
+    "all_prior_copper_retained": true,
+    "track_count": 822,
+    "via_count": 154,
+    "comparison": "Multiset of net/layer/trackwidth/endpoints andviax/y/diameter/drill at1e-6mm; no removed or added copper.",
+    "previous_charger_boost_ground_bridges_and_parallel_vias_retained": true,
+    "all_component_actual_pad_geometry_unchanged": true,
+    "fixed_interfaces": 15,
+    "layout_and_outline_unchanged": true,
+    "pin_properties_unchanged": true,
+    "terminal_nets_unchanged": true,
+    "all_copper_pours_areas_stitching_vias_traces_and_rules_declarations_unchanged": true,
+    "config_delta": "Only R8 BOMbinding moves fromr_100k tor_10k; no routing/manufacturingrule change.",
+    "CAD_assembly_firmware_and_existing_manufacturing_unchanged": true,
+    "requirements_digest_unchanged": "f7e57a1b8a1bf7f58d46e89f90549b69dc159fb42b0d01276ca215e14e94056e",
+    "other_BOM_identities_and_quantities_unchanged": true,
+    "source_sha256": {
+      "design/pup_control/source/main.tsx": "40c99ad2aa01c4befd683b13d857e38bd17b8175fea5102a6bed5537c7aedead",
+      "design/pup_control/source/layout.ts": "77edb2a8d47c5d627b8002dd28d3776079db2a88d04e6689aebe626218f9d0b9",
+      "design/pup_control/source/circuit-data.json": "81d8e80f49a8235ad52d243b6d6d526003213189f1bcb28447874e142ff28678",
+      "design/pup_control/source/electrical-pins.json": "a841407cff3c39c61dfac5f0ea16bde6edd2974886ce85cb606959230439d342",
+      "design/pup_control/source/pcb.config.json": "8061482e79c8da05039b49e210fbee94e006a92737d2e70f596b2a0f55597370"
+    },
+    "actual_copper_dump_sha256": "37457b49b3582ab89bc11348b23d2c5f3d9fdee0d2585b8d154e1fed15f5bffe"
+  },
+  "validation": {
+    "check_status": "blocked",
+    "final_open_connections": 0,
+    "explicit_pour_fragmentation_diagnostics": 0,
+    "geometric_drc": {
+      "errors": 0,
+      "warnings": 16
+    },
+    "native_non_part_pin_erc": {
+      "exitCode": 5,
+      "errorCount": 0,
+      "warningCount": 5,
+      "exclusionCount": 0
+    },
+    "remaining_part_pin_conflicts": 8,
+    "intermediate_router": {
+      "startedUnroutedCount": 17,
+      "durationSeconds": 1.31,
+      "finalScore": 982.54,
+      "passCount": 2,
+      "finalUnroutedCount": 17,
+      "peakHeapMb": 235.74
+    },
+    "errors": [
+      {
+        "code": "freerouting_unrouted_items",
+        "message": "Freerouting summary: started unrouted=17, final unrouted=17, 1.31s, 2 pass(es), score 982.54"
+      },
+      {
+        "code": "freerouting_unrouted_nets",
+        "message": "Incomplete nets (0 unrouted, 2 partial): BAT (partial, fine_pitch), BOOST_IN (partial, fine_pitch)."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U1-2 (BAT_1) and J2-1 (BAT) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U1-3 (BAT_2) and J2-1 (BAT) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U15-5 (S2) and J2-2 (GND) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U15-6 (D2) and J2-2 (GND) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U15-12 (S4) and J2-2 (GND) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U15-11 (D4) and J2-2 (GND) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U15-9 (S3) and J2-2 (GND) are two outputs wired to the same net."
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "message": "U15-8 (D3) and J2-2 (GND) are two outputs wired to the same net."
+      }
+    ],
+    "interpretation": "No new errors/warnings; existing8pinmodelconflicts and17intermediateitems contradict final0opens. Do not change truepinattributes or waive diagnostics; no fabrication qualification."
+  },
+  "board_measurement": {
+    "copperLayerCount": 6,
+    "finishedThicknessMm": 1.6,
+    "footprintCount": 108,
+    "heightMm": 16,
+    "outlineMeasurement": "edge-cuts-centerline",
+    "renderBounds": {
+      "heightMm": 16.1,
+      "widthMm": 36.1
+    },
+    "widthMm": 36
+  },
+  "visual_review": {
+    "image": ".work/cache/visual-observations/pcb/47fd0c0d-0c41-40cf-b908-df8a6c8b4c30/top.png",
+    "source_sha256": "770418a159ec2668e7eee89345adcef23c10fb1fe5d60f836ee4aaab47c10876",
+    "observation": "Focused routedtop R8/U7view inspected; unchangedR8pads andlocalrouting. Numeric geometry/copperaudit, rather than imagealone, proves retention."
+  },
+  "remaining_work": [
+    "Close U2ENleakage andoffvoltage by vendor evidence or controlledmeasurement; include slow RUN_2V8ramp/partialpower andtemperature.",
+    "With noCLK, sweepUV,USB,MCUreset andfaultrelease; observeRUN_Q atU2/U11EN andrailvoltages,check no unintendedrun.",
+    "Legacyfirmware still contains3speed/PWMflow; convert separately tosinglefullspeed andimplement actualCLK/qualification/stopguards.",
+    "Actualfanstartuppeak/overload andchargeTSramp tests from priorreview remain."
+  ],
+  "not_performed": [
+    "STEP or fabricationrelease/export",
+    "Firmware/CAD/layout changes",
+    "Physicalwaveform or leakage measurement",
+    "Git commit"
+  ]
+}

@@ -1,0 +1,815 @@
+{
+  "source_run_id": "6fe8e989-ea47-4aef-adb2-4f8631ffbfcf",
+  "case_count": 8,
+  "cases": [
+    {
+      "pair": [
+        "U1-2",
+        "J2-1"
+      ],
+      "net": "BAT",
+      "source_pin_attributes": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "source_peer_attributes": {
+        "mustBeConnected": true,
+        "providesPower": true,
+        "isPassive": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "compiled_pin": {
+        "type": "source_port",
+        "source_port_id": "source_port_1",
+        "name": "BAT_1",
+        "pin_number": 2,
+        "port_hints": [
+          "BAT_1",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_0",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+      },
+      "compiled_peer": {
+        "type": "source_port",
+        "source_port_id": "source_port_285",
+        "name": "BAT",
+        "pin_number": 1,
+        "port_hints": [
+          "BAT",
+          "pin1",
+          "1"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_power": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+      },
+      "native_warning": {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U1 Pin 2 [BAT_1, Bidirectional, Line]",
+            "pos": {
+              "x": 2.5527,
+              "y": 2.5781
+            },
+            "uuid": "e8e9ae0a-dd33-45ae-ab4d-378817fa2e37"
+          },
+          {
+            "description": "Symbol J2 Pin 1 [BAT, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.1976
+            },
+            "uuid": "a96f68e8-72a7-4e56-8be2-4d743093bf9d"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      "app_error": {
+        "stage": "kicad-erc",
+        "code": "kicad_erc_pin_to_pin",
+        "severity": "error",
+        "tier": "gate",
+        "file": "reports/kicad-erc.json",
+        "componentRef": "U1",
+        "nextAction": "In source/main.tsx take one of U1-2 (BAT_1) and J2-1 (BAT) off that net; two outputs driving one net fight each other.",
+        "details": {
+          "pins": [
+            "U1-2 (BAT_1)",
+            "J2-1 (BAT)"
+          ]
+        },
+        "source": {
+          "path": "reports/kicad-erc.json",
+          "componentRef": "U1"
+        },
+        "message": "U1-2 (BAT_1) and J2-1 (BAT) are two outputs wired to the same net.",
+        "fix": "In source/main.tsx take one of U1-2 (BAT_1) and J2-1 (BAT) off that net; two outputs driving one net fight each other."
+      }
+    },
+    {
+      "pair": [
+        "U1-3",
+        "J2-1"
+      ],
+      "net": "BAT",
+      "source_pin_attributes": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "source_peer_attributes": {
+        "mustBeConnected": true,
+        "providesPower": true,
+        "isPassive": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "compiled_pin": {
+        "type": "source_port",
+        "source_port_id": "source_port_2",
+        "name": "BAT_2",
+        "pin_number": 3,
+        "port_hints": [
+          "BAT_2",
+          "pin3",
+          "3"
+        ],
+        "source_component_id": "source_component_0",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+      },
+      "compiled_peer": {
+        "type": "source_port",
+        "source_port_id": "source_port_285",
+        "name": "BAT",
+        "pin_number": 1,
+        "port_hints": [
+          "BAT",
+          "pin1",
+          "1"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_power": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+      },
+      "native_warning": {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U1 Pin 3 [BAT_2, Bidirectional, Line]",
+            "pos": {
+              "x": 2.5527,
+              "y": 2.6162
+            },
+            "uuid": "15ebccfc-a696-43ab-b1f7-cdad3e81a8d8"
+          },
+          {
+            "description": "Symbol J2 Pin 1 [BAT, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.1976
+            },
+            "uuid": "a96f68e8-72a7-4e56-8be2-4d743093bf9d"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      "app_error": {
+        "stage": "kicad-erc",
+        "code": "kicad_erc_pin_to_pin",
+        "severity": "error",
+        "tier": "gate",
+        "file": "reports/kicad-erc.json",
+        "componentRef": "U1",
+        "nextAction": "In source/main.tsx take one of U1-3 (BAT_2) and J2-1 (BAT) off that net; two outputs driving one net fight each other.",
+        "details": {
+          "pins": [
+            "U1-3 (BAT_2)",
+            "J2-1 (BAT)"
+          ]
+        },
+        "source": {
+          "path": "reports/kicad-erc.json",
+          "componentRef": "U1"
+        },
+        "message": "U1-3 (BAT_2) and J2-1 (BAT) are two outputs wired to the same net.",
+        "fix": "In source/main.tsx take one of U1-3 (BAT_2) and J2-1 (BAT) off that net; two outputs driving one net fight each other."
+      }
+    },
+    {
+      "pair": [
+        "U15-5",
+        "J2-2"
+      ],
+      "net": "GND",
+      "source_pin_attributes": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "source_peer_attributes": {
+        "mustBeConnected": true,
+        "providesGround": true,
+        "isPassive": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "compiled_pin": {
+        "type": "source_port",
+        "source_port_id": "source_port_109",
+        "name": "S2",
+        "pin_number": 5,
+        "port_hints": [
+          "S2",
+          "pin5",
+          "5"
+        ],
+        "source_component_id": "source_component_14",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "compiled_peer": {
+        "type": "source_port",
+        "source_port_id": "source_port_286",
+        "name": "GND",
+        "pin_number": 2,
+        "port_hints": [
+          "GND",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_ground": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "native_warning": {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U15 Pin 5 [S2, Bidirectional, Line]",
+            "pos": {
+              "x": 9.5631,
+              "y": 3.0226
+            },
+            "uuid": "73af0e19-0360-4085-80f3-a4d3f5e65a8a"
+          },
+          {
+            "description": "Symbol J2 Pin 2 [GND, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.223
+            },
+            "uuid": "7cbe0e93-9f4a-43bc-ab6e-e63db94e07c7"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      "app_error": {
+        "stage": "kicad-erc",
+        "code": "kicad_erc_pin_to_pin",
+        "severity": "error",
+        "tier": "gate",
+        "file": "reports/kicad-erc.json",
+        "componentRef": "U15",
+        "nextAction": "In source/main.tsx take one of U15-5 (S2) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+        "details": {
+          "pins": [
+            "U15-5 (S2)",
+            "J2-2 (GND)"
+          ]
+        },
+        "source": {
+          "path": "reports/kicad-erc.json",
+          "componentRef": "U15"
+        },
+        "message": "U15-5 (S2) and J2-2 (GND) are two outputs wired to the same net.",
+        "fix": "In source/main.tsx take one of U15-5 (S2) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+      }
+    },
+    {
+      "pair": [
+        "U15-6",
+        "J2-2"
+      ],
+      "net": "GND",
+      "source_pin_attributes": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "source_peer_attributes": {
+        "mustBeConnected": true,
+        "providesGround": true,
+        "isPassive": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "compiled_pin": {
+        "type": "source_port",
+        "source_port_id": "source_port_110",
+        "name": "D2",
+        "pin_number": 6,
+        "port_hints": [
+          "D2",
+          "pin6",
+          "6"
+        ],
+        "source_component_id": "source_component_14",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "compiled_peer": {
+        "type": "source_port",
+        "source_port_id": "source_port_286",
+        "name": "GND",
+        "pin_number": 2,
+        "port_hints": [
+          "GND",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_ground": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "native_warning": {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U15 Pin 6 [D2, Bidirectional, Line]",
+            "pos": {
+              "x": 9.5631,
+              "y": 3.0607
+            },
+            "uuid": "dc134d48-ccbf-4333-91fa-28e98dcb10ee"
+          },
+          {
+            "description": "Symbol J2 Pin 2 [GND, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.223
+            },
+            "uuid": "7cbe0e93-9f4a-43bc-ab6e-e63db94e07c7"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      "app_error": {
+        "stage": "kicad-erc",
+        "code": "kicad_erc_pin_to_pin",
+        "severity": "error",
+        "tier": "gate",
+        "file": "reports/kicad-erc.json",
+        "componentRef": "U15",
+        "nextAction": "In source/main.tsx take one of U15-6 (D2) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+        "details": {
+          "pins": [
+            "U15-6 (D2)",
+            "J2-2 (GND)"
+          ]
+        },
+        "source": {
+          "path": "reports/kicad-erc.json",
+          "componentRef": "U15"
+        },
+        "message": "U15-6 (D2) and J2-2 (GND) are two outputs wired to the same net.",
+        "fix": "In source/main.tsx take one of U15-6 (D2) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+      }
+    },
+    {
+      "pair": [
+        "U15-8",
+        "J2-2"
+      ],
+      "net": "GND",
+      "source_pin_attributes": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "source_peer_attributes": {
+        "mustBeConnected": true,
+        "providesGround": true,
+        "isPassive": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "compiled_pin": {
+        "type": "source_port",
+        "source_port_id": "source_port_112",
+        "name": "D3",
+        "pin_number": 8,
+        "port_hints": [
+          "D3",
+          "pin8",
+          "8"
+        ],
+        "source_component_id": "source_component_14",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "compiled_peer": {
+        "type": "source_port",
+        "source_port_id": "source_port_286",
+        "name": "GND",
+        "pin_number": 2,
+        "port_hints": [
+          "GND",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_ground": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "native_warning": {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U15 Pin 8 [D3, Bidirectional, Line]",
+            "pos": {
+              "x": 9.8806,
+              "y": 3.0861
+            },
+            "uuid": "dfbc918e-771d-4503-91eb-66c50bf38709"
+          },
+          {
+            "description": "Symbol J2 Pin 2 [GND, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.223
+            },
+            "uuid": "7cbe0e93-9f4a-43bc-ab6e-e63db94e07c7"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      "app_error": {
+        "stage": "kicad-erc",
+        "code": "kicad_erc_pin_to_pin",
+        "severity": "error",
+        "tier": "gate",
+        "file": "reports/kicad-erc.json",
+        "componentRef": "U15",
+        "nextAction": "In source/main.tsx take one of U15-8 (D3) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+        "details": {
+          "pins": [
+            "U15-8 (D3)",
+            "J2-2 (GND)"
+          ]
+        },
+        "source": {
+          "path": "reports/kicad-erc.json",
+          "componentRef": "U15"
+        },
+        "message": "U15-8 (D3) and J2-2 (GND) are two outputs wired to the same net.",
+        "fix": "In source/main.tsx take one of U15-8 (D3) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+      }
+    },
+    {
+      "pair": [
+        "U15-9",
+        "J2-2"
+      ],
+      "net": "GND",
+      "source_pin_attributes": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "source_peer_attributes": {
+        "mustBeConnected": true,
+        "providesGround": true,
+        "isPassive": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "compiled_pin": {
+        "type": "source_port",
+        "source_port_id": "source_port_113",
+        "name": "S3",
+        "pin_number": 9,
+        "port_hints": [
+          "S3",
+          "pin9",
+          "9"
+        ],
+        "source_component_id": "source_component_14",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "compiled_peer": {
+        "type": "source_port",
+        "source_port_id": "source_port_286",
+        "name": "GND",
+        "pin_number": 2,
+        "port_hints": [
+          "GND",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_ground": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "native_warning": {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U15 Pin 9 [S3, Bidirectional, Line]",
+            "pos": {
+              "x": 9.8806,
+              "y": 3.0607
+            },
+            "uuid": "c99ec5f5-1393-4f79-86aa-123111237063"
+          },
+          {
+            "description": "Symbol J2 Pin 2 [GND, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.223
+            },
+            "uuid": "7cbe0e93-9f4a-43bc-ab6e-e63db94e07c7"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      "app_error": {
+        "stage": "kicad-erc",
+        "code": "kicad_erc_pin_to_pin",
+        "severity": "error",
+        "tier": "gate",
+        "file": "reports/kicad-erc.json",
+        "componentRef": "U15",
+        "nextAction": "In source/main.tsx take one of U15-9 (S3) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+        "details": {
+          "pins": [
+            "U15-9 (S3)",
+            "J2-2 (GND)"
+          ]
+        },
+        "source": {
+          "path": "reports/kicad-erc.json",
+          "componentRef": "U15"
+        },
+        "message": "U15-9 (S3) and J2-2 (GND) are two outputs wired to the same net.",
+        "fix": "In source/main.tsx take one of U15-9 (S3) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+      }
+    },
+    {
+      "pair": [
+        "U15-11",
+        "J2-2"
+      ],
+      "net": "GND",
+      "source_pin_attributes": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "source_peer_attributes": {
+        "mustBeConnected": true,
+        "providesGround": true,
+        "isPassive": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "compiled_pin": {
+        "type": "source_port",
+        "source_port_id": "source_port_115",
+        "name": "D4",
+        "pin_number": 11,
+        "port_hints": [
+          "D4",
+          "pin11",
+          "11"
+        ],
+        "source_component_id": "source_component_14",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "compiled_peer": {
+        "type": "source_port",
+        "source_port_id": "source_port_286",
+        "name": "GND",
+        "pin_number": 2,
+        "port_hints": [
+          "GND",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_ground": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "native_warning": {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U15 Pin 11 [D4, Bidirectional, Line]",
+            "pos": {
+              "x": 9.8806,
+              "y": 2.9972
+            },
+            "uuid": "074d752d-ebe5-49c8-8d06-16096a399d80"
+          },
+          {
+            "description": "Symbol J2 Pin 2 [GND, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.223
+            },
+            "uuid": "7cbe0e93-9f4a-43bc-ab6e-e63db94e07c7"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      "app_error": {
+        "stage": "kicad-erc",
+        "code": "kicad_erc_pin_to_pin",
+        "severity": "error",
+        "tier": "gate",
+        "file": "reports/kicad-erc.json",
+        "componentRef": "U15",
+        "nextAction": "In source/main.tsx take one of U15-11 (D4) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+        "details": {
+          "pins": [
+            "U15-11 (D4)",
+            "J2-2 (GND)"
+          ]
+        },
+        "source": {
+          "path": "reports/kicad-erc.json",
+          "componentRef": "U15"
+        },
+        "message": "U15-11 (D4) and J2-2 (GND) are two outputs wired to the same net.",
+        "fix": "In source/main.tsx take one of U15-11 (D4) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+      }
+    },
+    {
+      "pair": [
+        "U15-12",
+        "J2-2"
+      ],
+      "net": "GND",
+      "source_pin_attributes": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "source_peer_attributes": {
+        "mustBeConnected": true,
+        "providesGround": true,
+        "isPassive": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "compiled_pin": {
+        "type": "source_port",
+        "source_port_id": "source_port_116",
+        "name": "S4",
+        "pin_number": 12,
+        "port_hints": [
+          "S4",
+          "pin12",
+          "12"
+        ],
+        "source_component_id": "source_component_14",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "compiled_peer": {
+        "type": "source_port",
+        "source_port_id": "source_port_286",
+        "name": "GND",
+        "pin_number": 2,
+        "port_hints": [
+          "GND",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_ground": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "native_warning": {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U15 Pin 12 [S4, Bidirectional, Line]",
+            "pos": {
+              "x": 9.8806,
+              "y": 2.9718
+            },
+            "uuid": "bf974398-0299-494f-a154-098c00ca1603"
+          },
+          {
+            "description": "Symbol J2 Pin 2 [GND, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.223
+            },
+            "uuid": "7cbe0e93-9f4a-43bc-ab6e-e63db94e07c7"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      "app_error": {
+        "stage": "kicad-erc",
+        "code": "kicad_erc_pin_to_pin",
+        "severity": "error",
+        "tier": "gate",
+        "file": "reports/kicad-erc.json",
+        "componentRef": "U15",
+        "nextAction": "In source/main.tsx take one of U15-12 (S4) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+        "details": {
+          "pins": [
+            "U15-12 (S4)",
+            "J2-2 (GND)"
+          ]
+        },
+        "source": {
+          "path": "reports/kicad-erc.json",
+          "componentRef": "U15"
+        },
+        "message": "U15-12 (S4) and J2-2 (GND) are two outputs wired to the same net.",
+        "fix": "In source/main.tsx take one of U15-12 (S4) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+      }
+    }
+  ],
+  "not_a_new_design": "Extracted evidence fixture; no changes to component roles, nets, or checks."
+}

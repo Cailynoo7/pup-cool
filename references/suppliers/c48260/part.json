@@ -1,0 +1,89 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:17:49.638Z",
+  "lcsc_code": "C48260",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPD1E10B06DPYR",
+  "description": "14VC Clamp 6A@8/20us Ipp ESD DIODE X1-SON-2(0.6x1)",
+  "category": "静电和浪涌保护(TVS/ESD)",
+  "package": "X1-SON-2(0.6x1)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Clamping Voltage": "14V",
+    "Operating Temperature": "-40°C~+125°C",
+    "Peak Pulse Current (Ipp)": "6A@8/20us",
+    "Peak Pulse Power Dissipation (Ppp)": "90W@8/20us",
+    "Number of Channels": "Single-channel",
+    "Voltage - Breakdown": "6V",
+    "type": "ESD",
+    "Reverse Leakage Current (Ir)": "100nA",
+    "Polarity": "Bidirectional",
+    "Reverse Stand-Off Voltage (Vrwm)": "5.5V"
+  },
+  "lcsc_stock": 14735,
+  "price_breaks": [
+    {
+      "quantity": 20,
+      "unitPrice": 0.32,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.2463,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 600,
+      "unitPrice": 0.2054,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.1808,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.1596,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 20000,
+      "unitPrice": 0.1481,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 20,
+      "unitPrice": 0.053,
+      "currency": "USD"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.0408,
+      "currency": "USD"
+    },
+    {
+      "quantity": 600,
+      "unitPrice": 0.034,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.03,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0265,
+      "currency": "USD"
+    },
+    {
+      "quantity": 20000,
+      "unitPrice": 0.0246,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/49267.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/338eb197fbc247888eaf2230887550ac.pdf?productCode=C48260",
+  "datasheet_file": null
+}

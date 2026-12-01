@@ -1,9 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 1,
-  "sourceHash": "5035c57c3b56d5b5bc90401fea0546b8bbf814d0e1b7018839a69bba00439d83",
   "units": "mm",
-  "coordinateFrame": "replicator-world-z-up",
+  "coordinateFrame": "makit-world-z-up",
   "targets": [
     {
       "id": "reference_mug",

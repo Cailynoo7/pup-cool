@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-27",
+  "scope": "read-only_SWD_capture_and_offline_CSV_summary",
+  "existing_file_hashes_unchanged": 513,
+  "formal_diagnostic_images_board_interfaces_CAD_unchanged": true,
+  "tests": [
+    {
+      "script": "test_adc_capture.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 0.090s\n\nOK\n"
+    },
+    {
+      "script": "test_adc_decode.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.000s\n\nOK\n"
+    }
+  ],
+  "transport": "simulated_only; no actual probe/target connection",
+  "commands_allowed": [
+    "-c port=SWD mode=HOTPLUG freq=50 [sn=...] --upload 0x08000000 2228 file",
+    "-c port=SWD mode=HOTPLUG freq=50 [sn=...] --upload 0x20000000 64 file"
+  ],
+  "physical_measurements_performed": false,
+  "new_files_sha256": {
+    "capture.py": "08dff1cf04d727f00f957c27a9b0d328421dfdf38412a0898cc6cb7f430460b3",
+    "summarize.py": "5c1c55e3171a191649f8552c55c801087658beb4b32b40a558357ef37cf01a59",
+    "auto-capture.md": "23b1168460fe85f33789a70b6fd48388efe8c5816907b408cf40917d3a376195",
+    "test_adc_capture.py": "a74f2eff435676e18f0975cb3ba6c8105f16c9cf54af04eb0d1c0558206d2e0a"
+  },
+  "not_performed": [
+    "flash",
+    "reset/halt/target writes",
+    "PCB changes/routing/release",
+    "STEP export",
+    "Git commit"
+  ]
+}

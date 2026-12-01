@@ -1,0 +1,100 @@
+{
+  "kind": "latch_candidate_and_separated_motion_review_not_complete_cover_removal_acceptance",
+  "date": "2026-12-01",
+  "baseline_revision": "78d7d2501012cbd9178a8dbefb33bc83b6654e35a7f299a86d8c2077eeca3ffc",
+  "current_revision": "2a87d2a5d6ff748f9b40c751dddf3f4d39533a85b3e086dfbc0b57f6d79443d9",
+  "observed_original_mechanism": {
+    "upper_tab_sweep_overlap_mm3": [
+      6.4823,
+      6.4172
+    ],
+    "upper_tab_sweep_depth_mm": 0.25,
+    "old_lower_hook_sweep_to_shell_gap_mm": 1.1237,
+    "meaning": "The old lower hook alone did not demonstrate retention; straight pull obstruction was primarily upper tabs, plus tail-root contact."
+  },
+  "candidate_internal_changes": {
+    "upper_tabs_lowered_mm": 0.4,
+    "freeform_side_flexing_detent": true,
+    "keeper_and_forward_exit_channel_added": true,
+    "beam_L_T_W_mm": [
+      10,
+      1,
+      5
+    ],
+    "hook_projection_mm": 0.5,
+    "keeper_side_gap_mm": 0.2,
+    "nominal_engagement_mm": 0.3,
+    "checked_tip_deflection_mm": 0.5,
+    "slot_and_keeper_2mm_outer_skin_guards_outside_mm3": [
+      0,
+      0
+    ]
+  },
+  "elastic_geometry_review": {
+    "model": "End-load cantilever displacement f^2(3-f)/2; no FEA or constitutive material model. Hook rigidly translated at tip displacement; actual rotation/deformation not solved.",
+    "deflection_samples_mm": "0..0.5, step0.05",
+    "latch_only_held_release_withdraw_mm": 32,
+    "withdraw_step_mm": 0.25,
+    "tessellation_mm": 0.02,
+    "vertex_weld_grid_mm": 1e-05,
+    "latch_only_mesh_overlap_with_shell_mm3": 0,
+    "linear_beam_strain_screen": 0.0075,
+    "pull_force_and_cycles_verified": false
+  },
+  "whole_cover_motion": {
+    "accepted": false,
+    "held_release_straight_pull_max_mesh_overlap_mm3_about": 0.5321,
+    "remaining_location": "tail-root underside/internal contact",
+    "exact_tail_overlap_mm3_by_pull_mm": {
+      "0": 0,
+      "0.25": 0.2595421273399906,
+      "0.5": 0.42234470822419035,
+      "1": 0.5349309592595993,
+      "2": 0.31563250450327796
+    },
+    "candidate_removed_material_distance_to_original_outer_face_mm": {
+      "pull0.25": 0.16080496519991788,
+      "pull1": 0.6708084659330799,
+      "pull2": 1.4355122955755857
+    },
+    "decision": "Do not trim tail-root collision material without a new wall/appearance solution; direct removal fails the existing2mm outer-wall protection target. Small-angle alternatives tested did not produce a complete clear path."
+  },
+  "static_clearance_mm": {
+    "cover_to_PCB": 0.2322,
+    "PCB_to_battery": 0.2549,
+    "cover_to_battery": 0.3,
+    "cover_to_USB_reference": 0.2,
+    "PCB_to_button_guide": 0.075
+  },
+  "physical_static_collision_check": {
+    "objects": 10,
+    "pairs": 45,
+    "interference": 0,
+    "historical_duplicate_board_and_switch_refs_excluded": true
+  },
+  "preservation": {
+    "existing_files_checked": 871,
+    "existing_files_changed": [
+      "design/pup_cup_recovery/README.md",
+      "design/pup_cup_recovery/source/design.json",
+      "design/pup_cup_recovery/source/parts/dog_shell/005-lower_back_service.py"
+    ],
+    "all_other_existing_files_unchanged": true,
+    "PCB_and_copper_native_sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+    "draft_STEP_sha256": "ae24b2750160af94b20f981a1ce52baeacdfa583df5732f76c4a0349af3dff3f",
+    "outer_form_and_part_placements_unchanged": true
+  },
+  "remaining": [
+    "Whole-cover tail-root exit geometry",
+    "Physical latch pull force, print-layer strength and fatigue",
+    "Actual cable/USB daughterboard and assembly tolerance"
+  ],
+  "not_performed": [
+    "tail-root trimming",
+    "PCB or copper edit",
+    "firmware work",
+    "STEP export",
+    "formal manufacturing release",
+    "Git commit"
+  ]
+}

@@ -1,0 +1,845 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "document_type": "unexecuted_first_article_acceptance_protocol",
+  "scope": "C5154897电池仓首样未通电试装、启动和温升；无PCB/CAD/固件改动、无STEP导出或正式制造放行",
+  "binding": {
+    "design_id": "pup_cup_recovery",
+    "cad_revision": "39a28d7aeb01cf7e4029bc8c653a9a3b766da318af87b2dfac556ed3ea6956cd",
+    "cad_state_hash": "dc825329dd7616880580b5ee7c3280a46afb6b4268c773ccc88d0fa35bc77c64",
+    "battery": "C5154897 / FLYOUNG FLY.602540.450 / FLY602540 600mAh",
+    "pack_max_mm": [
+      6.3,
+      26,
+      42.5
+    ],
+    "board_design": "pup_control",
+    "native_pcb_sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+    "draft_assembly_step_sha256": "ae24b2750160af94b20f981a1ce52baeacdfa583df5732f76c4a0349af3dff3f",
+    "formal_hex_sha256": "cbb13052b0aef5b4e3b41f877f0277daf55315940b4b87b9dae927fcc238ab17",
+    "adc_diagnostic_hex_sha256": "fa60f9ca3ab083531f1ca8011c03a97cfe54c45cd46384680ba4f52f11f49a91",
+    "formal_image_is_hardware_qualified": false
+  },
+  "basis_labels": {
+    "BAT-DS": "C5154897原厂PDF第5/12/13页",
+    "NTC-DS": "Vishay NTCLE100E3原厂PDF第1/2页及R(T)曲线",
+    "JST-DS": "PHR-2/SPH-002T-P0.5S原厂图纸",
+    "FAN-DS": "既有Delta BSB0205HP-00EFG原厂资料及台架规程",
+    "FW": "当前冻结timing.h、适配合同与已构建镜像",
+    "PCB-SOURCE": "当前main.tsx/circuit-data.json/layout.ts，电气源只读",
+    "PRD": "既有可触表面≤45°C目标，source=default；本轮不修改",
+    "CAD": "精确修订的装配审查和采样运动复核，不等于实物试装",
+    "DEFAULT": "本轮首样工程筛查默认，不是原厂额定或已测结果",
+    "EXISTING-BENCH": "现有2026-11-27台架规程，原数值及其限定条件",
+    "EXISTING-ADC": "现有ADC诊断接线/采集与汇总规程"
+  },
+  "limits": [
+    {
+      "id": "battery_discharge",
+      "value": 0.6,
+      "unit": "A",
+      "basis": "BAT-DS",
+      "kind": "manufacturer_maximum_discharge_current",
+      "note": "600mAh×1C=600mA。资料没有独立启动脉冲幅值/时宽/占空比额定。"
+    },
+    {
+      "id": "battery_charge",
+      "value": 0.3,
+      "unit": "A",
+      "basis": "BAT-DS",
+      "kind": "manufacturer_maximum",
+      "note": "0.5C，原PDF表内mAh单位笔误按C倍率解释为mA。"
+    },
+    {
+      "id": "battery_voltage",
+      "value": 4.2,
+      "unit": "V",
+      "basis": "BAT-DS",
+      "kind": "manufacturer_charge_voltage",
+      "note": "PCM4.25..4.35V过充门限不是正常允许充电电压。"
+    },
+    {
+      "id": "battery_discharge_cutoff",
+      "value": 3,
+      "unit": "V",
+      "basis": "BAT-DS",
+      "kind": "manufacturer_cutoff",
+      "note": "真包不用于低压故障扫描；本轮低电量试运行最低3.2V人工止步，正常软件3.3V先停。"
+    },
+    {
+      "id": "battery_charge_temperature",
+      "value": [
+        0,
+        45
+      ],
+      "unit": "degC",
+      "basis": "BAT-DS",
+      "kind": "manufacturer_range"
+    },
+    {
+      "id": "battery_discharge_temperature",
+      "value": [
+        -10,
+        55
+      ],
+      "unit": "degC",
+      "basis": "BAT-DS",
+      "kind": "manufacturer_range"
+    },
+    {
+      "id": "battery_discharge_screen",
+      "value": 45,
+      "unit": "degC",
+      "basis": "DEFAULT",
+      "kind": "prototype_screen_and_abort_ceiling"
+    },
+    {
+      "id": "battery_charge_screen",
+      "value": 40,
+      "unit": "degC",
+      "basis": "DEFAULT",
+      "kind": "prototype_screen_and_abort_ceiling"
+    },
+    {
+      "id": "touch_surface",
+      "value": 45,
+      "unit": "degC",
+      "basis": "PRD",
+      "kind": "existing_product_target"
+    },
+    {
+      "id": "PH_splice",
+      "value": 45,
+      "unit": "degC",
+      "basis": "DEFAULT",
+      "kind": "prototype_surface_screen",
+      "delta_from_ambient_max_degC": 10
+    },
+    {
+      "id": "IC_inductor_surface",
+      "value": 75,
+      "unit": "degC",
+      "basis": "DEFAULT",
+      "kind": "prototype_screen",
+      "note": "非结温额定；精确器件/胶带/打印材料更低限值优先。"
+    },
+    {
+      "id": "charge_current_screen",
+      "value": 0.12,
+      "unit": "A",
+      "basis": "DEFAULT",
+      "kind": "prototype_screen",
+      "note": "现有约100mA设置不改；输入限流/CV/温度暂停可使电流下降，不能要求所有阶段固定100mA。"
+    },
+    {
+      "id": "fan_output_steady",
+      "value": [
+        4.75,
+        5.25
+      ],
+      "unit": "V",
+      "basis": "DEFAULT",
+      "kind": "prototype_screen"
+    },
+    {
+      "id": "fan_output_peak",
+      "value": 5.5,
+      "unit": "V",
+      "basis": "FAN-DS",
+      "kind": "manufacturer_operating_ceiling"
+    },
+    {
+      "id": "ADC_error",
+      "value": 50,
+      "unit": "mV",
+      "basis": "DEFAULT",
+      "kind": "prototype_absolute_error_budget_with_uncertainty"
+    },
+    {
+      "id": "ambient",
+      "value": [
+        23,
+        27
+      ],
+      "unit": "degC",
+      "basis": "DEFAULT",
+      "kind": "first_room_temperature_condition"
+    },
+    {
+      "id": "hot_cup_water",
+      "value": [
+        40,
+        50,
+        60
+      ],
+      "unit": "degC",
+      "basis": "DEFAULT",
+      "kind": "progressive_exploratory_test_points",
+      "note": "60±2°C仅本轮试验点，不代表最高允许杯水温或沸水适用。"
+    },
+    {
+      "id": "thermal_plateau",
+      "value": 1,
+      "unit": "degC_per_10min",
+      "basis": "DEFAULT",
+      "kind": "prototype_plateau",
+      "minimum_closed_test_min": 30,
+      "maximum_extension_min": 60,
+      "ambient_drift_max_per_last_10min_degC": 1
+    },
+    {
+      "id": "harness_each_bat_path",
+      "value": 0.1,
+      "unit": "ohm",
+      "basis": "DEFAULT",
+      "kind": "independent_unpowered_harness_screen"
+    },
+    {
+      "id": "cover_unlock_pull",
+      "value": 10,
+      "unit": "N",
+      "basis": "DEFAULT",
+      "kind": "prototype_screen",
+      "note": "不合格不允许继续强拉或超过0.5mm强挠卡臂。"
+    }
+  ],
+  "temperature_window_readonly_analysis": {
+    "R20_ohm": 10000,
+    "R21_ohm": 10000,
+    "R22_ohm": 15000,
+    "R23_ohm": 15000,
+    "R24_ohm": 10000,
+    "cold_fraction": 0.6,
+    "hot_fraction": 0.4,
+    "cold_NTC_nominal_ohm": 15000,
+    "hot_NTC_nominal_ohm": 6666.666666666667,
+    "NTC_R25_ohm": 10000,
+    "NTC_B25_85_K": 3977,
+    "beta_approx_cold_degC": 16.204452474798472,
+    "beta_approx_hot_degC": 34.347029974958105,
+    "derivation": "Vcold/Vs=R22/(R21+R22); Vhot/Vs=R24/(R23+R24); Rntc=R20*f/(1-f); T≈1/(1/298.15+ln(Rntc/10000)/3977)-273.15",
+    "qualification": "读源名义推导，无比较器/电阻/NTC/仪器完整误差预算，不能当10..40°C窗口或实测温点。TH1只控制充电TS，不是运行过热自动停机输入。"
+  },
+  "result_rules": {
+    "allowed": [
+      "NOT_RUN",
+      "PASS",
+      "FAIL",
+      "INCONCLUSIVE"
+    ],
+    "initial": "NOT_RUN",
+    "PASS": "前置项通过、有效激励/仪器、原始记录齐全且所有适用条件含不确定度满足；不得只填写组平均值。",
+    "FAIL": "在有效试验中明确违反条件；出现鼓包/破损/反接/非意图启动等立即停止并隔离。",
+    "INCONCLUSIVE": "缺实际子板/仪器/脉冲额定，源CC改变激励、未取得启动资格、数据过期、缺原始波形、未达温度平台或误差区间跨界。",
+    "uncertainty": "上限用测量值+U，下限用测量值-U；区间跨界停试后记INCONCLUSIVE，明确越界记FAIL；U至少包含仪器、探头/分流器、零点、采样/带宽和温度贴附误差。"
+  },
+  "execution_order": [
+    "M01..M09：先惰性样块，最后真包一次无电连接试装",
+    "E01..E08：仅模拟电源，ADC诊断后恢复正式镜像",
+    "B01准入后B02/B03：真包正常启停；不做故障注入",
+    "T01开放基线→T02闭壳静置→T03冷杯→T04热杯；T05温启动；T06充电需E07/E08通过，T07热耦合",
+    "P01：冷却后拆检复装"
+  ],
+  "cases": [
+    {
+      "id": "M01",
+      "phase": "未通电",
+      "name": "版本和打印件",
+      "needs": [],
+      "condition": "全部电源断开；先用惰性电池样块。",
+      "method": "核对C515候选修订、打印材料、100%比例和9对象/10件；主壳、风机后盖和下背盖使用同版，核查尾巴归主壳、盖缝无支撑粘连。",
+      "points": "主壳/风机后盖/下背盖、打印记录",
+      "pass": "修订39a28d7一致；PETG7件/TPU3件；三件新版不与旧400mAh壳盖混装；无裂纹、分层、孔槽堵塞。",
+      "basis": "CAD+DEFAULT",
+      "repeats": 1,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "M02",
+      "phase": "未通电",
+      "name": "电池和线材来料",
+      "needs": [
+        "M01"
+      ],
+      "condition": "成品电池未连接主板，但自身仍带电；端头分别绝缘。",
+      "method": "不压软包，用非挤压测量记录厚/宽/长、封边/PCM和引线；核对品牌型号标签。微测线材绝缘外径、绝缘层和套管接头；读取成品端开路电压，不拆包。",
+      "points": "成品包、独立软线、PH插壳/端子、TH1",
+      "pass": "C5154897/FLY.602540.450，标签及规格为600mAh；包络≤6.3×26×42.5mm；无鼓包/破损/松线。新增UL1571 28AWG绝缘外径0.85..0.90mm、接头≤Ø2×8mm、TH1固定/绝缘层≤0.2mm。新包出厂电压3.8..4.1V，超出先隔离核实，不用充放电强行解锁后算来料通过。",
+      "basis": "BAT-DS+CAD+DEFAULT",
+      "repeats": 1,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "M03",
+      "phase": "未通电",
+      "name": "独立线束和PH极性",
+      "needs": [
+        "M02"
+      ],
+      "condition": "测阻仅限尚未连接电池和主板的独立线束；成品电池不测电阻。",
+      "method": "用断电线束治具逐根通断/四线电阻测试；同批压接试样轻牵2N/5s，受力与电池根部隔离。完成接续后只用高阻电压档核对PH接点与J2脚号。",
+      "points": "PHR-2/C157955、SPH-002T-P0.5S/C111515；J2-1 BAT/J2-2 GND",
+      "pass": "无错位/反极性/短路；每根新增BAT导线连同接头/端子的独立路径≤0.10Ω（含测量上界）；2N筛查无退针/松脱，不代表原厂拉力认证；各接头独立绝缘，预镀锡段不直接压接。有效新增线每根≥60mm，原35±5mm引线不当作已足够。",
+      "basis": "CAD+JST-DS+DEFAULT",
+      "repeats": 1,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "M04",
+      "phase": "未通电",
+      "name": "电池仓和导轨不压包",
+      "needs": [
+        "M01",
+        "M02"
+      ],
+      "condition": "先用最大包络惰性样块，确认后真包只做一次试装。",
+      "method": "按中心[-13,21.5,-12.5]mm、Rx2°的导向放入，不缩放壳体。观察仓壁、导轨、封边、PCM及电池大面，合盖后再打开检查压痕。",
+      "points": "电池侧壁/封边/PCM、1.2mm内部导向和主板边缘",
+      "pass": "无需挤压/弯折软包或强压盖；无新压痕、刮擦、突出螺钉/锐边、明显晃动导致撞板。名义仓壁0.5mm/侧、导向0.2mm为CAD值，实际间隙实记，不把负间隙强行装配判通过。",
+      "basis": "CAD",
+      "repeats": 1,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "M05",
+      "phase": "未通电",
+      "name": "TH1贴附和绝缘",
+      "needs": [
+        "M04"
+      ],
+      "condition": "TH1与主板断开时才测电阻；未通过绝缘检查不接真包。",
+      "method": "核查TH1最大3×3.8×6mm本体、引脚套管与可更换固定层；独立传感器在已知稳定温度测阻，按原厂曲线折算R25；贴附后轻移线检查不拉动本体。",
+      "points": "TH1本体、电池大面、两处TH1套管接头",
+      "pass": "折算R25及不确定度落在9.5..10.5kΩ；本体/裸引脚与电池导电部位隔离，涂层不当额定绝缘；接触稳定且可无损揭除，不灌封、不覆盖软包封边形成压点。",
+      "basis": "NTC-DS+CAD",
+      "repeats": 1,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "M06",
+      "phase": "未通电",
+      "name": "线束路线与合盖",
+      "needs": [
+        "M03",
+        "M04",
+        "M05"
+      ],
+      "condition": "全部电源与PH断开；先用惰性电池样块。",
+      "method": "依装配审查布线；共用折点Y=24mm，R3；BAT最小转弯R2.7；后侧Z=6.19mm的R3余线半圆经过[-16,35]、[-13,38]、[-10,35]。观察闭盖后线束位置，再拆开检查。",
+      "points": "PH周围、TH1引脚、接头、盖缝、按钮卡匣和风道",
+      "pass": "无夹线、铜丝外露、锐边磨线或阻挡进/出风；余线不塞到电池/壳壁间，不挡按钮；卡扣完全啮合，实际闭合状态与无测量线时一致。R2.7/R3只为本版布局下限，非线材疲劳认证。",
+      "basis": "CAD+DEFAULT",
+      "repeats": 3,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "M07",
+      "phase": "未通电",
+      "name": "盖体锁止、释放和按钮",
+      "needs": [
+        "M06"
+      ],
+      "condition": "惰性样块；推拉力计仅作用盖体，不能拉尾巴或电池线。",
+      "method": "锁住盖施2N外拉5s；按既有斜面/可达操作使卡臂向局部-X让位0.5mm，前7mm保持让位，再沿局部+Y退出40mm。每次装回检查按钮复位。",
+      "points": "10×1×5mm卡臂、0.3mm啮合、U形尾根通道、8mm按钮/9mm孔",
+      "pass": "2N锁止筛查不脱盖；释放/抽盖峰值≤10N（本轮首样默认）；10循环后无白化/裂纹/永久变形，装回能锁住且按钮无卡滞。不可达或需撬尾根/超过0.5mm强挠则失败，不开新孔补救。",
+      "basis": "CAD+DEFAULT",
+      "repeats": 10,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "M08",
+      "phase": "未通电",
+      "name": "完整维护路径",
+      "needs": [
+        "M07"
+      ],
+      "condition": "停机且拔USB；电池仍带电，握PH壳不拉线；先用惰性样块完成路径。",
+      "method": "按顺序取盖；PH+Y16mm后-X19.335mm、-Z9.5mm；揭开TH1固定层，本体/引脚/接头向-X让位0.2mm；电池连已松开的PH/余线+Y40mm；主板带TH1按+Y14、+X6.5、+Y26mm退出。逆序复装。",
+      "points": "PH、TH1、左维护翼、固定尾根/USB鞍座、PCB",
+      "pass": "不刮包、不挤压接口、不扯断TH1或电池引线、无需弯板/撬壳；所有件可完全分离并复装。0.02mm网格/0.25mm采样的CAD通过不代替此次实物通过。",
+      "basis": "CAD",
+      "repeats": 1,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "M09",
+      "phase": "未通电",
+      "name": "实际USB子板及接口",
+      "needs": [
+        "M08"
+      ],
+      "condition": "装入最终拟用USB子板和线束；未取得实物不得用简化插座代理判通过。",
+      "method": "断电核对固定鞍座、绝缘、子板固定及线束；插拔拟用USB线10次，观察是否顶电池、主板或盖体。",
+      "points": "真实USB子板、9.2×3.6mm外口、内部导线、固定鞍座",
+      "pass": "接口原位、插头能到位；10次无位移/松动/碰撞/裸铜接触，合盖不挤压板端。无真实子板时本项INCONCLUSIVE，只能继续开放台架，不算完整闭壳试装通过。",
+      "basis": "CAD+DEFAULT",
+      "repeats": 10,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "E01",
+      "phase": "模拟电源",
+      "name": "逻辑初上电和正式镜像",
+      "needs": [
+        "M03"
+      ],
+      "condition": "真电池/USB/风机断开；J2接3.7V/50mA受控源，探针不供电。",
+      "method": "先确认极性再缓升，测BAT/AON/输入电流；核对正式候选HEX字节。无新增烧录步骤，若台架需烧录按既有SWD规程操作，结束后断开调试再测。",
+      "points": "J2-1/2、TP_AON_2V8、TP_GND、NRST、R8-1、R10-1",
+      "pass": "AON 2.70..2.90V工程初筛；无持续CC/异常热；RUN_Q关断≤0.30V、无无意CLK。正式HEX为cbb13052b0aef5b4e3b41f877f0277daf55315940b4b87b9dae927fcc238ab17。50mA源CC则断电查因，查明负载后逻辑级最多100mA；不能直接提高限流掩盖。",
+      "basis": "FW+EXISTING-BENCH+DEFAULT",
+      "repeats": 1,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "E02",
+      "phase": "模拟电源",
+      "name": "五点ADC与镜像恢复",
+      "needs": [
+        "E01"
+      ],
+      "condition": "风机/实电池/USB均断开；只用独立ADC诊断镜像，SWD只读采集。",
+      "method": "按3.20/3.30/3.50/3.70/4.20V，每点稳定≥2s，用J2实际DMM值同步采10对快照、间隔≥0.2s；记录BAT_MON/ADC_BAT/AON、raw/VREF/CAL/flags。完成后恢复正式候选并校验HASH。",
+      "points": "J2-1、R18-1 BAT_MON、R18-2/R19-1 ADC_BAT、TP_AON_2V8",
+      "pass": "50对样本均有效、flags=0、序号/时间前进；各有效帧|计算BAT−同步DMM|+合并测量不确定度≤50mV。分压初筛0.495..0.505，考虑探头加载；恢复正式HEX校验通过。诊断版禁止用于启动/温升/低功耗验收。",
+      "basis": "FW+EXISTING-ADC+DEFAULT",
+      "repeats": 50,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "E03",
+      "phase": "模拟电源",
+      "name": "启动资格和单次CLK",
+      "needs": [
+        "E01",
+        "E02"
+      ],
+      "condition": "正式镜像，BAT3.7V，USB无；无风机时用隔离开漏FG夹具。",
+      "method": "先0.5s短按、1.4s后释放，再松键新长按启动；运行短按5次。分别抓秒级资格窗与高采样CLK边沿，检查正常关机。",
+      "points": "BUTTON、SENSE_EN/R30-1、RUN_ALLOW/R9-1、CLK/R10-1/U7-1、RUN_Q/R8-1",
+      "pass": "仅长按标称1.5s、连续≥400ms合格ADC≥3.5V且USB/FAULT有效允许时发一次CLK；短按不调速/不重发。RUN建立/CLK高/低保持标称≥10µs，初筛各≥9.5µs，高≤10.5ms；有效逻辑域高≥2V/低≤0.7V、10..90%边沿≤20ns。时基未校准先用±5%+2ms筛查，不作固件比较值改动。",
+      "basis": "FW+EXISTING-BENCH+DEFAULT",
+      "repeats": 10,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "E04",
+      "phase": "模拟电源",
+      "name": "USB/故障关断及恢复",
+      "needs": [
+        "E03"
+      ],
+      "condition": "仅用可吸收≥150mA充电电流的电池模拟器；USB5V/100mA起步；故障夹具隔离开漏，不推挽灌高。",
+      "method": "在QUALIFY、RUN_SETUP、CLK高、CLK低保持、RUNNING五阶段分别触发USB/隔离开漏故障，各组合5次（共50次）。事件解除后观察10s不按键，再松键新长按重资格；保存检测电平、CLR/Q和许可波形。",
+      "points": "RAW_VBUS/W_USB_P、USB_ABSENT/R15-2、FAULT_N/R31-2、RUN_CLEAR_N/U7-6、RUN_Q、CLK",
+      "pass": "有效USB_ABSENT或FAULT下降到Q低≤100µs，软件撤销许可≤5ms（工程筛查）；USB未移除不得起转，移除/故障释放后10s无自动CLK或重启；新操作可恢复。未捕获临界阶段/窄Q脉冲或源CC则该分项INCONCLUSIVE；不因最终停下就忽略瞬时供电脉冲。",
+      "basis": "FW+EXISTING-BENCH+DEFAULT",
+      "repeats": 50,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "E05",
+      "phase": "模拟电源",
+      "name": "欠压、部分掉电和不自启",
+      "needs": [
+        "E03"
+      ],
+      "condition": "只用模拟器，禁止用真电池做3.0V附近跌落、过流或故障注入。",
+      "method": "3.3V附近粗10mV/细5mV夹逼，每点1.2s；另用约20ms受控跌落辨识BAT_MON 3.003..3.126V的UV动作，抓AON/NRST。电压恢复后10s无按键，再新长按；另记录上/下电RUN_Q。",
+      "points": "BAT/BAT_MON、ADC_BAT、UV_OK/U5-2、RUN_CLEAR_N、RUN_Q、AON、NRST",
+      "pass": "软件3.3V/1s门限等效误差加不确定度/半步长≤50mV，时窗初筛±5%+2ms；硬UV下降点3.003..3.126V，UV_OK低到Q低≤100µs；有可用功率时关断Q≤0.30V，无回弹自启。MCU先复位、源CC或未区分软/硬UV则相应项INCONCLUSIVE。",
+      "basis": "FW+EXISTING-BENCH+DEFAULT",
+      "repeats": 3,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "E06",
+      "phase": "模拟电源",
+      "name": "真实风机冷启动矩阵",
+      "needs": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "condition": "真包断开；实际Delta风机，蓝色PWM线独立绝缘；BAT模拟器受控0.60A。",
+      "method": "J2实际3.5/3.7/4.2V各10次冷启动，间隔≥10s且叶轮/残压稳定。同步捕获I_BAT、BOOST_OUT、RUN_Q、FAULT/NRST及FG；3.5V不获资格时另测3.6V，不冒充3.5V已通过。",
+      "points": "J2电流/电压、C22-1 BOOST_IN、C24-1/W_FAN_1 BOOST_OUT、W_FAN_3 FG",
+      "pass": "每点10次成功且无误锁/复位；一次CLK，FG启动屏蔽3s后至4s前出现并持续；稳态输出及不确定度在4.75..5.25V，瞬态上界≤5.5V。记录所有峰值/脉宽/电荷积分；源CC或电压点不满足资格时该点INCONCLUSIVE。不得提高R32或电源限流来改判。",
+      "basis": "FAN-DS+FW+EXISTING-BENCH+DEFAULT",
+      "repeats": 30,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "E07",
+      "phase": "模拟电源",
+      "name": "温度窗口电气验证",
+      "needs": [
+        "E01"
+      ],
+      "condition": "无真电池；可吸收电流的模拟器+USB，风机断开。仅在原外接NTC线端用临时电阻治具，板内铜线不改。",
+      "method": "10k模拟正常、开路/短路模拟故障；围绕15k和6.667k扫电阻，1%粗/0.5%细、各轮保持2s，测TEMP_SENSE/COLD_REF/HOT_REF/TEMP_OK/TS/CE与BAT充电电流；USB启动斜坡另抓波形。",
+      "points": "W_NTC_1 TEMP_SENSE/W_NTC_2 GND、R22-1 COLD_REF、R24-1 HOT_REF、R27-2 TEMP_OK、R34-1 TS、R26-2 CE",
+      "pass": "10k正常条件充电，开路/短路及窗外均暂停，静置2s后正向充电上界≤1mA（工程筛查）；初筛冷切换14.25..15.75k、热切换6.333..7.000k，切换无持续抖动；恢复正常可恢复充电但风机不自启。记录真实去抖/斜坡电荷，不把50ms典型当最大。斜坡资料不足则启动禁充子项INCONCLUSIVE。",
+      "basis": "PCB-SOURCE+NTC-DS+EXISTING-BENCH+DEFAULT",
+      "repeats": 3,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "E08",
+      "phase": "模拟电源",
+      "name": "真实TH1温度切换",
+      "needs": [
+        "E07",
+        "M05"
+      ],
+      "condition": "独立外接TH1在干燥控温夹具，旁放独立温度探头；无真电池，不用加热电池来制造故障。",
+      "method": "12..40°C附近缓扫≤0.5°C/min，每阶稳定，记录TH1实温、TEMP_SENSE、TEMP_OK及充电电流；冷/热方向各3轮。按原厂R(T)与实测电阻切换点比对。",
+      "points": "TH1参考温度、TEMP_OK、TS、I_BAT",
+      "pass": "窗内允许、窗外暂停，无复位自充或抖动；记录全部切换点/迟滞，不把名义16.2..34.3°C近似推算当实测值或10..40°C保证。真实传感器切换温度与依据原厂曲线+R25/B/电阻/比较器/仪器计算的容差带一致；无完整误差带时温度边界项INCONCLUSIVE，不猜固定±2°C。",
+      "basis": "NTC-DS+PCB-SOURCE+DEFAULT",
+      "repeats": 6,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "B01",
+      "phase": "实电池",
+      "name": "真包启动准入",
+      "needs": [
+        "M08",
+        "M09",
+        "E02",
+        "E06"
+      ],
+      "condition": "前项满足；模拟器结果已证明无源CC；真包至少静置10min，室温25±2°C。",
+      "method": "审查模拟器全波形。真包连接前核对PH极性、实时电压、TH1贴附和断电手段。记录电流测量带宽、零点/量程/误差及未覆盖脉冲。",
+      "points": "全部模拟启动记录、真实电池标签和端电压",
+      "pass": "稳态放电电流上界≤600mA；本轮保守准入要求启动捕获峰值上界也≤600mA，且没有未界定的测量盲区。若超过600mA而原厂未给脉冲幅值/宽度/占空比，不接真包，记INCONCLUSIVE并索取额定或另案调整，不能套PCM1.2A/2..5A。这不是声称600mA为原厂脉冲额定。",
+      "basis": "BAT-DS+DEFAULT",
+      "repeats": 1,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "B02",
+      "phase": "实电池",
+      "name": "真包室温启动",
+      "needs": [
+        "B01"
+      ],
+      "condition": "正式镜像，USB断开；初始充电状态安全且电池≥3.6V，记实际值，不人为强放到3.0V。",
+      "method": "冷启动5次，使用实际线束，随后装入壳体启动5次。每次记录电池/BAT/输出电压与电流波形、FG、FAULT/NRST，间隔≥10s且余转/残压已稳定。",
+      "points": "I_BAT/J2、BOOST_OUT、FG、RUN_Q、FAULT、T_BAT",
+      "pass": "10次全部正常，无PCM断开、误锁/复位、异常气味/变形；测得电流与电压仍满足B01/E06且电池无压点。若未重现最低允许电池电压，此项只覆盖记录的SOC，不代替低电压启动能力。",
+      "basis": "BAT-DS+FW+DEFAULT",
+      "repeats": 10,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "B03",
+      "phase": "实电池",
+      "name": "正常停机/关机/新操作",
+      "needs": [
+        "B02"
+      ],
+      "condition": "正式镜像，移除SWD及反灌路径；不进行实电池故障注入。",
+      "method": "新长按停机，观察RUN_ALLOW→CLK低→至少标称1ms再SENSE低；松键闲置5s后记录关机/按键唤醒，唤醒松键后在空闲窗内新长按。另记输出到2V/0.5V和最后FG的时间。",
+      "points": "RUN_ALLOW、CLK、SENSE_EN、RUN_Q、BOOST_OUT、FG、BAT电流",
+      "pass": "停止保持实测≥0.95ms；无意外CLK/Q脉冲，不自启，松键/新长按后可再运行。关闭命令不当输出归零或转子立即停；低功耗≤20µA目标须实际电流及测量条件证明，否则只记数值/待核，不影响已分开的正常停机子项。",
+      "basis": "FW+EXISTING-BENCH+DEFAULT",
+      "repeats": 5,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "T01",
+      "phase": "温升",
+      "name": "开放台架基线",
+      "needs": [
+        "E06"
+      ],
+      "condition": "模拟器3.7V，室温25±2°C，风道通畅；先开放无真包，温度探头断电固定。",
+      "method": "全速连续至少10min，1Hz采温；测U1/U2/U11/L1外表、J2/PH和可触面基线，记录电流/输出/环境。",
+      "points": "T_U1/T_U2/T_U11/T_L1、T_PH、T_AMB",
+      "pass": "无失速/故障/复位；板上所测元件表面上界≤75°C（首样筛查），任一精确器件更低额定优先；无持续升温趋势/异味。开放基线不能代替闭壳温升，表面温度不等于结温。",
+      "basis": "DEFAULT",
+      "repeats": 1,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "T02",
+      "phase": "温升",
+      "name": "闭壳真包全速温升",
+      "needs": [
+        "M09",
+        "B02",
+        "T01"
+      ],
+      "condition": "室温25±2°C，正式镜像/实际线束/真包，USB无；全闭盖，独立电池探头，无SWD。",
+      "method": "闭壳静置于不挡风的支架全速运行≥30min，且最后10min各温点变化≤1°C、环境漂移≤1°C；必要时延至60min。电量/自动关断先结束而未稳态则未完成该工况。",
+      "points": "电池大面/PCM端/TH1邻近、U1/U2/U11/L1、PH/接头、外壳热点、环境、电流/输出",
+      "pass": "T_BAT上界≤45°C（首样默认，低于55°C原厂放电上限）；可触壳体上界≤45°C（既有目标），PH/接头≤45°C且比环境升温≤10°C；元件表面≤75°C筛查。所有适用条件满足且稳态，无异常停机/变形/夹线；任何探头使盖未锁或风道变形则不是闭壳PASS。",
+      "basis": "BAT-DS+PRD+DEFAULT",
+      "repeats": 1,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "T03",
+      "phase": "温升",
+      "name": "参考冷杯挂置与附加热源基线",
+      "needs": [
+        "B02",
+        "M09",
+        "T02"
+      ],
+      "condition": "80mm内径/3.5mm壁厚参考杯，装冷水至固定液位；独立支撑防跌落，支撑不承重/隔热DUT。",
+      "method": "记录材料、壁厚、液位/水量、杯体接触、室温和初始重心。先断电10min，再全速运行并重复T02的30..60min程序；不振动/倾倒杯子制造破坏。",
+      "points": "前爪/后脚接触、壳/电池温点、杯壁、水温、风道",
+      "pass": "无滑移/脱扣/液体进入，射流口和进气不被杯壁堵住；满足T02热条件。只覆盖这个杯型，不宣称60..100mm全范围或防溅合格。",
+      "basis": "CAD+DEFAULT",
+      "repeats": 1,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "T04",
+      "phase": "温升",
+      "name": "热杯分级筛查",
+      "needs": [
+        "T02",
+        "T03"
+      ],
+      "condition": "真包运行只在前项通过后；USB无；原型默认水温40→50→60°C，每级重新检查，远离蒸汽直冲/溅水。",
+      "method": "每级先断电挂杯10min测被动升温，未达限再开机；正式60±2°C点采用控温杯/夹具维持水温，按30..60min和末10min平台判定。无控温条件只记录降温过程，不能当稳态通过。",
+      "points": "杯水温/杯壁、接触爪/脚、可触壳、电池大面/PCM端、TH1邻近、各热源",
+      "pass": "各级无滑脱/液体进入/变形，所有T02热条件满足；被动升温或运行触及停测值立即止步，不继续升到下一水温。60°C为首样默认覆盖点，不是沸水/所有热饮环境认证；未覆盖更高温度仍待验证。",
+      "basis": "PRD+BAT-DS+DEFAULT",
+      "repeats": 3,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "T05",
+      "phase": "温升",
+      "name": "温态启动复测",
+      "needs": [
+        "T02"
+      ],
+      "condition": "达到已通过的温态平台后；不越过B01电流准入/电池温度边界。",
+      "method": "模拟器用3.5/3.7/4.2V各10次温启动，期间保持已通过温度工况；实电池按实际SOC追加5次，每次停转/残压稳定，记录时间和温度。",
+      "points": "与E06相同，增加电池/PCB温度",
+      "pass": "各电压点及真包5次无误锁/复位，满足E06电压/FG条件和B01电流边界；不足3.5V资格或源CC归INCONCLUSIVE，不能用温态3.7V成功替代低压点。",
+      "basis": "FW+BAT-DS+DEFAULT",
+      "repeats": 35,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "T06",
+      "phase": "温升",
+      "name": "室温闭壳充电温升",
+      "needs": [
+        "E04",
+        "E07",
+        "E08",
+        "M09",
+        "B01"
+      ],
+      "condition": "先模拟器验证后才用真包，室温25±2°C、初始包约3.6..3.9V、真TH1已贴附；USB5V且风机被互锁关闭，不挂热杯。",
+      "method": "实际USB线/子板闭壳充电30..60min直到温度平台，记录双向BAT电流、USB电压/电流、CE/TEMP_OK/TS/CHG_N和所有温点。明确CC/输入动态限流/CV/温度暂停状态。",
+      "points": "T_BAT两点、TH1邻近、U1/U12、PH/线接头、可触面、RAW_VBUS、BAT电压/电流",
+      "pass": "电池上界≤40°C首样筛查（原厂充电0..45°C）；BAT充电电流上界≤120mA筛查且绝不超过300mA；充电电压上界≤4.20V。允许温度窗越界后的正常暂停，但实测正向充电须停止；CHG_N低不等于正在充电。闭壳/PH/板温同T02。若提前进入CV/暂停未形成平台，只能判已覆盖阶段，不冒充完整充电周期验收。",
+      "basis": "BAT-DS+EXISTING-BENCH+DEFAULT",
+      "repeats": 1,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "T07",
+      "phase": "温升",
+      "name": "TH1热耦合与传感器失联",
+      "needs": [
+        "E08",
+        "M05",
+        "T06"
+      ],
+      "condition": "优先用无电池的传感器/治具验证，不加热真包到限制外；真包仅在正常充电温度内观察。",
+      "method": "传感器贴附同材质惰性热样件，旁放独立参考探头，25→35°C慢扫/温阶，记录响应、稳定差和固定层是否移位；电气开/短路功能沿E07复核。真包充电时只同步记录独立包温与TH1邻近温度。",
+      "points": "TH1邻近参考温度、TEMP_SENSE、TEMP_OK、TS、I_BAT",
+      "pass": "固定层完整、无脱落，温度响应可追溯；稳定热样件上TH1等效温度与邻近参考差上界≤2°C（工程筛查，先计NTC/比较器/仪器误差）。无可靠R(T)/测量链不能算PASS；不把惰性样件响应时延当真实包内部最高温保护能力。运行放电时TH1不构成自动过热关断。",
+      "basis": "NTC-DS+PCB-SOURCE+DEFAULT",
+      "repeats": 3,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    },
+    {
+      "id": "P01",
+      "phase": "复检",
+      "name": "试后无损与复装",
+      "needs": [
+        "T02",
+        "T06"
+      ],
+      "condition": "停止、断USB，确认温度回落；开盖后先断PH。",
+      "method": "检查软包大面/封边/PCM、PH针位/套管、TH1固定层、导轨和卡扣；记录前后尺寸、接头照片和可见磨损；松键新长按复检正常操作。",
+      "points": "电池/线束/TH1/尾根/卡扣/USB/按钮",
+      "pass": "无新鼓包、压痕、刮破、退针、发黑、熔化、分层/裂纹；零件可按既定路径复装，线束不被拉紧；任何异常先隔离，不继续反复运行。",
+      "basis": "CAD+DEFAULT",
+      "repeats": 1,
+      "status": "NOT_RUN",
+      "measurements": null,
+      "raw_evidence": null,
+      "operator": null,
+      "executed_at": null
+    }
+  ],
+  "references": [
+    {
+      "path": "references/suppliers/c5154897/c5154897-datasheet.pdf",
+      "pages": [
+        5,
+        12,
+        13
+      ],
+      "sha256": "19222835459f09913d11adc769e06d32b8e920f13f2a961e9b046635d9611eb3",
+      "url": "https://atta.szlcsc.com/upload/public/pdf/source/20220914/9CF9465D1BC4A8477302A0DBBCF0C1C2.pdf"
+    },
+    {
+      "path": "references/suppliers/c141588/c141588-datasheet.pdf",
+      "pages": [
+        1,
+        2
+      ],
+      "sha256": "b35861567a32693dd5ec2f9d5062291e91d0cc717ccb1078a368f5ac6ee04d44",
+      "url": "https://www.vishay.com/docs/29049/ntcle100.pdf"
+    },
+    {
+      "path": "design/pup_cup_recovery/battery-adaptation-2026-12-01/motion-review.json",
+      "sha256": "4699e583c769bc3c52f4ad6103202c57ec576ec5bf21fddc97569c4e4bc9e0b3"
+    },
+    {
+      "path": "design/pup_cup_recovery/battery-adaptation-2026-12-01/assembly-review.md"
+    },
+    {
+      "path": "design/pup_firmware/bench-acceptance-2026-11-27.md"
+    },
+    {
+      "path": "design/pup_firmware/adc-diagnostic/bench-points.md"
+    },
+    {
+      "path": "design/pup_firmware/source/timing.h"
+    },
+    {
+      "path": "design/pup_control/source/main.tsx"
+    },
+    {
+      "path": "design/pup_control/source/layout.ts"
+    },
+    {
+      "path": "product/requirements.json"
+    }
+  ],
+  "current_variant_applicability": "withdrawn_C515_variant_historical_only",
+  "superseded_for_current_model_by": "原轮廓/Adafruit3898 400mAh恢复版ac6f335bd7ae6082c25cdb941d14bc9c7c616e70e79e66da0807a6e93080a9ec；使用现有原版全速台架/ADC规程，不能沿用C515专用尺寸/线束/拆装条件"
+}

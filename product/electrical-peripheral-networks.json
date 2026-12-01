@@ -1,6 +1,6 @@
 {
-  "schema_version": 3,
-  "status": "regular_circuit_connection_draft_not_erc_or_release",
+  "schema_version": 4,
+  "status": "fullspeed_single_mode_connection_draft_not_routed_or_released",
   "source": "default",
   "resistors": [
     {
@@ -40,8 +40,9 @@
     },
     {
       "ref": "R8",
-      "bom_id": "r_100k",
-      "connection": "BOOST_EN-GND"
+      "bom_id": "r_10k",
+      "connection": "RUN_Q-GND",
+      "selection_note": "2026-11-26 same-position10k pulldown replaces100k; conditional off-state leakage margin improved, partial-power/U2 ENleakage and waveforms not qualified."
     },
     {
       "ref": "R9",
@@ -52,16 +53,6 @@
       "ref": "R10",
       "bom_id": "r_100k",
       "connection": "CLK-GND"
-    },
-    {
-      "ref": "R11",
-      "bom_id": "r_10k",
-      "connection": "MCU_PWM-Q1.B"
-    },
-    {
-      "ref": "R12",
-      "bom_id": "r_100k",
-      "connection": "Q1.B-GND"
     },
     {
       "ref": "R13",
@@ -401,7 +392,7 @@
   "missing_roles": [
     "capacitance_physical_validation",
     "normal_USB_inrush_and_limit_validation",
-    "PWM_edge_and_fan_startup_validation",
+    "fullspeed_power_and_FG_startup_validation",
     "released_button_off_current_validation"
   ],
   "notes": [
@@ -413,9 +404,9 @@
     "C31/C32 parallel existing BAT/SYS10uF and C33 parallels USB input1uF; Samsung exact-body typical curves support allocated capacitance. Not guaranteed lot minimum; no footprint placement performed.",
     "C34/C35 add dedicated nominal1uF local LDO input bypass (TPS7A02 p5,p23); input capacitor is recommended, not a stability minimum. Do not count remotely shared bulk as proven local bypass."
   ],
-  "date": "2026-09-23",
+  "date": "2026-11-08",
   "scope": {
-    "value": "常规电路、连接资料、BOM；不画PCB、不恢复极端故障证明",
+    "value": "全速100%单档精简电路及物料；保持外观、板框和接口，不导出最新STEP",
     "source": "user"
   },
   "net_aliases": {
@@ -472,26 +463,26 @@
       "ref": "U3",
       "bom_id": "mcu",
       "pinmap": {
-        "1": "NC_PB7",
-        "2": "NC_PC14",
-        "3": "NC_PC15",
-        "4": "AON_2V8",
-        "5": "GND",
-        "6": "NRST",
-        "7": "BUTTON",
-        "8": "ADC_BAT",
-        "9": "SENSE_EN",
-        "10": "MCU_RUN_ALLOW",
-        "11": "CLK",
-        "12": "USB_ABSENT",
-        "13": "MCU_PWM",
-        "14": "FG",
-        "15": "BOOST_FAULT_N",
-        "16": "PGOOD_N",
-        "17": "CHG_N",
-        "18": "SWDIO",
-        "19": "SWCLK",
-        "20": "NC_PB6"
+        "19": "NC_PB7",
+        "20": "NC_PC14",
+        "1": "NC_PC15",
+        "2": "AON_2V8",
+        "3": "GND",
+        "4": "NRST",
+        "5": "BUTTON",
+        "6": "ADC_BAT",
+        "7": "SENSE_EN",
+        "8": "MCU_RUN_ALLOW",
+        "9": "CLK",
+        "10": "USB_ABSENT",
+        "11": "NC_PA6",
+        "12": "FG",
+        "13": "BOOST_FAULT_N",
+        "14": "PGOOD_N",
+        "15": "CHG_N",
+        "16": "SWDIO",
+        "17": "SWCLK",
+        "18": "NC_PB6"
       }
     },
     {
@@ -655,15 +646,6 @@
       }
     },
     {
-      "ref": "Q1",
-      "bom_id": "signal_npn",
-      "pinmap": {
-        "1": "Q1.B",
-        "2": "GND",
-        "3": "FAN_PWM"
-      }
-    },
-    {
       "ref": "Q2",
       "bom_id": "signal_npn",
       "pinmap": {
@@ -730,8 +712,8 @@
     },
     {
       "ref": "FAN",
-      "connection": "red BOOST_OUT; black GND; yellow FG; blue FAN_PWM",
-      "note": "existing fan, no added module/connector identity"
+      "connection": "red BOOST_OUT; black GND; yellow FG; blue PWM independently insulated and not connected",
+      "note": "Delta exact model PDFphysicalp9 internal pullup commands maximum speed when PWM disconnected; keep fixedW_FAN_4 land as an isolated spare, do not attach blue lead."
     },
     {
       "ref": "D1",
@@ -744,99 +726,94 @@
   ],
   "mcu_interfaces": {
     "button": {
-      "pin": 7,
+      "pin": 5,
       "port": "PA0",
       "function": "WKUP1 falling edge / GPIO",
       "off": "external100k pullup; switch to GND; enter Shutdown only after release"
     },
     "battery_adc": {
-      "pin": 8,
+      "pin": 6,
       "port": "PA1",
       "function": "ADC_IN1",
       "off": "analog no pull; BAT_MON disabled",
       "operation": "wait >=5ms after SENSE_EN; calibrate ADC/use VREFINT; account divider tolerance"
     },
     "sense_enable": {
-      "pin": 9,
+      "pin": 7,
       "port": "PA2",
       "function": "GPIO out",
       "off": "low; external100k pulldown"
     },
     "run_allow": {
-      "pin": 10,
+      "pin": 8,
       "port": "PA3",
       "function": "GPIO out",
       "off": "low; external100k pulldown"
     },
     "run_clock": {
-      "pin": 11,
+      "pin": 9,
       "port": "PA4",
       "function": "GPIO out",
       "off": "low; external100k pulldown"
     },
     "usb_absent": {
-      "pin": 12,
+      "pin": 10,
       "port": "PA5",
       "function": "GPIO/EXTI input",
       "off": "analog no pull; Q2 collector pulled to RUN_2V8"
     },
-    "pwm": {
-      "pin": 13,
-      "port": "PA6",
-      "function": "AF1 TIM3_CH1",
-      "off": "low; Q1 off",
-      "operation": "inverted: MCU high duty60/35/0% -> fan high duty40/65/100%"
-    },
     "fg": {
-      "pin": 14,
+      "pin": 12,
       "port": "PA7",
       "function": "AF1 TIM3_CH2 input capture or EXTI7",
-      "off": "analog no pull; external10k to RUN_2V8"
+      "off": "analog no pull; external10k to RUN_2V8",
+      "operation": "独立时间戳或输入捕获，不使用PWM周期作为FG计时基准；启动屏蔽默认3秒，随后连续1秒无FG停机。3秒是工程初值，非原厂最坏延迟保证，需实测。"
     },
     "boost_fault": {
-      "pin": 15,
+      "pin": 13,
       "port": "PA8",
       "function": "GPIO/EXTI input",
       "off": "analog no pull"
     },
     "pgood": {
-      "pin": 16,
+      "pin": 14,
       "port": "PA11",
       "function": "GPIO input",
       "off": "analog no pull; do not remap to PA9"
     },
     "charge_status": {
-      "pin": 17,
+      "pin": 15,
       "port": "PA12",
       "function": "GPIO input",
       "off": "analog no pull; do not remap to PA10"
     },
     "swdio": {
-      "pin": 18,
+      "pin": 16,
       "port": "PA13",
       "function": "AF0 SWDIO",
       "off": "debug probe detached; low-power analog after debug session"
     },
     "swclk": {
-      "pin": 19,
+      "pin": 17,
       "port": "PA14",
       "function": "AF0 SWCLK / BOOT0",
       "off": "100k pulldown; option bytes boot from flash"
     },
     "reset": {
-      "pin": 6,
+      "pin": 4,
       "port": "PF2-NRST",
       "function": "NRST retained",
       "off": "10k AON pullup;100nF to GND"
     },
     "unused": {
       "pins": [
+        19,
+        20,
         1,
-        2,
-        3,
-        20
+        18,
+        11
       ],
-      "operation": "unconnected, analog no pull; internal HSI, no external crystal"
+      "operation": "PA6(pin11)及其余未用脚不连接，模拟输入无上下拉；不产生PWM。保留内部HSI，不加晶振。"
     }
   },
   "programming_pads": [
@@ -848,15 +825,15 @@
   ],
   "programming_note": "Use product battery power; probe VREF senses2.8V only; no external3.3V/5V injection; disconnect probe for sleep measurements; no new enclosure opening.",
   "sequence": [
-    "After reset: RUN_ALLOW=CLK=PWM=SENSE_EN=0; never restore retained run state.",
-    "Button PA0 falling wakes Shutdown; time1.5s continuously held after wake; short press does not start.",
-    "Enable SENSE_EN; wait400ms for UV supervisor and sample battery; require >=3.5V,USB_ABSENT and no fault. Long-press timer overlaps supply qualification.",
-    "Set RUN_ALLOW high only after qualification; issue one CLK rising edge; RUN_Q enables U11 and U2.",
-    "Keep Q1 off (fan PWM floating/high) from before fan power; no modulation for at least100ms after fan supply establishes; startup full speed300ms before selected duty.",
-    "Use 25kHz TIM3 (48MHz timer: PSC0,ARR1919); handle FG with overflow extension or EXTI timestamps, not raw16-bit capture subtraction alone.",
-    "USB,UV or U11 fault asynchronously clears latch; release of fault does not clock latch. Firmware latches stopped state until a fresh button press.",
-    "Software BAT<3.3V continuously1s or FG missing1s after startup => RUN_ALLOW=0; battery rebound alone never restarts.",
-    "Stop: RUN_ALLOW=0,CLK=0,PWM=0; SENSE_EN=0 after switch-off; cross-domain IO analog/no pull; wait button release then Shutdown."
+    "After reset: RUN_ALLOW=CLK=SENSE_EN=0; PA6 analog no-pull, no PWM setup and no restored run state.",
+    "Button PA0 wakes; require fresh continuous1.5s hold after release; short presses never change speed.",
+    "Enable SENSE_EN and allow400ms UV qualification; require battery>=3.5V, USB_ABSENT and no boost fault.",
+    "Set RUN_ALLOW only after qualification; one CLK rising edge arms U7; RUN_Q enables U11 and U2.",
+    "Blue PWM lead is disconnected and individually insulated; apply fan supply and run maximum speed continuously. There is no PWM timer, duty-step state or300ms boost-then-reduce transition.",
+    "FG startup mask default3s from RUN_Q; then continuous FG absence1s stops. Manufacturer timing is typical; confirm mask against actual startup before acceptance.",
+    "USB,UV or U11fault asynchronously clears U7; fault release does not clock it. Firmware requires a new released-then-held button action before restart.",
+    "BAT<3.3V continuously1s or FG fault => RUN_ALLOW=0; battery rebound does not restart.",
+    "Stop clears RUN_ALLOW and CLK before disabling SENSE_EN; cross-domain IO analog/no pull; wait button release then Shutdown."
   ],
   "temperature_operation": "U13 reset low keeps Q3 off/CE high and TEMP_OK low throughR27. After release Q3 sinksCE independently of temperature. Window outputs wired open-drain TEMP_OK control U15 only: valid closes10k TS branch in parallel33k; invalid opens branch causing native TS cold pause. TS pause preserves timer; CE is not thermally cycled.",
   "paused_not_closed": [
@@ -866,5 +843,46 @@
     "full-temperature all-bias maximum gate turnoff/recovery proof",
     "independent fan OV cutoff as an all-single-fault guarantee"
   ],
-  "ordinary_evidence": "product/ordinary-operating-evidence.json"
+  "ordinary_evidence": "product/ordinary-operating-evidence.json",
+  "mcu_package_revision": {
+    "mpn": "STM32C011F4U6TR",
+    "source": "default",
+    "reason": "user-requested density repair; sameGPIOfunctions; no firmware edit",
+    "evidence": "DS13866rev3 p28,88,89"
+  },
+  "single_speed_decision": {
+    "removed_refs": [
+      "Q1",
+      "R11",
+      "R12"
+    ],
+    "retained_MCU": "STM32C011F4U6TR",
+    "retained_protection_refs": [
+      "U1",
+      "U2",
+      "U5",
+      "U6",
+      "U7",
+      "U8",
+      "U9",
+      "U10",
+      "U11",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U16",
+      "Q2",
+      "Q3"
+    ],
+    "spare_fixed_pad": "W_FAN_4 physical position/land retained, no trace; blue fan PWM wire not soldered to it",
+    "remaining_interface_refs": [
+      "W_FAN_1 BOOST_OUT",
+      "W_FAN_2 GND",
+      "W_FAN_3 FG"
+    ],
+    "main_board_component_target": 108,
+    "main_board_net_target": 48,
+    "new_part_substitutions": []
+  }
 }

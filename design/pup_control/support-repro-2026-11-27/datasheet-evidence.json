@@ -1,0 +1,44 @@
+[
+  {
+    "id": "bq24074",
+    "ref": "U1",
+    "mpn": "BQ24074RGTR",
+    "lcsc": "C54313",
+    "path": "references/suppliers/c54313/c54313-datasheet.pdf",
+    "url": "https://www.ti.com/cn/lit/ds/symlink/bq24074.pdf",
+    "pages": [
+      7,
+      8
+    ],
+    "finding": "Table 7-1 explicitly specifies BAT pins 2 and 3 as I/O: charge power-stage output and battery voltage sensing input; both connect to battery positive. The power-stage battery terminal is not a digital push-pull GPIO.",
+    "sha256": "43e87bbb1254f71b16b0f972923f3b101aed7049b89207bf5b7e1213b1c99856"
+  },
+  {
+    "id": "tmux1511",
+    "ref": "U15",
+    "mpn": "TMUX1511PWR",
+    "lcsc": "C2866750",
+    "path": "references/suppliers/c2866750/c2866750-datasheet.pdf",
+    "url": "https://www.ti.com/cn/lit/ds/symlink/tmux1511.pdf",
+    "pages": [
+      3,
+      20
+    ],
+    "finding": "PW14 S/D terminals are bidirectional analog/digital switch I/O. SEL low opens its channel. Valid signal voltage includes GND. Page 20 functional diagram and section 7.3.1 show bidirectional switching, not active push-pull drivers. No explicit unused-pin grounding recommendation was found; retaining grounding is an engineering conclusion from the allowed voltage and channel-off state.",
+    "sha256": "7499161beb70b7fcd069bdff2c05a69106508ed535b41aace7f1dbda5b99610e"
+  },
+  {
+    "id": "jst-ph",
+    "ref": "J2",
+    "mpn": "S2B-PH-SM4-TB(LF)(SN)",
+    "lcsc": "C295747",
+    "path": "references/suppliers/c295747/c295747-datasheet.pdf",
+    "url": "https://atta.szlcsc.com//upload/public/pdf/source/20210203/C295747_344B2E64535E381E727D98C302AB61C7.pdf",
+    "pages": [
+      1,
+      3
+    ],
+    "finding": "Passive copper-alloy connector contacts, no active output stage. providesPower/providesGround describe the attached external protected battery boundary, not connector silicon.",
+    "sha256": "19ec5596816894cd526c3f2e0dd6752e9ea68bd5ff4886ab93bc2966da4677ca"
+  }
+]

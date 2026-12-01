@@ -1,0 +1,10 @@
+﻿bom_item_id,name,design_id,object_id,quantity_per_product,material,color_note,layer_height_mm,perimeters_min,notes
+print_main_shell,主壳（含尾巴、固定USB内侧鞍座）,pup_cup_recovery,rigid_shell,1,PETG,浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选,0.2,3,恢复原轮廓；浅肤色#F6E3D5显示参考；尾巴及固定USB鞍座一体。不与C515扩容版盖体混装，不统一缩放。
+print_head_rear_cover,风机后盖,pup_cup_recovery,rear_cover,1,PETG,浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选,0.2,3,恢复原400mAh版后盖；浅肤色；清理八个进气孔，保留上舌与下扣。
+print_lower_back_cover,U形尾根避让下背盖,pup_cup_recovery,lower_back_cover,1,PETG,浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选,0.2,3,恢复原U形尾根避让盖；浅肤色；1mm卡臂沿层内连续成形，保留0.30mm尾根缝和0.25mm盖缝，不与扩容主壳混装。
+print_fan_carrier,风机L形刚性托架,pup_cup_recovery,fan_carrier,1,PETG,浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选,0.2,3,不要堵住进气面、侧出风口及原厂出线角。
+print_fan_liner,风机L形柔性衬垫,pup_cup_recovery,fan_isolators,1,TPU 95A,内部功能软垫，颜色不限,0.2,3,当前模型为安装态包络；自由态预压须首样调试，不能把CAD小间隙当实测夹持力。
+print_fan_axial_pad,风机轴向柔性垫,pup_cup_recovery,fan_axial_stops,2,TPU 95A,内部功能软垫，颜色不限,0.2,3,一个导出对象含两个分离实体；切片时拆成两个零件，不要少打一件。
+button_cap,背部按键帽/防转滑块一体件,pup_cup_recovery,back_button,1,PETG,浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选,0.16,3,浅肤色，与主壳一致；按钮帽与防转滑块一体，不把历史开关代理当打印件。
+print_button_guide,按键导向盒,pup_cup_recovery,button_guide,1,PETG,浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选,0.16,3,清理导孔毛刺；主板侧现有0.075mm小裕量须实物试装。
+print_button_retainer,按键T形传动夹,pup_cup_recovery,button_retainer,1,PETG,浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选,0.16,3,很小的薄壁功能件，切片预览确认连续生成；建议另打2件备件。

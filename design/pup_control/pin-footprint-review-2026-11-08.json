@@ -1,0 +1,3494 @@
+{
+  "scope": "Full-speed single-mode pin semantics and exact footprint source review",
+  "pin_attribute_API_evidence": "https://github.com/tscircuit/props/blob/main/generated/PROPS_OVERVIEW.md",
+  "components_with_explicit_attributes": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U12",
+    "U5",
+    "U13",
+    "U6",
+    "U16",
+    "U7",
+    "U8",
+    "U9",
+    "U10",
+    "U11",
+    "U14",
+    "U15",
+    "Q2",
+    "Q3",
+    "SW1",
+    "J2"
+  ],
+  "pin_model": {
+    "U1": {
+      "manufacturerPartNumber": "BQ24074RGTR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C54313"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "TS",
+          "pin1"
+        ],
+        "pin2": [
+          "BAT_1",
+          "pin2"
+        ],
+        "pin3": [
+          "BAT_2",
+          "pin3"
+        ],
+        "pin4": [
+          "CE_N",
+          "pin4"
+        ],
+        "pin5": [
+          "EN2",
+          "pin5"
+        ],
+        "pin6": [
+          "EN1",
+          "pin6"
+        ],
+        "pin7": [
+          "PGOOD_N",
+          "pin7"
+        ],
+        "pin8": [
+          "VSS",
+          "pin8"
+        ],
+        "pin9": [
+          "CHG_N",
+          "pin9"
+        ],
+        "pin10": [
+          "OUT_1",
+          "pin10"
+        ],
+        "pin11": [
+          "OUT_2",
+          "pin11"
+        ],
+        "pin12": [
+          "ILIM",
+          "pin12"
+        ],
+        "pin13": [
+          "IN",
+          "pin13"
+        ],
+        "pin14": [
+          "TMR",
+          "pin14"
+        ],
+        "pin15": [
+          "ITERM",
+          "pin15"
+        ],
+        "pin16": [
+          "ISET",
+          "pin16"
+        ],
+        "pin17": [
+          "THERMAL_GND",
+          "pin17"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "isBidirectional": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "isBidirectional": true
+        },
+        "pin4": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin6": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin7": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUseOpenDrain": true,
+          "isUsingOpenDrain": true,
+          "needsExternalPullup": true
+        },
+        "pin8": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin9": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUseOpenDrain": true,
+          "isUsingOpenDrain": true,
+          "needsExternalPullup": true
+        },
+        "pin10": {
+          "mustBeConnected": true,
+          "providesPower": true
+        },
+        "pin11": {
+          "isPassive": true,
+          "mustBeConnected": true
+        },
+        "pin12": {
+          "mustBeConnected": true,
+          "isPassive": true
+        },
+        "pin13": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        },
+        "pin14": {
+          "mustBeConnected": true,
+          "isPassive": true
+        },
+        "pin15": {
+          "mustBeConnected": true,
+          "isPassive": true
+        },
+        "pin16": {
+          "mustBeConnected": true,
+          "isPassive": true
+        },
+        "pin17": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        }
+      },
+      "internallyConnectedPins": [
+        [
+          "pin2",
+          "pin3"
+        ],
+        [
+          "pin10",
+          "pin11"
+        ]
+      ]
+    },
+    "U2": {
+      "manufacturerPartNumber": "TPS61023DRLR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C919459"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "FB",
+          "pin1"
+        ],
+        "pin2": [
+          "EN",
+          "pin2"
+        ],
+        "pin3": [
+          "VIN",
+          "pin3"
+        ],
+        "pin4": [
+          "GND",
+          "pin4"
+        ],
+        "pin5": [
+          "SW",
+          "pin5"
+        ],
+        "pin6": [
+          "VOUT",
+          "pin6"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        },
+        "pin4": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "isBidirectional": true,
+          "providesPower": true
+        },
+        "pin6": {
+          "mustBeConnected": true,
+          "providesPower": true
+        }
+      }
+    },
+    "U3": {
+      "manufacturerPartNumber": "STM32C011F4U6TR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C5456188"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "PC15_NC",
+          "pin1"
+        ],
+        "pin2": [
+          "VDD_VDDA",
+          "pin2"
+        ],
+        "pin3": [
+          "VSS_VSSA",
+          "pin3"
+        ],
+        "pin4": [
+          "PF2_NRST",
+          "pin4"
+        ],
+        "pin5": [
+          "PA0_BUTTON",
+          "pin5"
+        ],
+        "pin6": [
+          "PA1_ADC",
+          "pin6"
+        ],
+        "pin7": [
+          "PA2_SENSE_EN",
+          "pin7"
+        ],
+        "pin8": [
+          "PA3_RUN_ALLOW",
+          "pin8"
+        ],
+        "pin9": [
+          "PA4_CLK",
+          "pin9"
+        ],
+        "pin10": [
+          "PA5_USB_ABSENT",
+          "pin10"
+        ],
+        "pin11": [
+          "PA6_NC",
+          "pin11"
+        ],
+        "pin12": [
+          "PA7_FG",
+          "pin12"
+        ],
+        "pin13": [
+          "PA8_BOOST_FAULT_N",
+          "pin13"
+        ],
+        "pin14": [
+          "PA11_PGOOD_N",
+          "pin14"
+        ],
+        "pin15": [
+          "PA12_CHG_N",
+          "pin15"
+        ],
+        "pin16": [
+          "PA13_SWDIO",
+          "pin16"
+        ],
+        "pin17": [
+          "PA14_SWCLK_BOOT0",
+          "pin17"
+        ],
+        "pin18": [
+          "PB6_NC",
+          "pin18"
+        ],
+        "pin19": [
+          "PB7_NC",
+          "pin19"
+        ],
+        "pin20": [
+          "PC14_NC",
+          "pin20"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "doNotConnect": true,
+          "mustBeConnected": false
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin4": {
+          "mustBeConnected": true,
+          "isBidirectional": true
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin6": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin7": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUsePushPull": true,
+          "isUsingPushPull": true
+        },
+        "pin8": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUsePushPull": true,
+          "isUsingPushPull": true
+        },
+        "pin9": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUsePushPull": true,
+          "isUsingPushPull": true
+        },
+        "pin10": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin11": {
+          "doNotConnect": true,
+          "mustBeConnected": false
+        },
+        "pin12": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin13": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin14": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin15": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin16": {
+          "mustBeConnected": true,
+          "isBidirectional": true
+        },
+        "pin17": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin18": {
+          "doNotConnect": true,
+          "mustBeConnected": false
+        },
+        "pin19": {
+          "doNotConnect": true,
+          "mustBeConnected": false
+        },
+        "pin20": {
+          "doNotConnect": true,
+          "mustBeConnected": false
+        }
+      }
+    },
+    "U4": {
+      "manufacturerPartNumber": "TPS7A0228PDBVR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C5220176"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "IN",
+          "pin1"
+        ],
+        "pin2": [
+          "GND",
+          "pin2"
+        ],
+        "pin3": [
+          "EN",
+          "pin3"
+        ],
+        "pin4": [
+          "NC",
+          "pin4"
+        ],
+        "pin5": [
+          "OUT",
+          "pin5"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin4": {
+          "doNotConnect": true,
+          "mustBeConnected": false
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "providesPower": true
+        }
+      }
+    },
+    "U12": {
+      "manufacturerPartNumber": "TPS7A0228PDBVR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C5220176"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "IN",
+          "pin1"
+        ],
+        "pin2": [
+          "GND",
+          "pin2"
+        ],
+        "pin3": [
+          "EN",
+          "pin3"
+        ],
+        "pin4": [
+          "NC",
+          "pin4"
+        ],
+        "pin5": [
+          "OUT",
+          "pin5"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin4": {
+          "doNotConnect": true,
+          "mustBeConnected": false
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "providesPower": true
+        }
+      }
+    },
+    "U5": {
+      "manufacturerPartNumber": "TPS3839G33DBZR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C485802"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "GND",
+          "pin1"
+        ],
+        "pin2": [
+          "RESET_N",
+          "pin2"
+        ],
+        "pin3": [
+          "VDD",
+          "pin3"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUsePushPull": true,
+          "isUsingPushPull": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        }
+      }
+    },
+    "U13": {
+      "manufacturerPartNumber": "TPS3839G25DBZR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C702201"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "GND",
+          "pin1"
+        ],
+        "pin2": [
+          "RESET_N",
+          "pin2"
+        ],
+        "pin3": [
+          "VDD",
+          "pin3"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUsePushPull": true,
+          "isUsingPushPull": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        }
+      }
+    },
+    "U6": {
+      "manufacturerPartNumber": "SN74LVC1G11DCKR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C529281"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "A",
+          "pin1"
+        ],
+        "pin2": [
+          "GND",
+          "pin2"
+        ],
+        "pin3": [
+          "B",
+          "pin3"
+        ],
+        "pin4": [
+          "Y",
+          "pin4"
+        ],
+        "pin5": [
+          "VCC",
+          "pin5"
+        ],
+        "pin6": [
+          "C",
+          "pin6"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin4": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUsePushPull": true,
+          "isUsingPushPull": true
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        },
+        "pin6": {
+          "mustBeConnected": true,
+          "isInput": true
+        }
+      }
+    },
+    "U16": {
+      "manufacturerPartNumber": "SN74LVC1G11DCKR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C529281"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "A",
+          "pin1"
+        ],
+        "pin2": [
+          "GND",
+          "pin2"
+        ],
+        "pin3": [
+          "B",
+          "pin3"
+        ],
+        "pin4": [
+          "Y",
+          "pin4"
+        ],
+        "pin5": [
+          "VCC",
+          "pin5"
+        ],
+        "pin6": [
+          "C",
+          "pin6"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin4": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUsePushPull": true,
+          "isUsingPushPull": true
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        },
+        "pin6": {
+          "mustBeConnected": true,
+          "isInput": true
+        }
+      }
+    },
+    "U7": {
+      "manufacturerPartNumber": "SN74LVC1G74DCTR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C840104"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "CLK",
+          "pin1"
+        ],
+        "pin2": [
+          "D",
+          "pin2"
+        ],
+        "pin3": [
+          "Q_N_UNUSED",
+          "pin3"
+        ],
+        "pin4": [
+          "GND",
+          "pin4"
+        ],
+        "pin5": [
+          "Q",
+          "pin5"
+        ],
+        "pin6": [
+          "CLR_N",
+          "pin6"
+        ],
+        "pin7": [
+          "PRE_N",
+          "pin7"
+        ],
+        "pin8": [
+          "VCC",
+          "pin8"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin3": {
+          "doNotConnect": true,
+          "mustBeConnected": false,
+          "isOutput": true
+        },
+        "pin4": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUsePushPull": true,
+          "isUsingPushPull": true
+        },
+        "pin6": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin7": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin8": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        }
+      }
+    },
+    "U8": {
+      "manufacturerPartNumber": "TPS22919DCKR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C2149796"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "VIN",
+          "pin1"
+        ],
+        "pin2": [
+          "GND",
+          "pin2"
+        ],
+        "pin3": [
+          "ON",
+          "pin3"
+        ],
+        "pin4": [
+          "NC",
+          "pin4"
+        ],
+        "pin5": [
+          "VOUT_1",
+          "pin5"
+        ],
+        "pin6": [
+          "VOUT_2",
+          "pin6"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin4": {
+          "doNotConnect": true,
+          "mustBeConnected": false
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "providesPower": true
+        },
+        "pin6": {
+          "isPassive": true,
+          "mustBeConnected": true
+        }
+      },
+      "internallyConnectedPins": [
+        [
+          "pin5",
+          "pin6"
+        ]
+      ]
+    },
+    "U9": {
+      "manufacturerPartNumber": "TPS22919DCKR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C2149796"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "VIN",
+          "pin1"
+        ],
+        "pin2": [
+          "GND",
+          "pin2"
+        ],
+        "pin3": [
+          "ON",
+          "pin3"
+        ],
+        "pin4": [
+          "NC",
+          "pin4"
+        ],
+        "pin5": [
+          "VOUT_1",
+          "pin5"
+        ],
+        "pin6": [
+          "VOUT_2",
+          "pin6"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin4": {
+          "doNotConnect": true,
+          "mustBeConnected": false
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "providesPower": true
+        },
+        "pin6": {
+          "isPassive": true,
+          "mustBeConnected": true
+        }
+      },
+      "internallyConnectedPins": [
+        [
+          "pin5",
+          "pin6"
+        ]
+      ]
+    },
+    "U10": {
+      "manufacturerPartNumber": "TLV7042DGKR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C2760466"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "OUT_A",
+          "pin1"
+        ],
+        "pin2": [
+          "IN_A_N",
+          "pin2"
+        ],
+        "pin3": [
+          "IN_A_P",
+          "pin3"
+        ],
+        "pin4": [
+          "VEE",
+          "pin4"
+        ],
+        "pin5": [
+          "IN_B_P",
+          "pin5"
+        ],
+        "pin6": [
+          "IN_B_N",
+          "pin6"
+        ],
+        "pin7": [
+          "OUT_B",
+          "pin7"
+        ],
+        "pin8": [
+          "VCC",
+          "pin8"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUseOpenDrain": true,
+          "isUsingOpenDrain": true,
+          "needsExternalPullup": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin4": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin6": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin7": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUseOpenDrain": true,
+          "isUsingOpenDrain": true,
+          "needsExternalPullup": true
+        },
+        "pin8": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        }
+      }
+    },
+    "U11": {
+      "manufacturerPartNumber": "TPS2553DBVR-1",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C111738"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "IN",
+          "pin1"
+        ],
+        "pin2": [
+          "GND",
+          "pin2"
+        ],
+        "pin3": [
+          "EN",
+          "pin3"
+        ],
+        "pin4": [
+          "FAULT_N",
+          "pin4"
+        ],
+        "pin5": [
+          "ILIM",
+          "pin5"
+        ],
+        "pin6": [
+          "OUT",
+          "pin6"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin4": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUseOpenDrain": true,
+          "isUsingOpenDrain": true,
+          "needsExternalPullup": true
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "isPassive": true
+        },
+        "pin6": {
+          "mustBeConnected": true,
+          "providesPower": true
+        }
+      }
+    },
+    "U14": {
+      "manufacturerPartNumber": "TPS22950YBHR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C3230039"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "A1",
+          "pin1"
+        ],
+        "pin2": [
+          "A2",
+          "pin2"
+        ],
+        "pin3": [
+          "B1",
+          "pin3"
+        ],
+        "pin4": [
+          "B2",
+          "pin4"
+        ],
+        "pin5": [
+          "C1",
+          "pin5"
+        ],
+        "pin6": [
+          "C2",
+          "pin6"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUseOpenDrain": true,
+          "isUsingOpenDrain": true,
+          "needsExternalPullup": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        },
+        "pin4": {
+          "mustBeConnected": true,
+          "providesPower": true
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin6": {
+          "mustBeConnected": true,
+          "isPassive": true
+        }
+      }
+    },
+    "U15": {
+      "manufacturerPartNumber": "TMUX1511PWR",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C2866750"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "SEL1",
+          "pin1"
+        ],
+        "pin2": [
+          "S1",
+          "pin2"
+        ],
+        "pin3": [
+          "D1",
+          "pin3"
+        ],
+        "pin4": [
+          "SEL2",
+          "pin4"
+        ],
+        "pin5": [
+          "S2",
+          "pin5"
+        ],
+        "pin6": [
+          "D2",
+          "pin6"
+        ],
+        "pin7": [
+          "GND",
+          "pin7"
+        ],
+        "pin8": [
+          "D3",
+          "pin8"
+        ],
+        "pin9": [
+          "S3",
+          "pin9"
+        ],
+        "pin10": [
+          "SEL3",
+          "pin10"
+        ],
+        "pin11": [
+          "D4",
+          "pin11"
+        ],
+        "pin12": [
+          "S4",
+          "pin12"
+        ],
+        "pin13": [
+          "SEL4",
+          "pin13"
+        ],
+        "pin14": [
+          "VDD",
+          "pin14"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "isBidirectional": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "isBidirectional": true
+        },
+        "pin4": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin5": {
+          "mustBeConnected": true,
+          "isBidirectional": true
+        },
+        "pin6": {
+          "mustBeConnected": true,
+          "isBidirectional": true
+        },
+        "pin7": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin8": {
+          "mustBeConnected": true,
+          "isBidirectional": true
+        },
+        "pin9": {
+          "mustBeConnected": true,
+          "isBidirectional": true
+        },
+        "pin10": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin11": {
+          "mustBeConnected": true,
+          "isBidirectional": true
+        },
+        "pin12": {
+          "mustBeConnected": true,
+          "isBidirectional": true
+        },
+        "pin13": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin14": {
+          "mustBeConnected": true,
+          "requiresPower": true,
+          "shouldHaveDecouplingCapacitor": true
+        }
+      }
+    },
+    "Q2": {
+      "manufacturerPartNumber": "MMBT3904(RANGE:100-300)",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C20526"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "B",
+          "pin1"
+        ],
+        "pin2": [
+          "E",
+          "pin2"
+        ],
+        "pin3": [
+          "C",
+          "pin3"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUseOpenCollector": true,
+          "isUsingOpenCollector": true,
+          "needsExternalPullup": true
+        }
+      }
+    },
+    "Q3": {
+      "manufacturerPartNumber": "MMBT3904(RANGE:100-300)",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C20526"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "B",
+          "pin1"
+        ],
+        "pin2": [
+          "E",
+          "pin2"
+        ],
+        "pin3": [
+          "C",
+          "pin3"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "isInput": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "requiresGround": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "isOutput": true,
+          "canUseOpenCollector": true,
+          "isUsingOpenCollector": true,
+          "needsExternalPullup": true
+        }
+      }
+    },
+    "SW1": {
+      "manufacturerPartNumber": "EVQP7A01P",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C79167"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "A_1",
+          "pin1"
+        ],
+        "pin2": [
+          "B_1",
+          "pin2"
+        ],
+        "pin3": [
+          "A_2",
+          "pin3"
+        ],
+        "pin4": [
+          "B_2",
+          "pin4"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "isPassive": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "isPassive": true
+        },
+        "pin3": {
+          "mustBeConnected": true,
+          "isPassive": true
+        },
+        "pin4": {
+          "mustBeConnected": true,
+          "isPassive": true
+        }
+      }
+    },
+    "J2": {
+      "manufacturerPartNumber": "S2B-PH-SM4-TB(LF)(SN)",
+      "supplierPartNumbers": {
+        "jlcpcb": [
+          "C295747"
+        ]
+      },
+      "pinLabels": {
+        "pin1": [
+          "BAT",
+          "pin1"
+        ],
+        "pin2": [
+          "GND",
+          "pin2"
+        ],
+        "pin3": [
+          "ANCHOR_1",
+          "pin3"
+        ],
+        "pin4": [
+          "ANCHOR_2",
+          "pin4"
+        ]
+      },
+      "pinAttributes": {
+        "pin1": {
+          "mustBeConnected": true,
+          "isBidirectional": true,
+          "providesPower": true
+        },
+        "pin2": {
+          "mustBeConnected": true,
+          "providesGround": true
+        },
+        "pin3": {
+          "doNotConnect": true,
+          "mustBeConnected": false
+        },
+        "pin4": {
+          "doNotConnect": true,
+          "mustBeConnected": false
+        }
+      }
+    }
+  },
+  "footprint_source_changes": [
+    {
+      "ref": "C28",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C27",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C26",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C25",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C14",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C13",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C12",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C11",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C10",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C9",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C8",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C7",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C6",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C5",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C4",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C3",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C2",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C1",
+      "before": "kicad:Capacitor_SMD/C_0402_1005Metric",
+      "after": "jlcpcb:C1525",
+      "MPN": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "R42",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R41",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R40",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R39",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R38",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25744",
+      "MPN": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R37",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R33",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R31",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25744",
+      "MPN": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R30",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R29",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R28",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25744",
+      "MPN": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R27",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25744",
+      "MPN": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R26",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25744",
+      "MPN": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R25",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25744",
+      "MPN": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R24",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25744",
+      "MPN": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R21",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25744",
+      "MPN": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R20",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25744",
+      "MPN": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R19",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25744",
+      "MPN": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R18",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25744",
+      "MPN": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R17",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25744",
+      "MPN": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R16",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R15",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R14",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R13",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25744",
+      "MPN": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R10",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R9",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R8",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R7",
+      "before": "kicad:Resistor_SMD/R_0402_1005Metric",
+      "after": "jlcpcb:C25741",
+      "MPN": "0402WGF1003TCE"
+    }
+  ],
+  "supplier_identities_changed": false,
+  "fixed_interfaces_changed": false,
+  "datasheet_visual_review": {
+    "U1": "c54313,p7 BQ24074, pins5/6 areEN2/EN1 inputs tiedlow, not GND pins;8/EP ground",
+    "U3": "c5456188,p28 UFQFPN20, do not copy TSSOP numbering",
+    "U7": "c840104,p4 DCT SM8, Qpin5,/Qpin3 unused",
+    "U15": "c2866750,p3 PWTSSOP14, all analog terminals bidirectional;selectpins1/4/10/13 inputs",
+    "J2": "c295747,p1 SMT side-entry; prior exact installed orientation review reused"
+  },
+  "STEP_export_performed": false,
+  "check_runs": [
+    {
+      "run_id": "be08b9dd-56cd-4e8c-ba87-5230ae5754db",
+      "missing_connections": 41,
+      "fragmented_copper_zones": 5,
+      "other_drc_errors": 0
+    },
+    {
+      "run_id": "584d6e92-f293-41b9-9ecb-9217a2b299b5",
+      "missing_connections": 42,
+      "fragmented_copper_zones": 1,
+      "other_drc_errors": 0
+    },
+    {
+      "run_id": "ae3a713e-58c6-4396-bd2f-7cb6ce024a9a",
+      "missing_connections": 35,
+      "fragmented_copper_zones": 2,
+      "raw_unconnected": 37,
+      "other_drc_errors": 0,
+      "drc_warnings_excluding_library_mismatch": 14,
+      "KiCad_library_mismatch_warnings": 94,
+      "accepted": false
+    }
+  ],
+  "date": "2026-11-08",
+  "status": "checked_connectivity_blocked",
+  "source_sha256": {
+    "main.tsx": "f7f827d6623c136c6dcfcac0252fd89e1426e040e3fddc591b50b112cfca3bd4",
+    "pcb.config.json": "f61417d6f119fb7aaa3cc012e6a0231b16f4542ce0a39be04e6e441bcf9dc3ce",
+    "circuit-data.json": "a2eaad5d6cecfc3d7ec20688c63f5de840704f90d0bdde111603eb3dac402ffa",
+    "layout.ts": "101f73307002ce3eb8c2feab77c6012e21992d5f2406cc4ed9baa126fca4e32d",
+    "electrical-pins.json": "013f0fb70a647f9e7a33e9885a528ea06363352c186d361c3316a6bcd753fe54",
+    "lib/replicator-pcb.ts": "0b504b94740b4fd197fa3ba6e03920d24b13dfd35c47d69f88f295de8c137d9e",
+    "lib/makit-pcb.ts": "0b504b94740b4fd197fa3ba6e03920d24b13dfd35c47d69f88f295de8c137d9e"
+  },
+  "current_drc_details": {
+    "exitCode": 5,
+    "failure_class": "pour_connectivity",
+    "errorCount": 0,
+    "blockingWarningCount": 0,
+    "blockingWarningTypes": [],
+    "rawUnconnectedCount": 37,
+    "unconnectedCount": 37,
+    "pourFragmentationCount": 2,
+    "blockingFindingGroups": [
+      {
+        "type": "unconnected_items",
+        "count": 35,
+        "severities": [
+          "error"
+        ],
+        "samples": [
+          {
+            "description": "Missing connection between items",
+            "items": [
+              {
+                "description": "Pad 1 [TEMP_2V8] of R20 on B.Cu",
+                "pos": {
+                  "x": 99.082816,
+                  "y": 102.8
+                },
+                "netName": "TEMP_2V8",
+                "componentRef": "R20"
+              },
+              {
+                "description": "Pad 5 [TEMP_2V8] of U12 on B.Cu",
+                "pos": {
+                  "x": 100.000087,
+                  "y": 104.599926
+                },
+                "netName": "TEMP_2V8",
+                "componentRef": "U12"
+              }
+            ]
+          },
+          {
+            "description": "Missing connection between items",
+            "items": [
+              {
+                "description": "Pad 3 [COLD_REF] of U10 on B.Cu",
+                "pos": {
+                  "x": 98.27512,
+                  "y": 96.56894
+                },
+                "netName": "COLD_REF",
+                "componentRef": "U10"
+              },
+              {
+                "description": "Pad 2 [COLD_REF] of R21 on F.Cu",
+                "pos": {
+                  "x": 98.382816,
+                  "y": 95.15
+                },
+                "netName": "COLD_REF",
+                "componentRef": "R21"
+              }
+            ]
+          }
+        ],
+        "omittedSampleCount": 33
+      },
+      {
+        "type": "zone_pour_fragmentation",
+        "count": 2,
+        "severities": [
+          "error"
+        ],
+        "samples": [
+          {
+            "description": "Copper pour zone 'makit_area_BOOST_INPUT_CAP_INDUCTOR_U11' [BOOST_IN] on F.Cu is split into 2 disconnected filled regions; non-largest filled regions: region 2: 0.7067 mm², bbox (-10.45, -2.42, 1.37, 0.816) mm, representative point (-9.6364, -1.984)",
+            "items": [
+              {
+                "description": "region 2: 0.7067 mm², bbox (-10.45, -2.42, 1.37, 0.816) mm, representative point (-9.6364, -1.984)",
+                "pos": {
+                  "x": -9.6364,
+                  "y": -1.984
+                }
+              }
+            ],
+            "pourFragmentation": {
+              "zoneName": "makit_area_BOOST_INPUT_CAP_INDUCTOR_U11",
+              "netName": "BOOST_IN",
+              "layer": "F.Cu",
+              "zoneUuid": "fd782c51-c996-4beb-9cf2-1fd641673737",
+              "regionCount": 2,
+              "regions": [
+                {
+                  "areaMm2": 5.1124,
+                  "bboxMm": {
+                    "x": -15.55,
+                    "y": -1.65,
+                    "width": 6.2,
+                    "height": 3.6
+                  },
+                  "centroidMm": {
+                    "x": -11.6377,
+                    "y": -0.0683
+                  },
+                  "representativePointMm": {
+                    "x": -12.5152,
+                    "y": -0.6
+                  },
+                  "regionIndex": 1,
+                  "isLargestRegion": true
+                },
+                {
+                  "areaMm2": 0.7067,
+                  "bboxMm": {
+                    "x": -10.45,
+                    "y": -2.42,
+                    "width": 1.37,
+                    "height": 0.816
+                  },
+                  "centroidMm": {
+                    "x": -9.6364,
+                    "y": -1.984
+                  },
+                  "representativePointMm": {
+                    "x": -9.6364,
+                    "y": -1.984
+                  },
+                  "regionIndex": 2,
+                  "isLargestRegion": false
+                }
+              ]
+            }
+          },
+          {
+            "description": "Copper pour zone 'makit_gnd_pour_bottom' [GND] on B.Cu is split into 10 disconnected filled regions; non-largest filled regions: region 2: 43.8206 mm², bbox (-9.1162, -7.6995, 15.9956, 8.3489) mm, representative point (-1.1184, -3.525); region 3: 8.6787 mm², bbox (-14.1982, -4.5947, 5.0207, 3.6457) mm, representative point (-11.7844, -3.1114); region 4: 7.2668 mm², bbox (4.0083, -7.6995, 10.3592, 1.2926) mm, representative point (8.6311, -7.2866); region 5: 5.4256 mm², bbox (-13.7193, -7.6995, 4.3877, 2.7223) mm, representative point (-11.9828, -6.2543); region 6: 3.8479 mm², bbox (-11.1995, 5.3531, 2.1139, 2.3464) mm, representative point (-10.2979, 6.7003); region 7: 2.7753 mm², bbox (-16.4534, -3.9083, 1.3926, 2.9971) mm, representative point (-15.9504, -2.4481); region 8: 2.5599 mm², bbox (12.9883, -5.0041, 3.493, 1.5074) mm, representative point (14.3395, -4.3722); region 9: 2.4413 mm², bbox (-11.1995, 1.8152, 1.2626, 2.7662) mm, representative point (-10.6845, 3.2352); region 10: 0.47 mm², bbox (-14.1981, -0.348, 0.6673, 0.8475) mm, representative point (-13.859, 0.0953)",
+            "items": [
+              {
+                "description": "region 2: 43.8206 mm², bbox (-9.1162, -7.6995, 15.9956, 8.3489) mm, representative point (-1.1184, -3.525)",
+                "pos": {
+                  "x": -1.1184,
+                  "y": -3.525
+                }
+              },
+              {
+                "description": "region 3: 8.6787 mm², bbox (-14.1982, -4.5947, 5.0207, 3.6457) mm, representative point (-11.7844, -3.1114)",
+                "pos": {
+                  "x": -11.7844,
+                  "y": -3.1114
+                }
+              },
+              {
+                "description": "region 4: 7.2668 mm², bbox (4.0083, -7.6995, 10.3592, 1.2926) mm, representative point (8.6311, -7.2866)",
+                "pos": {
+                  "x": 8.6311,
+                  "y": -7.2866
+                }
+              },
+              {
+                "description": "region 5: 5.4256 mm², bbox (-13.7193, -7.6995, 4.3877, 2.7223) mm, representative point (-11.9828, -6.2543)",
+                "pos": {
+                  "x": -11.9828,
+                  "y": -6.2543
+                }
+              }
+            ],
+            "omittedItemCount": 5,
+            "pourFragmentation": {
+              "zoneName": "makit_gnd_pour_bottom",
+              "netName": "GND",
+              "layer": "B.Cu",
+              "zoneUuid": "36ad117b-538b-4d7b-b50c-2151061235e1",
+              "regionCount": 10,
+              "regions": [
+                {
+                  "areaMm2": 146.7754,
+                  "bboxMm": {
+                    "x": -11.3992,
+                    "y": -7.6995,
+                    "width": 29.0987,
+                    "height": 15.399
+                  },
+                  "centroidMm": {
+                    "x": 6.7376,
+                    "y": 1.9863
+                  },
+                  "representativePointMm": {
+                    "x": 6.7376,
+                    "y": 1.9863
+                  },
+                  "regionIndex": 1,
+                  "isLargestRegion": true
+                },
+                {
+                  "areaMm2": 43.8206,
+                  "bboxMm": {
+                    "x": -9.1162,
+                    "y": -7.6995,
+                    "width": 15.9956,
+                    "height": 8.3489
+                  },
+                  "centroidMm": {
+                    "x": -1.8595,
+                    "y": -4.4489
+                  },
+                  "representativePointMm": {
+                    "x": -1.1184,
+                    "y": -3.525
+                  },
+                  "regionIndex": 2,
+                  "isLargestRegion": false
+                },
+                {
+                  "areaMm2": 8.6787,
+                  "bboxMm": {
+                    "x": -14.1982,
+                    "y": -4.5947,
+                    "width": 5.0207,
+                    "height": 3.6457
+                  },
+                  "centroidMm": {
+                    "x": -11.7844,
+                    "y": -3.1114
+                  },
+                  "representativePointMm": {
+                    "x": -11.7844,
+                    "y": -3.1114
+                  },
+                  "regionIndex": 3,
+                  "isLargestRegion": false
+                },
+                {
+                  "areaMm2": 7.2668,
+                  "bboxMm": {
+                    "x": 4.0083,
+                    "y": -7.6995,
+                    "width": 10.3592,
+                    "height": 1.2926
+                  },
+                  "centroidMm": {
+                    "x": 8.6311,
+                    "y": -7.2866
+                  },
+                  "representativePointMm": {
+                    "x": 8.6311,
+                    "y": -7.2866
+                  },
+                  "regionIndex": 4,
+                  "isLargestRegion": false
+                },
+                {
+                  "areaMm2": 5.4256,
+                  "bboxMm": {
+                    "x": -13.7193,
+                    "y": -7.6995,
+                    "width": 4.3877,
+                    "height": 2.7223
+                  },
+                  "centroidMm": {
+                    "x": -11.9828,
+                    "y": -6.2543
+                  },
+                  "representativePointMm": {
+                    "x": -11.9828,
+                    "y": -6.2543
+                  },
+                  "regionIndex": 5,
+                  "isLargestRegion": false
+                },
+                {
+                  "areaMm2": 3.8479,
+                  "bboxMm": {
+                    "x": -11.1995,
+                    "y": 5.3531,
+                    "width": 2.1139,
+                    "height": 2.3464
+                  },
+                  "centroidMm": {
+                    "x": -10.2979,
+                    "y": 6.7003
+                  },
+                  "representativePointMm": {
+                    "x": -10.2979,
+                    "y": 6.7003
+                  },
+                  "regionIndex": 6,
+                  "isLargestRegion": false
+                },
+                {
+                  "areaMm2": 2.7753,
+                  "bboxMm": {
+                    "x": -16.4534,
+                    "y": -3.9083,
+                    "width": 1.3926,
+                    "height": 2.9971
+                  },
+                  "centroidMm": {
+                    "x": -15.9504,
+                    "y": -2.4481
+                  },
+                  "representativePointMm": {
+                    "x": -15.9504,
+                    "y": -2.4481
+                  },
+                  "regionIndex": 7,
+                  "isLargestRegion": false
+                },
+                {
+                  "areaMm2": 2.5599,
+                  "bboxMm": {
+                    "x": 12.9883,
+                    "y": -5.0041,
+                    "width": 3.493,
+                    "height": 1.5074
+                  },
+                  "centroidMm": {
+                    "x": 14.3395,
+                    "y": -4.3722
+                  },
+                  "representativePointMm": {
+                    "x": 14.3395,
+                    "y": -4.3722
+                  },
+                  "regionIndex": 8,
+                  "isLargestRegion": false
+                },
+                {
+                  "areaMm2": 2.4413,
+                  "bboxMm": {
+                    "x": -11.1995,
+                    "y": 1.8152,
+                    "width": 1.2626,
+                    "height": 2.7662
+                  },
+                  "centroidMm": {
+                    "x": -10.6845,
+                    "y": 3.2352
+                  },
+                  "representativePointMm": {
+                    "x": -10.6845,
+                    "y": 3.2352
+                  },
+                  "regionIndex": 9,
+                  "isLargestRegion": false
+                },
+                {
+                  "areaMm2": 0.47,
+                  "bboxMm": {
+                    "x": -14.1981,
+                    "y": -0.348,
+                    "width": 0.6673,
+                    "height": 0.8475
+                  },
+                  "centroidMm": {
+                    "x": -13.859,
+                    "y": 0.0953
+                  },
+                  "representativePointMm": {
+                    "x": -13.859,
+                    "y": 0.0953
+                  },
+                  "regionIndex": 10,
+                  "isLargestRegion": false
+                }
+              ]
+            }
+          }
+        ],
+        "omittedSampleCount": 0
+      }
+    ],
+    "omittedBlockingFindingCount": 33,
+    "omittedBlockingGroupCount": 0,
+    "groundPourRescueRegions": [
+      {
+        "regionIndex": 7,
+        "zoneName": "makit_gnd_pour_bottom",
+        "layer": "B.Cu",
+        "netName": "GND",
+        "regionMm": {
+          "x": 85.8019,
+          "y": -100.348,
+          "width": 0.6673,
+          "height": 0.8475
+        },
+        "centerMm": {
+          "x": 86.1356,
+          "y": -99.9243
+        },
+        "nearestRef": "C14",
+        "nearestRefDistanceMm": 0.3381
+      }
+    ],
+    "regionMm": {
+      "x": 85.8019,
+      "y": -100.348,
+      "width": 0.6673,
+      "height": 0.8475
+    },
+    "centerMm": {
+      "x": 86.1356,
+      "y": -99.9243
+    },
+    "viewHint": {
+      "source": "routed",
+      "side": "bottom",
+      "layers": [
+        "B.Cu",
+        "Edge.Cuts"
+      ],
+      "focus": {
+        "region_mm": {
+          "x": 85.8019,
+          "y": -100.348,
+          "width": 0.6673,
+          "height": 0.8475
+        }
+      }
+    },
+    "afterUpstreamFailure": "freerouting"
+  },
+  "erc": {
+    "errors": 2,
+    "warnings": 1032,
+    "warning_types": {
+      "endpoint_off_grid": 744,
+      "lib_symbol_issues": 201,
+      "same_local_global_label": 5,
+      "pin_to_pin": 8,
+      "unconnected_wire_endpoint": 74
+    },
+    "error_findings": [
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol #PWRschematic_net_label_91 Pin 1 [1, Power input, Line]",
+            "pos": {
+              "x": 6.52125,
+              "y": 3.03425
+            },
+            "uuid": "6e0f3b84-558d-430a-8d72-c629afe33816"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Input Power pin not driven by any Output Power pins",
+        "items": [
+          {
+            "description": "Symbol #PWRschematic_net_label_89 Pin 1 [1, Power input, Line]",
+            "pos": {
+              "x": 11.543275,
+              "y": 3.2135
+            },
+            "uuid": "90e62476-6bdf-4bf1-b232-ad5d9fe14b8e"
+          }
+        ],
+        "severity": "error",
+        "type": "power_pin_not_driven"
+      }
+    ],
+    "scope": "Independent KiCad ERC on latest generated schematic. No severity lowered and generated files not hand-edited. Earlier three duplicate internal power-output errors and external source declarations repaired. RUN_2V8 rail-export connectivity remains unverified if reported. Hundreds of off-grid/library warnings remain; this is not ERC-clean.",
+    "generated_schematic_sha256": "38634bd69fe7660b1cae3a4cc82b317e0b78eafc21eee681f0c70addc2ad6fee"
+  },
+  "placement_changes": {
+    "C26": {
+      "before": {
+        "pcbX": -4.3,
+        "pcbY": -0.65,
+        "pcbRotation": 90,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": -4.4,
+        "pcbY": -0.7,
+        "pcbRotation": 90,
+        "layer": "bottom"
+      }
+    },
+    "C11": {
+      "before": {
+        "pcbX": 15.45,
+        "pcbY": -6.35,
+        "pcbRotation": 270,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": 15.6,
+        "pcbY": -6.35,
+        "pcbRotation": 270,
+        "layer": "top"
+      }
+    },
+    "R4": {
+      "before": {
+        "pcbX": 6.1,
+        "pcbY": 3.35,
+        "pcbRotation": 270,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": -9.8,
+        "pcbY": 6.8,
+        "pcbRotation": 0,
+        "layer": "top"
+      }
+    },
+    "C9": {
+      "before": {
+        "pcbX": -8.3,
+        "pcbY": -1.6,
+        "pcbRotation": 90,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": -8.4,
+        "pcbY": -0.6,
+        "pcbRotation": 90,
+        "layer": "top"
+      }
+    },
+    "C12": {
+      "before": {
+        "pcbX": -1.8,
+        "pcbY": 3.15,
+        "pcbRotation": 270,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": -1.7,
+        "pcbY": 3.2,
+        "pcbRotation": 270,
+        "layer": "top"
+      }
+    },
+    "C27": {
+      "before": {
+        "pcbX": -0.25,
+        "pcbY": 3.3,
+        "pcbRotation": 270,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": -0.35,
+        "pcbY": 3.3,
+        "pcbRotation": 270,
+        "layer": "top"
+      }
+    },
+    "C6": {
+      "before": {
+        "pcbX": 2.25,
+        "pcbY": -4.05,
+        "pcbRotation": 0,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": 5.25,
+        "pcbY": -2.1,
+        "pcbRotation": 270,
+        "layer": "bottom"
+      }
+    },
+    "C4": {
+      "before": {
+        "pcbX": 9.75,
+        "pcbY": 5.6,
+        "pcbRotation": 180,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": 9.75,
+        "pcbY": 5.7,
+        "pcbRotation": 180,
+        "layer": "top"
+      }
+    },
+    "C14": {
+      "before": {
+        "pcbX": -13.5,
+        "pcbY": 0.15,
+        "pcbRotation": 180,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": -13.55,
+        "pcbY": 0.2,
+        "pcbRotation": 0,
+        "layer": "bottom"
+      }
+    },
+    "C31": {
+      "before": {
+        "pcbX": 4.9,
+        "pcbY": -4.8,
+        "pcbRotation": 180,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": 4.9,
+        "pcbY": -4.75,
+        "pcbRotation": 180,
+        "layer": "bottom"
+      }
+    },
+    "R42": {
+      "before": {
+        "pcbX": -11.6,
+        "pcbY": -0.23,
+        "pcbRotation": 0,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": -11.6,
+        "pcbY": -0.12,
+        "pcbRotation": 0,
+        "layer": "bottom"
+      }
+    },
+    "R41": {
+      "before": {
+        "pcbX": 2.6,
+        "pcbY": -0.05,
+        "pcbRotation": 0,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": 3.3,
+        "pcbY": 3.45,
+        "pcbRotation": 0,
+        "layer": "bottom"
+      }
+    },
+    "R25": {
+      "before": {
+        "pcbX": -3.05,
+        "pcbY": -3.15,
+        "pcbRotation": 0,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": -3.35,
+        "pcbY": -3.15,
+        "pcbRotation": 0,
+        "layer": "bottom"
+      }
+    },
+    "R21": {
+      "before": {
+        "pcbX": -2.05,
+        "pcbY": 4.8,
+        "pcbRotation": 0,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": -2.05,
+        "pcbY": 4.85,
+        "pcbRotation": 0,
+        "layer": "top"
+      }
+    },
+    "R33": {
+      "before": {
+        "pcbX": -7.0,
+        "pcbY": 6.4,
+        "pcbRotation": 0,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": -7.0,
+        "pcbY": 6.5,
+        "pcbRotation": 0,
+        "layer": "top"
+      }
+    },
+    "R10": {
+      "before": {
+        "pcbX": 10.2,
+        "pcbY": 3.6,
+        "pcbRotation": 0,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": 11.7,
+        "pcbY": 5.7,
+        "pcbRotation": 0,
+        "layer": "top"
+      }
+    },
+    "R18": {
+      "before": {
+        "pcbX": 8.85,
+        "pcbY": -6.25,
+        "pcbRotation": 180,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": 8.85,
+        "pcbY": -6.4,
+        "pcbRotation": 180,
+        "layer": "bottom"
+      }
+    },
+    "R8": {
+      "before": {
+        "pcbX": 5.35,
+        "pcbY": -1.5,
+        "pcbRotation": 90,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": 5.45,
+        "pcbY": -5.0,
+        "pcbRotation": 90,
+        "layer": "top"
+      }
+    },
+    "R26": {
+      "before": {
+        "pcbX": 6.95,
+        "pcbY": -1.95,
+        "pcbRotation": 0,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": 6.95,
+        "pcbY": -1.9,
+        "pcbRotation": 0,
+        "layer": "top"
+      }
+    },
+    "R20": {
+      "before": {
+        "pcbX": -1.1,
+        "pcbY": -2.9,
+        "pcbRotation": 270,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": -1.35,
+        "pcbY": -2.8,
+        "pcbRotation": 0,
+        "layer": "bottom"
+      }
+    },
+    "R13": {
+      "before": {
+        "pcbX": -9.7,
+        "pcbY": 0,
+        "pcbRotation": 180,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": -10,
+        "pcbY": -0.5,
+        "pcbRotation": 90,
+        "layer": "bottom"
+      }
+    }
+  },
+  "invariants": {
+    "fixed_interfaces": [
+      "SW1",
+      "J2",
+      "W_USB_P",
+      "W_USB_G",
+      "W_FAN_1",
+      "W_FAN_2",
+      "W_FAN_3",
+      "W_FAN_4",
+      "W_NTC_1",
+      "W_NTC_2",
+      "TP_GND",
+      "TP_AON_2V8",
+      "TP_SWDIO",
+      "TP_SWCLK",
+      "TP_NRST"
+    ],
+    "fixed_interface_pose_changes": [],
+    "other_design_source_hashes_unchanged": true,
+    "explicit_trace_binding_pairs_unchanged": true,
+    "trace_pairs": 277,
+    "canonical_circuit_data_unchanged": true,
+    "components": 108,
+    "nets": 48,
+    "same_manufacturing_profile": true,
+    "same_gate_exception_lists": true,
+    "STEP_export_performed": false,
+    "fabrication_release_generated": false,
+    "moved_courtyard_body_end_guide_XY_screen": {
+      "intersections": [],
+      "scope": "21 moved parts, compiled rotated courtyard/body bounding boxes against existing end bands only; does not certify full-height/harness assembly"
+    }
+  },
+  "remaining_raw_endpoints_by_net": {
+    "BASE_PERMIT": [
+      {
+        "raw_index": 23,
+        "endpoints": [
+          {
+            "description": "Pad 1 [BASE_PERMIT] of U16 on B.Cu",
+            "pos": {
+              "x": 101.649986,
+              "y": 98.339978
+            },
+            "uuid": "2d999652-3b13-2292-488c-aed256063b12"
+          },
+          {
+            "description": "Pad 4 [BASE_PERMIT] of U6 on F.Cu",
+            "pos": {
+              "x": 111.199986,
+              "y": 97.560022
+            },
+            "uuid": "0940ddfc-16ba-6a3c-2433-f67c31ad82bc"
+          }
+        ]
+      }
+    ],
+    "BAT": [
+      {
+        "raw_index": 33,
+        "endpoints": [
+          {
+            "description": "Pad 3 [BAT] of U1 on B.Cu",
+            "pos": {
+              "x": 93.199809,
+              "y": 102.550003
+            },
+            "uuid": "37a40454-526b-bc8c-2384-8294668b3e4c"
+          },
+          {
+            "description": "Track [BAT] on In3.Cu, length 2.4890 mm",
+            "pos": {
+              "x": 101.4724,
+              "y": 100.019
+            },
+            "uuid": "337b7121-3cfd-4777-8fe6-f73b1c9bcdc1"
+          }
+        ]
+      }
+    ],
+    "BOOST_IN": [
+      {
+        "raw_index": 3,
+        "endpoints": [
+          {
+            "description": "Zone 'makit_area_BOOST_INPUT_CAP_INDUCTOR_U11' [BOOST_IN] on F.Cu, priority 1",
+            "pos": {
+              "x": 84.45,
+              "y": 100.65
+            },
+            "uuid": "fd782c51-c996-4beb-9cf2-1fd641673737"
+          },
+          {
+            "description": "Zone 'makit_area_BOOST_INPUT_CAP_INDUCTOR_U11' [BOOST_IN] on F.Cu, priority 1",
+            "pos": {
+              "x": 84.45,
+              "y": 100.65
+            },
+            "uuid": "fd782c51-c996-4beb-9cf2-1fd641673737"
+          }
+        ]
+      }
+    ],
+    "BOOST_OUT": [
+      {
+        "raw_index": 5,
+        "endpoints": [
+          {
+            "description": "Pad 1 [BOOST_OUT] of W_FAN_1 on B.Cu",
+            "pos": {
+              "x": 91.0,
+              "y": 94.65
+            },
+            "uuid": "1c9f9f90-4f51-41f0-7dfd-1bb04b4b7950"
+          },
+          {
+            "description": "Pad 6 [BOOST_OUT] of U2 on F.Cu",
+            "pos": {
+              "x": 89.100014,
+              "y": 103.234999
+            },
+            "uuid": "63805a4e-5606-ce0e-488d-41ce3b13b58e"
+          }
+        ]
+      }
+    ],
+    "BQ_ILIM": [
+      {
+        "raw_index": 36,
+        "endpoints": [
+          {
+            "description": "Pad 1 [BQ_ILIM] of R43 on B.Cu",
+            "pos": {
+              "x": 90.525,
+              "y": 107.0
+            },
+            "uuid": "350dca80-1ce6-803f-6eda-cafe3f30ea43"
+          },
+          {
+            "description": "Pad 12 [BQ_ILIM] of U1 on B.Cu",
+            "pos": {
+              "x": 92.199811,
+              "y": 105.549997
+            },
+            "uuid": "4a361aa8-2082-6538-74c5-1ae80a0c9b08"
+          }
+        ]
+      }
+    ],
+    "CHG_N": [
+      {
+        "raw_index": 34,
+        "endpoints": [
+          {
+            "description": "Pad 2 [CHG_N] of R41 on B.Cu",
+            "pos": {
+              "x": 102.867184,
+              "y": 96.55
+            },
+            "uuid": "5dab9d60-4860-fd7f-1192-67a26b85ccc3"
+          },
+          {
+            "description": "Pad 9 [CHG_N] of U1 on B.Cu",
+            "pos": {
+              "x": 93.699935,
+              "y": 105.549997
+            },
+            "uuid": "0d01a14e-1a7b-2d8e-27f4-b9ce356e460e"
+          }
+        ]
+      },
+      {
+        "raw_index": 35,
+        "endpoints": [
+          {
+            "description": "Pad 15 [CHG_N] of U3 on B.Cu",
+            "pos": {
+              "x": 112.245131,
+              "y": 103.264617
+            },
+            "uuid": "53a5113a-462b-84fa-38b1-f8ba2b386c7a"
+          },
+          {
+            "description": "Pad 2 [CHG_N] of R41 on B.Cu",
+            "pos": {
+              "x": 102.867184,
+              "y": 96.55
+            },
+            "uuid": "5dab9d60-4860-fd7f-1192-67a26b85ccc3"
+          }
+        ]
+      }
+    ],
+    "COLD_REF": [
+      {
+        "raw_index": 1,
+        "endpoints": [
+          {
+            "description": "Pad 3 [COLD_REF] of U10 on B.Cu",
+            "pos": {
+              "x": 98.27512,
+              "y": 96.56894
+            },
+            "uuid": "22bb1740-7efc-e49f-20b4-e07e3d9323a3"
+          },
+          {
+            "description": "Pad 2 [COLD_REF] of R21 on F.Cu",
+            "pos": {
+              "x": 98.382816,
+              "y": 95.15
+            },
+            "uuid": "144e0c08-00e3-1948-1287-d97825f2cc38"
+          }
+        ]
+      },
+      {
+        "raw_index": 2,
+        "endpoints": [
+          {
+            "description": "Pad 2 [COLD_REF] of R21 on F.Cu",
+            "pos": {
+              "x": 98.382816,
+              "y": 95.15
+            },
+            "uuid": "144e0c08-00e3-1948-1287-d97825f2cc38"
+          },
+          {
+            "description": "Pad 1 [COLD_REF] of R22 on F.Cu",
+            "pos": {
+              "x": 94.8,
+              "y": 94.825
+            },
+            "uuid": "05db00bc-0d8f-f204-20fa-e4c43465d784"
+          }
+        ]
+      }
+    ],
+    "FG": [
+      {
+        "raw_index": 9,
+        "endpoints": [
+          {
+            "description": "Pad 2 [FG] of R17 on F.Cu",
+            "pos": {
+              "x": 109.05,
+              "y": 102.467184
+            },
+            "uuid": "3e469a00-2adb-a740-1770-b4800405c1c0"
+          },
+          {
+            "description": "Pad 1 [FG] of W_FAN_3 on B.Cu",
+            "pos": {
+              "x": 95.6,
+              "y": 94.65
+            },
+            "uuid": "7de471ec-4b32-cf8c-1881-2d2c1a307534"
+          }
+        ]
+      },
+      {
+        "raw_index": 10,
+        "endpoints": [
+          {
+            "description": "Pad 12 [FG] of U3 on B.Cu",
+            "pos": {
+              "x": 112.299914,
+              "y": 104.757746
+            },
+            "uuid": "0931ca40-5516-39e1-4ca1-c1fe11a64223"
+          },
+          {
+            "description": "Pad 2 [FG] of R17 on F.Cu",
+            "pos": {
+              "x": 109.05,
+              "y": 102.467184
+            },
+            "uuid": "3e469a00-2adb-a740-1770-b4800405c1c0"
+          }
+        ]
+      }
+    ],
+    "GND": [
+      {
+        "raw_index": 4,
+        "endpoints": [
+          {
+            "description": "Zone 'makit_gnd_pour_bottom' [GND] on B.Cu, priority 0",
+            "pos": {
+              "x": 77.891666,
+              "y": 86.841666
+            },
+            "uuid": "36ad117b-538b-4d7b-b50c-2151061235e1"
+          },
+          {
+            "description": "Zone 'makit_gnd_pour_bottom' [GND] on B.Cu, priority 0",
+            "pos": {
+              "x": 77.891666,
+              "y": 86.841666
+            },
+            "uuid": "36ad117b-538b-4d7b-b50c-2151061235e1"
+          }
+        ]
+      }
+    ],
+    "HOT_REF": [
+      {
+        "raw_index": 28,
+        "endpoints": [
+          {
+            "description": "Track [HOT_REF] on In4.Cu, length 2.3165 mm",
+            "pos": {
+              "x": 103.638,
+              "y": 94.695
+            },
+            "uuid": "9a03052e-5210-4f11-ba58-fe36cc63dc55"
+          },
+          {
+            "description": "Pad 6 [HOT_REF] of U10 on B.Cu",
+            "pos": {
+              "x": 98.27512,
+              "y": 100.83106
+            },
+            "uuid": "0c922914-5e26-56cc-3721-29543397568c"
+          }
+        ]
+      }
+    ],
+    "ITERM": [
+      {
+        "raw_index": 29,
+        "endpoints": [
+          {
+            "description": "Pad 1 [ITERM] of R4 on F.Cu",
+            "pos": {
+              "x": 89.375,
+              "y": 93.2
+            },
+            "uuid": "0edd1e8c-048d-d434-17f8-c6f42b63b9b4"
+          },
+          {
+            "description": "Track [ITERM] on B.Cu, length 0.2810 mm",
+            "pos": {
+              "x": 91.0004,
+              "y": 103.8002
+            },
+            "uuid": "c2dcfe70-7854-4b30-9f63-cbcbabf0ef89"
+          }
+        ]
+      }
+    ],
+    "MCU_RUN_ALLOW": [
+      {
+        "raw_index": 24,
+        "endpoints": [
+          {
+            "description": "Pad 8 [MCU_RUN_ALLOW] of U3 on B.Cu",
+            "pos": {
+              "x": 113.75,
+              "y": 105.692466
+            },
+            "uuid": "20a38420-3596-0941-7430-695e1df6dbfd"
+          },
+          {
+            "description": "Pad 1 [MCU_RUN_ALLOW] of R9 on F.Cu",
+            "pos": {
+              "x": 112.9,
+              "y": 105.582816
+            },
+            "uuid": "2faba826-4316-9ae6-5681-8da669ec8066"
+          }
+        ]
+      }
+    ],
+    "NRST": [
+      {
+        "raw_index": 18,
+        "endpoints": [
+          {
+            "description": "Pad 1 [NRST] of C28 on F.Cu",
+            "pos": {
+              "x": 114.5,
+              "y": 104.979884
+            },
+            "uuid": "76f96740-2f13-339f-2ae0-31827b2c695d"
+          },
+          {
+            "description": "Pad 4 [NRST] of U3 on B.Cu",
+            "pos": {
+              "x": 115.200086,
+              "y": 104.757746
+            },
+            "uuid": "4d65bd00-059e-2ebf-58a2-1a7e5459f9c3"
+          }
+        ]
+      }
+    ],
+    "PGOOD_N": [
+      {
+        "raw_index": 30,
+        "endpoints": [
+          {
+            "description": "Pad 2 [PGOOD_N] of R40 on B.Cu",
+            "pos": {
+              "x": 103.667184,
+              "y": 106.3
+            },
+            "uuid": "42b0a3c0-635b-f71f-0968-91fe508ad323"
+          },
+          {
+            "description": "Pad 7 [PGOOD_N] of U1 on B.Cu",
+            "pos": {
+              "x": 94.449997,
+              "y": 104.300063
+            },
+            "uuid": "2bcf2dc0-75e8-ce1f-17a0-c9fe46a73a23"
+          }
+        ]
+      }
+    ],
+    "Q3_B": [
+      {
+        "raw_index": 31,
+        "endpoints": [
+          {
+            "description": "Pad 1 [Q3_B] of R29 on B.Cu",
+            "pos": {
+              "x": 95.467184,
+              "y": 93.25
+            },
+            "uuid": "3a648380-73a7-31c1-21b2-e702304163bd"
+          },
+          {
+            "description": "Pad 1 [Q3_B] of Q3 on B.Cu",
+            "pos": {
+              "x": 93.200002,
+              "y": 98.94996
+            },
+            "uuid": "78a75600-2910-a5df-3537-5e426c809d9d"
+          }
+        ]
+      },
+      {
+        "raw_index": 32,
+        "endpoints": [
+          {
+            "description": "Pad 2 [Q3_B] of R28 on B.Cu",
+            "pos": {
+              "x": 97.567184,
+              "y": 93.25
+            },
+            "uuid": "37a989e0-2249-db41-7c3d-406229cf5a7d"
+          },
+          {
+            "description": "Pad 1 [Q3_B] of R29 on B.Cu",
+            "pos": {
+              "x": 95.467184,
+              "y": 93.25
+            },
+            "uuid": "3a648380-73a7-31c1-21b2-e702304163bd"
+          }
+        ]
+      }
+    ],
+    "RUN_2V8": [
+      {
+        "raw_index": 6,
+        "endpoints": [
+          {
+            "description": "Track [RUN_2V8] on B.Cu, length 0.5414 mm",
+            "pos": {
+              "x": 100.6172,
+              "y": 95.5855
+            },
+            "uuid": "f5156aea-c210-46e5-a9df-d44689240adb"
+          },
+          {
+            "description": "Pad 1 [RUN_2V8] of C27 on F.Cu",
+            "pos": {
+              "x": 99.65,
+              "y": 96.279884
+            },
+            "uuid": "5bfe6da0-4a0e-2d3f-0fe5-37e269d89d03"
+          }
+        ]
+      },
+      {
+        "raw_index": 7,
+        "endpoints": [
+          {
+            "description": "Pad 6 [RUN_2V8] of U9 on B.Cu",
+            "pos": {
+              "x": 109.600014,
+              "y": 104.84996
+            },
+            "uuid": "4b95a4c0-076e-46ff-5a72-32be5289e183"
+          },
+          {
+            "description": "Pad 1 [RUN_2V8] of R15 on B.Cu",
+            "pos": {
+              "x": 106.782816,
+              "y": 106.4
+            },
+            "uuid": "07ba3080-59ae-7b3f-545d-3a020268ef43"
+          }
+        ]
+      },
+      {
+        "raw_index": 8,
+        "endpoints": [
+          {
+            "description": "Pad 5 [RUN_2V8] of U9 on B.Cu",
+            "pos": {
+              "x": 110.25,
+              "y": 104.84996
+            },
+            "uuid": "19708008-47f7-7bf8-56a0-88080ac773f8"
+          },
+          {
+            "description": "Track [RUN_2V8] on F.Cu, length 0.7517 mm",
+            "pos": {
+              "x": 110.6,
+              "y": 104.375
+            },
+            "uuid": "69e3c1e6-98b1-405a-812a-64f15743fd05"
+          }
+        ]
+      }
+    ],
+    "RUN_CLEAR_N": [
+      {
+        "raw_index": 19,
+        "endpoints": [
+          {
+            "description": "Pad 4 [RUN_CLEAR_N] of U16 on B.Cu",
+            "pos": {
+              "x": 100.350014,
+              "y": 96.660022
+            },
+            "uuid": "7f8334ca-14ca-b4ea-55ed-caf63f59b52a"
+          },
+          {
+            "description": "Pad 6 [RUN_CLEAR_N] of U7 on F.Cu",
+            "pos": {
+              "x": 102.72488,
+              "y": 105.37499
+            },
+            "uuid": "71ee0ce0-2fc9-eeff-2e7e-15227339e6bd"
+          }
+        ]
+      }
+    ],
+    "SYS": [
+      {
+        "raw_index": 25,
+        "endpoints": [
+          {
+            "description": "Pad 10 [SYS] of U1 on B.Cu",
+            "pos": {
+              "x": 93.199809,
+              "y": 105.549997
+            },
+            "uuid": "44fd42fe-504a-3d22-1a6e-42be7ad93d62"
+          },
+          {
+            "description": "Track [SYS] on F.Cu, length 0.8178 mm",
+            "pos": {
+              "x": 92.3717,
+              "y": 101.3708
+            },
+            "uuid": "563b54d0-d800-4518-ba37-6e40655729c2"
+          }
+        ]
+      },
+      {
+        "raw_index": 26,
+        "endpoints": [
+          {
+            "description": "Pad 1 [SYS] of C32 on F.Cu",
+            "pos": {
+              "x": 95.05,
+              "y": 96.7
+            },
+            "uuid": "7fbc67fa-6cd8-a546-596d-b2864602bfc6"
+          },
+          {
+            "description": "Track [SYS] on F.Cu, length 0.3507 mm",
+            "pos": {
+              "x": 92.3717,
+              "y": 101.0201
+            },
+            "uuid": "6b48b461-8e4f-4cf9-b498-d1ba8f359ad5"
+          }
+        ]
+      },
+      {
+        "raw_index": 27,
+        "endpoints": [
+          {
+            "description": "Pad 1 [SYS] of C21 on B.Cu",
+            "pos": {
+              "x": 96.15,
+              "y": 105.2
+            },
+            "uuid": "3efb5dc0-6f10-5781-1d1c-0cc234d83dfd"
+          },
+          {
+            "description": "Track [SYS] on F.Cu, length 2.0742 mm",
+            "pos": {
+              "x": 105.6773,
+              "y": 102.8023
+            },
+            "uuid": "2cbb2438-b2a9-4a8c-bcd1-8428fbd92c95"
+          }
+        ]
+      }
+    ],
+    "TEMP_2V8": [
+      {
+        "raw_index": 0,
+        "endpoints": [
+          {
+            "description": "Pad 1 [TEMP_2V8] of R20 on B.Cu",
+            "pos": {
+              "x": 99.082816,
+              "y": 102.8
+            },
+            "uuid": "0e76bb40-437d-8f7f-6a8e-25c21899db03"
+          },
+          {
+            "description": "Pad 5 [TEMP_2V8] of U12 on B.Cu",
+            "pos": {
+              "x": 100.000087,
+              "y": 104.599926
+            },
+            "uuid": "64cd63a0-482e-b0a1-0ad5-3b1e5dd926dd"
+          }
+        ]
+      }
+    ],
+    "TEMP_OK": [
+      {
+        "raw_index": 15,
+        "endpoints": [
+          {
+            "description": "Pad 1 [TEMP_OK] of U15 on F.Cu",
+            "pos": {
+              "x": 96.450042,
+              "y": 104.500096
+            },
+            "uuid": "7558f0b6-67df-6476-5a65-d8364cec4bf6"
+          },
+          {
+            "description": "Pad 7 [TEMP_OK] of U10 on B.Cu",
+            "pos": {
+              "x": 97.625134,
+              "y": 100.83106
+            },
+            "uuid": "51b09922-4437-0ce2-36bd-80a22943f462"
+          }
+        ]
+      },
+      {
+        "raw_index": 16,
+        "endpoints": [
+          {
+            "description": "Pad 1 [TEMP_OK] of U10 on B.Cu",
+            "pos": {
+              "x": 96.974894,
+              "y": 96.56894
+            },
+            "uuid": "4dbcac48-4043-2008-32c9-93c825500788"
+          },
+          {
+            "description": "Track [TEMP_OK] on F.Cu, length 0.0243 mm",
+            "pos": {
+              "x": 96.813899,
+              "y": 93.95
+            },
+            "uuid": "d7a9a1fb-cb4b-4509-88c3-4d945edbfcfe"
+          }
+        ]
+      },
+      {
+        "raw_index": 17,
+        "endpoints": [
+          {
+            "description": "Pad 7 [TEMP_OK] of U10 on B.Cu",
+            "pos": {
+              "x": 97.625134,
+              "y": 100.83106
+            },
+            "uuid": "51b09922-4437-0ce2-36bd-80a22943f462"
+          },
+          {
+            "description": "Pad 1 [TEMP_OK] of U10 on B.Cu",
+            "pos": {
+              "x": 96.974894,
+              "y": 96.56894
+            },
+            "uuid": "4dbcac48-4043-2008-32c9-93c825500788"
+          }
+        ]
+      }
+    ],
+    "TEMP_RESET_N": [
+      {
+        "raw_index": 14,
+        "endpoints": [
+          {
+            "description": "Pad 1 [TEMP_RESET_N] of R28 on B.Cu",
+            "pos": {
+              "x": 98.432816,
+              "y": 93.25
+            },
+            "uuid": "62a178e0-4b6a-3c61-068a-0e5e587e591d"
+          },
+          {
+            "description": "Track [TEMP_RESET_N] on F.Cu, length 1.0936 mm",
+            "pos": {
+              "x": 99.3561,
+              "y": 94.7233
+            },
+            "uuid": "980fd258-c708-4861-9243-8ec5708f87e1"
+          }
+        ]
+      }
+    ],
+    "TEMP_SENSE": [
+      {
+        "raw_index": 20,
+        "endpoints": [
+          {
+            "description": "Pad 1 [TEMP_SENSE] of W_NTC_1 on F.Cu",
+            "pos": {
+              "x": 90.3,
+              "y": 94.7
+            },
+            "uuid": "57927e40-340f-d481-108d-2ac212f57efd"
+          },
+          {
+            "description": "Track [TEMP_SENSE] on B.Cu, length 1.5147 mm",
+            "pos": {
+              "x": 97.6251,
+              "y": 98.0836
+            },
+            "uuid": "eff2a004-e713-4f5b-b45f-0ffb0c27c779"
+          }
+        ]
+      },
+      {
+        "raw_index": 21,
+        "endpoints": [
+          {
+            "description": "Pad 2 [TEMP_SENSE] of R20 on B.Cu",
+            "pos": {
+              "x": 98.217184,
+              "y": 102.8
+            },
+            "uuid": "4617d100-13db-9421-6dce-f942383da19d"
+          },
+          {
+            "description": "Track [TEMP_SENSE] on B.Cu, length 1.4475 mm",
+            "pos": {
+              "x": 98.9251,
+              "y": 100.8311
+            },
+            "uuid": "742ddab0-2edc-4400-9341-9f2fc34cbabe"
+          }
+        ]
+      },
+      {
+        "raw_index": 22,
+        "endpoints": [
+          {
+            "description": "Pad 1 [TEMP_SENSE] of C12 on F.Cu",
+            "pos": {
+              "x": 98.3,
+              "y": 96.379884
+            },
+            "uuid": "5a1cd900-4bef-c1df-0e03-a34267f70863"
+          },
+          {
+            "description": "Pad 2 [TEMP_SENSE] of U10 on B.Cu",
+            "pos": {
+              "x": 97.625134,
+              "y": 96.56894
+            },
+            "uuid": "3570afe0-28d7-5441-78e0-a79e1a98a37d"
+          }
+        ]
+      }
+    ],
+    "USB_LIMITED": [
+      {
+        "raw_index": 11,
+        "endpoints": [
+          {
+            "description": "Pad 1 [USB_LIMITED] of C14 on B.Cu",
+            "pos": {
+              "x": 86.870116,
+              "y": 99.8
+            },
+            "uuid": "0fe8e8a8-2353-db68-36be-ce284a29c0e8"
+          },
+          {
+            "description": "Zone 'makit_area_U14_LIMITED_OUTPUT_FANOUT' [USB_LIMITED] on B.Cu, priority 1",
+            "pos": {
+              "x": 84.64833,
+              "y": 100.925
+            },
+            "uuid": "11e3d825-6b2f-42f6-9978-6976784f02fb"
+          }
+        ]
+      },
+      {
+        "raw_index": 12,
+        "endpoints": [
+          {
+            "description": "Pad 1 [USB_LIMITED] of C30 on B.Cu",
+            "pos": {
+              "x": 88.45,
+              "y": 101.425
+            },
+            "uuid": "3911adc0-74fa-0781-2305-bcc22eee8dfd"
+          },
+          {
+            "description": "Pad 1 [USB_LIMITED] of C14 on B.Cu",
+            "pos": {
+              "x": 86.870116,
+              "y": 99.8
+            },
+            "uuid": "0fe8e8a8-2353-db68-36be-ce284a29c0e8"
+          }
+        ]
+      },
+      {
+        "raw_index": 13,
+        "endpoints": [
+          {
+            "description": "Pad 1 [USB_LIMITED] of C30 on B.Cu",
+            "pos": {
+              "x": 88.45,
+              "y": 101.425
+            },
+            "uuid": "3911adc0-74fa-0781-2305-bcc22eee8dfd"
+          },
+          {
+            "description": "Pad 13 [USB_LIMITED] of U1 on B.Cu",
+            "pos": {
+              "x": 91.450003,
+              "y": 104.800189
+            },
+            "uuid": "2e387684-670f-099c-03a9-76446e61f624"
+          }
+        ]
+      }
+    ]
+  },
+  "local_return_trial": {
+    "C6": "Swap local decoupler lands by180deg within same body envelope: ground moves from diagnosed tiny B.Cu island at(5.25,-2.52) toward north(5.25,-1.68). Full refill verifies connection.",
+    "C14": "Swap local bypass lands by180deg within same body envelope: ground moves from diagnosed B.Cu island at(-13.13,0.2) west toward(-13.97,0.2). Full refill verifies connection.",
+    "GND_via_screen": "No safe0.5/0.3 or0.35/0.2mm bridge candidate in any of three exact diagnosed polygons after all-layer pad/track/via/nonGND-zone conservative clearance screening. Added no vias.",
+    "U16": "No geometry changed; remaining grounded lobe has no screened safe via site.",
+    "BOOST_IN": "Local western neck detour around measured RUN_Q crossing and endpoint; verify in fresh fill."
+  },
+  "ground_via_screen_035": [
+    {
+      "ref": "C6",
+      "island_bbox_KiCad_mm": [
+        104.6924,
+        102.1304,
+        105.4712,
+        102.9567
+      ],
+      "candidates": []
+    },
+    {
+      "ref": "C14",
+      "island_bbox_KiCad_mm": [
+        86.643,
+        99.5005,
+        87.6114,
+        100.348
+      ],
+      "candidates": []
+    },
+    {
+      "ref": "U16",
+      "island_bbox_KiCad_mm": [
+        100.717,
+        97.7056,
+        101.2848,
+        98.9161
+      ],
+      "candidates": []
+    }
+  ],
+  "removed_auxiliary_copper_areas": [
+    "U9_AON_INPUT_FANOUT",
+    "U1_USB_INPUT_FANOUT",
+    "U4_SYS_PARALLEL_INPUTS_C2",
+    "U12_USB_PARALLEL_INPUTS_C35",
+    "U1_BQ_ILIM_TO_R43"
+  ],
+  "R4_final_pose": {
+    "pcbX": -9.8,
+    "pcbY": 6.8,
+    "pcbRotation": 0,
+    "layer": "top"
+  },
+  "latest_ground_via_screen": [
+    {
+      "ref": "C14",
+      "island_bbox_KiCad_mm": [
+        85.8019,
+        99.5005,
+        86.4692,
+        100.348
+      ],
+      "candidates": []
+    }
+  ],
+  "visual_review": {
+    "all_six_copper_layers_and_both_outer_composites": true,
+    "schematic": true,
+    "observation": "In1/In4 broad ground with routed channels; In2/In3 sparse routes. Outer power/ground copper remains locally interrupted, not accepted. Schematic groups readable on zoom; ERC export limitations retained."
+  },
+  "remaining_advisories": {
+    "supplier_footprint_mismatch": 0,
+    "explicit_pin_metadata_verified_in_compiled_source_ports": true,
+    "automatic_datasheet_fetch_failures": 20,
+    "bare_board_lands_without_manufacturer_or_courtyard": 13,
+    "passive_switch_transistor_ground_power_warnings_are_not_supply_loads": true,
+    "schematic_export_ERC_not_passed": true,
+    "populated_full_height_harness_and_powered_tests": "pending",
+    "KiCad_library_mismatch_distinct_from_supplier_agreement": 94
+  },
+  "raw_KiCad_library_mismatch_warnings": 94,
+  "routing_limit": "Three source-changing routing checks leave localized supply/ground fragmentation and dense pin escapes. Current supported policy does not lock individual non-ground signal via waypoints or reserve a copper area against another net. Do not reinterpret ground nets, edit generated copper or relax gates to pass.",
+  "final_checks": {
+    "JSON_parse": "passed",
+    "source_hashes_match_review": true,
+    "BOM_exact_identities_quantities_unchanged": true,
+    "requirements_digest_unchanged": true,
+    "W_FAN_4_NC": true,
+    "power_PWM_chain_absent": true,
+    "generated_outputs_not_hand_edited": true
+  },
+  "superseded_routing_note": "Pin/footprint evidence remains applicable; current source hashes,placement and routing validation are in connectivity-continuation-2026-11-08.json."
+}

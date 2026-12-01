@@ -1,9 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 503,
-  "sourceHash": "c1c8df2db8cd05bb0614a0d59bc51de433acafd15b75b408c41a0585078ef040",
   "units": "mm",
-  "coordinateFrame": "replicator-world-z-up",
+  "coordinateFrame": "makit-world-z-up",
   "targets": [
     {
       "id": "dog_shell",
@@ -131,7 +129,7 @@
       "target": "dog_shell",
       "label": "Reshaped shoulder roots",
       "kind": "generated",
-      "shapeHash": "65323701fd70260d13ff12af3b86561f9b2a7bf3883ab2e456781b1c28e1b316",
+      "shapeHash": "e11fc6b5c8eed25a7fb8cf764b8996e8cde3af775cf292e56cbac4d484934f98",
       "transform": {
         "positionMm": [
           0,
@@ -157,7 +155,7 @@
       "target": "dog_shell",
       "label": "Rear cover",
       "kind": "generated",
-      "shapeHash": "5c56598ceaef87582177564f2ba7cbe6ccd66ee7d4dd984d54ac161452422456",
+      "shapeHash": "ce1efdcbff4a2a9bcde2ad611bc0b5010d1aed9a083d7388f6e638092dab2cdf",
       "transform": {
         "positionMm": [
           0,
@@ -183,7 +181,7 @@
       "target": "dog_shell",
       "label": "Fan axial stops",
       "kind": "generated",
-      "shapeHash": "382239e97bd8d3feab4f3165e73c569f089151e21a5147f5424611e4bda8333d",
+      "shapeHash": "63eca24af37b3b18f6971263ffcc5b747ed490d8b647412cbd1d1a6ffbd2dd8d",
       "transform": {
         "positionMm": [
           0,
@@ -209,7 +207,7 @@
       "target": "dog_shell",
       "label": "Lower back cover with flush button and USB-C retainer",
       "kind": "generated",
-      "shapeHash": "db05be7ecbd5f888ac68c7eda55996d7a54ec3c1b6d83dba1a7f952157e92b37",
+      "shapeHash": "664d2e9ffb7e8cbc34f2132f66fdc14b0fae79715b5adc4cd6b6f18163ec8458",
       "transform": {
         "positionMm": [
           0,
@@ -235,7 +233,7 @@
       "target": "imports",
       "label": "Delta blower",
       "kind": "imported",
-      "shapeHash": "6b114ccbc9b63e57daf6099a47f8e8b45f0c0b98cede0961d66ee4100cfac457",
+      "shapeHash": "e11046d435090c515a9684384700b6dbf2b6276b69a6ab8de2fb5b633b420482",
       "transform": {
         "positionMm": [
           -23.115288,
@@ -261,7 +259,7 @@
       "target": "fan_mount",
       "label": "Fan carrier",
       "kind": "generated",
-      "shapeHash": "099d1aa2a349671aab1fba124b50ef8006f793e95d5af84137e6bb09bfc82bd5",
+      "shapeHash": "5650848c189a0198bbcd4a61a5593940eb88d463a9a0ef02b00ab3eaf0ccc19d",
       "transform": {
         "positionMm": [
           0,
@@ -287,33 +285,7 @@
       "target": "fan_mount",
       "label": "TPU L-liner",
       "kind": "generated",
-      "shapeHash": "882e255d664d75c28db1cbca231cacea1a6c954c9b8e09ca455b8655fa25e822",
-      "transform": {
-        "positionMm": [
-          0,
-          1.4168190507046061,
-          3.131276117980878
-        ],
-        "rotationDeg": [
-          24.857483337642385,
-          0,
-          0
-        ],
-        "rotationOrder": "XYZ",
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "datums": []
-    },
-    {
-      "id": "back_button",
-      "target": "button_cartridge",
-      "label": "Flush curved back button",
-      "kind": "generated",
-      "shapeHash": "cf31a32415c4166d2a144aecf02ca58134a659dd6e28b6241a5f86caf39abdba",
+      "shapeHash": "da212730ee2772a0789ba80e4d294c83fde43b555a793d183834a9f1af7d91e5",
       "transform": {
         "positionMm": [
           0,
@@ -339,7 +311,33 @@
       "target": "button_cartridge",
       "label": "Keyed button guide",
       "kind": "generated",
-      "shapeHash": "2a2f15459e3bd24b22b0233d24b8b40c1056957ba209e6b5f2bf9ac123869151",
+      "shapeHash": "98d7484f187554220fb0de33ae92905510c62315f8cd22d3ad7be0b411e2e763",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "back_button",
+      "target": "button_cartridge",
+      "label": "Flush curved back button",
+      "kind": "generated",
+      "shapeHash": "aa44dfdf47a2ba40c6ef753e0718ea78e03a847150a98a128e049ca53310cebd",
       "transform": {
         "positionMm": [
           0,
@@ -365,7 +363,7 @@
       "target": "button_cartridge",
       "label": "T-drive clip",
       "kind": "generated",
-      "shapeHash": "279f3493256cfb705ae176ffc8c20c946d40ea8f63f4a4cc2138c80ebc336356",
+      "shapeHash": "3b634113b065fb99dbbce5e0dc6b4244791a61ea4c1bec4629910fa52e204fbd",
       "transform": {
         "positionMm": [
           0,
@@ -391,33 +389,7 @@
       "target": "control_board_assembly",
       "label": "Control board",
       "kind": "generated",
-      "shapeHash": "987215f8e2272b1c642e31113867693a9465830e52018c4ad03c3ed9cbc0e5ab",
-      "transform": {
-        "positionMm": [
-          0,
-          1.4168190507046061,
-          3.131276117980878
-        ],
-        "rotationDeg": [
-          24.857483337642385,
-          0,
-          0
-        ],
-        "rotationOrder": "XYZ",
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "datums": []
-    },
-    {
-      "id": "tactile_switch_actuator",
-      "target": "control_board_assembly",
-      "label": "Switch actuator",
-      "kind": "generated",
-      "shapeHash": "964829eb059603e2758aa59232cc246ed6c9e733d51dadfc2323867225fea40f",
+      "shapeHash": "6a7a17c8f979d815ce50b97e9499357048cd5da1626b5e214c285019f2bbace6",
       "transform": {
         "positionMm": [
           0,
@@ -443,7 +415,33 @@
       "target": "control_board_assembly",
       "label": "Switch body",
       "kind": "generated",
-      "shapeHash": "07fa9463c23a773dbfffe2ba0d923be77219e7be23ccf07dd299b5b855e7f3e0",
+      "shapeHash": "0f4a66edec9daa8227b01406a0282b1274008d69788e01589915c784b72c7b28",
+      "transform": {
+        "positionMm": [
+          0,
+          1.4168190507046061,
+          3.131276117980878
+        ],
+        "rotationDeg": [
+          24.857483337642385,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "tactile_switch_actuator",
+      "target": "control_board_assembly",
+      "label": "Switch actuator",
+      "kind": "generated",
+      "shapeHash": "8913bda108955459f17bcd0556a29ae372eb2a3ce34b93fa60228f53d83e992c",
       "transform": {
         "positionMm": [
           0,
@@ -469,7 +467,7 @@
       "target": "control_board_assembly",
       "label": "TYPE-C-31-M-12 USB-C receptacle",
       "kind": "generated",
-      "shapeHash": "02c1a6d0eb789268c62e7c68262dde4b7de9fe827dd422c2578ca661f19861a0",
+      "shapeHash": "5ff5519c81df6c9731e551309d7e388fbffefb4d943f85ad9c2d386c51d5c63b",
       "transform": {
         "positionMm": [
           0,
@@ -495,7 +493,7 @@
       "target": "battery_pack",
       "label": "Battery pack",
       "kind": "generated",
-      "shapeHash": "5c1f7474f6d54ed85e9417a8b553620f689392765feee1100d73296e5284052c",
+      "shapeHash": "bfec1c58e681441c007485010d18b3f57d07553ea578369a2ca9f9e655d5c329",
       "transform": {
         "positionMm": [
           0,
@@ -535,7 +533,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-09-19T04:51:16.304Z",
+  "updatedAt": "2026-11-07T01:08:38.060Z",
   "parameters": {
     "dog_shell": {
       "shell_bottom_drop": 13,

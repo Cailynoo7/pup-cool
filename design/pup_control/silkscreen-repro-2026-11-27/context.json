@@ -1,0 +1,79 @@
+{
+  "design": "pup_control",
+  "date": "2026-11-27",
+  "baseline_run_id": "3436df24-5eeb-46ee-aa26-e024e31d8bc8",
+  "baseline_pipeline_status": "blocked",
+  "KiCad_version": "10.0.5",
+  "original_check_summary": {
+    "run_id": "3436df24-5eeb-46ee-aa26-e024e31d8bc8",
+    "angle_gate_errors": 0,
+    "final_unconnected": 0,
+    "geometry_DRC_errors": 0,
+    "silk_findings_remaining": 9,
+    "warning_count": 22,
+    "pipeline_status": "blocked",
+    "board_sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+    "DRC_sha256": "4cb2e2c8f3d5ffc652248ae0d2b44bf029699d455ed8a714dc95ca53a873954c"
+  },
+  "DRC_violation_counts": {
+    "silk_edge_clearance": 7,
+    "lib_footprint_mismatch": 13,
+    "silk_overlap": 2
+  },
+  "final_unconnected_items": 0,
+  "schematic_parity_findings_separate": 13,
+  "remaining_pipeline_errors": [
+    {
+      "code": "freerouting_unrouted_items",
+      "message": "Freerouting summary: started unrouted=68, final unrouted=61, 34.29s, 4 pass(es), score 958.94"
+    },
+    {
+      "code": "freerouting_unrouted_nets",
+      "message": "Incomplete nets (0 unrouted, 1 partial): BAT (partial, fine_pitch)."
+    },
+    {
+      "code": "kicad_erc_pin_to_pin",
+      "message": "U1-2 (BAT_1) and J2-1 (BAT) are two outputs wired to the same net."
+    },
+    {
+      "code": "kicad_erc_pin_to_pin",
+      "message": "U1-3 (BAT_2) and J2-1 (BAT) are two outputs wired to the same net."
+    },
+    {
+      "code": "kicad_erc_pin_to_pin",
+      "message": "U15-5 (S2) and J2-2 (GND) are two outputs wired to the same net."
+    },
+    {
+      "code": "kicad_erc_pin_to_pin",
+      "message": "U15-6 (D2) and J2-2 (GND) are two outputs wired to the same net."
+    },
+    {
+      "code": "kicad_erc_pin_to_pin",
+      "message": "U15-12 (S4) and J2-2 (GND) are two outputs wired to the same net."
+    },
+    {
+      "code": "kicad_erc_pin_to_pin",
+      "message": "U15-11 (D4) and J2-2 (GND) are two outputs wired to the same net."
+    },
+    {
+      "code": "kicad_erc_pin_to_pin",
+      "message": "U15-9 (S3) and J2-2 (GND) are two outputs wired to the same net."
+    },
+    {
+      "code": "kicad_erc_pin_to_pin",
+      "message": "U15-8 (D3) and J2-2 (GND) are two outputs wired to the same net."
+    }
+  ],
+  "scope": "Support reproduction package only; not a manufacturing release.",
+  "historical_package_not_overwritten": "support-repro-2026-11-27 was for pin models and routing counters on a different baseline.",
+  "not_performed": [
+    "Live PCB/source/copper edit",
+    "Routing",
+    "Footprint replacement",
+    "DRC severity change",
+    "STEP export",
+    "Manufacturing release",
+    "Git commit",
+    "External issue submission"
+  ]
+}

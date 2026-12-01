@@ -108,5 +108,6 @@ assert button_cap_dome_height>0 and button_cap_dome_height<0.5
 print('FLUSH_BUTTON','X',cartridge_x,'CAP',button_cap_diameter,'EXTENSION',button_cap_flush_extension,'DOME',button_cap_dome_height,'SLIDER',button_slider_width,button_slider_height,'GUIDE_BORE',cartridge_guide_bore_width,cartridge_guide_bore_height)
 print('T_DRIVE','FACE_Y',stem_tip_y,'SWITCH_Y',button_switch_face_y,'PRETRAVEL',button_pretravel_gap,'TIP_X',drive_arm_tip_start_x,drive_arm_tip_end_x,'TIP_Z',drive_arm_tip_height,'TRAVEL',button_travel,'BATTERY_RELIEF_X',drive_clip_battery_relief_x)
 publish('button_guide',button_guide,'Keyed button guide')
+back_button.color=srgb('#F6E3D5')
 publish('back_button',back_button,'Flush curved back button')
 publish('button_retainer',button_retainer,'T-drive clip')

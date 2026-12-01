@@ -1,0 +1,549 @@
+{
+  "date": "2026-11-26",
+  "scope": "Locate and repair the actual GND regression, then locally repack and close BOOST_OUT and USB_LIMITED, retain verified copper, exterior, outline and interfaces, no STEP.",
+  "checked_run_id": "a520120d-4133-4243-bf19-b346f7bc0a80",
+  "tool_status": "blocked",
+  "baseline": {
+    "run_id": "3f4de3b6-a4a0-496c-8c22-d1190a387bd3",
+    "missing_connections": 3,
+    "open_counts": {
+      "GND": 1,
+      "BOOST_OUT": 1,
+      "USB_LIMITED": 1
+    },
+    "other_DRC_errors": 0
+  },
+  "final": {
+    "missing_connections": 0,
+    "explicit_fragmented_pours": 0,
+    "geometric_DRC_errors": 0,
+    "part_pin_ERC_conflicts": 8,
+    "open_pairs": {},
+    "overall_check_passed": false,
+    "warnings": [
+      {
+        "type": "via_dangling",
+        "count": 2
+      },
+      {
+        "type": "track_dangling",
+        "count": 1
+      },
+      {
+        "type": "silk_edge_clearance",
+        "count": 7
+      },
+      {
+        "type": "hole_to_hole",
+        "count": 4
+      },
+      {
+        "type": "silk_overlap",
+        "count": 2
+      }
+    ]
+  },
+  "ground_island_repairs": [
+    {
+      "source_run": "3f4de3b6-a4a0-496c-8c22-d1190a387bd3",
+      "members": [
+        "C16-2",
+        "C31-2"
+      ],
+      "layer": "B.Cu",
+      "filled_region_bbox_mm": [
+        0.410055,
+        -7.6995,
+        4.608622,
+        -3.5505
+      ],
+      "filled_region_area_mm2": 7.3986397349,
+      "original_isolated_layers": [
+        "F.Cu",
+        "B.Cu",
+        "In1.Cu",
+        "In4.Cu"
+      ],
+      "original_via_mm": [
+        2.9,
+        -7.5
+      ],
+      "repair_via_mm": [
+        3.95,
+        -3.8
+      ],
+      "basis": "Initial filled polygon and via/pad graph separated this complete group from the main ground group. Repair point lies in its bottom polygon and main top/inner1/inner4 polygons; actual check ea557b63 closed GND."
+    },
+    {
+      "source_run": "be21bda0-ef3a-4711-a22d-8c03ecc1bb37",
+      "members": [
+        "R4-2"
+      ],
+      "layer": "B.Cu",
+      "filled_region_bbox_mm": [
+        -11.132416,
+        -7.6995,
+        -9.097951,
+        -4.8846
+      ],
+      "filled_region_area_mm2": 2.6234132586,
+      "repair_via_mm": [
+        -10.2,
+        -7.4
+      ],
+      "basis": "Actual output-repack filled-polygon graph isolated R4 ground. One via bridges this bottom region to main top/inner1/inner4; check b532ca57 closed GND again."
+    }
+  ],
+  "placement_changes": {
+    "R5": {
+      "before": {
+        "pcbX": -7.75,
+        "pcbY": 7.1,
+        "pcbRotation": 180,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": -6.95,
+        "pcbY": 7.1,
+        "pcbRotation": 180,
+        "layer": "bottom"
+      }
+    },
+    "R26": {
+      "before": {
+        "pcbX": 6.95,
+        "pcbY": -1.9,
+        "pcbRotation": 0,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": -12.3,
+        "pcbY": -6.8,
+        "pcbRotation": 0,
+        "layer": "top"
+      }
+    }
+  },
+  "retained_repairs": [
+    "R5 slides0.8mm east. Retain original TMR charger main copper/vias, replace only its obsolete R5 bottom terminal stub and rejoin locally through inner1.",
+    "Reviewed0.50mm output-capacitor-to-fan path uses the pocket freed by R5. Fixed bottom SMT fan interface unchanged.",
+    "R26 moves next to the input main.0.50mm short power branch joins the original USB_LIMITED main via;0.25mm CE branch rejoins the unchanged CE tree on inner4.",
+    "Remove only the previous unclosed R26 supply outlet and its via; preserve all verified SYS/BAT/CE/temperature/PGOOD and capacitor branches.",
+    "No changes to circuit, pin properties, footprints, identities, quantities, netlist, voltage/current assumptions, clearance/width/via rules, outline or interfaces."
+  ],
+  "preservation": {
+    "component_count": 108,
+    "source_net_count": 48,
+    "fixed_interface_count": 15,
+    "fixed_interface_actual_pad_geometry_unchanged": true,
+    "logical_pin_net_membership_unchanged": true,
+    "main_footprints_pin_attributes_and_component_identities_unchanged": true,
+    "all_prior_verified_source_traces_unchanged": true,
+    "global_manufacturing_net_and_pour_rules_unchanged": true,
+    "CAD_and_assembly_unchanged": true,
+    "protected_nets_closed": {
+      "SYS": true,
+      "BAT": true,
+      "CE": true,
+      "UV_OK": true,
+      "RUN_Q": true,
+      "BOOST_FAULT_N": true,
+      "CHG_N": true,
+      "TEMP_SENSE": true,
+      "TEMP_2V8": true,
+      "FG": true,
+      "TEMP_OK": true,
+      "TEMP_RESET_N": true,
+      "RUN_2V8": true,
+      "RUN_CLEAR_N": true,
+      "SENSE_EN": true,
+      "COLD_REF": true,
+      "HOT_REF": true,
+      "TS": true,
+      "TS_NORMAL": true,
+      "BOOST_ILIM": true,
+      "ISET": true,
+      "Q3_B": true,
+      "PGOOD_N": true,
+      "NRST": true,
+      "RAW_VBUS": true,
+      "BOOST_IN": true,
+      "BOOST_OUT": true,
+      "USB_LIMITED": true,
+      "TMR": true
+    },
+    "only_R5_R26_moved": true
+  },
+  "copper_reuse": {
+    "fully_retained_initial_non_GND_nets": [
+      "FB",
+      "RUN_Q",
+      "BOOST_IN",
+      "SW",
+      "BOOST_OUT",
+      "RUN_2V8",
+      "FG",
+      "CLK",
+      "TEMP_RESET_N",
+      "TEMP_OK",
+      "AON_2V8",
+      "NRST",
+      "RUN_CLEAR_N",
+      "ADC_BAT",
+      "BUTTON",
+      "TS",
+      "TS_NORMAL",
+      "TEMP_2V8",
+      "TEMP_SENSE",
+      "CE",
+      "UV_OK",
+      "USB_ABSENT",
+      "BASE_PERMIT",
+      "MCU_RUN_ALLOW",
+      "USB_ILIM_MID",
+      "COLD_REF",
+      "SYS",
+      "BAT_MON",
+      "SWCLK",
+      "BOOST_ILIM",
+      "HOT_REF",
+      "RAW_VBUS",
+      "USB_FLT_N",
+      "Q2_B",
+      "BOOST_FAULT_N",
+      "SENSE_EN",
+      "SWDIO",
+      "PGOOD_N",
+      "Q3_B",
+      "BAT",
+      "BQ_ILIM",
+      "CHG_N",
+      "ITERM",
+      "ISET",
+      "USB_ILIM"
+    ],
+    "exactly_unchanged_initial_non_GND_nets": [
+      "FB",
+      "RUN_Q",
+      "BOOST_IN",
+      "SW",
+      "RUN_2V8",
+      "FG",
+      "CLK",
+      "TEMP_RESET_N",
+      "TEMP_OK",
+      "AON_2V8",
+      "NRST",
+      "RUN_CLEAR_N",
+      "ADC_BAT",
+      "BUTTON",
+      "TS",
+      "TS_NORMAL",
+      "TEMP_2V8",
+      "TEMP_SENSE",
+      "UV_OK",
+      "USB_ABSENT",
+      "BASE_PERMIT",
+      "MCU_RUN_ALLOW",
+      "USB_ILIM_MID",
+      "COLD_REF",
+      "SYS",
+      "BAT_MON",
+      "SWCLK",
+      "BOOST_ILIM",
+      "HOT_REF",
+      "RAW_VBUS",
+      "USB_FLT_N",
+      "Q2_B",
+      "BOOST_FAULT_N",
+      "SENSE_EN",
+      "SWDIO",
+      "PGOOD_N",
+      "Q3_B",
+      "BAT",
+      "BQ_ILIM",
+      "CHG_N",
+      "ITERM",
+      "ISET",
+      "USB_ILIM"
+    ],
+    "replaced_copper": {
+      "USB_LIMITED": [
+        [
+          "track",
+          "F.Cu",
+          0.5,
+          [
+            105.8,
+            101.2
+          ],
+          [
+            106.5,
+            101.9
+          ]
+        ],
+        [
+          "via",
+          105.8,
+          101.2,
+          0.35,
+          0.2
+        ],
+        [
+          "track",
+          "F.Cu",
+          0.5,
+          [
+            106.5,
+            101.9
+          ],
+          [
+            106.517184,
+            101.9
+          ]
+        ]
+      ],
+      "TMR": [
+        [
+          "track",
+          "B.Cu",
+          0.25,
+          [
+            90.6906,
+            92.9
+          ],
+          [
+            91.425,
+            92.9
+          ]
+        ]
+      ]
+    },
+    "rationale": "Only the obsolete TMR-to-old-R5 terminal stub and unclosed USB-to-old-R26 outlet were replaced. All other initial non-GND net copper is retained, including all original CE/SYS/BAT/control/temperature/PGOOD copper."
+  },
+  "source_fixed": {
+    "traces": 212,
+    "vias": 82
+  },
+  "board_measurement": {
+    "tool": "pcb.measure",
+    "width_mm": 36,
+    "height_mm": 16,
+    "thickness_mm": 1.6,
+    "copper_layers": 6,
+    "physical_components": 108
+  },
+  "visual_review": {
+    "top": ".work/cache/visual-observations/pcb/6138663e-377a-4269-853d-26a9c6e633fb/top.png",
+    "bottom": ".work/cache/visual-observations/pcb/bf22d407-0d65-405e-a2e3-98c62c6754bb/bottom.png",
+    "result": "Final routed top/bottom inspected; internal passive moves only. Interface pads and notched envelope unchanged. Actual full-height enclosure assembly not rebuilt."
+  },
+  "blocking_checks": {
+    "part_pin_ERC": [
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "pins": [
+          "U1-2 (BAT_1)",
+          "J2-1 (BAT)"
+        ]
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "pins": [
+          "U1-3 (BAT_2)",
+          "J2-1 (BAT)"
+        ]
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "pins": [
+          "U15-5 (S2)",
+          "J2-2 (GND)"
+        ]
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "pins": [
+          "U15-6 (D2)",
+          "J2-2 (GND)"
+        ]
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "pins": [
+          "U15-12 (S4)",
+          "J2-2 (GND)"
+        ]
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "pins": [
+          "U15-11 (D4)",
+          "J2-2 (GND)"
+        ]
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "pins": [
+          "U15-9 (S3)",
+          "J2-2 (GND)"
+        ]
+      },
+      {
+        "code": "kicad_erc_pin_to_pin",
+        "pins": [
+          "U15-8 (D3)",
+          "J2-2 (GND)"
+        ]
+      }
+    ],
+    "intermediate_routing_report": [
+      {
+        "code": "freerouting_unrouted_items",
+        "message": "Freerouting summary: started unrouted=17, final unrouted=17, 1.31s, 2 pass(es), score 982.56",
+        "details": {
+          "startedUnroutedCount": 17,
+          "durationSeconds": 1.31,
+          "finalScore": 982.56,
+          "passCount": 2,
+          "finalUnroutedCount": 17,
+          "peakHeapMb": 146.43
+        }
+      },
+      {
+        "code": "freerouting_unrouted_nets",
+        "message": "Incomplete nets (0 unrouted, 2 partial): BAT (partial, fine_pitch), BOOST_IN (partial, fine_pitch).",
+        "details": {
+          "unroutedNets": [
+            {
+              "net": "BAT",
+              "pinCount": 7,
+              "pinRefs": [
+                "C19-1",
+                "U1-2",
+                "U1-3",
+                "C31-1",
+                "U8-1",
+                "J2-1",
+                "C6-1"
+              ],
+              "classification": "fine_pitch",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "J2",
+                  "pin": "1",
+                  "xMm": 111.000002,
+                  "yMm": 99.86506
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "U6",
+                  "xMm": 110.55,
+                  "yMm": 98.4,
+                  "distanceMm": 0.63
+                },
+                {
+                  "ref": "R23",
+                  "xMm": 109.5,
+                  "yMm": 101.1,
+                  "distanceMm": 1.41
+                },
+                {
+                  "ref": "R16",
+                  "xMm": 112.4,
+                  "yMm": 98.5,
+                  "distanceMm": 1.68
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "BAT: 1 of 7 pads stranded (J2-1). Copper of other nets within 1 mm of the stranded pad, on any layer: USB_ABSENT (0.07 mm), MCU_RUN_ALLOW (0.57 mm), UV_OK (0.78 mm). Parts within 2 mm: U6 (0.63 mm), R23 (1.41 mm), R16 (1.68 mm). The pad is boxed in: a track out needs a free channel and a layer change about 1 mm free for a via. Open room around it in source/layout.ts by moving these parts and the parts those nets connect, or move the stranded part to where its net already runs. Rerouting the nets listed does not help. When only a pad or two stay open on a board that is otherwise placed well, pcb.trace finds a path to lay by hand, or names exactly what is in the way."
+            },
+            {
+              "net": "BOOST_IN",
+              "pinCount": 4,
+              "pinRefs": [
+                "U2-3",
+                "C22-1",
+                "U11-6",
+                "L1-1"
+              ],
+              "classification": "fine_pitch",
+              "routing": "partial",
+              "endpoints": [
+                {
+                  "ref": "U2",
+                  "pin": "3",
+                  "xMm": 90.599986,
+                  "yMm": 102.235001
+                }
+              ],
+              "blockers": [
+                {
+                  "ref": "R3",
+                  "xMm": 89.95,
+                  "yMm": 101.65,
+                  "distanceMm": 0.65
+                },
+                {
+                  "ref": "U1",
+                  "xMm": 92.89,
+                  "yMm": 104.15,
+                  "distanceMm": 0.89
+                },
+                {
+                  "ref": "R13",
+                  "xMm": 90.3,
+                  "yMm": 100.5,
+                  "distanceMm": 1.34
+                },
+                {
+                  "ref": "C9",
+                  "xMm": 91.6,
+                  "yMm": 100.6,
+                  "distanceMm": 1.57
+                },
+                {
+                  "ref": "R4",
+                  "xMm": 89.94,
+                  "yMm": 104.7,
+                  "distanceMm": 1.77
+                },
+                {
+                  "ref": "R6",
+                  "xMm": 92,
+                  "yMm": 104.35,
+                  "distanceMm": 1.9
+                }
+              ],
+              "keepoutAttributions": [],
+              "nextAction": "BOOST_IN: 1 of 4 pads stranded (U2-3). Copper of other nets within 1 mm of the stranded pad, on any layer: ISET (0.17 mm), CE (0.42 mm), RAW_VBUS (0.54 mm), TMR (0.57 mm), FB (0.87 mm), RUN_Q (0.91 mm). Parts within 2 mm: R3 (0.65 mm), U1 (0.89 mm), R13 (1.34 mm), C9 (1.57 mm), R4 (1.77 mm), R6 (1.9 mm). The pad is boxed in: a track out needs a free channel and a layer change about 1 mm free for a via. Open room around it in source/layout.ts by moving these parts and the parts those nets connect, or move the stranded part to where its net already runs. Rerouting the nets listed does not help. When only a pad or two stay open on a board that is otherwise placed well, pcb.trace finds a path to lay by hand, or names exactly what is in the way."
+            }
+          ]
+        }
+      }
+    ],
+    "final_connectivity_disagrees_with_router_summary": true,
+    "reproduction": {
+      "first_run_id": "a520120d-4133-4243-bf19-b346f7bc0a80",
+      "repeated_check_run_id": "a520120d-4133-4243-bf19-b346f7bc0a80",
+      "first_open": {},
+      "repeat_open": {},
+      "same_authored_PCB_source": true,
+      "note": "One unchanged-source check repeated the blocked result (may reuse the immutable Build). No wide reroute or rule waiver. This intermediate-report/final-filled-board inconsistency is a Makit reporting/gating problem; no app/runtime files were modified."
+    }
+  },
+  "source_sha256": {
+    "main.tsx": "487094a27ad0d653a97b6a397ee97c921404062a485093c94a32a7bbdc2e919a",
+    "layout.ts": "77edb2a8d47c5d627b8002dd28d3776079db2a88d04e6689aebe626218f9d0b9",
+    "pcb.config.json": "8d9303b2018f3b8d8f8378473292b75aab009b9384985b312344ef0d078fa7d4",
+    "circuit-data.json": "a2eaad5d6cecfc3d7ec20688c63f5de840704f90d0bdde111603eb3dac402ffa",
+    "electrical-pins.json": "c2d74c939e7cd7d16a5eb6eefc0fb254cb19b974fb01d31eb10c19e5686baa75"
+  },
+  "not_exported": [
+    "STEP",
+    "fabrication release"
+  ],
+  "fabrication_ready": false
+}

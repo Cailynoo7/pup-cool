@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-01",
+  "unchanged_cad_revision": "d4861654904193bb6d8a303812e6243183fa1eb7de06df5aa74ddb1941ffd194",
+  "changed_existing_files": [
+    "product/purchase-list.csv",
+    "product/bom.json",
+    "product/bom.csv",
+    "product/battery-domestic-replacement-review-2026-12-01.md",
+    "product/battery-domestic-replacement-review-2026-12-01.json",
+    "product/purchase-list.md",
+    "product/domestic-source-leads-2026-12-01.json"
+  ],
+  "all_existing_managed_CAD_sources_unchanged": true,
+  "all_existing_PCB_sources_unchanged": true,
+  "all_existing_manufacturing_files_unchanged": true,
+  "native_PCB_sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+  "draft_STEP_sha256": "ae24b2750160af94b20f981a1ce52baeacdfa583df5732f76c4a0349af3dff3f",
+  "requirements_unchanged": true,
+  "printing_list_unchanged": true,
+  "bom_identity_and_quantity_unchanged": true,
+  "primary_BOM_rows": 56
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-27",
+  "scope": "hookup_and_probe_map_only",
+  "existing_files_hash_matched": 509,
+  "board_sources_firmware_images_interfaces_and_CAD_unchanged": true,
+  "pad_net_checks": 13,
+  "preview_run_id": "a45db651-6506-4dd6-9506-cd0f82572bea",
+  "point_geometry": "current source placement, no new routing/DRC/release",
+  "routed_observation": "stale after preview; deliberately used current placement for probe locations",
+  "physical_tests_performed": false,
+  "new_files_sha256": {
+    "bench-points.md": "5cc5c3305628b94cd8a048f0457c848b87b0b604f65e68db21fdeca298921d43",
+    "bench-points.json": "0337d00d535aadba909bb6ab6c2e7cb2e9887e3a832a19b07773a44f65a4dcce",
+    "bench-pad-map.svg": "43fb4c439f05ca012678bd530ce1d5ef0572bd05163cd4dcf5ce18846c744418"
+  },
+  "not_performed": [
+    "PCB_edit",
+    "routing",
+    "new_DRC",
+    "STEP_export",
+    "hardware_measurements",
+    "flash",
+    "Git_commit"
+  ]
+}

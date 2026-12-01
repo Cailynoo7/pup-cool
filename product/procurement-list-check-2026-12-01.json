@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-01",
+  "BOM_rows": 56,
+  "unique_ids": 56,
+  "print_objects": 9,
+  "print_pieces": 10,
+  "board_binding_item_count": 34,
+  "binding_quantity_and_ref_mismatches": [],
+  "protected_source_or_copper_changes": [],
+  "requirements_digest": "f7e57a1b8a1bf7f58d46e89f90549b69dc159fb42b0d01276ca215e14e94056e",
+  "requirements_unchanged": true,
+  "formal_release_run": false,
+  "STEP_export": false,
+  "all_domestic_procurement_closed": false
+}

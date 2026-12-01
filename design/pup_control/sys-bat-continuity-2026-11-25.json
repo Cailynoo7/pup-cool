@@ -1,0 +1,4406 @@
+{
+  "date": "2026-11-25",
+  "scope": "Repair C32 SYS and both BAT gaps while retaining fixed SYS/control/temperature/C21/C34 copper, appearance, outline and interfaces; no STEP.",
+  "checked_run_id": "7f1854a5-1a3a-4866-a80d-3057836c64e3",
+  "tool_status": "blocked",
+  "baseline": {
+    "missing_connections": 10,
+    "explicit_fragmented_pours": 2,
+    "other_DRC_errors": 0,
+    "part_pin_ERC_conflicts": 8,
+    "open_counts": {
+      "BOOST_IN": 1,
+      "BOOST_OUT": 1,
+      "USB_LIMITED": 1,
+      "NRST": 1,
+      "SYS": 1,
+      "RAW_VBUS": 1,
+      "PGOOD_N": 2,
+      "BAT": 2
+    }
+  },
+  "final": {
+    "missing_connections": 7,
+    "explicit_fragmented_pours": 1,
+    "other_DRC_errors": 0,
+    "part_pin_ERC_conflicts": 8,
+    "open_counts": {
+      "BOOST_IN": 1,
+      "BOOST_OUT": 1,
+      "USB_LIMITED": 1,
+      "NRST": 1,
+      "RAW_VBUS": 1,
+      "PGOOD_N": 2
+    }
+  },
+  "retained_moves": {
+    "C32": {
+      "before": {
+        "pcbX": -4.0,
+        "pcbY": 3.3,
+        "pcbRotation": 0,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": -5.2,
+        "pcbY": 6.25,
+        "pcbRotation": 90,
+        "layer": "top"
+      }
+    },
+    "R22": {
+      "before": {
+        "pcbX": -5.2,
+        "pcbY": 6.0,
+        "pcbRotation": 90,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": -3.4,
+        "pcbY": 3.8,
+        "pcbRotation": 90,
+        "layer": "top"
+      }
+    },
+    "R33": {
+      "before": {
+        "pcbX": -7.0,
+        "pcbY": 6.5,
+        "pcbRotation": 0,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": -7.2,
+        "pcbY": 6.5,
+        "pcbRotation": 0,
+        "layer": "top"
+      }
+    },
+    "R37": {
+      "before": {
+        "pcbX": -3.85,
+        "pcbY": 6.5,
+        "pcbRotation": 90,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": -3.4,
+        "pcbY": 6.9,
+        "pcbRotation": 90,
+        "layer": "top"
+      }
+    }
+  },
+  "retained_repair": "C32/R22 coordinated local repack with small R33/R37 clearance moves. Source-fixed SYS C32 main/escape; reviewed off-pad BAT C19/C6/J2 access and0.50mm inner4 main/interface links; retain verified original CE,boost input,local BAT,FG and temperature branches. Local Q3_B and temperature spur corrections preserve full protection topology.",
+  "preservation": {
+    "fixed_interface_count": 15,
+    "actual_fixed_interface_pad_geometry_unchanged": true,
+    "outline_36x16x1_6mm_and_six_layers_unchanged": true,
+    "electrical_component_count": 108,
+    "electrical_net_count": 48,
+    "component_identity_pin_attributes_and_net_membership_unchanged": true,
+    "BOM_identity_quantity_and_requirements_digest_unchanged": true,
+    "global_rules_and_copper_area_polygons_unchanged": true,
+    "CAD_and_assembly_unchanged": true,
+    "all_initial_fixed_traces_unchanged": true,
+    "C21_fixed_bottom_segments_present": true,
+    "closed_protected_nets": [
+      "SYS",
+      "BAT",
+      "CE",
+      "UV_OK",
+      "RUN_Q",
+      "BOOST_FAULT_N",
+      "CHG_N",
+      "TEMP_SENSE",
+      "TEMP_2V8",
+      "FG",
+      "TEMP_OK",
+      "TEMP_RESET_N",
+      "RUN_2V8",
+      "RUN_CLEAR_N",
+      "SENSE_EN",
+      "COLD_REF",
+      "HOT_REF",
+      "TS",
+      "TS_NORMAL",
+      "BOOST_ILIM",
+      "ISET",
+      "Q3_B"
+    ],
+    "C21_C34_C9_U11_U4_C2_C6_C19_C31_J2_closed": true
+  },
+  "actual_copper_retention": {
+    "fully_retained_initial_non_GND_nets": [
+      "FB",
+      "RUN_Q",
+      "BOOST_IN",
+      "SW",
+      "BOOST_OUT",
+      "RUN_2V8",
+      "FG",
+      "CLK",
+      "USB_LIMITED",
+      "TEMP_RESET_N",
+      "AON_2V8",
+      "NRST",
+      "RUN_CLEAR_N",
+      "ADC_BAT",
+      "BUTTON",
+      "TS",
+      "TS_NORMAL",
+      "TEMP_2V8",
+      "CE",
+      "TEMP_SENSE",
+      "UV_OK",
+      "USB_ABSENT",
+      "BASE_PERMIT",
+      "MCU_RUN_ALLOW",
+      "USB_ILIM_MID",
+      "BAT_MON",
+      "SWCLK",
+      "SYS",
+      "BOOST_ILIM",
+      "HOT_REF",
+      "USB_FLT_N",
+      "Q2_B",
+      "BOOST_FAULT_N",
+      "SENSE_EN",
+      "SWDIO",
+      "BAT",
+      "BQ_ILIM",
+      "TMR",
+      "CHG_N",
+      "ITERM",
+      "ISET",
+      "USB_ILIM"
+    ],
+    "exactly_unchanged_initial_non_GND_nets": [
+      "FB",
+      "RUN_Q",
+      "BOOST_IN",
+      "SW",
+      "BOOST_OUT",
+      "RUN_2V8",
+      "CLK",
+      "AON_2V8",
+      "NRST",
+      "RUN_CLEAR_N",
+      "ADC_BAT",
+      "BUTTON",
+      "TS",
+      "TS_NORMAL",
+      "TEMP_2V8",
+      "TEMP_SENSE",
+      "UV_OK",
+      "USB_ABSENT",
+      "BASE_PERMIT",
+      "MCU_RUN_ALLOW",
+      "USB_ILIM_MID",
+      "BAT_MON",
+      "SWCLK",
+      "BOOST_ILIM",
+      "HOT_REF",
+      "USB_FLT_N",
+      "Q2_B",
+      "BOOST_FAULT_N",
+      "SENSE_EN",
+      "SWDIO",
+      "BQ_ILIM",
+      "TMR",
+      "CHG_N",
+      "ITERM",
+      "ISET",
+      "USB_ILIM"
+    ]
+  },
+  "source_via_changes": [
+    {
+      "before": {
+        "name": "R29_OFF_PASTE_GROUND_BRIDGE",
+        "net": "GND",
+        "xMm": -3.25,
+        "yMm": 7.25,
+        "diameterMm": 0.35,
+        "drillMm": 0.2,
+        "rationale": "Replace repeated automatic R29 pad rescue at(-3.7395,6.7212).64-point annulus testing on the final restored layout in checkbdf0828c proves this0.35mm annulus overlaps the actual disconnected B.Cu GND lobe, F.Cu GND and continuous In4 GND; the centre is outside the bottom lobe but its annulus bridges it. Fixed-pad edge separations are0.01813mm outside R29 GND paste,0.105mm outside R37 GND paste and0.32829mm to R28 Q3_B; board-edge clearance0.575mm. No paste-pad or DRC exception; verify auto-via disappears after refill."
+      },
+      "after": {
+        "name": "R29_OFF_PASTE_GROUND_BRIDGE",
+        "net": "GND",
+        "xMm": -2.8,
+        "yMm": 7.5,
+        "diameterMm": 0.35,
+        "drillMm": 0.2,
+        "rationale": "Local move of original R29 GND bridge away from the newly positioned R37 top GND paste. New point(-2.8,7.5) is outside both-face paste, maintains0.35/0.20mm dimensions and>=0.30mm edge clearance, and clears reviewed fixed Q3_B/TEMP_OK branches. Final DRC, all source ground continuity and no new via-in-pad required."
+      }
+    }
+  ],
+  "actual_added_BAT_drop_positions_board_mm": [
+    [
+      -9.0,
+      0.25
+    ],
+    [
+      4.15,
+      -3.0
+    ],
+    [
+      11.29,
+      -2.11
+    ]
+  ],
+  "source_fixed_traces": [
+    {
+      "name": "SYS_U1_TO_C21_BOTTOM_LINK",
+      "net": "SYS",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        "SYS_U1_OUTPUT_DROP",
+        [
+          -6.9625,
+          -6.4875
+        ],
+        [
+          -6.35,
+          -6.4875
+        ],
+        [
+          -5.7375,
+          -7.1
+        ],
+        "C21-1"
+      ],
+      "rationale": "Reviewed short local repair of the actual SYS U1-output/C21 open connection. C21 is rotated180deg in its existing courtyard so SYS pad1 is at(-3.69,-7.1); ground moves to the upper land. Route remains0.50mm and passes between the unchanged CHG_N land/via and GND via with measured conservative minimum0.1625mm clearance, above unchanged0.15mm floor. All same-layer pads/other-net copper and through-vias screened from current filled board; final KiCad DRC and net_report must verify."
+    },
+    {
+      "name": "RUN_Q_U11_EAST_ESCAPE",
+      "net": "RUN_Q",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        "U11-3",
+        "RUN_Q_U11_EAST_DROP"
+      ],
+      "rationale": "Reviewed short eastward escape from U11 pin3 into clear off-pad via, avoiding the C9/SYS west corridor. All original pads and other-net copper clear; final DRC and whole-net check required."
+    },
+    {
+      "name": "SYS_C9_U11_LOCAL_BRIDGE",
+      "net": "SYS",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        "C9-1",
+        [
+          -7.97898,
+          -1.020116
+        ],
+        "U11-1"
+      ],
+      "rationale": "Reviewed local power bridge between the actual C9-1 and U11-1 open endpoints:0.50mm width, horizontal plus45deg diagonal. Original fixed pads/areas/vias clear; existing RUN_Q routed copper crosses and must reroute through the newly declared local access. No component, outline, interface, floor or global pour changes. Accept only with restored RUN_Q/ISET/temperature/C21/C34 and fewer SYS opens after final KiCad DRC."
+    },
+    {
+      "name": "SYS_C34_RETAINED_TOP",
+      "net": "SYS",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          6.075,
+          -3.2
+        ],
+        [
+          7.407699,
+          -4.532699
+        ],
+        [
+          8.4874,
+          -4.532699
+        ],
+        [
+          9.0756,
+          -5.120899
+        ],
+        [
+          9.0756,
+          -6.4115
+        ],
+        [
+          9.8265,
+          -7.162399
+        ]
+      ],
+      "rationale": "Retain verified real copper as source-fixed0.50mm tracks so a partial-net reroute cannot drop the already-connected C21/C34/C9/U11 supply branches. C34 branch matches initial accepted local copper; C9/main matches checked2459eeaf, with the final collinear C2 diagonal extended0.1932mm to its original via to avoid duplicate overlapping drills. All paths screened against current non-SYS copper and pads; final KiCad DRC and whole-net report remain authoritative."
+    },
+    {
+      "name": "SYS_C34_RETAINED_INNER2",
+      "net": "SYS",
+      "layer": "inner2",
+      "widthMm": 0.5,
+      "points": [
+        [
+          9.8265,
+          -7.162399
+        ],
+        [
+          10.0062,
+          -7.3421
+        ],
+        [
+          15.02,
+          -7.3421
+        ],
+        [
+          15.5782,
+          -6.783899
+        ],
+        [
+          15.5782,
+          -6.2909
+        ],
+        [
+          14.966,
+          -5.678699
+        ],
+        [
+          14.7336,
+          -5.678699
+        ],
+        [
+          13.7312,
+          -4.6763
+        ],
+        [
+          13.7312,
+          -4.0161
+        ],
+        [
+          15.714,
+          -2.0333
+        ],
+        [
+          15.714,
+          -0.627699
+        ],
+        [
+          13.6603,
+          1.426
+        ],
+        [
+          8.7495,
+          1.426
+        ],
+        [
+          8.1869,
+          0.8634
+        ],
+        [
+          5.4891,
+          0.8634
+        ]
+      ],
+      "rationale": "Retain verified real copper as source-fixed0.50mm tracks so a partial-net reroute cannot drop the already-connected C21/C34/C9/U11 supply branches. C34 branch matches initial accepted local copper; C9/main matches checked2459eeaf, with the final collinear C2 diagonal extended0.1932mm to its original via to avoid duplicate overlapping drills. All paths screened against current non-SYS copper and pads; final KiCad DRC and whole-net report remain authoritative."
+    },
+    {
+      "name": "SYS_C34_RETAINED_C2_BOTTOM",
+      "net": "SYS",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          5.4891,
+          0.8634
+        ],
+        [
+          5.6257,
+          1
+        ],
+        [
+          6.079884,
+          1
+        ]
+      ],
+      "rationale": "Retain verified real copper as source-fixed0.50mm tracks so a partial-net reroute cannot drop the already-connected C21/C34/C9/U11 supply branches. C34 branch matches initial accepted local copper; C9/main matches checked2459eeaf, with the final collinear C2 diagonal extended0.1932mm to its original via to avoid duplicate overlapping drills. All paths screened against current non-SYS copper and pads; final KiCad DRC and whole-net report remain authoritative."
+    },
+    {
+      "name": "SYS_C9_RETAINED_TOP",
+      "net": "SYS",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -8.4,
+          -1.020116
+        ],
+        [
+          -7.97898,
+          -1.020116
+        ],
+        [
+          -7.7589,
+          -0.8
+        ],
+        [
+          -7.138601,
+          -0.8
+        ]
+      ],
+      "rationale": "Retain verified real copper as source-fixed0.50mm tracks so a partial-net reroute cannot drop the already-connected C21/C34/C9/U11 supply branches. C34 branch matches initial accepted local copper; C9/main matches checked2459eeaf, with the final collinear C2 diagonal extended0.1932mm to its original via to avoid duplicate overlapping drills. All paths screened against current non-SYS copper and pads; final KiCad DRC and whole-net report remain authoritative."
+    },
+    {
+      "name": "SYS_RETAINED_OUTPUT_MAIN",
+      "net": "SYS",
+      "layer": "inner4",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -7.138601,
+          -0.8
+        ],
+        [
+          -7.1,
+          -0.8386
+        ],
+        [
+          -7.1,
+          -6.35
+        ]
+      ],
+      "rationale": "Retain verified real copper as source-fixed0.50mm tracks so a partial-net reroute cannot drop the already-connected C21/C34/C9/U11 supply branches. C34 branch matches initial accepted local copper; C9/main matches checked2459eeaf, with the final collinear C2 diagonal extended0.1932mm to its original via to avoid duplicate overlapping drills. All paths screened against current non-SYS copper and pads; final KiCad DRC and whole-net report remain authoritative."
+    },
+    {
+      "name": "SYS_C2_RETAINED_MAIN_INNER2",
+      "net": "SYS",
+      "layer": "inner2",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -7.138601,
+          -0.8
+        ],
+        [
+          -5.4248,
+          0.913801
+        ],
+        [
+          0.5995,
+          0.913801
+        ],
+        [
+          1.2236,
+          0.2897
+        ],
+        [
+          4.915399,
+          0.2897
+        ],
+        [
+          5.4891,
+          0.8634
+        ]
+      ],
+      "rationale": "Retain verified real copper as source-fixed0.50mm tracks so a partial-net reroute cannot drop the already-connected C21/C34/C9/U11 supply branches. C34 branch matches initial accepted local copper; C9/main matches checked2459eeaf, with the final collinear C2 diagonal extended0.1932mm to its original via to avoid duplicate overlapping drills. All paths screened against current non-SYS copper and pads; final KiCad DRC and whole-net report remain authoritative."
+    },
+    {
+      "name": "SYS_U4_RETAINED_SUPPLY",
+      "net": "SYS",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          5.4891,
+          0.8634
+        ],
+        [
+          5.9773,
+          1.3516
+        ],
+        [
+          6.5502,
+          1.3516
+        ],
+        [
+          8.4498,
+          1.3516
+        ],
+        [
+          8.4498,
+          0.4499
+        ]
+      ],
+      "rationale": "Freeze the original verified U4 SYS pins1/3 supply branch from baseline1d842a35 into the same C2 through-via used by retained C34/main copper. This prevents a partial-net route from stranding U4 after the C9/U11 repair. Actual original copper coordinates, unchanged0.50mm width and pads; no other-net collision in2459eeaf screen. Validate final DRC and whole-net continuity."
+    },
+    {
+      "name": "SYS_U4_RETAINED_PARALLEL_PIN",
+      "net": "SYS",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          6.5502,
+          0.4499
+        ],
+        [
+          6.5502,
+          1.3516
+        ]
+      ],
+      "rationale": "Freeze the original verified U4 SYS pins1/3 supply branch from baseline1d842a35 into the same C2 through-via used by retained C34/main copper. This prevents a partial-net route from stranding U4 after the C9/U11 repair. Actual original copper coordinates, unchanged0.50mm width and pads; no other-net collision in2459eeaf screen. Validate final DRC and whole-net continuity."
+    },
+    {
+      "name": "C32_SYS_TOP_ESCAPE",
+      "net": "SYS",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        "C32-1",
+        [
+          -5.2,
+          6.03
+        ],
+        [
+          -5.4,
+          6.23
+        ]
+      ],
+      "rationale": "0.50mm local C32 escape ends inside the declared via copper at(-5.5,6.36), offset0.164mm within its0.175mm radius; this keeps the full-width track away from the upper GND paste and fixed harness GND via. No via-in-pad, rule reduction or outline/interface change. Existing COLD_REF trace must reroute with its moved R22. Verify physical copper overlap, connectivity and DRC."
+    },
+    {
+      "name": "C32_SYS_INNER_MAIN",
+      "net": "SYS",
+      "layer": "inner2",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -5.4,
+          6.23
+        ],
+        [
+          -5.4,
+          5.63
+        ],
+        [
+          -5.9,
+          5.13
+        ],
+        [
+          -5.9,
+          1.389001
+        ],
+        [
+          -5.4248,
+          0.913801
+        ]
+      ],
+      "rationale": "Reviewed local0.50mm C32-to-fixed-SYS-main inner2 repair. Start(-5.4,6.23) is inside C32_SYS_NORTH_DROP annulus at(-5.5,6.36), avoiding fixed harness GND via. Route clears all current other-net tracks/vias and ends exactly on existing fixed SYS main junction(-5.4248,0.913801). KiCad must confirm full SYS and preserved protection/temperature nets."
+    },
+    {
+      "name": "Q3_B_R29_TO_DROP",
+      "net": "Q3_B",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        "R29-1",
+        [
+          -4.532816,
+          7.117184
+        ],
+        "Q3_B_R29_OFFPAD_DROP"
+      ],
+      "rationale": "0.25mm local correction of actual R29-1/R28-2 open pair via inner1, clearing R29-2 GND pad and R29_OFF_PASTE_GROUND_BRIDGE. Remove the rejected direct link. All current copper and pads screened; preserve control topology and global floors, validate actual DRC/continuity."
+    },
+    {
+      "name": "Q3_B_RESISTOR_INNER_BYPASS",
+      "net": "Q3_B",
+      "layer": "inner1",
+      "widthMm": 0.25,
+      "points": [
+        "Q3_B_R29_OFFPAD_DROP",
+        [
+          -4.15,
+          6.6
+        ],
+        [
+          -2.9332,
+          6.6
+        ],
+        "Q3_B_R28_OFFPAD_DROP"
+      ],
+      "rationale": "0.25mm local correction of actual R29-1/R28-2 open pair via inner1, clearing R29-2 GND pad and R29_OFF_PASTE_GROUND_BRIDGE. Remove the rejected direct link. All current copper and pads screened; preserve control topology and global floors, validate actual DRC/continuity."
+    },
+    {
+      "name": "Q3_B_R28_FROM_DROP",
+      "net": "Q3_B",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        "Q3_B_R28_OFFPAD_DROP",
+        [
+          -2.25,
+          6.932816
+        ],
+        "R28-2"
+      ],
+      "rationale": "0.25mm local correction of actual R29-1/R28-2 open pair via inner1, clearing R29-2 GND pad and R29_OFF_PASTE_GROUND_BRIDGE. Remove the rejected direct link. All current copper and pads screened; preserve control topology and global floors, validate actual DRC/continuity."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_1",
+      "net": "FG",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          9.05,
+          -2.467199
+        ],
+        [
+          9.3481,
+          -2.1691
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_2",
+      "net": "FG",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          9.3481,
+          -2.1691
+        ],
+        [
+          9.3481,
+          -1.8566
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_3",
+      "net": "FG",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -4.4,
+          4.0532
+        ],
+        [
+          -4.4,
+          5.35
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_4",
+      "net": "FG",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          11.5232,
+          -4.7577
+        ],
+        [
+          11.5232,
+          -5.6224
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_5",
+      "net": "FG",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          12.2999,
+          -4.7577
+        ],
+        [
+          11.5232,
+          -4.7577
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_6",
+      "net": "FG",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -4.034601,
+          3.687801
+        ],
+        [
+          -4.4,
+          4.0532
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_7",
+      "net": "FG",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          11.5232,
+          -5.6224
+        ],
+        [
+          11.5624,
+          -5.6616
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_8",
+      "net": "FG",
+      "layer": "inner1",
+      "widthMm": 0.25,
+      "points": [
+        [
+          11.5624,
+          -5.6616
+        ],
+        [
+          9.3481,
+          -3.4473
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_9",
+      "net": "FG",
+      "layer": "inner1",
+      "widthMm": 0.25,
+      "points": [
+        [
+          9.3481,
+          -3.4473
+        ],
+        [
+          9.3481,
+          -1.8566
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_10",
+      "net": "FG",
+      "layer": "inner2",
+      "widthMm": 0.25,
+      "points": [
+        [
+          11.5624,
+          -5.6616
+        ],
+        [
+          11.0542,
+          -6.1698
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_11",
+      "net": "FG",
+      "layer": "inner2",
+      "widthMm": 0.25,
+      "points": [
+        [
+          11.0542,
+          -6.1698
+        ],
+        [
+          -2.9086,
+          -6.1698
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_12",
+      "net": "FG",
+      "layer": "inner2",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -2.9086,
+          -6.1698
+        ],
+        [
+          -2.999,
+          -6.0794
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_13",
+      "net": "FG",
+      "layer": "inner3",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -2.999,
+          -6.0794
+        ],
+        [
+          -2.1396,
+          -5.22
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_14",
+      "net": "FG",
+      "layer": "inner3",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -2.1396,
+          1.7928
+        ],
+        [
+          -4.034601,
+          3.687801
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_SEGMENT_15",
+      "net": "FG",
+      "layer": "inner3",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -2.1396,
+          -5.22
+        ],
+        [
+          -2.1396,
+          1.7928
+        ]
+      ],
+      "rationale": "Preserve exact originally verified FG copper, baseline9004fa75. Original part pin mapping unchanged and no hard pad/fixed-via conflict after R22 reorientation. Reroute only newly conflicting COLD_REF/TEMP_OK/partial USB_LIMITED copper. Final DRC and protected full-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_1",
+      "net": "TEMP_OK",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.7122,
+          -2.045
+        ],
+        [
+          -3.7122,
+          -3.211199
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_2",
+      "net": "TEMP_OK",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.55,
+          -4.5001
+        ],
+        [
+          -3.55,
+          -3.373399
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_4",
+      "net": "TEMP_OK",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.7122,
+          -3.211199
+        ],
+        [
+          -3.55,
+          -3.373399
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_5",
+      "net": "TEMP_OK",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -2.282801,
+          6.05
+        ],
+        [
+          -3.2861,
+          6.05
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_6",
+      "net": "TEMP_OK",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -1.5541,
+          7.3864
+        ],
+        [
+          -2.282801,
+          6.6577
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_7",
+      "net": "TEMP_OK",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -2.282801,
+          6.6577
+        ],
+        [
+          -2.282801,
+          6.05
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_8",
+      "net": "TEMP_OK",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.2861,
+          6.05
+        ],
+        [
+          -3.3033,
+          6.0672
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_9",
+      "net": "TEMP_OK",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -2.3749,
+          1.5039
+        ],
+        [
+          -3.025101,
+          2.1541
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_10",
+      "net": "TEMP_OK",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.025101,
+          2.1541
+        ],
+        [
+          -3.025101,
+          3.1311
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_11",
+      "net": "TEMP_OK",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -2.3749,
+          -1.1311
+        ],
+        [
+          -2.3749,
+          1.5039
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_12",
+      "net": "TEMP_OK",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.025101,
+          2.1541
+        ],
+        [
+          -4.0279,
+          2.1541
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_14",
+      "net": "TEMP_OK",
+      "layer": "inner1",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.7122,
+          -2.045
+        ],
+        [
+          -3.1853,
+          -1.5181
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_16",
+      "net": "TEMP_OK",
+      "layer": "inner1",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.1853,
+          -1.5181
+        ],
+        [
+          -3.1853,
+          1.3115
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_SEGMENT_17",
+      "net": "TEMP_OK",
+      "layer": "inner1",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.1853,
+          1.3115
+        ],
+        [
+          -4.0279,
+          2.1541
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_RESET_N_VERIFIED_SEGMENT_1",
+      "net": "TEMP_RESET_N",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          1.2032,
+          -0.244
+        ],
+        [
+          1.1322,
+          -0.315
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_RESET_N_VERIFIED_SEGMENT_2",
+      "net": "TEMP_RESET_N",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          2.0149,
+          -0.1
+        ],
+        [
+          1.2032,
+          -0.1
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_RESET_N_VERIFIED_SEGMENT_3",
+      "net": "TEMP_RESET_N",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -0.9065,
+          5.5033
+        ],
+        [
+          -1.4172,
+          5.5033
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_RESET_N_VERIFIED_SEGMENT_4",
+      "net": "TEMP_RESET_N",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -1.4172,
+          6.05
+        ],
+        [
+          -1.4172,
+          5.5033
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_RESET_N_VERIFIED_SEGMENT_5",
+      "net": "TEMP_RESET_N",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          1.2032,
+          -0.1
+        ],
+        [
+          1.2032,
+          -0.244
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_RESET_N_VERIFIED_SEGMENT_6",
+      "net": "TEMP_RESET_N",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -1.5672,
+          6.75
+        ],
+        [
+          -1.0077,
+          6.75
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_RESET_N_VERIFIED_SEGMENT_7",
+      "net": "TEMP_RESET_N",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -0.9065,
+          6.648801
+        ],
+        [
+          -0.9065,
+          5.5033
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_RESET_N_VERIFIED_SEGMENT_8",
+      "net": "TEMP_RESET_N",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -1.0077,
+          6.75
+        ],
+        [
+          -0.9065,
+          6.648801
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_RESET_N_VERIFIED_SEGMENT_9",
+      "net": "TEMP_RESET_N",
+      "layer": "inner1",
+      "widthMm": 0.25,
+      "points": [
+        [
+          1.1322,
+          -0.315
+        ],
+        [
+          -1.1328,
+          1.95
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_RESET_N_VERIFIED_SEGMENT_10",
+      "net": "TEMP_RESET_N",
+      "layer": "inner1",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -1.1328,
+          5.277
+        ],
+        [
+          -0.9065,
+          5.5033
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_RESET_N_VERIFIED_SEGMENT_11",
+      "net": "TEMP_RESET_N",
+      "layer": "inner1",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -1.1328,
+          1.95
+        ],
+        [
+          -1.1328,
+          5.277
+        ]
+      ],
+      "rationale": "Retain exact originally verified temperature branch copper (9004fa75). R27 keeps its original pose; the retained R37 endpoint gets its separate local extension. The original upper TEMP_OK inner spur is replaced by the reviewed cold-via bypass. Pin bindings, widths and process floors unchanged; final DRC and complete protected-net closure required."
+    },
+    {
+      "name": "TEMP_OK_R37_LOCAL_EXTENSION",
+      "net": "TEMP_OK",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        "R37-1",
+        [
+          -3.4,
+          6.1639
+        ],
+        [
+          -3.3033,
+          6.0672
+        ]
+      ],
+      "rationale": "Short local endpoint extension from moved R37 to the retained original TEMP_OK branch. Keeps clear of R22 upper GND pad and R37 own GND; topology and nominal width unchanged. Verify DRC and actual connectivity."
+    },
+    {
+      "name": "COLD_REF_U10_VERIFIED_SEGMENT_1",
+      "net": "COLD_REF",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.2813,
+          4.2395
+        ],
+        [
+          -3.4845,
+          4.0363
+        ]
+      ],
+      "rationale": "Preserve originally verified U10 pin3 bottom cold-reference spur to its original through-via. Same footprint, topology and0.25mm width; validate final DRC."
+    },
+    {
+      "name": "COLD_REF_U10_VERIFIED_SEGMENT_2",
+      "net": "COLD_REF",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -1.7249,
+          3.8457
+        ],
+        [
+          -2.1187,
+          4.2395
+        ]
+      ],
+      "rationale": "Preserve originally verified U10 pin3 bottom cold-reference spur to its original through-via. Same footprint, topology and0.25mm width; validate final DRC."
+    },
+    {
+      "name": "COLD_REF_U10_VERIFIED_SEGMENT_3",
+      "net": "COLD_REF",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.4845,
+          3.2658
+        ],
+        [
+          -3.8871,
+          2.8632
+        ]
+      ],
+      "rationale": "Preserve originally verified U10 pin3 bottom cold-reference spur to its original through-via. Same footprint, topology and0.25mm width; validate final DRC."
+    },
+    {
+      "name": "COLD_REF_U10_VERIFIED_SEGMENT_4",
+      "net": "COLD_REF",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -1.7249,
+          3.1311
+        ],
+        [
+          -1.7249,
+          3.8457
+        ]
+      ],
+      "rationale": "Preserve originally verified U10 pin3 bottom cold-reference spur to its original through-via. Same footprint, topology and0.25mm width; validate final DRC."
+    },
+    {
+      "name": "COLD_REF_U10_VERIFIED_SEGMENT_5",
+      "net": "COLD_REF",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -2.1187,
+          4.2395
+        ],
+        [
+          -3.2813,
+          4.2395
+        ]
+      ],
+      "rationale": "Preserve originally verified U10 pin3 bottom cold-reference spur to its original through-via. Same footprint, topology and0.25mm width; validate final DRC."
+    },
+    {
+      "name": "COLD_REF_U10_VERIFIED_SEGMENT_6",
+      "net": "COLD_REF",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.4845,
+          4.0363
+        ],
+        [
+          -3.4845,
+          3.2658
+        ]
+      ],
+      "rationale": "Preserve originally verified U10 pin3 bottom cold-reference spur to its original through-via. Same footprint, topology and0.25mm width; validate final DRC."
+    },
+    {
+      "name": "COLD_REF_U10_SPUR_EXTENSION",
+      "net": "COLD_REF",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.8871,
+          2.8632
+        ],
+        "COLD_REF_VERIFIED_U10_DROP"
+      ],
+      "rationale": "Short extension of original verified U10 cold-reference spur to an off-pad via west of moved R22; preserve original bottom route and0.25mm width. Final DRC and all temperature branches required."
+    },
+    {
+      "name": "COLD_REF_R22_VIA_TOP",
+      "net": "COLD_REF",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        "COLD_REF_VERIFIED_U10_DROP",
+        [
+          -3.5118,
+          2.8632
+        ],
+        "R22-1"
+      ],
+      "rationale": "Local cold-reference via-to-R22 source bridge, away from retained FG drop and R22 GND pad. Actual native resistor pose preserved; validate clearance and connectivity."
+    },
+    {
+      "name": "COLD_REF_R22_R21_SHORT_TOP",
+      "net": "COLD_REF",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        "R22-1",
+        [
+          -3.4,
+          3.732816
+        ],
+        "R21-2"
+      ],
+      "rationale": "Short top branch between R22 cold pad and unchanged R21 cold pad. R22 at(-3.4,3.8) leaves the retained FG via clear. No topology or global rule change; verify DRC and final temperature protection nets."
+    },
+    {
+      "name": "TEMP_OK_INNER_COLD_VIA_BYPASS",
+      "net": "TEMP_OK",
+      "layer": "inner1",
+      "widthMm": 0.25,
+      "points": [
+        "TEMP_OK_VERIFIED_DROP_3",
+        [
+          -3.5,
+          2.682
+        ],
+        [
+          -3.5,
+          5.4405
+        ],
+        "TEMP_OK_VERIFIED_DROP_1"
+      ],
+      "rationale": "Replace only the three original upper TEMP_OK In1 segments that collide with the shifted COLD_REF via. Reviewed path clears all current other-net tracks/vias including retained FG and Q3_B, and rejoins the exact original north return. All temperature pin bindings and0.25mm width retained; final DRC and full protected-net closure required."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_1",
+      "net": "CE",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          7.3828,
+          -1.9
+        ],
+        [
+          7.3828,
+          -2.4467
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_2",
+      "net": "CE",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          5.5836,
+          -2.4467
+        ],
+        [
+          5.126,
+          -1.9891
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_3",
+      "net": "CE",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          5.126,
+          -1.0004
+        ],
+        [
+          5.472,
+          -0.6544
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_4",
+      "net": "CE",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -9.9195,
+          6.5
+        ],
+        [
+          -10.2609,
+          6.8414
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_5",
+      "net": "CE",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          5.126,
+          -1.9891
+        ],
+        [
+          5.126,
+          -1.0004
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_6",
+      "net": "CE",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -7.4328,
+          6.5
+        ],
+        [
+          -9.9195,
+          6.5
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_7",
+      "net": "CE",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          7.3828,
+          -2.4467
+        ],
+        [
+          5.5836,
+          -2.4467
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_8",
+      "net": "CE",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -5.8,
+          0.8
+        ],
+        [
+          -5.3203,
+          0.3203
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_9",
+      "net": "CE",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -5.3203,
+          0.3203
+        ],
+        [
+          -4.3343,
+          0.3203
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_10",
+      "net": "CE",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -4.581,
+          -2.65
+        ],
+        [
+          -6.3601,
+          -2.65
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_11",
+      "net": "CE",
+      "layer": "bottom",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -5.8,
+          3.1
+        ],
+        [
+          -5.8,
+          0.8
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_12",
+      "net": "CE",
+      "layer": "inner2",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -4.3343,
+          0.3203
+        ],
+        [
+          -4.3343,
+          -0.227899
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_13",
+      "net": "CE",
+      "layer": "inner2",
+      "widthMm": 0.25,
+      "points": [
+        [
+          4.8331,
+          -1.2933
+        ],
+        [
+          5.472,
+          -0.6544
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_14",
+      "net": "CE",
+      "layer": "inner2",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -3.2689,
+          -1.2933
+        ],
+        [
+          4.8331,
+          -1.2933
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_15",
+      "net": "CE",
+      "layer": "inner2",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -4.3343,
+          -0.227899
+        ],
+        [
+          -3.2689,
+          -1.2933
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_16",
+      "net": "CE",
+      "layer": "inner3",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -5.0126,
+          -1.786899
+        ],
+        [
+          -4.3343,
+          -1.1086
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_17",
+      "net": "CE",
+      "layer": "inner3",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -10.2609,
+          5.8192
+        ],
+        [
+          -10.2609,
+          6.8414
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_18",
+      "net": "CE",
+      "layer": "inner3",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -5.0126,
+          -2.218399
+        ],
+        [
+          -5.0126,
+          -1.786899
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_19",
+      "net": "CE",
+      "layer": "inner3",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -7.7907,
+          3.7767
+        ],
+        [
+          -8.2184,
+          3.7767
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_20",
+      "net": "CE",
+      "layer": "inner3",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -8.2184,
+          3.7767
+        ],
+        [
+          -10.2609,
+          5.8192
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_21",
+      "net": "CE",
+      "layer": "inner3",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -4.581,
+          -2.65
+        ],
+        [
+          -5.0126,
+          -2.218399
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_22",
+      "net": "CE",
+      "layer": "inner3",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -4.3343,
+          0.3203
+        ],
+        [
+          -7.7907,
+          3.7767
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_SEGMENT_23",
+      "net": "CE",
+      "layer": "inner3",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -4.3343,
+          -1.1086
+        ],
+        [
+          -4.3343,
+          0.3203
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BOOST_IN_TURN_START_REUSE_SEGMENT_1",
+      "net": "BOOST_IN",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -7.5917,
+          1.1282
+        ],
+        [
+          -7.05,
+          0.5865
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BOOST_IN_TURN_START_REUSE_SEGMENT_2",
+      "net": "BOOST_IN",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -15.1349,
+          -1.55
+        ],
+        [
+          -14.3054,
+          -1.55
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BOOST_IN_TURN_START_REUSE_SEGMENT_3",
+      "net": "BOOST_IN",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -7.5917,
+          1.1282
+        ],
+        [
+          -8.1135,
+          1.65
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BOOST_IN_TURN_START_REUSE_SEGMENT_4",
+      "net": "BOOST_IN",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -7.05,
+          0.5865
+        ],
+        [
+          -7.05,
+          0.3491
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BOOST_IN_TURN_START_REUSE_SEGMENT_5",
+      "net": "BOOST_IN",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -8.1135,
+          1.65
+        ],
+        [
+          -9.7,
+          1.65
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BOOST_IN_TURN_START_REUSE_SEGMENT_6",
+      "net": "BOOST_IN",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -10.4011,
+          0.730601
+        ],
+        [
+          -10.4011,
+          0.5571
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BOOST_IN_TURN_START_REUSE_SEGMENT_7",
+      "net": "BOOST_IN",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -12.5082,
+          -1.55
+        ],
+        [
+          -14.3054,
+          -1.55
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BOOST_IN_TURN_START_REUSE_SEGMENT_8",
+      "net": "BOOST_IN",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -7.9632,
+          1.4997
+        ],
+        [
+          -9.632,
+          1.4997
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BOOST_IN_TURN_START_REUSE_SEGMENT_9",
+      "net": "BOOST_IN",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -10.4011,
+          0.5571
+        ],
+        [
+          -12.5082,
+          -1.55
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BOOST_IN_TURN_START_REUSE_SEGMENT_10",
+      "net": "BOOST_IN",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -9.632,
+          1.4997
+        ],
+        [
+          -10.4011,
+          0.730601
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BOOST_IN_TURN_START_REUSE_SEGMENT_11",
+      "net": "BOOST_IN",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -7.5917,
+          1.1282
+        ],
+        [
+          -7.9632,
+          1.4997
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BAT_TURN_START_REUSE_SEGMENT_1",
+      "net": "BAT",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          4.8299,
+          -3.7717
+        ],
+        [
+          4.9483,
+          -3.8901
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BAT_TURN_START_REUSE_SEGMENT_2",
+      "net": "BAT",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          4.9483,
+          -3.8901
+        ],
+        [
+          4.9483,
+          -4.75
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BAT_TURN_START_REUSE_SEGMENT_3",
+      "net": "BAT",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          4.8299,
+          -3.1
+        ],
+        [
+          4.1782,
+          -3.1
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BAT_TURN_START_REUSE_SEGMENT_4",
+      "net": "BAT",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          4.1189,
+          -3.0407
+        ],
+        [
+          4.1782,
+          -3.1
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BAT_TURN_START_REUSE_SEGMENT_5",
+      "net": "BAT",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -7.815,
+          -1.6068
+        ],
+        [
+          -8.0,
+          -1.4218
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BAT_TURN_START_REUSE_SEGMENT_6",
+      "net": "BAT",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          5.85,
+          -4.75
+        ],
+        [
+          4.9483,
+          -4.75
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BAT_TURN_START_REUSE_SEGMENT_7",
+      "net": "BAT",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -8.0,
+          -1.4218
+        ],
+        [
+          -8.0,
+          -0.7
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BAT_TURN_START_REUSE_SEGMENT_8",
+      "net": "BAT",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          3.684,
+          -3.0407
+        ],
+        [
+          4.1189,
+          -3.0407
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BAT_TURN_START_REUSE_SEGMENT_9",
+      "net": "BAT",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          4.8299,
+          -3.1
+        ],
+        [
+          4.8299,
+          -3.7717
+        ]
+      ],
+      "rationale": "Retain exact verified turn-start copper for CE/boost input or local U1/C19 and U8/C6/C31 BAT branches. Avoid partial-net reroute regressions while adding real BAT main/interface links. Preserve original widths/pin bindings/rules; validate final DRC and actual full-net continuity."
+    },
+    {
+      "name": "BAT_U1_U8_REVIEWED_INNER_MAIN",
+      "net": "BAT",
+      "layer": "inner4",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -9,
+          0.25
+        ],
+        [
+          -8.6125,
+          -0.1375
+        ],
+        [
+          -4.85,
+          -0.1375
+        ],
+        [
+          -3.9625,
+          -1.025
+        ],
+        [
+          -2.75,
+          -1.025
+        ],
+        [
+          -1.4375,
+          0.2875
+        ],
+        [
+          4.2,
+          0.2875
+        ],
+        [
+          4.5,
+          -0.0125
+        ],
+        [
+          4.5,
+          -1.5
+        ],
+        [
+          4.05,
+          -1.95
+        ],
+        [
+          4.05,
+          -2.9
+        ],
+        [
+          4.15,
+          -3
+        ]
+      ],
+      "rationale": "Reviewed0.50mm corrective BAT route for the actual U1-to-U8 area gap or J2 interface gap, tied to source-fixed local U1/C19/U8/C6/C31 branches. Clear of all fixed pads, vias, same-layer protected signals and SYS tracks in the current checked build plus verified CE/boost branch reuse. Left main corridor clears fixed SYS/GND by at least0.1625mm. No area enlargement, relaxed rule, net split, or interface move; validate final DRC, full BAT and protected nets."
+    },
+    {
+      "name": "BAT_J2_REVIEWED_INNER_LINK",
+      "net": "BAT",
+      "layer": "inner4",
+      "widthMm": 0.5,
+      "points": [
+        [
+          11.29,
+          -2.11
+        ],
+        [
+          10.38,
+          -1.2
+        ],
+        [
+          7.5,
+          -1.2
+        ],
+        [
+          7.5,
+          -2
+        ],
+        [
+          6.5,
+          -3
+        ],
+        [
+          4.15,
+          -3
+        ]
+      ],
+      "rationale": "Reviewed0.50mm corrective BAT route for the actual U1-to-U8 area gap or J2 interface gap, tied to source-fixed local U1/C19/U8/C6/C31 branches. Clear of all fixed pads, vias, same-layer protected signals and SYS tracks in the current checked build plus verified CE/boost branch reuse. Left main corridor clears fixed SYS/GND by at least0.1625mm. No area enlargement, relaxed rule, net split, or interface move; validate final DRC, full BAT and protected nets."
+    },
+    {
+      "name": "BAT_J2_SHORT_BOTTOM_ESCAPE",
+      "net": "BAT",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          11.29,
+          -1.5
+        ],
+        [
+          11.29,
+          -2.11
+        ]
+      ],
+      "rationale": "Reviewed0.50mm corrective BAT route for the actual U1-to-U8 area gap or J2 interface gap, tied to source-fixed local U1/C19/U8/C6/C31 branches. Clear of all fixed pads, vias, same-layer protected signals and SYS tracks in the current checked build plus verified CE/boost branch reuse. Left main corridor clears fixed SYS/GND by at least0.1625mm. No area enlargement, relaxed rule, net split, or interface move; validate final DRC, full BAT and protected nets."
+    },
+    {
+      "name": "BAT_C19_SHORT_BOTTOM_ESCAPE",
+      "net": "BAT",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -8,
+          -0.7
+        ],
+        [
+          -8,
+          -0.25
+        ],
+        [
+          -8.5,
+          0.25
+        ],
+        [
+          -9,
+          0.25
+        ]
+      ],
+      "rationale": "Reviewed0.50mm corrective BAT route for the actual U1-to-U8 area gap or J2 interface gap, tied to source-fixed local U1/C19/U8/C6/C31 branches. Clear of all fixed pads, vias, same-layer protected signals and SYS tracks in the current checked build plus verified CE/boost branch reuse. Left main corridor clears fixed SYS/GND by at least0.1625mm. No area enlargement, relaxed rule, net split, or interface move; validate final DRC, full BAT and protected nets."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_1",
+      "net": "USB_LIMITED",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          0.1673,
+          -7.276699
+        ],
+        [
+          0.1104,
+          -7.3336
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_2",
+      "net": "USB_LIMITED",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -7.8,
+          -6.379899
+        ],
+        [
+          -8.4717,
+          -6.379899
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_3",
+      "net": "USB_LIMITED",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -8.4717,
+          -6.379899
+        ],
+        [
+          -8.4717,
+          -6.2663
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_4",
+      "net": "USB_LIMITED",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          0.575,
+          -6.4
+        ],
+        [
+          0.575,
+          -7.276699
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_5",
+      "net": "USB_LIMITED",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          0.575,
+          -7.276699
+        ],
+        [
+          0.1673,
+          -7.276699
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_6",
+      "net": "USB_LIMITED",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -8.4717,
+          -6.2663
+        ],
+        [
+          -8.8465,
+          -5.8915
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_7",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -8.61,
+          -4.9425
+        ],
+        [
+          -8.8465,
+          -5.179
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_8",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -11.025,
+          -5.714
+        ],
+        [
+          -11.025,
+          -7.0
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_9",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -11.55,
+          -0.5733
+        ],
+        [
+          -12.8185,
+          -0.5733
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_10",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -11.55,
+          -1.425
+        ],
+        [
+          -11.55,
+          -0.5733
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_11",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -0.9484,
+          -4.6625
+        ],
+        [
+          -0.9484,
+          -4.750199
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_12",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -1.850101,
+          -6.9872
+        ],
+        [
+          -1.55,
+          -7.2873
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_13",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -1.850101,
+          -6.6498
+        ],
+        [
+          -0.9484,
+          -6.6498
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_14",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -1.850101,
+          -4.750199
+        ],
+        [
+          -0.9484,
+          -4.750199
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_15",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -8.8465,
+          -5.179
+        ],
+        [
+          -8.8465,
+          -5.8915
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_16",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -13.0951,
+          0.025
+        ],
+        [
+          -12.9201,
+          0.2
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_17",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -11.0835,
+          -5.6555
+        ],
+        [
+          -11.025,
+          -5.714
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_18",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -12.8185,
+          -0.5733
+        ],
+        [
+          -12.9201,
+          -0.4717
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_19",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.2808,
+      "points": [
+        [
+          -8.61,
+          -4.9425
+        ],
+        [
+          -8.61,
+          -4.9002
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_20",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -0.2626,
+          -3.9767
+        ],
+        [
+          -0.9484,
+          -4.6625
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_21",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -0.9484,
+          -4.750199
+        ],
+        [
+          -0.9484,
+          -6.6498
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_22",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          0.5,
+          -3.9767
+        ],
+        [
+          -0.2626,
+          -3.9767
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_23",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          0.5,
+          -3.125
+        ],
+        [
+          0.5,
+          -3.9767
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_24",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -12.9201,
+          0.2
+        ],
+        [
+          -12.9201,
+          -0.4717
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_25",
+      "net": "USB_LIMITED",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -1.850101,
+          -6.6498
+        ],
+        [
+          -1.850101,
+          -6.9872
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_26",
+      "net": "USB_LIMITED",
+      "layer": "inner1",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -10.8475,
+          -5.8915
+        ],
+        [
+          -11.0835,
+          -5.6555
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_27",
+      "net": "USB_LIMITED",
+      "layer": "inner1",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -8.8465,
+          -5.8915
+        ],
+        [
+          -10.8475,
+          -5.8915
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_28",
+      "net": "USB_LIMITED",
+      "layer": "inner1",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -14.924,
+          -0.6518
+        ],
+        [
+          -14.924,
+          -2.8551
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_29",
+      "net": "USB_LIMITED",
+      "layer": "inner1",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -14.288,
+          -0.0158
+        ],
+        [
+          -14.924,
+          -0.6518
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_30",
+      "net": "USB_LIMITED",
+      "layer": "inner1",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -14.924,
+          -2.8551
+        ],
+        [
+          -14.069,
+          -3.7101
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_31",
+      "net": "USB_LIMITED",
+      "layer": "inner2",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -1.2985,
+          -6.9233
+        ],
+        [
+          -0.2999,
+          -6.9233
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_32",
+      "net": "USB_LIMITED",
+      "layer": "inner2",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -1.55,
+          -7.2873
+        ],
+        [
+          -1.55,
+          -7.1748
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_33",
+      "net": "USB_LIMITED",
+      "layer": "inner2",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -1.55,
+          -7.1748
+        ],
+        [
+          -1.2985,
+          -6.9233
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_34",
+      "net": "USB_LIMITED",
+      "layer": "inner2",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -0.2999,
+          -6.9233
+        ],
+        [
+          0.1104,
+          -7.3336
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_35",
+      "net": "USB_LIMITED",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -5.097,
+          -6.1311
+        ],
+        [
+          -3.9408,
+          -7.2873
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_36",
+      "net": "USB_LIMITED",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -8.4237,
+          -5.4687
+        ],
+        [
+          -5.5848,
+          -5.4687
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_37",
+      "net": "USB_LIMITED",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -5.097,
+          -5.9565
+        ],
+        [
+          -5.097,
+          -6.1311
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_38",
+      "net": "USB_LIMITED",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -14.069,
+          -3.7101
+        ],
+        [
+          -13.685601,
+          -3.3267
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_39",
+      "net": "USB_LIMITED",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -5.5848,
+          -5.4687
+        ],
+        [
+          -5.097,
+          -5.9565
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_40",
+      "net": "USB_LIMITED",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -13.685601,
+          -3.3267
+        ],
+        [
+          -11.4747,
+          -3.3267
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_41",
+      "net": "USB_LIMITED",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -10.8271,
+          -3.9743
+        ],
+        [
+          -10.8271,
+          -5.3991
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_42",
+      "net": "USB_LIMITED",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -3.9408,
+          -7.2873
+        ],
+        [
+          -1.55,
+          -7.2873
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_43",
+      "net": "USB_LIMITED",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -10.8271,
+          -5.3991
+        ],
+        [
+          -11.0835,
+          -5.6555
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_44",
+      "net": "USB_LIMITED",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -8.8465,
+          -5.8915
+        ],
+        [
+          -8.4237,
+          -5.4687
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_SEGMENT_45",
+      "net": "USB_LIMITED",
+      "layer": "inner3",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -11.4747,
+          -3.3267
+        ],
+        [
+          -10.8271,
+          -3.9743
+        ]
+      ],
+      "rationale": "Preserve exact originally verified USB limited-input main copper (9004fa75). Full current hard-pad, via and same-layer other-net copper screen clear. Restores the newly regressed cluster connection; leaves original R26 open endpoint for later scoped repair unless final routing also closes it. No board, pin, topology or manufacturing-rule change."
+    }
+  ],
+  "source_fixed_vias": [
+    {
+      "name": "GND_RETURN_U1_pin5",
+      "net": "GND",
+      "xMm": -4.9,
+      "yMm": -3.3,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Local return beside U1.pin5 at(-5.5500,-3.3001), measured from fresh compiled board. Candidate is0.650mm from that ground terminal;0.6/0.3mm via has at least0.210mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+    },
+    {
+      "name": "GND_RETURN_U1_pin8",
+      "net": "GND",
+      "xMm": -4.5,
+      "yMm": -4.2,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Local return beside U1.pin8 at(-5.5500,-4.8002), measured from fresh compiled board. Candidate is1.209mm from that ground terminal;0.6/0.3mm via has at least0.175mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+    },
+    {
+      "name": "GND_RETURN_U11_pin2",
+      "net": "GND",
+      "xMm": -5.1,
+      "yMm": -0.9,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Local return beside U11.pin2 at(-6.1000,-1.9491), measured from fresh compiled board. Candidate is1.449mm from that ground terminal;0.6/0.3mm via has at least0.190mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+    },
+    {
+      "name": "GND_RETURN_U14_pin5",
+      "net": "GND",
+      "xMm": -16.2,
+      "yMm": -1.2,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Local return beside U14.pin5 at(-15.6001,-1.1999), measured from fresh compiled board. Candidate is0.600mm from that ground terminal;0.6/0.3mm via has at least0.207mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+    },
+    {
+      "name": "GND_RETURN_U3_pin3",
+      "net": "GND",
+      "xMm": 16.2,
+      "yMm": -4.4,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Local return beside U3.pin3 at(15.2001,-4.2576), measured from fresh compiled board. Candidate is1.010mm from that ground terminal;0.6/0.3mm via has at least0.200mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+    },
+    {
+      "name": "GND_RETURN_U4_pin2",
+      "net": "GND",
+      "xMm": 7.1,
+      "yMm": -0.6,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Move U4 ground return out of its U-shaped SYS area to the front of ground pin2. R10 relocates to the available top service slot(10.2,3.6), preserving CLK/GND identity. At(7.1,-0.6),0.6/0.3mm via has predicted actual-pad edge gaps U4 GND0.259mm and U4 SYS0.304mm, outside all paste. Current bottom/In1/In4 GND exists here; verify new front-side ground continuity after refill."
+    },
+    {
+      "name": "GND_RETURN_U5_pin1",
+      "net": "GND",
+      "xMm": 8.3,
+      "yMm": -7.3,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Local return beside U5.pin1 at(9.1000,-6.6000), measured from fresh compiled board. Candidate is1.063mm from that ground terminal;0.6/0.3mm via has at least0.180mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+    },
+    {
+      "name": "GND_RETURN_U6_pin2",
+      "net": "GND",
+      "xMm": 10.0,
+      "yMm": -0.1,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Local return beside U6.pin2 at(10.5500,0.7600), measured from fresh compiled board. Candidate is1.021mm from that ground terminal;0.6/0.3mm via has at least0.170mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+    },
+    {
+      "name": "GND_RETURN_U7_pin4",
+      "net": "GND",
+      "xMm": 1.4,
+      "yMm": -2.3,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Local return beside U7.pin4 at(2.0749,-1.7250), measured from fresh compiled board. Candidate is0.887mm from that ground terminal;0.6/0.3mm via has at least0.175mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+    },
+    {
+      "name": "GND_RETURN_U8_pin2",
+      "net": "GND",
+      "xMm": 1.5,
+      "yMm": -3.1,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Local return beside U8.pin2 at(2.9000,-3.0000), measured from fresh compiled board. Candidate is1.404mm from that ground terminal;0.6/0.3mm via has at least0.225mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+    },
+    {
+      "name": "GND_RETURN_U9_pin2",
+      "net": "GND",
+      "xMm": 10.25,
+      "yMm": -2.03,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Move U9 ground return away from its SENSE_EN escape at(11.6,-2.6) to the north of ground pin2. The0.35/0.20mm local via at(10.25,-1.96) fits the0.825mm gap between the top C18 and R23 pads, leaving about0.24mm pad-edge clearance and no paste overlap. It connects the front of the bottom ground land toward In1/In4, rather than blocking the right-hand signal escape. Verify actual refill/DRC; no process floor changes. Check6afa15dc measured0.142mm to the fixed J2 BAT pad at y=-1.96. Move0.07mm south to y=-2.03, predicting0.212mm to that unchanged pad. This remains about0.17mm outside the top C18 GND paste; reroute/refill must validate all neighbours."
+    },
+    {
+      "name": "GND_RETURN_U10_pin4",
+      "net": "GND",
+      "xMm": -0.5,
+      "yMm": 4.6,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Local return beside U10.pin4 at(-1.0749,3.4311), measured from fresh compiled board. Candidate is1.303mm from that ground terminal;0.6/0.3mm via has at least0.218mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+    },
+    {
+      "name": "GND_RETURN_U12_pin2",
+      "net": "GND",
+      "xMm": -0.95,
+      "yMm": -7.5,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Move U12 ground return out of the USB input U-shaped area to the south edge, in front of GND pin2. U12 shifts only0.05mm north to preserve>=0.02mm courtyard gaps to R20/C35.0.35/0.20mm via at(-0.95,-7.5) has0.02493mm separation from the GND paste pad and0.325mm copper-edge clearance. Current top/bottom/In1/In4 ground fills reach this location. Confirm no via-in-pad and continuous input/ground after refill."
+    },
+    {
+      "name": "GND_RETURN_U13_pin1",
+      "net": "GND",
+      "xMm": 2.2,
+      "yMm": 1.0,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Local return beside U13.pin1 at(2.0150,1.8000), measured from fresh compiled board. Candidate is0.821mm from that ground terminal;0.6/0.3mm via has at least0.162mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+    },
+    {
+      "name": "GND_RETURN_Q2_pin2",
+      "net": "GND",
+      "xMm": -8.5,
+      "yMm": 3.2,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Local return beside Q2.pin2 at(-10.5000,3.2000), measured from fresh compiled board. Candidate is2.000mm from that ground terminal;0.6/0.3mm via has at least0.175mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+    },
+    {
+      "name": "GND_RETURN_Q3_pin2",
+      "net": "GND",
+      "xMm": -7.5,
+      "yMm": 2.2,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Local return beside Q3.pin2 at(-6.8000,2.9500), measured from fresh compiled board. Candidate is1.026mm from that ground terminal;0.6/0.3mm via has at least0.170mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+    },
+    {
+      "name": "GND_RETURN_C23_pin2",
+      "net": "GND",
+      "xMm": -6.9,
+      "yMm": -7.2,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Relocate this existing C23 return0.4mm south to open the U1 SYS-to-C21 local neck. Candidate(-6.9,-7.2) is measured inside current F.Cu/In1/In4 GND fills, outside all paste pads. Conservative pad-edge gaps are0.225mm to R43 GND,0.237mm to C23 GND and0.290mm to C10 USB_LIMITED.0.6/0.3mm geometry and all board rules retained; refill/DRC must prove continuity."
+    },
+    {
+      "name": "GND_RETURN_C24_pin2",
+      "net": "GND",
+      "xMm": -11.95,
+      "yMm": -5.8,
+      "diameterMm": 0.6,
+      "drillMm": 0.3,
+      "rationale": "Relocate the existing0.6/0.3mm C24 ground return away from the BQ_ILIM escape corridor near(-9,-6), without shrinking or deleting a power-ground return. Both new site(-11.95,-5.8) and C24 ground-side probe(-10.35,-7.05) lie in the same F.Cu GND filled component3 of check043709ec; new site also reaches B.Cu17/In4 ground45. It deliberately overlaps the same-net W_USB_G PTH annulus, not an SMD paste pad; drill spacing is well above0.25mm. All non-ground fixed lands are clear. This opens the charger-programming corner while preserving a full-size return."
+    },
+    {
+      "name": "USB_G_THERMAL_ISLAND_7",
+      "net": "GND",
+      "xMm": -12.475,
+      "yMm": -4.1,
+      "diameterMm": 0.5,
+      "drillMm": 0.3,
+      "rationale": "Bridge the actual F.Cu thermal island7 beside W_USB_G in failed check761e0963 to the measured continuous In4 GND region53. Candidate(-12.475,-4.1) lies inside both fills, outside all SMD paste pads and non-ground copper, with>=0.15mm copper clearance and>=0.20mm drill-edge clearance. Overlap with the same-net PTH copper annulus is permitted; drills remain separate. No via-in-SMD-pad exception. Refill must prove thermal and electrical continuity after rerouting."
+    },
+    {
+      "name": "USB_G_THERMAL_ISLAND_8",
+      "net": "GND",
+      "xMm": -13.65,
+      "yMm": -4.3,
+      "diameterMm": 0.5,
+      "drillMm": 0.3,
+      "rationale": "Bridge the actual F.Cu thermal island8 beside W_USB_G in failed check761e0963 to the measured continuous In4 GND region53. Candidate(-13.65,-4.3) lies inside both fills, outside all SMD paste pads and non-ground copper, with>=0.15mm copper clearance and>=0.20mm drill-edge clearance. Overlap with the same-net PTH copper annulus is permitted; drills remain separate. No via-in-SMD-pad exception. Refill must prove thermal and electrical continuity after rerouting."
+    },
+    {
+      "name": "Q2_GND_OFF_PASTE_RETURN",
+      "net": "GND",
+      "xMm": -10.9,
+      "yMm": 4.15,
+      "diameterMm": 0.5,
+      "drillMm": 0.3,
+      "rationale": "Failed check6e4175d4 ground rescue placed a via in Q2 ground paste land. Move R14 north0.4mm to open the clear return pocket at(-10.9,4.15). The0.5/0.3mm bridge lies beyond Q2 and C22 paste lands, >=0.15mm from their copper and >=0.30mm from the notched board edge; R14 is now clear. Intended local same-net GND-fill connection to In1/In4; verify final refill and via-in-pad checks without an exception."
+    },
+    {
+      "name": "MEASURED_GND_FILL_BRIDGE_20",
+      "net": "GND",
+      "xMm": 8.4,
+      "yMm": -2.65,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Bridge measured B.Cu GND filled island20 from failed checke0fb6e86 to continuous In4 ground region29. Candidate(8.4,-2.65) lies inside both fills, outside all SMD paste pads and non-ground copper, with>=0.15mm copper clearance and>=0.20mm drill-edge clearance. Overlap with the same-net PTH copper annulus is permitted; drills remain separate. No via-in-SMD-pad exception. Refill must prove thermal and electrical continuity after rerouting."
+    },
+    {
+      "name": "C16_MEASURED_OFF_PASTE_RETURN",
+      "net": "GND",
+      "xMm": 2.9,
+      "yMm": -7.5,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Replace the automatic via-in-paste rescue at C16(2.053843,-6.736663) with a source-owned off-pad bridge. Current B.Cu ground region24 and F.Cu region6 both include old and proposed sites, with continuous In1/In4 fills39/40. At(2.9,-7.5),0.35/0.20mm annulus lies0.10mm outside C16 GND paste and0.28674mm from nearest different-net C5 RUN_2V8 pad;0.325mm board-edge clearance. Routing sees this declared via before filling; confirm the illegal automatic rescue is absent afterward."
+    },
+    {
+      "name": "HARNESS_GND_OFF_PASTE_RETURN",
+      "net": "GND",
+      "xMm": -6.0,
+      "yMm": 6.4,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Replace the automatic GND rescue at(-6.809214,5.7995), which falls in both fixed W_FAN_2 and W_NTC_2 solder lands. Measured candidate(-6.0,6.4) lies in the same F.Cu ground6/B.Cu ground39 component and continuous In4 ground54 of check6afa15dc. It lies outside all fixed paste lands:0.045mm from R33 GND and0.15mm from R22 GND, without entering them. Existing CE on In1 passes through this candidate; all nets including CE must reroute around this declared through-via, which is inserted before routing. No via-in-pad or DRC exception is used; final connectivity and clearance must prove the replacement."
+    },
+    {
+      "name": "R29_OFF_PASTE_GROUND_BRIDGE",
+      "net": "GND",
+      "xMm": -2.8,
+      "yMm": 7.5,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Local move of original R29 GND bridge away from the newly positioned R37 top GND paste. New point(-2.8,7.5) is outside both-face paste, maintains0.35/0.20mm dimensions and>=0.30mm edge clearance, and clears reviewed fixed Q3_B/TEMP_OK branches. Final DRC, all source ground continuity and no new via-in-pad required."
+    },
+    {
+      "name": "R4_DIAGNOSED_BOTTOM_GND_RETURN",
+      "net": "GND",
+      "xMm": -9.79,
+      "yMm": 7.51,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Check1e2b6f47 localizes disconnected bottomGND region7,KiCadbbox(88.8005,92.3005,2.1139,2.3464). This exact point is inside that actual filled region and In1/In4GND. Grid screen of all-layer pads/tracks/vias/nonGNDfill finds minimum conservative pad-edge gap0.3019mm; actual notched Edge.Cuts gap to annulus0.315mm. Outside all paste pads. A single diagnosed bridge, no global rules changed. Verify sourceGNDvia remainsGND and bottom island connected after refill."
+    },
+    {
+      "name": "C9_LOCALIZED_GND_BRIDGE_20261108",
+      "net": "GND",
+      "xMm": -7.8,
+      "yMm": 0.45,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Checke09e0f71 identifies actualF.CuGND lobe nearC9; point(-7.8,0.45) is inside that exact filled polygon and In1/In4 GND. Minimum actual conservative pad gap0.2500mm,other-net pad gap0.2500mm; no non-ground source area or other via conflict. Existing autorouted BOOST_IN,CE tracks cross/approach the through-hole site and MUST be rerouted after placing this fixed GND bridge. Source rule change invalidates old cached routes; force those nets in this check. Verify final DRC, same-net connection and every sourceGNDvia actual net. Global floors and power widths unchanged."
+    },
+    {
+      "name": "C14_LOCALIZED_GND_BRIDGE_20261108",
+      "net": "GND",
+      "xMm": -11.6,
+      "yMm": 0.2,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Checke09e0f71 identifies actualB.CuGND lobe nearC14; point(-11.6,0.2) is inside that exact filled polygon and In1/In4 GND. Minimum actual conservative pad gap0.0549mm,other-net pad gap0.2550mm; no non-ground source area or other via conflict. Existing autorouted BOOST_IN,USB_FLT_N tracks cross/approach the through-hole site and MUST be rerouted after placing this fixed GND bridge. Source rule change invalidates old cached routes; force those nets in this check. Verify final DRC, same-net connection and every sourceGNDvia actual net. Global floors and power widths unchanged."
+    },
+    {
+      "name": "U16_LOCALIZED_GND_BRIDGE_20261108",
+      "net": "GND",
+      "xMm": 0.9,
+      "yMm": 2.3,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Checke09e0f71 identifies actualB.CuGND lobe nearU16; point(0.9,2.3) is inside that exact filled polygon and In1/In4 GND. Minimum actual conservative pad gap0.0750mm,other-net pad gap0.2757mm; no non-ground source area or other via conflict. Existing autorouted RUN_2V8,SYS,TEMP_RESET_N tracks cross/approach the through-hole site and MUST be rerouted after placing this fixed GND bridge. Source rule change invalidates old cached routes; force those nets in this check. Verify final DRC, same-net connection and every sourceGNDvia actual net. Global floors and power widths unchanged."
+    },
+    {
+      "name": "R24_LOCALIZED_GND_BRIDGE_20261108",
+      "net": "GND",
+      "xMm": 6.98,
+      "yMm": 7.51,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Checke09e0f71 identifies actualB.CuGND lobe nearR24; point(6.98,7.51) is inside that exact filled polygon and In1/In4 GND. Minimum actual conservative pad gap0.7350mm,other-net pad gap0.7450mm; no non-ground source area or other via conflict. Existing autorouted  tracks cross/approach the through-hole site and MUST be rerouted after placing this fixed GND bridge. Source rule change invalidates old cached routes; force those nets in this check. Verify final DRC, same-net connection and every sourceGNDvia actual net. Global floors and power widths unchanged."
+    },
+    {
+      "name": "SYS_U1_OUTPUT_DROP",
+      "net": "SYS",
+      "xMm": -7.1,
+      "yMm": -6.35,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Measured U1 OUT10/11 paste ends at y=-6.075mm; this via is 0.100mm outside paste and touches the actual filled bottom SYS fanout ending at y=-6.300mm. Opposite-face C10 copper gap >=0.275mm. Existing USB_LIMITED inner tracks occupy this location and must reroute; it is already incomplete. Preserve global current/width/clearance/manufacturing rules; final DRC and filled-net report govern."
+    },
+    {
+      "name": "RUN_Q_U11_EAST_DROP",
+      "net": "RUN_Q",
+      "xMm": -4.5,
+      "yMm": -1.949096,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Off-pad alternate U11 pin3 escape east, screened with original placed pads and all existing copper: no conflicts and conservative paste gap0.209mm. Keep original package pose; permit RUN_Q to use inner copper while a short SYS bridge removes the prior top-layer crossing. Verify actual whole-net continuity and final DRC."
+    },
+    {
+      "name": "RUN_Q_U2_LOCAL_DROP",
+      "net": "RUN_Q",
+      "xMm": -8.5,
+      "yMm": -2.75,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Off-pad via inside original U2 RUN_Q local fanout; all-pad gap0.2008mm, no fixed-area or via conflict. Existing bottom ISET copper crosses the site and must reroute locally. Preserve net topology, pin attributes and0.35/0.20mm via process; final DRC and complete ISET/RUN_Q connectivity required."
+    },
+    {
+      "name": "SYS_C34_SOUTH_DROP",
+      "net": "SYS",
+      "xMm": 9.8265,
+      "yMm": -7.162399,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Freeze a verified SYS branch via from the actual checked copper, outside paste and other-net copper. C34 path comes from initial checked build1d842a35; C9/main path from2459eeaf. Rechecked against2459eeaf non-SYS copper. No rule or footprint changes; verify final DRC and actual branch continuity."
+    },
+    {
+      "name": "SYS_C2_RETURN_DROP",
+      "net": "SYS",
+      "xMm": 5.4891,
+      "yMm": 0.8634,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Freeze a verified SYS branch via from the actual checked copper, outside paste and other-net copper. C34 path comes from initial checked build1d842a35; C9/main path from2459eeaf. Rechecked against2459eeaf non-SYS copper. No rule or footprint changes; verify final DRC and actual branch continuity."
+    },
+    {
+      "name": "SYS_C9_MAIN_DROP",
+      "net": "SYS",
+      "xMm": -7.138601,
+      "yMm": -0.8,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Freeze a verified SYS branch via from the actual checked copper, outside paste and other-net copper. C34 path comes from initial checked build1d842a35; C9/main path from2459eeaf. Rechecked against2459eeaf non-SYS copper. No rule or footprint changes; verify final DRC and actual branch continuity."
+    },
+    {
+      "name": "C32_SYS_NORTH_DROP",
+      "net": "SYS",
+      "xMm": -5.5,
+      "yMm": 6.36,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Coordinated C32/R22 swap; C32 at(-5.2,6.25),90deg gives SYS lower pad(-5.2,5.3) and GND upper(-5.2,7.2). Off-pad via clears the fixed bottom fan pads and HARNESS_GND_OFF_PASTE_RETURN at(-6,6.4) by the unchanged0.15mm floor. Existing Q3_B routed copper intersects and must reroute; final DRC and all protected control/temperature nets decide acceptance."
+    },
+    {
+      "name": "Q3_B_R29_OFFPAD_DROP",
+      "net": "Q3_B",
+      "xMm": -4.15,
+      "yMm": 7.5,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Reviewed off-paste Q3_B resistor access to avoid the intervening R29 ground pad and fixed ground bridge. All-face pad/track/via screen passes, with minimum paste gap>=0.15mm and board edge>=0.30mm. Final DRC, grounding and full control net continuity required."
+    },
+    {
+      "name": "Q3_B_R28_OFFPAD_DROP",
+      "net": "Q3_B",
+      "xMm": -2.25,
+      "yMm": 7.4,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Reviewed off-paste Q3_B resistor access to avoid the intervening R29 ground pad and fixed ground bridge. All-face pad/track/via screen passes, with minimum paste gap>=0.15mm and board edge>=0.30mm. Final DRC, grounding and full control net continuity required. Corrected source route now offsets this via left to(-2.25,7.4), clearing both retained TEMP_OK diagonals rather than the prior0.1191mm gap."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_DROP_1",
+      "net": "FG",
+      "xMm": -2.999,
+      "yMm": -6.0794,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Retain exact verified baseline9004fa75 FG via. Current component-pad screen is clear (minimum paste gap>=0.1762mm). New COLD_REF/TEMP_OK/partial USB_LIMITED routes intersect some original copper and must reflow around the source-fixed verified FG branch. Final DRC and all protected nets determine acceptance."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_DROP_2",
+      "net": "FG",
+      "xMm": 11.5624,
+      "yMm": -5.6616,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Retain exact verified baseline9004fa75 FG via. Current component-pad screen is clear (minimum paste gap>=0.1762mm). New COLD_REF/TEMP_OK/partial USB_LIMITED routes intersect some original copper and must reflow around the source-fixed verified FG branch. Final DRC and all protected nets determine acceptance."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_DROP_3",
+      "net": "FG",
+      "xMm": 9.3481,
+      "yMm": -1.8566,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Retain exact verified baseline9004fa75 FG via. Current component-pad screen is clear (minimum paste gap>=0.1762mm). New COLD_REF/TEMP_OK/partial USB_LIMITED routes intersect some original copper and must reflow around the source-fixed verified FG branch. Final DRC and all protected nets determine acceptance."
+    },
+    {
+      "name": "FG_VERIFIED_REUSE_DROP_4",
+      "net": "FG",
+      "xMm": -4.034601,
+      "yMm": 3.687801,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Retain exact verified baseline9004fa75 FG via. Current component-pad screen is clear (minimum paste gap>=0.1762mm). New COLD_REF/TEMP_OK/partial USB_LIMITED routes intersect some original copper and must reflow around the source-fixed verified FG branch. Final DRC and all protected nets determine acceptance."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_DROP_1",
+      "net": "TEMP_OK",
+      "xMm": -1.5541,
+      "yMm": 7.3864,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Retain original verified baseline9004fa75 temperature via geometry. R27 remains at its original pose, with R37 separately extended and the upper TEMP_OK inner path locally bypassing the cold-reference via. No changed pin semantics, via-in-pad or process floors; validate final DRC and full protection continuity."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_DROP_2",
+      "net": "TEMP_OK",
+      "xMm": -3.7122,
+      "yMm": -2.045,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Retain original verified baseline9004fa75 temperature via geometry. R27 remains at its original pose, with R37 separately extended and the upper TEMP_OK inner path locally bypassing the cold-reference via. No changed pin semantics, via-in-pad or process floors; validate final DRC and full protection continuity."
+    },
+    {
+      "name": "TEMP_OK_VERIFIED_DROP_3",
+      "net": "TEMP_OK",
+      "xMm": -4.0279,
+      "yMm": 2.1541,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Retain original verified baseline9004fa75 temperature via geometry. R27 remains at its original pose, with R37 separately extended and the upper TEMP_OK inner path locally bypassing the cold-reference via. No changed pin semantics, via-in-pad or process floors; validate final DRC and full protection continuity."
+    },
+    {
+      "name": "TEMP_RESET_N_VERIFIED_DROP_1",
+      "net": "TEMP_RESET_N",
+      "xMm": 1.1322,
+      "yMm": -0.315,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Retain original verified baseline9004fa75 temperature via geometry. R27 remains at its original pose, with R37 separately extended and the upper TEMP_OK inner path locally bypassing the cold-reference via. No changed pin semantics, via-in-pad or process floors; validate final DRC and full protection continuity."
+    },
+    {
+      "name": "TEMP_RESET_N_VERIFIED_DROP_2",
+      "net": "TEMP_RESET_N",
+      "xMm": -0.9065,
+      "yMm": 5.5033,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Retain original verified baseline9004fa75 temperature via geometry. R27 remains at its original pose, with R37 separately extended and the upper TEMP_OK inner path locally bypassing the cold-reference via. No changed pin semantics, via-in-pad or process floors; validate final DRC and full protection continuity."
+    },
+    {
+      "name": "COLD_REF_VERIFIED_U10_DROP",
+      "net": "COLD_REF",
+      "xMm": -4.35,
+      "yMm": 2.8632,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Move the original U10 cold-reference via west0.4629mm to(-4.35,2.8632), beyond the moved R22 paste and retained FG via. Extend only the verified bottom spur locally and use a short top R22/R21 connection. No pin, topology or process changes; actual DRC and whole temperature/control closure required."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_DROP_1",
+      "net": "CE",
+      "xMm": -4.581,
+      "yMm": -2.65,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Preserve verified turn-start9004fa75 power/control branch via. CE restoration also preserves the original U1/C19 BAT path instead of routing CE across that copper. R33 endpoint moves0.20mm but remains within its original pad. Existing partial USB_LIMITED copper conflicts and may reflow; no topology, component or process changes. Final DRC and protected whole-net closure required."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_DROP_2",
+      "net": "CE",
+      "xMm": -10.2609,
+      "yMm": 6.8414,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Preserve verified turn-start9004fa75 power/control branch via. CE restoration also preserves the original U1/C19 BAT path instead of routing CE across that copper. R33 endpoint moves0.20mm but remains within its original pad. Existing partial USB_LIMITED copper conflicts and may reflow; no topology, component or process changes. Final DRC and protected whole-net closure required."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_DROP_3",
+      "net": "CE",
+      "xMm": 5.472,
+      "yMm": -0.6544,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Preserve verified turn-start9004fa75 power/control branch via. CE restoration also preserves the original U1/C19 BAT path instead of routing CE across that copper. R33 endpoint moves0.20mm but remains within its original pad. Existing partial USB_LIMITED copper conflicts and may reflow; no topology, component or process changes. Final DRC and protected whole-net closure required."
+    },
+    {
+      "name": "CE_TURN_START_REUSE_DROP_4",
+      "net": "CE",
+      "xMm": -4.3343,
+      "yMm": 0.3203,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Preserve verified turn-start9004fa75 power/control branch via. CE restoration also preserves the original U1/C19 BAT path instead of routing CE across that copper. R33 endpoint moves0.20mm but remains within its original pad. Existing partial USB_LIMITED copper conflicts and may reflow; no topology, component or process changes. Final DRC and protected whole-net closure required."
+    },
+    {
+      "name": "BOOST_IN_TURN_START_REUSE_DROP_1",
+      "net": "BOOST_IN",
+      "xMm": -7.5917,
+      "yMm": 1.1282,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Preserve verified turn-start9004fa75 power/control branch via. CE restoration also preserves the original U1/C19 BAT path instead of routing CE across that copper. R33 endpoint moves0.20mm but remains within its original pad. Existing partial USB_LIMITED copper conflicts and may reflow; no topology, component or process changes. Final DRC and protected whole-net closure required."
+    },
+    {
+      "name": "BOOST_IN_TURN_START_REUSE_DROP_2",
+      "net": "BOOST_IN",
+      "xMm": -14.3054,
+      "yMm": -1.55,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Preserve verified turn-start9004fa75 power/control branch via. CE restoration also preserves the original U1/C19 BAT path instead of routing CE across that copper. R33 endpoint moves0.20mm but remains within its original pad. Existing partial USB_LIMITED copper conflicts and may reflow; no topology, component or process changes. Final DRC and protected whole-net closure required."
+    },
+    {
+      "name": "BAT_C19_MAIN_DROP",
+      "net": "BAT",
+      "xMm": -9,
+      "yMm": 0.25,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Reviewed off-pad BAT through-layer access. All-face physical pad, other-net copper and fixed-via screen clear with original power/control branch reuse; minimum paste gaps respectively0.2008/0.215/0.1662mm. C6 drop overlaps the retained local BAT track; C19/J2 use short same-face links. Original0.35/0.20mm geometry and process floors unchanged; final filled continuity, DRC and protected nets govern."
+    },
+    {
+      "name": "BAT_C6_BRANCH_DROP",
+      "net": "BAT",
+      "xMm": 4.15,
+      "yMm": -3,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Reviewed off-pad BAT through-layer access. All-face physical pad, other-net copper and fixed-via screen clear with original power/control branch reuse; minimum paste gaps respectively0.2008/0.215/0.1662mm. C6 drop overlaps the retained local BAT track; C19/J2 use short same-face links. Original0.35/0.20mm geometry and process floors unchanged; final filled continuity, DRC and protected nets govern."
+    },
+    {
+      "name": "BAT_J2_INPUT_DROP",
+      "net": "BAT",
+      "xMm": 11.29,
+      "yMm": -2.11,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Reviewed off-pad BAT through-layer access. All-face physical pad, other-net copper and fixed-via screen clear with original power/control branch reuse; minimum paste gaps respectively0.2008/0.215/0.1662mm. C6 drop overlaps the retained local BAT track; C19/J2 use short same-face links. Original0.35/0.20mm geometry and process floors unchanged; final filled continuity, DRC and protected nets govern."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_DROP_1",
+      "net": "USB_LIMITED",
+      "xMm": -1.55,
+      "yMm": -7.2873,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Restore the verified turn-start USB limited-input branch via rather than retain the additional gap created by partial rerouting. Full current component/pad/fixed-copper screen is clear after SYS/BAT/control repair. Original geometry, topology and process floors; final DRC and protected-net continuity required."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_DROP_2",
+      "net": "USB_LIMITED",
+      "xMm": 0.1104,
+      "yMm": -7.3336,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Restore the verified turn-start USB limited-input branch via rather than retain the additional gap created by partial rerouting. Full current component/pad/fixed-copper screen is clear after SYS/BAT/control repair. Original geometry, topology and process floors; final DRC and protected-net continuity required."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_DROP_3",
+      "net": "USB_LIMITED",
+      "xMm": -14.288,
+      "yMm": -0.0158,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Restore the verified turn-start USB limited-input branch via rather than retain the additional gap created by partial rerouting. Full current component/pad/fixed-copper screen is clear after SYS/BAT/control repair. Original geometry, topology and process floors; final DRC and protected-net continuity required."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_DROP_4",
+      "net": "USB_LIMITED",
+      "xMm": -14.069,
+      "yMm": -3.7101,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Restore the verified turn-start USB limited-input branch via rather than retain the additional gap created by partial rerouting. Full current component/pad/fixed-copper screen is clear after SYS/BAT/control repair. Original geometry, topology and process floors; final DRC and protected-net continuity required."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_DROP_5",
+      "net": "USB_LIMITED",
+      "xMm": -11.0835,
+      "yMm": -5.6555,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Restore the verified turn-start USB limited-input branch via rather than retain the additional gap created by partial rerouting. Full current component/pad/fixed-copper screen is clear after SYS/BAT/control repair. Original geometry, topology and process floors; final DRC and protected-net continuity required."
+    },
+    {
+      "name": "USB_LIMITED_VERIFIED_REUSE_DROP_6",
+      "net": "USB_LIMITED",
+      "xMm": -8.8465,
+      "yMm": -5.8915,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Restore the verified turn-start USB limited-input branch via rather than retain the additional gap created by partial rerouting. Full current component/pad/fixed-copper screen is clear after SYS/BAT/control repair. Original geometry, topology and process floors; final DRC and protected-net continuity required."
+    }
+  ],
+  "current_net_report": {
+    "coordinates": "board",
+    "open": {
+      "BOOST_IN": [
+        [
+          {
+            "item": "U2-3",
+            "xMm": -9.4,
+            "yMm": -2.235,
+            "layer": "top"
+          },
+          {
+            "item": "track",
+            "xMm": -10.401,
+            "yMm": 0.557,
+            "layer": "inner3",
+            "reaches": [
+              "C22-1",
+              "L1-1",
+              "U11-6"
+            ]
+          }
+        ]
+      ],
+      "BOOST_OUT": [
+        [
+          {
+            "item": "W_FAN_1-1",
+            "xMm": -9,
+            "yMm": 5.35,
+            "layer": "bottom"
+          },
+          {
+            "item": "U2-6",
+            "xMm": -10.9,
+            "yMm": -3.235,
+            "layer": "top"
+          }
+        ]
+      ],
+      "USB_LIMITED": [
+        [
+          {
+            "item": "track",
+            "xMm": 0.5,
+            "yMm": -3.125,
+            "layer": "bottom",
+            "reaches": [
+              "C10-1",
+              "C14-1",
+              "C20-1",
+              "C30-1"
+            ]
+          },
+          {
+            "item": "R26-1",
+            "xMm": 6.517,
+            "yMm": -1.9,
+            "layer": "top"
+          }
+        ]
+      ],
+      "NRST": [
+        [
+          {
+            "item": "C28-1",
+            "xMm": 14.5,
+            "yMm": -4.98,
+            "layer": "top"
+          },
+          {
+            "item": "U3-4",
+            "xMm": 15.2,
+            "yMm": -4.758,
+            "layer": "bottom"
+          }
+        ]
+      ],
+      "RAW_VBUS": [
+        [
+          {
+            "item": "R42-1",
+            "xMm": -10.9,
+            "yMm": -0.583,
+            "layer": "top"
+          },
+          {
+            "item": "C29-1",
+            "xMm": -13.25,
+            "yMm": -1.475,
+            "layer": "bottom"
+          }
+        ]
+      ],
+      "PGOOD_N": [
+        [
+          {
+            "item": "U1-7",
+            "xMm": -5.61,
+            "yMm": -4.4,
+            "layer": "bottom"
+          },
+          {
+            "item": "R40-2",
+            "xMm": 3.667,
+            "yMm": -6.3,
+            "layer": "bottom"
+          }
+        ],
+        [
+          {
+            "item": "R40-2",
+            "xMm": 3.667,
+            "yMm": -6.3,
+            "layer": "bottom"
+          },
+          {
+            "item": "U3-14",
+            "xMm": 12.3,
+            "yMm": -3.758,
+            "layer": "bottom"
+          }
+        ]
+      ]
+    },
+    "nets": {
+      "columns": [
+        "net",
+        "lengthMm",
+        "vias",
+        "layers",
+        "widthsMm"
+      ],
+      "rows": [
+        [
+          "ADC_BAT",
+          8.51,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "AON_2V8",
+          35.3,
+          7,
+          "top/inner1/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "BASE_PERMIT",
+          13.57,
+          2,
+          "top/inner2/bottom",
+          "0.25"
+        ],
+        [
+          "BAT",
+          33.66,
+          3,
+          "inner4/bottom",
+          "0.5"
+        ],
+        [
+          "BAT_MON",
+          25.89,
+          2,
+          "top/inner2/bottom",
+          "0.3"
+        ],
+        [
+          "BOOST_FAULT_N",
+          40.97,
+          2,
+          "top/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "BOOST_ILIM",
+          2.17,
+          0,
+          "top",
+          "0.3"
+        ],
+        [
+          "BOOST_IN",
+          12.39,
+          2,
+          "top/inner3",
+          "0.5"
+        ],
+        [
+          "BOOST_OUT",
+          4.99,
+          0,
+          "top",
+          "0.5"
+        ],
+        [
+          "BQ_ILIM",
+          2.52,
+          0,
+          "bottom",
+          "0.25"
+        ],
+        [
+          "BUTTON",
+          24.88,
+          3,
+          "top/inner1/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "CE",
+          36.9,
+          4,
+          "top/inner2/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "CHG_N",
+          33.8,
+          3,
+          "inner3/inner4/bottom",
+          "0.25"
+        ],
+        [
+          "CLK",
+          24.55,
+          3,
+          "top/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "COLD_REF",
+          7.98,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "FB",
+          3.02,
+          0,
+          "top",
+          "0.25"
+        ],
+        [
+          "FG",
+          34.69,
+          4,
+          "top/inner1/inner2/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "GND",
+          0,
+          32,
+          "",
+          ""
+        ],
+        [
+          "HOT_REF",
+          23.42,
+          2,
+          "top/inner2/bottom",
+          "0.25"
+        ],
+        [
+          "ISET",
+          3.37,
+          0,
+          "bottom",
+          "0.25"
+        ],
+        [
+          "ITERM",
+          1.46,
+          0,
+          "bottom",
+          "0.25"
+        ],
+        [
+          "MCU_RUN_ALLOW",
+          14.53,
+          2,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "NRST",
+          14.54,
+          2,
+          "top/inner3",
+          "0.25"
+        ],
+        [
+          "Q2_B",
+          7.06,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "Q3_B",
+          11.72,
+          3,
+          "inner1/bottom",
+          "0.25"
+        ],
+        [
+          "RAW_VBUS",
+          4,
+          0,
+          "top/bottom",
+          "0.5"
+        ],
+        [
+          "RUN_2V8",
+          51.3,
+          9,
+          "top/inner1/inner3/inner4/bottom",
+          "0.3"
+        ],
+        [
+          "RUN_CLEAR_N",
+          11.97,
+          3,
+          "top/inner3/inner4/bottom",
+          "0.25"
+        ],
+        [
+          "RUN_Q",
+          20.84,
+          4,
+          "top/inner1/inner2/inner4",
+          "0.25"
+        ],
+        [
+          "SENSE_EN",
+          23.91,
+          5,
+          "top/inner1/inner2/inner4/bottom",
+          "0.25"
+        ],
+        [
+          "SW",
+          1.39,
+          0,
+          "top",
+          "0.5"
+        ],
+        [
+          "SWCLK",
+          11.39,
+          2,
+          "top/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "SWDIO",
+          9.69,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "SYS",
+          69.66,
+          5,
+          "top/inner2/inner4/bottom",
+          "0.5"
+        ],
+        [
+          "TEMP_2V8",
+          44.69,
+          5,
+          "top/inner1/inner3/inner4/bottom",
+          "0.3"
+        ],
+        [
+          "TEMP_OK",
+          22.19,
+          3,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "TEMP_RESET_N",
+          10.81,
+          2,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "TEMP_SENSE",
+          29.29,
+          3,
+          "top/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "TMR",
+          15.92,
+          2,
+          "inner1/bottom",
+          "0.25"
+        ],
+        [
+          "TS",
+          9.79,
+          2,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "TS_NORMAL",
+          3.31,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "USB_ABSENT",
+          35.66,
+          3,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "USB_FLT_N",
+          8.7,
+          2,
+          "top/inner1",
+          "0.2"
+        ],
+        [
+          "USB_ILIM",
+          8.23,
+          0,
+          "bottom",
+          "0.2"
+        ],
+        [
+          "USB_ILIM_MID",
+          2.13,
+          1,
+          "top/bottom",
+          "0.3"
+        ],
+        [
+          "USB_LIMITED",
+          37.94,
+          6,
+          "top/inner1/inner2/inner3/bottom",
+          "0.2808/0.5"
+        ],
+        [
+          "UV_OK",
+          7.38,
+          0,
+          "top",
+          "0.25"
+        ]
+      ]
+    }
+  },
+  "fragmented_pours": [
+    {
+      "zoneName": "makit_area_U14_RAW_INPUT_TO_C13",
+      "netName": "RAW_VBUS",
+      "layer": "B.Cu",
+      "zoneUuid": "72ac9cf8-bbc2-40df-997d-2fc94fdab8c2",
+      "regionCount": 2,
+      "regions": [
+        {
+          "areaMm2": 1.6257,
+          "bboxMm": {
+            "x": -15.35,
+            "y": -2.95,
+            "width": 1,
+            "height": 1.87
+          },
+          "centroidMm": {
+            "x": -14.8635,
+            "y": -2.0287
+          },
+          "representativePointMm": {
+            "x": -14.8635,
+            "y": -2.0287
+          },
+          "regionIndex": 1,
+          "isLargestRegion": true
+        },
+        {
+          "areaMm2": 0.7337,
+          "bboxMm": {
+            "x": -14.1958,
+            "y": -1.75,
+            "width": 1.2458,
+            "height": 0.67
+          },
+          "centroidMm": {
+            "x": -13.5083,
+            "y": -1.401
+          },
+          "representativePointMm": {
+            "x": -13.5083,
+            "y": -1.401
+          },
+          "regionIndex": 2,
+          "isLargestRegion": false
+        }
+      ]
+    }
+  ],
+  "remaining_open_count_regressions": {},
+  "history": [
+    {
+      "check": 1,
+      "run_id": "48ea61e6-c5c2-4755-b146-5c25f9403f0b",
+      "result": {
+        "missing_connections": 13,
+        "explicit_fragmented_pours": 1,
+        "other_DRC_errors": 0,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "BOOST_IN": 1,
+          "BOOST_OUT": 1,
+          "FG": 2,
+          "USB_LIMITED": 1,
+          "NRST": 1,
+          "SYS": 1,
+          "RAW_VBUS": 1,
+          "PGOOD_N": 2,
+          "Q3_B": 1,
+          "BAT": 2
+        }
+      },
+      "interpretation": "C32/R22 swap and local SYS access: remaining main SYS gap plus FG/Q3_B regressions."
+    },
+    {
+      "check": 2,
+      "run_id": "2480f74f-ad56-4920-a7eb-d6d4d17a3143",
+      "result": {
+        "missing_connections": 12,
+        "explicit_fragmented_pours": 1,
+        "other_DRC_errors": 2,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "BOOST_IN": 1,
+          "GND": 1,
+          "BOOST_OUT": 1,
+          "FG": 2,
+          "USB_LIMITED": 1,
+          "NRST": 1,
+          "RAW_VBUS": 1,
+          "PGOOD_N": 2,
+          "BAT": 2
+        }
+      },
+      "interpretation": "Connect C32 main; rejected direct Q3_B link crossed R29 ground pad."
+    },
+    {
+      "check": 3,
+      "run_id": "a22b3c32-52aa-4cba-a5fa-762bd83418c5",
+      "result": {
+        "missing_connections": 11,
+        "explicit_fragmented_pours": 1,
+        "other_DRC_errors": 0,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "BOOST_IN": 1,
+          "BOOST_OUT": 1,
+          "USB_LIMITED": 1,
+          "TEMP_OK": 1,
+          "NRST": 1,
+          "COLD_REF": 1,
+          "RAW_VBUS": 1,
+          "PGOOD_N": 2,
+          "BAT": 2
+        }
+      },
+      "interpretation": "Restore baseline FG and bypass Q3_B ground pad through inner1; TEMP_OK/COLD_REF regressions remain."
+    },
+    {
+      "check": 4,
+      "run_id": "5ef898c6-0062-45c2-9774-7bb31d11d0d1",
+      "result": {
+        "missing_connections": 9,
+        "explicit_fragmented_pours": 0,
+        "other_DRC_errors": 5,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "BOOST_IN": 1,
+          "BOOST_OUT": 1,
+          "NRST": 1,
+          "RAW_VBUS": 1,
+          "PGOOD_N": 2,
+          "BAT": 3
+        }
+      },
+      "interpretation": "Restore/shorten reference branches; all protected nets continuous, but local TEMP_OK/Q3_B and R22/FG clearance errors."
+    },
+    {
+      "check": 5,
+      "run_id": "a72ed904-69e0-4f4a-b317-4bb2e3efcbf0",
+      "result": {
+        "missing_connections": 11,
+        "explicit_fragmented_pours": 0,
+        "other_DRC_errors": 2,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "BOOST_IN": 3,
+          "BOOST_OUT": 1,
+          "NRST": 1,
+          "RAW_VBUS": 1,
+          "PGOOD_N": 2,
+          "BAT": 3
+        }
+      },
+      "interpretation": "Correct R22/FG and Q3_B clearance; local COLD_REF via still conflicts with original TEMP_OK inner return."
+    },
+    {
+      "check": 6,
+      "run_id": "234e55a6-0a6e-43da-9f43-f5c2345934a1",
+      "result": {
+        "missing_connections": 11,
+        "explicit_fragmented_pours": 0,
+        "other_DRC_errors": 0,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "BOOST_IN": 3,
+          "BOOST_OUT": 1,
+          "NRST": 1,
+          "RAW_VBUS": 1,
+          "PGOOD_N": 2,
+          "BAT": 3
+        }
+      },
+      "interpretation": "Bypass only the conflicting TEMP_OK inner spur; SYS and all protected signals closed,0otherDRC; BAT C19/main/interface gaps remain."
+    },
+    {
+      "check": 7,
+      "run_id": "5c9487d4-f9ea-4fbf-b2b8-79f4d29cd7bc",
+      "result": {
+        "missing_connections": 8,
+        "explicit_fragmented_pours": 1,
+        "other_DRC_errors": 0,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "BOOST_IN": 1,
+          "BOOST_OUT": 1,
+          "USB_LIMITED": 2,
+          "NRST": 1,
+          "RAW_VBUS": 1,
+          "PGOOD_N": 2
+        }
+      },
+      "interpretation": "Retain original CE/boost/local BAT copper and add reviewed off-pad BAT through-vias plus main/interface links. SYS/BAT and protected nets closed,0otherDRC."
+    }
+  ],
+  "source_hashes": {
+    "design/pup_control/source/main.tsx": "487094a27ad0d653a97b6a397ee97c921404062a485093c94a32a7bbdc2e919a",
+    "design/pup_control/source/pcb.config.json": "1b2cd07be48b4cf6fd5167b6bd5930c56a212594031c70b2a799f24f8be749c8",
+    "design/pup_control/source/circuit-data.json": "a2eaad5d6cecfc3d7ec20688c63f5de840704f90d0bdde111603eb3dac402ffa",
+    "design/pup_control/source/layout.ts": "9296f03fefcb101c61e53a3e3729147d2cafcfd2b60be5a171eba9320a66e9a9",
+    "design/pup_control/source/electrical-pins.json": "c2d74c939e7cd7d16a5eb6eefc0fb254cb19b974fb01d31eb10c19e5686baa75"
+  },
+  "visual_review": {
+    "status": "performed",
+    "checked_run": "7f1854a5-1a3a-4866-a80d-3057836c64e3",
+    "views": [
+      "full routed top",
+      "full routed bottom",
+      "final In1.Cu USB/control return",
+      "final In4.Cu BAT trunk and interface",
+      "previous inspection of unchanged source-fixed In2.Cu SYS repair"
+    ],
+    "board_measurement": {
+      "width_mm": 36,
+      "height_mm": 16,
+      "finished_thickness_mm": 1.6,
+      "copper_layers": 6,
+      "footprints": 108
+    },
+    "C32_copper_edge_clearance_mm": 0.3,
+    "note": "Final read-only images inspected. Initial fixed SYS/RUN_Q copper and all protected networks verified retained/continuous. Remaining input,boost,reset,status,RAW-pour and ERC gates prevent fabrication qualification."
+  },
+  "limits": "Check still blocked by remaining non-target input/boost/reset/status connections,RAW_VBUS pour and8preexisting part-pin direction conflicts. SYS/BAT continuity is not a fabrication or thermal/power-performance approval. No circuit topology,pin semantics,BOM identities or manufacturing floors changed to suppress failures. No STEP,fabrication release or commit."
+}

@@ -1,0 +1,857 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-26",
+  "design": "pup_control",
+  "scope": "Evidence review of fullspeed protection/start sequencing; no circuit,placement,copper,pinattribute,outline,interface,CAD or firmware edits; no STEP/release.",
+  "result": "static_interlock_topology_supported_firmware_mismatch_and_transient_margins_not_qualified",
+  "accepted_for_fabrication": false,
+  "bound_check": {
+    "run_id": "2be4ae7d-bf57-4de9-aab6-5febf4ade003",
+    "status": "blocked",
+    "new_check_run": false,
+    "reason": "Source/netlist/copper unchanged; inspect retained source-bound check instead of rerouting for a document review.",
+    "open_connections": 0,
+    "geometric_drc": {
+      "errors": 0,
+      "warnings": 16
+    },
+    "part_pin_conflicts": 8,
+    "intermediate_router_unrouted_items": 17,
+    "notes": "8real-pin-model conflicts and contradictory intermediate routing summary remain; no waiver or pin reclassification."
+  },
+  "device_evidence": [
+    {
+      "ref": "U7",
+      "part": "SN74LVC1G74DCTR",
+      "path": "references/suppliers/c840104/c840104-datasheet.pdf",
+      "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a",
+      "physical_pages": [
+        6,
+        7,
+        10
+      ],
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf",
+      "observed": "VCC operating minimum1.65V; unpowered Ioff disables output, not active-low drive; Ioff +/-10uA atVCC0,VI/VO5.5V; async clear and rising-edge D/Q truth table; clock/clear setup and pulse widths must be implemented."
+    },
+    {
+      "ref": "U5/U13",
+      "part": "TPS3839G33DBZR / TPS3839G25DBZR",
+      "path": "references/suppliers/c485802/c485802-datasheet.pdf",
+      "sha256": "a18940237afc63cf6d1a0bb5e1c8c0b2c3274e01c47fa5f27e470a005072621b",
+      "physical_pages": [
+        7,
+        8
+      ],
+      "url": "https://www.ti.com/lit/ds/symlink/tps3839.pdf",
+      "observed": "G33 falling3.003/3.080/3.126V; G25 falling2.267/2.325/2.360V; reset release120/200/350ms; falling delay20us typical only; 0.6V valid-reset statement hasIOL1uA condition."
+    },
+    {
+      "ref": "U8/U9",
+      "part": "TPS22919DCKR",
+      "path": "references/suppliers/c2149796/c2149796-datasheet.pdf",
+      "sha256": "d86b87a56d653e6d07f1a6eba6bdb1e45d5e7775699b8a72262ef677d4166817",
+      "physical_pages": [
+        3,
+        5,
+        6
+      ],
+      "url": "https://www.ti.com/lit/ds/symlink/tps22919.pdf",
+      "observed": "pin5QOD and6VOUT are correctly tied together; discharge is enabled on BAT_MON andRUN_2V8. Fall times are typical under listed capacitance/load conditions, not total-system maximum shutdown times."
+    },
+    {
+      "ref": "U11",
+      "part": "TPS2553DBVR-1",
+      "path": "references/suppliers/c111738/c111738-datasheet.pdf",
+      "sha256": "88e453700cea2b263cdb5b44fce1e883e0f6d3b975457f879ac1423eeea42071",
+      "physical_pages": [
+        7,
+        14
+      ],
+      "url": "https://www.ti.com/lit/ds/symlink/tps2553-1.pdf",
+      "observed": "Exact -1 latch-off version. EN threshold0.66..1.1V; ENleak+/-0.5uA under listed tests. OCfault delay5..10ms; reversefault2..6ms. ENtoggle/powercycle resets fault, but U7still requires a fresh clock edge. 2us short response is typical, not total response bound."
+    },
+    {
+      "ref": "U2",
+      "part": "TPS61023DRLR",
+      "path": "references/suppliers/c919459/c919459-datasheet.pdf",
+      "sha256": "3584f283b8c8ce7f495b9c969083fcc9fd37f3f0f7c041d022994d2d86f59f6b",
+      "physical_pages": [
+        5
+      ],
+      "url": "https://www.ti.com/lit/ds/symlink/tps61023.pdf",
+      "observed": "700us soft-start typical atVIN2.5V,Ceff10uF,no load, no max. EN falling threshold min0.35V. Simultaneous U11/U2enable is cascaded power-up, not proof of ready output. OVP5.5..6.0V, not guaranteed fan5.5V clamp."
+    },
+    {
+      "ref": "U1",
+      "part": "BQ24074RGTR",
+      "path": "references/suppliers/c54313/c54313-datasheet.pdf",
+      "sha256": "43e87bbb1254f71b16b0f972923f3b101aed7049b89207bf5b7e1213b1c99856",
+      "physical_pages": [
+        8,
+        13,
+        29
+      ],
+      "url": "https://www.ti.com/lit/ds/symlink/bq24074.pdf",
+      "observed": "CE high disables charging while OUT staysactive. TSfault suspends charging and timer counting, CHG remainslow. TSfaultdelay50ms typical only; INTC72..78uA, VHOT270..330mV, VCOLD2.0..2.2V."
+    },
+    {
+      "ref": "U10",
+      "part": "TLV7042DGKR",
+      "path": "references/suppliers/c2760466/c2760466-datasheet.pdf",
+      "sha256": "a3633b61a9467efab520acf3a6dda1527a5279e566dc53fbabbb3efbb0491c9d",
+      "physical_pages": [
+        17
+      ],
+      "url": "https://www.ti.com/lit/ds/symlink/tlv7042.pdf",
+      "observed": "Open-drain output remains high impedance in POR belowminimum supply, not a guaranteed logic-low temperature veto."
+    },
+    {
+      "ref": "U15",
+      "part": "TMUX1511PWR",
+      "path": "references/suppliers/c2866750/c2866750-datasheet.pdf",
+      "sha256": "7499161beb70b7fcd069bdff2c05a69106508ed535b41aace7f1dbda5b99610e",
+      "physical_pages": [
+        20
+      ],
+      "url": "https://www.ti.com/lit/ds/symlink/tmux1511.pdf",
+      "observed": "SEL high connects bidirectional analog channel; powered-off isolation and internalSELpulldown. Keep actual analogbidirectional pin properties."
+    },
+    {
+      "ref": "fan",
+      "part": "Delta BSB0205HP-00EFG",
+      "path": "product/references/BSB0205HP-00EFG.pdf",
+      "sha256": "b51b577f2a560273e6960766298b36b22d74ea3786793b08ac57b0d0ac11f4a0",
+      "physical_pages": [
+        3,
+        9,
+        10
+      ],
+      "observed": "PWM disconnected => maximumspeed.150mA maximumaverage explicitly excludespeak; peak needs oscilloscope. Typical startup/FG diagram is not a worst-case startup guarantee. No externalPWM is driven in this board."
+    }
+  ],
+  "actual_net_endpoints": {
+    "U2-1": [
+      "FB"
+    ],
+    "U2-2": [
+      "RUN_Q"
+    ],
+    "U2-3": [
+      "BOOST_IN"
+    ],
+    "U2-4": [
+      "GND"
+    ],
+    "U2-5": [
+      "SW"
+    ],
+    "U2-6": [
+      "BOOST_OUT"
+    ],
+    "U3-1": [],
+    "U3-2": [
+      "AON_2V8"
+    ],
+    "U3-3": [
+      "GND"
+    ],
+    "U3-4": [
+      "NRST"
+    ],
+    "U3-5": [
+      "BUTTON"
+    ],
+    "U3-6": [
+      "ADC_BAT"
+    ],
+    "U3-7": [
+      "SENSE_EN"
+    ],
+    "U3-8": [
+      "MCU_RUN_ALLOW"
+    ],
+    "U3-9": [
+      "CLK"
+    ],
+    "U3-10": [
+      "USB_ABSENT"
+    ],
+    "U3-11": [],
+    "U3-12": [
+      "FG"
+    ],
+    "U3-13": [
+      "BOOST_FAULT_N"
+    ],
+    "U3-14": [
+      "PGOOD_N"
+    ],
+    "U3-15": [
+      "CHG_N"
+    ],
+    "U3-16": [
+      "SWDIO"
+    ],
+    "U3-17": [
+      "SWCLK"
+    ],
+    "U3-18": [],
+    "U3-19": [],
+    "U3-20": [],
+    "U5-1": [
+      "GND"
+    ],
+    "U5-2": [
+      "UV_OK"
+    ],
+    "U5-3": [
+      "BAT_MON"
+    ],
+    "U6-1": [
+      "UV_OK"
+    ],
+    "U6-2": [
+      "GND"
+    ],
+    "U6-3": [
+      "USB_ABSENT"
+    ],
+    "U6-4": [
+      "BASE_PERMIT"
+    ],
+    "U6-5": [
+      "RUN_2V8"
+    ],
+    "U6-6": [
+      "MCU_RUN_ALLOW"
+    ],
+    "U7-1": [
+      "CLK"
+    ],
+    "U7-2": [
+      "RUN_2V8"
+    ],
+    "U7-3": [],
+    "U7-4": [
+      "GND"
+    ],
+    "U7-5": [
+      "RUN_Q"
+    ],
+    "U7-6": [
+      "RUN_CLEAR_N"
+    ],
+    "U7-7": [
+      "RUN_2V8"
+    ],
+    "U7-8": [
+      "RUN_2V8"
+    ],
+    "U8-1": [
+      "BAT"
+    ],
+    "U8-2": [
+      "GND"
+    ],
+    "U8-3": [
+      "SENSE_EN"
+    ],
+    "U8-4": [],
+    "U8-5": [
+      "BAT_MON"
+    ],
+    "U8-6": [
+      "BAT_MON"
+    ],
+    "U9-1": [
+      "AON_2V8"
+    ],
+    "U9-2": [
+      "GND"
+    ],
+    "U9-3": [
+      "SENSE_EN"
+    ],
+    "U9-4": [],
+    "U9-5": [
+      "RUN_2V8"
+    ],
+    "U9-6": [
+      "RUN_2V8"
+    ],
+    "U10-1": [
+      "TEMP_OK"
+    ],
+    "U10-2": [
+      "TEMP_SENSE"
+    ],
+    "U10-3": [
+      "COLD_REF"
+    ],
+    "U10-4": [
+      "GND"
+    ],
+    "U10-5": [
+      "TEMP_SENSE"
+    ],
+    "U10-6": [
+      "HOT_REF"
+    ],
+    "U10-7": [
+      "TEMP_OK"
+    ],
+    "U10-8": [
+      "TEMP_2V8"
+    ],
+    "U11-1": [
+      "SYS"
+    ],
+    "U11-2": [
+      "GND"
+    ],
+    "U11-3": [
+      "RUN_Q"
+    ],
+    "U11-4": [
+      "BOOST_FAULT_N"
+    ],
+    "U11-5": [
+      "BOOST_ILIM"
+    ],
+    "U11-6": [
+      "BOOST_IN"
+    ],
+    "U13-1": [
+      "GND"
+    ],
+    "U13-2": [
+      "TEMP_RESET_N"
+    ],
+    "U13-3": [
+      "TEMP_2V8"
+    ],
+    "U15-1": [
+      "TEMP_OK"
+    ],
+    "U15-2": [
+      "TS"
+    ],
+    "U15-3": [
+      "TS_NORMAL"
+    ],
+    "U15-4": [
+      "GND"
+    ],
+    "U15-5": [
+      "GND"
+    ],
+    "U15-6": [
+      "GND"
+    ],
+    "U15-7": [
+      "GND"
+    ],
+    "U15-8": [
+      "GND"
+    ],
+    "U15-9": [
+      "GND"
+    ],
+    "U15-10": [
+      "GND"
+    ],
+    "U15-11": [
+      "GND"
+    ],
+    "U15-12": [
+      "GND"
+    ],
+    "U15-13": [
+      "GND"
+    ],
+    "U15-14": [
+      "TEMP_2V8"
+    ],
+    "U16-1": [
+      "BASE_PERMIT"
+    ],
+    "U16-2": [
+      "GND"
+    ],
+    "U16-3": [
+      "BOOST_FAULT_N"
+    ],
+    "U16-4": [
+      "RUN_CLEAR_N"
+    ],
+    "U16-5": [
+      "RUN_2V8"
+    ],
+    "U16-6": [
+      "RUN_2V8"
+    ],
+    "Q2-1": [
+      "Q2_B"
+    ],
+    "Q2-2": [
+      "GND"
+    ],
+    "Q2-3": [
+      "USB_ABSENT"
+    ],
+    "Q3-1": [
+      "Q3_B"
+    ],
+    "Q3-2": [
+      "GND"
+    ],
+    "Q3-3": [
+      "CE"
+    ],
+    "R8-1": [
+      "RUN_Q"
+    ],
+    "R8-2": [
+      "GND"
+    ],
+    "R28-1": [
+      "TEMP_RESET_N"
+    ],
+    "R28-2": [
+      "Q3_B"
+    ]
+  },
+  "static_logic": {
+    "assumptions": "RUN_2V8 valid, logic at specified levels, valid PRE=high, D=high; not a power-ramp simulation.",
+    "equations": [
+      "BASE_PERMIT=UV_OK & USB_ABSENT & MCU_RUN_ALLOW",
+      "RUN_CLEAR_N=BASE_PERMIT & BOOST_FAULT_N & RUN_2V8_logic_high",
+      "CLRlow asynchronously clears Q; clear release holds Q0 until a freshCLK rising edge with Dhigh"
+    ],
+    "truth_table": [
+      {
+        "UV_OK": 0,
+        "USB_ABSENT": 0,
+        "MCU_RUN_ALLOW": 0,
+        "BOOST_FAULT_N": 0,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 0,
+        "USB_ABSENT": 0,
+        "MCU_RUN_ALLOW": 0,
+        "BOOST_FAULT_N": 1,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 0,
+        "USB_ABSENT": 0,
+        "MCU_RUN_ALLOW": 1,
+        "BOOST_FAULT_N": 0,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 0,
+        "USB_ABSENT": 0,
+        "MCU_RUN_ALLOW": 1,
+        "BOOST_FAULT_N": 1,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 0,
+        "USB_ABSENT": 1,
+        "MCU_RUN_ALLOW": 0,
+        "BOOST_FAULT_N": 0,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 0,
+        "USB_ABSENT": 1,
+        "MCU_RUN_ALLOW": 0,
+        "BOOST_FAULT_N": 1,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 0,
+        "USB_ABSENT": 1,
+        "MCU_RUN_ALLOW": 1,
+        "BOOST_FAULT_N": 0,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 0,
+        "USB_ABSENT": 1,
+        "MCU_RUN_ALLOW": 1,
+        "BOOST_FAULT_N": 1,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 1,
+        "USB_ABSENT": 0,
+        "MCU_RUN_ALLOW": 0,
+        "BOOST_FAULT_N": 0,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 1,
+        "USB_ABSENT": 0,
+        "MCU_RUN_ALLOW": 0,
+        "BOOST_FAULT_N": 1,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 1,
+        "USB_ABSENT": 0,
+        "MCU_RUN_ALLOW": 1,
+        "BOOST_FAULT_N": 0,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 1,
+        "USB_ABSENT": 0,
+        "MCU_RUN_ALLOW": 1,
+        "BOOST_FAULT_N": 1,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 1,
+        "USB_ABSENT": 1,
+        "MCU_RUN_ALLOW": 0,
+        "BOOST_FAULT_N": 0,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 1,
+        "USB_ABSENT": 1,
+        "MCU_RUN_ALLOW": 0,
+        "BOOST_FAULT_N": 1,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 1,
+        "USB_ABSENT": 1,
+        "MCU_RUN_ALLOW": 1,
+        "BOOST_FAULT_N": 0,
+        "RUN_CLEAR_N": 0,
+        "Q_after_clear": 0
+      },
+      {
+        "UV_OK": 1,
+        "USB_ABSENT": 1,
+        "MCU_RUN_ALLOW": 1,
+        "BOOST_FAULT_N": 1,
+        "RUN_CLEAR_N": 1,
+        "Q_after_clear": "hold_until_CLK_rising"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "SEQ01",
+      "priority": 1,
+      "status": "confirmed_integration_mismatch",
+      "endpoints": [
+        "U3-11(PA6)=NC",
+        "W_FAN_4=NC",
+        "controller.c STARTUP/RUNNING",
+        "adapter.c PWM_MODULATE"
+      ],
+      "finding": "主板为全速单档，但主机核心仍在电源ready后300ms从100%切到40%，短按循环40/65/100；适配层仍要求Q1/PWM动作。3秒FG启动屏蔽也未实现。旧测试通过不能作为当前需求验收。",
+      "repair": "先将控制核心、适配动作和测试统一到全速单档；删除外部PWM物理动作，保留长按开关、USB/UV/故障停机和释放后重启。不要改回三档需求或恢复Q1。"
+    },
+    {
+      "id": "SEQ02",
+      "priority": 1,
+      "status": "hardware_margin_not_proven",
+      "endpoints": [
+        "U7-5 RUN_Q",
+        "R8-1 RUN_Q / R8-2 GND (100k)",
+        "U2-2 EN",
+        "U11-3 EN"
+      ],
+      "finding": "U7断电Ioff为高阻，并非主动拉低；100k下拉的最坏泄漏裕量不足以证明EN关断。仅10uA×101k=1.01V的保守筛查已超过U2的0.35V低门限最小值，也跨入U11的0.66..1.1V门限区。",
+      "boundary": "1.01V是泄漏预算筛查，不是实测节点电压；Ioff表列VO5.5V测试，不能假定实际低电压I-V或据此宣称已经误启动。U2 EN泄漏、PCB漏电、部分上电区仍需界定。",
+      "repair": "优先评估同位置同封装R8降低阻值、或具保证掉电低输出的方案。10k仅为候选：同一10uA预算约0.101V，正常运行增加约252uA，需全漏电/逻辑驱动/待机预算后再实施；本轮保持100k及物料。"
+    },
+    {
+      "id": "SEQ03",
+      "priority": 1,
+      "status": "missing_on_board_observation",
+      "endpoints": [
+        "U3-6 ADC_BAT",
+        "U3-10 USB_ABSENT",
+        "U3-13 BOOST_FAULT_N",
+        "U2-6 BOOST_OUT",
+        "U11-6 BOOST_IN",
+        "adapter.c PowerEvidence.ready/off"
+      ],
+      "finding": "MCU目前没有BOOST_OUT电压就绪/已放电输入，也没有直接RUN_Q/UV_OK输入。PGOOD_N来自充电器输入状态，不能当作升压PG。适配层从初始化即等待外部PowerEvidence.off，板上未实现该证据来源。",
+      "repair": "在现有接口约束内明确控制命令完成与实际电压归零的不同验收；选择可落地的时序/FG确认方案或内部电压检测方案后实现HAL。不得把RUN_ALLOW、延时结束、USB_PGOOD或FG静止伪装成BOOST_OUT电压证据。"
+    },
+    {
+      "id": "SEQ04",
+      "priority": 1,
+      "status": "timing_contract_not_implemented",
+      "endpoints": [
+        "U3-7 SENSE_EN",
+        "U8-6 BAT_MON",
+        "U9-6 RUN_2V8",
+        "U5-2 UV_OK",
+        "U6-4 BASE_PERMIT",
+        "U16-4 RUN_CLEAR_N",
+        "U7-1 CLK"
+      ],
+      "finding": "UV释放计时120..350ms从BAT_MON有效越阈开始，不是从SENSE_EN命令开始。现有400ms仅工程资格初值；正常1.5秒长按提供更长等待，但不能覆盖未界定慢升沿/中途跌落。适配层RUN_HIGH后立即调用CLK_PULSE，未实现门链建立、CLR恢复、CLK脉宽/边沿的物理延时合同。",
+      "repair": "建立SENSE有效、ADC新鲜且稳定、UV资格、无USB/故障、RUN_ALLOW建立、门链稳定、一次CLK沿的顺序；在HAL实现有限等待及失败锁定。U7时序表和GPIO实测共同决定最小脉宽/建立时间，不用函数调用顺序代替。"
+    },
+    {
+      "id": "SEQ05",
+      "priority": 1,
+      "status": "startup_peak_and_shutdown_waveforms_missing",
+      "endpoints": [
+        "U11-1 SYS",
+        "U11-6 BOOST_IN",
+        "U2-3 BOOST_IN",
+        "U2-6 BOOST_OUT",
+        "W_FAN_1 BOOST_OUT",
+        "R32 56k"
+      ],
+      "finding": "U11和U2共用RUN_Q；700us升压软启动是无载典型值，不能替代真实风扇带载启动。既有56k限流418..527mA与风扇平均150mA不能证明启动峰值不触发5..10ms故障。EN低也不能证明BOOST_OUT已放完或叶轮立即停。",
+      "repair": "保留限流不盲目提高；先捕获低电池/满电、残压重启、堵转与短路时的BAT/SYS/BOOST_IN/BOOST_OUT及输入电流、FAULT_N/RUN_Q/FG。区分电气关断时间、输出衰减时间和机械停转时间。"
+    },
+    {
+      "id": "SEQ06",
+      "priority": 2,
+      "status": "steady_logic_supported_transients_unqualified",
+      "endpoints": [
+        "Q2-3 USB_ABSENT",
+        "U5-2 UV_OK",
+        "U11-4 BOOST_FAULT_N",
+        "U7-6 RUN_CLEAR_N",
+        "U7-5 RUN_Q"
+      ],
+      "finding": "供电有效时，任一USB存在、UV无效、MCU不允许或U11故障可经与门异步清零U7。故障释放或U11因EN低复位后，没有CLK上升沿，Q仍低。该静态结论不等于慢电源斜坡/欠压失效区/窄脉冲可保证。",
+      "repair": "用无新CLK条件覆盖USB插拔、UV回弹、过流故障解除、MCU复位与持键；检查CLK没有毛刺。USB慢升/跌落以RAW_VBUS-Q2路径门限和脉宽为依据，不能按USB线物理接触时刻承诺零延迟。"
+    },
+    {
+      "id": "SEQ07",
+      "priority": 2,
+      "status": "charge_topology_supported_ramp_not_qualified",
+      "endpoints": [
+        "U13-2 TEMP_RESET_N",
+        "R28 Q3_B",
+        "Q3-3 CE",
+        "R27 TEMP_OK",
+        "U10-1/7 TEMP_OK",
+        "U15-1 SEL1",
+        "U1-1 TS"
+      ],
+      "finding": "实际Q3基极由TEMP_RESET_N经R28驱动，而非TEMP_OK。U13复位期间CE被拉高；释放后CE允许充电，温度窗口经U15把10k支路接入TS，越界只断该支路，由33k产生原生TS冷暂停。TS暂停保留定时器且CHG可保持低。",
+      "repair": "保持该分工；不将CHG_N低解释成一定在充电。检查USB_LIMITED/TEMP_2V8/RESET/CE/TEMP_OK/TS慢升慢降和NTC断短路；50ms是TS故障去抖典型值，不作最坏禁充时间。U10 POR高阻及U13低压带载条件必须纳入。"
+    }
+  ],
+  "sequence_contract": [
+    {
+      "phase": "reset/off",
+      "required": "RUN_ALLOW=0,CLK=0,SENSE_EN=0; no restored run state; establish documented reset/wake/release policy. R8 shutdown margin still open."
+    },
+    {
+      "phase": "sense qualification",
+      "required": "Valid fresh longpress; RUN_ALLOW/CLK stay0; enableSENSE, acquire calibratedADC after settling; require stable battery>=3500mV, UV qualification complete and USB/fault veto inactive. 400ms is existingdefault, not a ramp-independent proof."
+    },
+    {
+      "phase": "arm",
+      "required": "Set RUN_ALLOW; allow U6/U16clear-release propagation and U7setup; emit exactlyone documentedCLK pulse; noexternalPWM action."
+    },
+    {
+      "phase": "fullspeed startup",
+      "required": "Keep singlefullspeed request, no300ms drop to40%; FG masking existingdefault3s fromRUN_Q start intent needs actualtiming bound and measuredqualification. Do not fabricate aBOOST_OUTready indication."
+    },
+    {
+      "phase": "running",
+      "required": "Shortpress does not change speed; <3300mV continuously1s is existingsoftwaredefault; USB/hardwareUV/fault veto independent of firmware; noFG continuously1s afterstartupmask locks off."
+    },
+    {
+      "phase": "stop/rearm",
+      "required": "DeassertRUN_ALLOW, holdCLKlow first; confirmcommandpath/clear guard before SENSE removal and IO highZ. Define separately when output is electrically discharged; on USB/fault release noCLK, require a fresh released-then-held button operation."
+    },
+    {
+      "phase": "USB charging",
+      "required": "RAW_VBUS detector inhibitsrun; U13qualifiescharge rail, Q3controlsCE; U10/U15/TS handletemperaturepause without cyclingCE. Charging may resume aftertemperature valid; fanmustnot autoresume."
+    }
+  ],
+  "ts_resistor_screen": {
+    "assumptions": "1% resistor tolerance, data-sheet bias/threshold corners only; excludes clamp/switchleakage, comparatoroffset/NTCtemperaturecalibration and railramp.",
+    "normal_equivalent_ohm": 7674.418604651163,
+    "normal_voltage_min_V": 0.5470325581395349,
+    "normal_voltage_max_V": 0.6045906976744186,
+    "open_switch_bias_estimate_min_V": 2.3522399999999997,
+    "cold_threshold_max_V": 2.2,
+    "interpretation": "Tolerance-only resistor window is compatible; not a complete charging-temperature or startup qualification."
+  },
+  "host_tests": {
+    "command_results": [
+      {
+        "suite": "existing core",
+        "groups": 16,
+        "exit_code": 0
+      },
+      {
+        "suite": "existing adapter",
+        "groups": 8,
+        "exit_code": 0
+      }
+    ],
+    "meaning": "Unchanged legacy logic passes its own tests, including three_speeds. Those tests conflict with current single-speed requirements and do not qualify currenthardware.",
+    "hardware_execution": false,
+    "flashable_image": false,
+    "firmware_changed": false
+  },
+  "bench_matrix": [
+    {
+      "case": "cold start / residual-voltage restart",
+      "stimulus": "Actualfan, battery3.5V startupthreshold and4.2V fullcharge; physical min/max qualifiedtemperature later; sweep reset and buttonheld cases.",
+      "observe": [
+        "BAT",
+        "SYS",
+        "BOOST_IN",
+        "BOOST_OUT",
+        "input current",
+        "RUN_Q",
+        "CLK",
+        "FG"
+      ],
+      "accept": "No unintendedrun/reset; successfulfullspeedstart without false U11latch; no artificialPG evidence."
+    },
+    {
+      "case": "USB insertion/removal",
+      "stimulus": "Fast/slowRAW_VBUS0..5V ramps atOFF/QUALIFY/arm/start/run; simultaneousCLK andheldbutton; repeatedplug/unplug.",
+      "observe": [
+        "RAW_VBUS",
+        "USB_ABSENT",
+        "RUN_CLEAR_N",
+        "RUN_Q",
+        "BOOST_OUT"
+      ],
+      "accept": "QualifiedUSBdetect clearsrun; removal alone never restoresQ; report electrical latency and rotorcoast separately."
+    },
+    {
+      "case": "UV/brownout/reset",
+      "stimulus": "Battery falls/rises across3.3V software and3.003..3.126V hardware thresholds; MCUreset andRUN_2V8ramps, no freshCLK.",
+      "observe": [
+        "AON_2V8",
+        "RUN_2V8",
+        "BAT_MON",
+        "UV_OK",
+        "RUN_CLEAR_N",
+        "CLK",
+        "RUN_Q"
+      ],
+      "accept": "No autoarm onrebound orlogicrail decay; collect offstate ENpeak to closeR8margin."
+    },
+    {
+      "case": "overcurrent/blocked rotor",
+      "stimulus": "Controlledfanstartup/lockedrotor/short fault with currentlimitedtestsource; faultrelease withoutbutton.",
+      "observe": [
+        "SYS current",
+        "BOOST_IN",
+        "BOOST_OUT",
+        "BOOST_FAULT_N",
+        "RUN_CLEAR_N",
+        "RUN_Q"
+      ],
+      "accept": "Protection shuts down, no selfrestart afterENresetsU11; compare pulse width/current to actuallimits; no inventedpeakbudget."
+    },
+    {
+      "case": "charging temperature/ramp",
+      "stimulus": "USBslowrise/drop; nominalNTC,hot/coldwindow,opensensor,shortsensor.",
+      "observe": [
+        "USB_LIMITED",
+        "TEMP_2V8",
+        "TEMP_RESET_N",
+        "CE",
+        "TEMP_OK",
+        "TS",
+        "CHG_N",
+        "battery current"
+      ],
+      "accept": "No unqualifiedcharge window; temperaturepause viaTS,timerretained; record actuallatency, do not equateCHG_Nlow withchargecurrent."
+    }
+  ],
+  "repair_order": [
+    "SEQ02: close RUN_Qoff-level budget with same-position component alternatives; preserve allground/copper.",
+    "SEQ01/SEQ03/SEQ04: converge fullspeed core/HAL, observable evidence and pulse/stop sequence; retain hardwareprotection.",
+    "SEQ05/SEQ06/SEQ07: execute startup/USB/UV/fault/temperature waveform matrix; adjust current/timing only from evidence.",
+    "Existing8pin-model conflicts and17-item contradictoryreport still require correct app interpretation before fabrication qualification."
+  ],
+  "preservation": {
+    "all_822_tracks_and_154_vias_unchanged": true,
+    "retained_copper_items": 976,
+    "previous_charger_and_boost_ground_improvements_retained": true,
+    "all_board_source_sha256_unchanged": true,
+    "source_sha256": {
+      "design/pup_control/source/main.tsx": "487094a27ad0d653a97b6a397ee97c921404062a485093c94a32a7bbdc2e919a",
+      "design/pup_control/source/layout.ts": "77edb2a8d47c5d627b8002dd28d3776079db2a88d04e6689aebe626218f9d0b9",
+      "design/pup_control/source/circuit-data.json": "a2eaad5d6cecfc3d7ec20688c63f5de840704f90d0bdde111603eb3dac402ffa",
+      "design/pup_control/source/electrical-pins.json": "a841407cff3c39c61dfac5f0ea16bde6edd2974886ce85cb606959230439d342",
+      "design/pup_control/source/pcb.config.json": "3315209a3261a1c61b2f64597f35faea2a410077fdb276836ed3e00aee8e179e"
+    },
+    "copper_dump_sha256": "1c284c816dcc2ad900bead6c13404fc7219d68cd048fff6b448f95da6c74e871",
+    "state_sha256": "344adf8dfd6b372ace2cd55570d9cf29927f51d64cda6051237946d323190f72",
+    "compiled_circuit_sha256": "22a89e43cbb3c414dc931a85271b953c6649fc77940f527c65e392bbd8f79080",
+    "firmware_source_sha256": {
+      "design/pup_firmware/adapter-validation.json": "da5405d2fdfa3b91da7262a4d94075b58f853e7d2e9076fa89a3bd87ed1a644f",
+      "design/pup_firmware/host-validation.json": "817c60ae232f1606a2393af4d991abad7a9e121446f592636664f649b1ce25e2",
+      "design/pup_firmware/adapter-contract.md": "6be3a5ed3d8a185be9f0538d0da43d878faade15e6ff0c6f65b17694bf751bd1",
+      "design/pup_firmware/README.md": "c399fb1e121b4211c7ca769ff325b2e82e4c72f8ff0053c20a78f247ef07bb72",
+      "design/pup_firmware/source/controller.c": "6dcd09d7492ecd0160f6e9be086b90f6e76ff42a429ba0b4b824aac4f142868f",
+      "design/pup_firmware/source/adapter.h": "c5f3ce5d0b77d81a6007de417c80e2528f8b308240cdd17da05fb05de2c7a0fe",
+      "design/pup_firmware/source/controller.h": "eaaa3c1f586c5405b83ff79dd260904cc1826df86c799803bc550924aeafd25d",
+      "design/pup_firmware/source/adapter.c": "f2ff2577a222785b66622dde539cb40f5b215c653bc0d679d3eab21ac83c7afd",
+      "design/pup_firmware/tests/test_adapter.c": "a5812edf4f2dbeead8bfa13a22f199720c7872fbda8addc9b96b2429ea84c4a4",
+      "design/pup_firmware/tests/run_adapter_tests.sh": "0982e74546737816bd16f37ae2bea303ea6a9ac7e4c222f1fa1d5fd0e92308f9",
+      "design/pup_firmware/tests/run_host_tests.sh": "ddeee67a8cca49214f27fb740e2f1865c031de2240d999b6a5e7f26f748eee55",
+      "design/pup_firmware/tests/test_controller.c": "86ceb840f24a70dc8a926d8aa8d9c5c71586de16834c6414fd15552779187d17"
+    },
+    "CAD_sources_assembly_existing_manufacturing_unchanged": true,
+    "fixed_interfaces": 15,
+    "all_poses_and_terminal_nets_unchanged": true,
+    "bom_part_identities_and_quantities_unchanged": true,
+    "requirements_unchanged": true
+  },
+  "board_measurement": {
+    "tool": "pcb.measure this session",
+    "width_mm": 36,
+    "height_mm": 16,
+    "thickness_mm": 1.6,
+    "copper_layers": 6,
+    "footprints": 108
+  },
+  "visual_review": {
+    "tool": "pcb.view routed In2.Cu bottom,current",
+    "source_sha256": "a9ad554e3c298661bddafbc4b231a7083a39d3609faae94adfc7c4ff993b2e79",
+    "image": ".work/cache/visual-observations/pcb/214311a0-1fd9-494b-934e-18cf5f0fbc38/bottom.png",
+    "observation": "Existing inner2 bridges retained visually; view is mirrored frombottom; does not establish waveform/thermal/HF performance."
+  },
+  "not_performed": [
+    "Circuit/copper/componentvalue/firmware edits",
+    "Newrouting check",
+    "STEP/release/fabrication export",
+    "Physical waveform or temperature measurement",
+    "Git commit"
+  ]
+}

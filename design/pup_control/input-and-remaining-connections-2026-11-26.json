@@ -1,0 +1,444 @@
+{
+  "date": "2026-11-26",
+  "scope": "Repair remaining seven connections and RAW USB input fragmentation, retain fixed SYS/BAT/control/temperature/C21/C34 copper, exterior, outline and interfaces; no STEP or release.",
+  "checked_run_id": "3f4de3b6-a4a0-496c-8c22-d1190a387bd3",
+  "tool_status": "blocked",
+  "baseline": {
+    "run_id": "7f1854a5-1a3a-4866-a80d-3057836c64e3",
+    "missing_connections": 7,
+    "explicit_fragmented_pours": 1,
+    "other_DRC_errors": 0,
+    "part_pin_ERC_conflicts": 8
+  },
+  "final": {
+    "missing_connections": 3,
+    "explicit_fragmented_pours": 0,
+    "other_DRC_errors": 0,
+    "part_pin_ERC_conflicts": 8,
+    "open_counts": {
+      "GND": 1,
+      "BOOST_OUT": 1,
+      "USB_LIMITED": 1
+    },
+    "error_codes": [
+      "freerouting_unrouted_items",
+      "freerouting_unrouted_nets",
+      "kicad_drc_blocking_violations",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin",
+      "kicad_erc_pin_to_pin"
+    ],
+    "warnings": [
+      {
+        "type": "via_dangling",
+        "severity": "warning",
+        "count": 2,
+        "samples": [
+          {
+            "description": "Via is not connected or connected on only one layer — Via [GND] on F.Cu - B.Cu",
+            "pos": {
+              "x": 86.35,
+              "y": 104.3
+            }
+          },
+          {
+            "description": "Via is not connected or connected on only one layer — Via [USB_LIMITED] on F.Cu - B.Cu",
+            "pos": {
+              "x": 105.8,
+              "y": 101.2
+            }
+          }
+        ]
+      },
+      {
+        "type": "silk_edge_clearance",
+        "severity": "warning",
+        "count": 7,
+        "samples": [
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            }
+          },
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            }
+          },
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            }
+          },
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            }
+          },
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            }
+          },
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            }
+          },
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of J2 on B.Silkscreen",
+            "pos": {
+              "x": 118,
+              "y": 92
+            }
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "warning",
+        "count": 4,
+        "samples": [
+          {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2016 mm) — Via [GND] on F.Cu - B.Cu ↔ PTH pad 1 [GND] of W_USB_G",
+            "pos": {
+              "x": 87.525,
+              "y": 104.099999
+            }
+          },
+          {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2021 mm) — PTH pad 1 [GND] of W_USB_G ↔ Via [GND] on F.Cu - B.Cu",
+            "pos": {
+              "x": 87.04,
+              "y": 104.8
+            }
+          },
+          {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2021 mm) — PTH pad 1 [GND] of W_USB_G ↔ Via [GND] on F.Cu - B.Cu",
+            "pos": {
+              "x": 87.04,
+              "y": 104.8
+            }
+          },
+          {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2016 mm) — Via [GND] on F.Cu - B.Cu ↔ PTH pad 1 [GND] of W_USB_G",
+            "pos": {
+              "x": 87.525,
+              "y": 104.099999
+            }
+          }
+        ]
+      },
+      {
+        "type": "silk_overlap",
+        "severity": "warning",
+        "count": 2,
+        "samples": [
+          {
+            "description": "Silkscreen clearance — Segment of C11 on F.Silkscreen ↔ Segment of C28 on F.Silkscreen",
+            "pos": {
+              "x": 115.097535,
+              "y": 105.628615
+            }
+          },
+          {
+            "description": "Silkscreen clearance — Segment of C3 on F.Silkscreen ↔ Segment of U5 on F.Silkscreen",
+            "pos": {
+              "x": 113.878615,
+              "y": 99.50249
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "completed_original_connections": [
+    "RAW_VBUS R42 input branch",
+    "NRST U3 pin4 to C28/testpoint",
+    "BOOST_IN U2 pin3 to existing input main",
+    "PGOOD_N U1 pin7 to R40 pin2",
+    "PGOOD_N R40 pin2 to U3 pin14"
+  ],
+  "retained_repairs": [
+    "Widen RAW input neck south to y=-2.4, avoiding fixed BOOST_IN through-via, and bridge R42 with0.50mm inner2 copper.",
+    "Retain original NRST/testpoint copper and add0.25mm local MCU pin4 escape and off-paste via.",
+    "Via in the existing U2 VIN flare joins0.50mm inner3 to the existing input main via; do not widen fine-pitch pin3 itself.",
+    "U1 ground bridge relocated locally to open the PGOOD pin7 outlet; R40/U3 off-paste outlets restored both status links. Actual successful PGOOD main copper is now source-fixed.",
+    "Restore and source-fix exact original BOOST_OUT capacitor/feedback cluster after a rejected output-to-fan trial; never retain its unverified fan extension."
+  ],
+  "trial_disposition": [
+    "R26 off-paste outlet is safe but does not close USB_LIMITED main gap.",
+    "BOOST_OUT C24-to-fan inner4 trial rejected: fixed fan interface is bottom SMT, not plated through; it also introduced a GND regression. Removed trial via/traces; restored exact original output copper.",
+    "Extra USB ground bridge did not improve the persisted GND gate and was removed.",
+    "U1-to-C21 ground trace experiment did not improve the GND gate and required an undeclared neckdown; removed without lowering any rule.",
+    "C23 repack dry screen collided with existing R32/R22 courtyards; no component moved.",
+    "Do not continue the same unsuccessful local stitch strategy. Next repair must establish actual ground filled-region ownership and coordinate the movable power block around the two remaining power gaps.",
+    "The first U1 ground-bridge relocation was too near existing U1 pin5 ground drill. Final bridge moved to(-4.4,-3.65), maintaining0.6/0.3mm and clearing both foreign copper and hole spacing; four original USB ground hole warnings remain."
+  ],
+  "preservation": {
+    "all_component_positions_unchanged": true,
+    "fixed_interface_count": 15,
+    "fixed_actual_interface_pad_geometry_unchanged": true,
+    "logical_pin_net_membership_unchanged": true,
+    "all_previous_source_fixed_traces_unchanged": true,
+    "global_manufacturing_net_and_pour_rules_unchanged": true,
+    "CAD_and_assembly_unchanged": true,
+    "main_footprints_pin_attributes_and_component_identities_unchanged": true,
+    "protected_nets_closed": [
+      "SYS",
+      "BAT",
+      "CE",
+      "UV_OK",
+      "RUN_Q",
+      "BOOST_FAULT_N",
+      "CHG_N",
+      "TEMP_SENSE",
+      "TEMP_2V8",
+      "FG",
+      "TEMP_OK",
+      "TEMP_RESET_N",
+      "RUN_2V8",
+      "RUN_CLEAR_N",
+      "SENSE_EN",
+      "COLD_REF",
+      "HOT_REF",
+      "TS",
+      "TS_NORMAL",
+      "BOOST_ILIM",
+      "ISET",
+      "Q3_B"
+    ],
+    "protected_net_regressions": []
+  },
+  "actual_copper_retention": {
+    "fully_retained_initial_non_GND_nets": [
+      "FB",
+      "RUN_Q",
+      "BOOST_IN",
+      "SW",
+      "BOOST_OUT",
+      "RUN_2V8",
+      "FG",
+      "CLK",
+      "USB_LIMITED",
+      "TEMP_RESET_N",
+      "TEMP_OK",
+      "AON_2V8",
+      "NRST",
+      "RUN_CLEAR_N",
+      "ADC_BAT",
+      "BUTTON",
+      "TS",
+      "TS_NORMAL",
+      "TEMP_2V8",
+      "TEMP_SENSE",
+      "CE",
+      "UV_OK",
+      "USB_ABSENT",
+      "BASE_PERMIT",
+      "MCU_RUN_ALLOW",
+      "USB_ILIM_MID",
+      "COLD_REF",
+      "SYS",
+      "BAT_MON",
+      "SWCLK",
+      "BOOST_ILIM",
+      "HOT_REF",
+      "RAW_VBUS",
+      "USB_FLT_N",
+      "Q2_B",
+      "BOOST_FAULT_N",
+      "SENSE_EN",
+      "SWDIO",
+      "Q3_B",
+      "BAT",
+      "BQ_ILIM",
+      "TMR",
+      "CHG_N",
+      "ITERM",
+      "ISET",
+      "USB_ILIM"
+    ],
+    "exactly_unchanged_initial_non_GND_nets": [
+      "FB",
+      "RUN_Q",
+      "SW",
+      "BOOST_OUT",
+      "RUN_2V8",
+      "FG",
+      "CLK",
+      "TEMP_RESET_N",
+      "TEMP_OK",
+      "AON_2V8",
+      "RUN_CLEAR_N",
+      "ADC_BAT",
+      "BUTTON",
+      "TS",
+      "TS_NORMAL",
+      "TEMP_2V8",
+      "TEMP_SENSE",
+      "CE",
+      "UV_OK",
+      "USB_ABSENT",
+      "BASE_PERMIT",
+      "MCU_RUN_ALLOW",
+      "USB_ILIM_MID",
+      "COLD_REF",
+      "SYS",
+      "BAT_MON",
+      "SWCLK",
+      "BOOST_ILIM",
+      "HOT_REF",
+      "USB_FLT_N",
+      "Q2_B",
+      "BOOST_FAULT_N",
+      "SENSE_EN",
+      "SWDIO",
+      "Q3_B",
+      "BAT",
+      "BQ_ILIM",
+      "TMR",
+      "CHG_N",
+      "ITERM",
+      "ISET",
+      "USB_ILIM"
+    ],
+    "losses": {}
+  },
+  "source_fixed": {
+    "trace_entries": 197,
+    "via_entries": 74
+  },
+  "remaining_endpoint_pairs": {
+    "GND": [
+      [
+        {
+          "item": "area makit_gnd_pour_top",
+          "xMm": -22.108,
+          "yMm": 13.408,
+          "layer": "top",
+          "reaches": [
+            "C1-2",
+            "C10-2",
+            "C11-2",
+            "C12-2"
+          ]
+        },
+        {
+          "item": "area makit_gnd_pour_bottom",
+          "xMm": -22.108,
+          "yMm": 13.408,
+          "layer": "top",
+          "reaches": [
+            "C1-2",
+            "C10-2",
+            "C11-2",
+            "C12-2"
+          ]
+        }
+      ]
+    ],
+    "BOOST_OUT": [
+      [
+        {
+          "item": "W_FAN_1-1",
+          "xMm": -9,
+          "yMm": 5.35,
+          "layer": "bottom"
+        },
+        {
+          "item": "U2-6",
+          "xMm": -10.9,
+          "yMm": -3.235,
+          "layer": "top"
+        }
+      ]
+    ],
+    "USB_LIMITED": [
+      [
+        {
+          "item": "track",
+          "xMm": 6.5,
+          "yMm": -1.9,
+          "layer": "top",
+          "reaches": [
+            "R26-1"
+          ]
+        },
+        {
+          "item": "track",
+          "xMm": 0.5,
+          "yMm": -3.125,
+          "layer": "bottom",
+          "reaches": [
+            "C10-1",
+            "C14-1",
+            "C20-1",
+            "C30-1"
+          ]
+        }
+      ]
+    ]
+  },
+  "ground_locator_note": "When reported, the GND area pair locator(-22.108,13.408) is outside the36x16mm board and both ends carry a generic top label despite top/bottom zone names. Treat it as a zone identifier, not a physical via position or proof of a specific pad break. The final GND gate remains unresolved unless absent in final open report.",
+  "source_sha256": {
+    "main.tsx": "487094a27ad0d653a97b6a397ee97c921404062a485093c94a32a7bbdc2e919a",
+    "layout.ts": "9296f03fefcb101c61e53a3e3729147d2cafcfd2b60be5a171eba9320a66e9a9",
+    "pcb.config.json": "cd8fed614f3f55f8a9b9ef314b93fbd9b7cc5d8b0068fe2b1a084867b0bffb0d",
+    "circuit-data.json": "a2eaad5d6cecfc3d7ec20688c63f5de840704f90d0bdde111603eb3dac402ffa",
+    "electrical-pins.json": "c2d74c939e7cd7d16a5eb6eefc0fb254cb19b974fb01d31eb10c19e5686baa75"
+  },
+  "not_exported": [
+    "STEP",
+    "fabrication release"
+  ],
+  "release_ready": false,
+  "ground_bridge_final": {
+    "name": "GND_RETURN_U1_pin8",
+    "position_mm": [
+      -4.4,
+      -3.65
+    ],
+    "diameter_drill_mm": [
+      0.6,
+      0.3
+    ],
+    "nearest_existing_GND_hole_edge_gap_mm": 0.3103,
+    "new_too_close_hole_warning_removed": true,
+    "ground_continuity_verified": false
+  },
+  "board_measurement": {
+    "tool": "pcb.measure",
+    "copper_layers": 6,
+    "finished_thickness_mm": 1.6,
+    "width_mm": 36,
+    "height_mm": 16,
+    "footprint_count": 108
+  },
+  "visual_review": {
+    "source": "routed",
+    "freshness": "current",
+    "views": [
+      ".work/cache/visual-observations/pcb/631cc003-a3ef-45dd-87c4-f4ad7c2960d5/top.png",
+      ".work/cache/visual-observations/pcb/ce3ae769-0a05-4701-9576-63594e9453d6/bottom.png"
+    ],
+    "result": "Top/bottom final routed views inspected; body/interface placement unchanged. Copper observations do not resolve the outstanding GND area connectivity gate."
+  }
+}

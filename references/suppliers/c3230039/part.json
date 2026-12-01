@@ -1,0 +1,87 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:18:46.868Z",
+  "lcsc_code": "C3230039",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS22950YBHR",
+  "description": "Load Switch 1 Channel 2.7A DSBGA-6(0.7x1.1)",
+  "category": "功率电子开关",
+  "package": "DSBGA-6(0.7x1.1)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+125°C",
+    "Features": "Overcurrent Protection;Short-Circuit Protection;Over temperature protection;Reverse current blocking;Output discharge function;Soft-start;Latch protection",
+    "number of channels": "1",
+    "Maximum Continuous Current": "2.7A",
+    "Control Input Logic": "Active High",
+    "RDS(on)": "34mΩ",
+    "Operating Voltage": "1.8V~5.5V",
+    "Type": "Load Switch"
+  },
+  "lcsc_stock": 2312,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 5.13,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 4.21,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 3.75,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 3.29,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 3.02,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 2.88,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.8455,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.6939,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.6181,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.5423,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.4978,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.4747,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3793059.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/eb871c8af28c95869f3839e6a7db8572.pdf?productCode=C3230039",
+  "datasheet_file": null
+}

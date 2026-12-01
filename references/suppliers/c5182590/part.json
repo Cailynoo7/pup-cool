@@ -1,0 +1,23 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:35:34.379Z",
+  "lcsc_code": "C5182590",
+  "manufacturer": "FLYOUNG(远阳)",
+  "manufacturer_part_number": "FLY.601520.130",
+  "description": "FLYOUNG(远阳) 聚合物锂电池 3.7V 130mAh 1个",
+  "category": "聚合物锂电池",
+  "package": "-",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {},
+  "lcsc_stock": 13,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 7.27,
+      "currency": "CNY"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/5843760.html",
+  "datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20220929/16FE2931E2F483CCD939C4C508C82C13.pdf",
+  "datasheet_file": "references/suppliers/c5182590/c5182590-datasheet.pdf"
+}

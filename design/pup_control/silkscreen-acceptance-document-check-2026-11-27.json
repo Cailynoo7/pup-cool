@@ -1,0 +1,71 @@
+{
+  "kind": "documentation_validation_not_candidate_acceptance",
+  "date": "2026-11-27",
+  "baseline_run_id": "3436df24-5eeb-46ee-aa26-e024e31d8bc8",
+  "criteria_count": 12,
+  "individual_target_findings": 9,
+  "critical_pin_maps_match_live_compiled_evidence": {
+    "SW1": {
+      "1": "BUTTON",
+      "2": "GND",
+      "3": "BUTTON",
+      "4": "GND"
+    },
+    "J2": {
+      "1": "BAT",
+      "2": "GND",
+      "3": null,
+      "4": null
+    },
+    "C3": {
+      "1": "BAT_MON",
+      "2": "GND"
+    },
+    "C11": {
+      "1": "ADC_BAT",
+      "2": "GND"
+    },
+    "C28": {
+      "1": "NRST",
+      "2": "GND"
+    },
+    "U5": {
+      "1": "GND",
+      "2": "UV_OK",
+      "3": "BAT_MON"
+    }
+  },
+  "frozen_files_match": 20,
+  "preexisting_files_checked": 895,
+  "preexisting_files_changed": [],
+  "preexisting_files_missing": [],
+  "existing_repro_offline_verification": {
+    "integrity": "PASS",
+    "files_verified": 91,
+    "baseline_run_id": "3436df24-5eeb-46ee-aa26-e024e31d8bc8",
+    "independent_DRC": {
+      "opens": 0,
+      "geometry_errors": 0,
+      "warnings": 22
+    },
+    "silk_findings": 9,
+    "two_standard_substitutions_rejected": true,
+    "limits": "Does not repeat the historical style experiment or supplier HTTP requests; not manufacturing approval."
+  },
+  "new_documents_sha256": {
+    "silkscreen-repair-acceptance-2026-11-27.md": "de22560c1eaa41ec8a9976b0dc51af667ec6bac2ad62a8d6a10e926d1ec04dd0",
+    "silkscreen-repair-acceptance-2026-11-27.json": "40c187e2155b0c3b697ae4901f0a38878b0a6ca214da26e6c4d23d496e8baf09"
+  },
+  "not_performed": [
+    "board_or_copper_edit",
+    "source_or_rule_edit",
+    "candidate_repair",
+    "fresh_pcb_compile",
+    "routing",
+    "new_DRC",
+    "STEP_export",
+    "manufacturing_release",
+    "Git_commit"
+  ],
+  "scope_limit": "Only acceptance document consistency and existing baseline evidence were checked. No repair candidate was evaluated. The nine existing silk findings and existing pipeline blockers remain."
+}

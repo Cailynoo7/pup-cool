@@ -1,0 +1,12 @@
+{
+  "formatVersion": 4,
+  "name": "pup-cool",
+  "summary": "A puppy that hangs on the cup rim to blow your drink cool.",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "QY G"
+    }
+  ],
+  "artifacts": "rebuild"
+}

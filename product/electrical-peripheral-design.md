@@ -1,10 +1,10 @@
-# 常规电路与BOM连接版（2026-09-23）
+# 全速单档电路与BOM连接版（2026-11-08）
 
 ## 交付与边界
 
-当前权威连接为 `electrical-peripheral-networks.json` revision3；`electrical-connections.csv`为便于人工核对的端点列表，不是ERC网表。BOM以`bom.json`为准，电气行同步到`component-selection.json`和`electrical-bom.csv`。
+当前权威连接为 `electrical-peripheral-networks.json` revision4；`electrical-connections.csv`为便于人工核对的端点列表，不是ERC网表。BOM以`bom.json`为准，电气行同步到`component-selection.json`和`electrical-bom.csv`。
 
-已落实43电阻、35电容、1电感、U1–U16、Q1–Q3及TH1；没有采购、PCB放置/布线、固件或CAD更改。Build72、电池、风机、36×16×1.6mm板包络和原接口位置保持。新增元件未做板内排布适配验证。
+本版落实41电阻、35电容、1电感、U1–U16、Q2/Q3及TH1；删除Q1/R11/R12。主控板源和物料已同步并完成预览编译，108个器件/接口、48个网络。没有新布线、固件、采购、CAD修改或STEP导出。既有外观、36×16×1.6mm带缺口板框及固定接口位置保持。
 
 这是**有明确连接和精确物料身份的电路草案**，不是通过ERC/仿真/实测的硬件。当前`bom_ready=true`仅表示选型与双板架构可交接PCB；电气性能、PCB制造及机械适配未验证。普通实测不再作为BOM身份阻断项。旧外围叙述归档为`electrical-peripheral-design-legacy.md`，其中CE温度循环、缺电感、未分配MCU引脚等不再代表现设计。
 
@@ -44,49 +44,49 @@ U6组合UV_OK、USB_ABSENT、MCU_RUN_ALLOW；新增同型号U16组合U6输出和
 
 ## MCU引脚和电源域
 
-| 物理脚 | 信号 | 用途 |
+| UFQFPN20物理脚 | 信号 | 用途 |
 |---|---|---|
-|7 PA0|BUTTON|WKUP1下降沿唤醒，100k上拉；松键才进入Shutdown|
-|8 PA1|ADC_BAT|ADC_IN1，10k/10k及100nF；SENSE_EN后至少5ms再采样|
-|9 PA2|SENSE_EN|U8/U9开关使能，默认低|
-|10 PA3|MCU_RUN_ALLOW|运行许可，默认低|
-|11 PA4|CLK|单次置位时钟，默认低|
-|12 PA5|USB_ABSENT|Q2原始VBUS检测|
-|13 PA6|MCU_PWM|AF1 TIM3_CH1，通过Q1反相开漏驱动风机|
-|14 PA7|FG|AF1 TIM3_CH2或EXTI时间戳；10k上拉RUN_2V8|
-|15 PA8|BOOST_FAULT_N|故障输入|
-|16 PA11 / 17 PA12|PGOOD_N / CHG_N|GPIO，不启用PA9/PA10重映射|
-|18 PA13 / 19 PA14|SWDIO / SWCLK|保留调试；BOOT0下拉、选项字节从Flash启动|
-|6 PF2-NRST|NRST|保持复位功能；10k上拉+100nF|
-|4 / 5|VDD / GND|常开2.8V|
-|1、2、3、20|未使用|不接，模拟无上下拉|
+|5 PA0|BUTTON|下降沿唤醒，1.5秒长按；松键后才进入Shutdown|
+|6 PA1|ADC_BAT|电池ADC采样，SENSE_EN后等待至少5ms|
+|7 PA2|SENSE_EN|U8/U9使能，默认低|
+|8 PA3|MCU_RUN_ALLOW|运行请求，默认低|
+|9 PA4|CLK|U7单次置位时钟，默认低|
+|10 PA5|USB_ABSENT|原始USB接入检测|
+|11 PA6|未用|不连接，模拟无上下拉；无PWM输出|
+|12 PA7|FG|输入捕获或EXTI独立时间戳，10k上拉RUN_2V8|
+|13 PA8|BOOST_FAULT_N|限流/升压前故障输入|
+|14 PA11 / 15 PA12|PGOOD_N / CHG_N|状态输入，不按旧TSSOP编号抄接|
+|16 PA13 / 17 PA14|SWDIO / SWCLK|保留调试，BOOT0下拉；不新增外壳孔|
+|4 PF2-NRST|NRST|10k上拉与100nF，保留复位|
+|2 / 3|AON_2V8 / GND|MCU常开2.8V电源|
+|1、18、19、20|未用|不接，模拟无上下拉|
 
-25kHz在48MHz计时器时钟下PSC=0、ARR=1919；风机40/65/100%高电平占空比对应Q1驱动60/35/0%。全速启动300ms，至少风机电源建立100ms后才允许PWM调制。FG计时必须处理计数器溢出，不能仅对25kHz周期的原始捕获值做差。
+全速单档不产生PWM；删除Q1/R11/R12，蓝线独立绝缘不接。FG采用独立计时或捕获并处理溢出，启动屏蔽暂取3秒，随后连续1秒无FG停机；需以实际起转和原厂典型FG输出延迟复核，不把默认时间当最坏保证。
 
-上电先置所有许可/CLK/PWM为低，打开采样电源等待400ms，检查无USB、电池≥3.5V；1.5s新长按才发CLK。USB、欠压或限流故障清零后要等新按键，不因拔线或电池回弹恢复。运行电池低于3.3V持续1s、启动窗口后FG消失1s则停机。
+上电先置所有许可/CLK/SENSE_EN为低，PA6模拟无上下拉，打开采样电源等待400ms，检查无USB、电池≥3.5V；1.5s新长按才发CLK。USB、欠压或限流故障清零后要等新按键，不因拔线或电池回弹恢复。运行电池低于3.3V持续1s、3秒启动屏蔽后FG消失1s则停机。
 
-关机先清许可，再关闭SENSE_EN；跨域输入模拟无上下拉，输出安全低；按键释放后进入Shutdown。调试器不接入低功耗验收，VREF仅感知2.8V，不允许向其注入3.3/5V。程序焊盘不新增外壳孔。PWM边沿<500ns仍需实际线缆/风机验证，100k改10k的FG上拉不是PWM边沿证明。
+关机先清许可，再关闭SENSE_EN；跨域输入模拟无上下拉，输出安全低；按键释放后进入Shutdown。调试器不接入低功耗验收，VREF仅感知2.8V，不允许向其注入3.3/5V。程序焊盘不新增外壳孔。外部PWM支路已移除，无外部PWM边沿验收；保留FG反馈、5V启动及停机放电验证。
 
 ## 检查结果与尚缺证据
 
-运行`python product/validate-electrical-peripherals.py`重建条件核算、CSV和验证JSON。检查包含BOM数量/位号/身份/来源哈希、对应连接、温度静态边界、限流估算、理想互锁真值表和冻结Build72哈希。不是ERC或独立审查。
+本版按实际源电路核对删除项、全部保留端点、精确BOM数量、48个网络、U3.11/W_FAN_4不连接、15个固定接口及独立故障清零链。当前预览编译通过，但仍有引脚电气类型、供应商封装比对及图纸规范等警告；未完成ERC或新一轮布线/DRC。旧validate-electrical-peripherals.py包含旧需求摘要和Build72硬编码，不适用于本版，不能运行它覆盖本版CSV后把历史474项当作新证明。条件温度、电容和限流核算仍引用对应研究材料，不宣称动态/实物验证。
 
 仍缺四组常规证据：
 1. MLCC典型偏压曲线已取得，C31/C32/C33补足条件容量预算，C34/C35补上LDO本地输入旁路。尚缺组合温度/偏压/老化的批次下限及实际电源动态验证。22µF原型号NRND风险保留，不自动替代。
 2. 正常USB插拔输入浪涌、17.32k限流全条件范围以及与BQ VIN-DPM的动态配合。
-3. 原风机启动电流、5V建立/PWM时序、PWM边沿和实际FG反馈。
+3. 原风机启动电流、5V建立、断电放电和实际FG反馈。
 4. 松键关机≤20µA。保证上界仍为null；撤回的17µA不能恢复使用。
 
 不恢复LTC7001/12V隔离、任意掉电储能、移位寄存器重资格或穷举故障时序。不把未验证项写成通过，也不增加台架设备/开发板作为风扇内部BOM。
 
-## revision3 普通工作证据
+## 沿用的普通工作证据
 
 详见`ordinary-electrical-evidence.md`、`ordinary-capacitance-evidence.json`和`ordinary-operating-evidence.json`。本次新增C31 BAT10µF、C32 SYS10µF、C33 USB_LIMITED1µF，以及U4/U12各自本地输入旁路C34/C35各1µF；没有改动芯片、接口或机械。曲线采用25°C原厂典型数据，乘初始容差、0.85温度分配与0.95老化分配；不称为保证最小值。5%老化只是默认工程余量，不是寿命保证。
 
-## USB/松键关机证据补充（连接仍为revision3）
+## 沿用的USB与松键关机证据
 
-详见`usb-off-current-evidence.md/json`。电池规格书给出保护板≤7µA，外部引线电流测量不包含该内部支路；适用条件下外部13µA分配+保护7µA才对应20µA目标。资料适用范围、BQ/LDO带载和MCU引脚漏电及普通插拔动态仍未闭合。本轮不改接线或物料。
+详见`usb-off-current-evidence.md/json`。电池规格书给出保护板≤7µA，外部引线电流测量不包含该内部支路；适用条件下外部13µA分配+保护7µA才对应20µA目标。资料适用范围、BQ/LDO带载和MCU引脚漏电及普通插拔动态仍未闭合。这些研究没有验证本版布线或实物。
 
 ## 双板物料交接
 
-用户选择独立USB小板以保留J1姿态。J1/D1/D2/R1/R2在小板，其他主电路留主板，跨板RAW_VBUS/GND两线。编号电路逻辑未改；板间线端和实际板形在PCB阶段实现。详见`pcb-interface-handoff.json`；不是已完成的PCB。
+用户选择独立USB小板以保留J1姿态。J1/D1/D2/R1/R2在小板，其他主电路留主板，跨板RAW_VBUS/GND两线。板间RAW_VBUS/GND定义保持；全速单档电路按本版修改，板间机械支撑和量产适配仍待验证。详见`pcb-interface-handoff.json`；不是已完成的PCB。

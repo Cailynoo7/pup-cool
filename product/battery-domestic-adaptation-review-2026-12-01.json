@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "scope": {
+    "value": "继续评估国内现货受保护成品电池；优先保留外观、尾巴、主板、铜线和板端接口；无直接适配款时允许最小连续曲面扩容",
+    "source": "user"
+  },
+  "result": "C5154897_full_enclosure_candidate_built_sampled_geometry_passed_not_formal_release",
+  "primary_bom_identity_changed": false,
+  "print_list_changed": true,
+  "candidate": {
+    "supplier": "立创商城",
+    "manufacturer": "FLYOUNG(远阳)",
+    "lcsc_code": "C5154897",
+    "mpn": "FLY.602540.450",
+    "vendor_title": "FLYOUNG(远阳) 聚合物锂电池 3.7V 600mAh 1个",
+    "datasheet_model": "FLY602540-600mAh / FLY-602540-A0",
+    "capacity_mah": 600,
+    "minimum_capacity_mah_at_0_2C": 580,
+    "nominal_voltage_v": 3.7,
+    "charge_voltage_v": 4.2,
+    "pack_max_mm": [
+      6.3,
+      26,
+      42.5
+    ],
+    "lead_length_mm": [
+      30,
+      40
+    ],
+    "lead": "UL1571 28AWG，尾端预镀锡2mm，无插头",
+    "stock": 19,
+    "unit_price_cny": 9.67,
+    "observed_at": "2026-12-01T08:31:24.674Z",
+    "url": "https://item.szlcsc.com/5783014.html",
+    "datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20220914/9CF9465D1BC4A8477302A0DBBCF0C1C2.pdf",
+    "pdf": "references/suppliers/c5154897/c5154897-datasheet.pdf",
+    "sha256": "19222835459f09913d11adc769e06d32b8e920f13f2a961e9b046635d9611eb3",
+    "pages": [
+      4,
+      5,
+      12,
+      13
+    ],
+    "identity_note": "保留商城MPN原文450；商品标题、原厂规格页和成品图均600mAh。不得推断MPN数字含义或擅自改名为FLY.602540.600；收货核对FLY602540/600mAh/成品最大尺寸。"
+  },
+  "electrical_review": {
+    "maximum_continuous_discharge_a": 0.6,
+    "maximum_charge_a": 0.3,
+    "charge_temperature_c": [
+      0,
+      45
+    ],
+    "discharge_temperature_c": [
+      -10,
+      55
+    ],
+    "cell_discharge_cutoff_v": 3,
+    "existing_charge_setting_a_approx": 0.1,
+    "fullspeed_battery_current_budget_max_a": 0.3548214285714286,
+    "budget_is_measurement": false,
+    "budget_assumptions": "5V×150mA风机平均功率；BOOST_IN2.8V、效率80%、控制电流预留20mA；非保证最坏值",
+    "u11_dc_limit_a": [
+      0.4181842762712028,
+      0.5274195162152094
+    ],
+    "dc_limit_plus_control_allocation_a": 0.5474195162152093,
+    "startup_peak_qualified": false,
+    "undervoltage_review": {
+      "firmware_restart_mv": 3500,
+      "firmware_stop_mv": 3300,
+      "firmware_low_voltage_delay_us": 1000000,
+      "source": "design/pup_firmware/source/timing.h; controller.c，只读核对，无固件改动",
+      "hardware_uv_nominal_v": 3.08,
+      "qualification": "3.3V软件门限名义上高于电芯3.0V截止；ADC误差、1s延时内跌落、硬件门限公差和线束压降未闭合，不能以PCM2.4..2.6V过放保护作为3.0V运行截止保证"
+    },
+    "pcm": {
+      "overcharge_detection_v": [
+        4.25,
+        4.35
+      ],
+      "overdischarge_detection_v": [
+        2.4,
+        2.6
+      ],
+      "overdischarge_release_v": [
+        2.9,
+        3.1
+      ],
+      "overcurrent_trip_a": [
+        2,
+        5
+      ],
+      "pcm_continuous_a": 1.2,
+      "operation_consumption_max_ua": 6,
+      "standby_consumption_max_ua": 3,
+      "note": "电芯600mA才是本机持续限值；不能以保护板1.2A或2..5A跳闸值提高电池允许电流。"
+    },
+    "temperature_note": "保留独立外贴TH1及原关断策略。原厂温度范围不是闭壳靠热杯时温升已合格；测电池大面、U1/U2/U11/L1与可触外壳。"
+  },
+  "terminal_plan": {
+    "board_header_unchanged": "J2 / C295747 / JST S2B-PH-SM4-TB(LF)(SN)",
+    "housing": {
+      "mpn": "PHR-2",
+      "lcsc_code": "C157955",
+      "per_unit_qty": 1,
+      "stock": 3138,
+      "moq": 50,
+      "unit_price_cny": 0.0874,
+      "url": "https://item.szlcsc.com/169303.html"
+    },
+    "contacts": {
+      "mpn": "SPH-002T-P0.5S",
+      "lcsc_code": "C111515",
+      "per_unit_qty": 2,
+      "stock": 25343,
+      "moq": 100,
+      "unit_price_cny": 0.0439,
+      "url": "https://item.szlcsc.com/112742.html",
+      "wire_awg": [
+        24,
+        30
+      ],
+      "insulation_od_mm": [
+        0.8,
+        1.5
+      ]
+    },
+    "drawing": "PHR-2最大包络4.5×7×5.8mm及0.3mm避空；另计薄夹持工具；图纸包络，不是详细插头STEP或插拔力验证",
+    "wire_gauge_match": true,
+    "insulation_od_verified": false,
+    "procedure": "由线束装配方在成品包已有引线上端接PHR-2，不拆焊电芯/极耳；剪去预镀锡端再按端子压接规格处理，不在锡浸过的线芯上直接压接；先确认绝缘外径适配。逐根按J2的BAT/GND核对，不凭红黑线颜色猜插壳针位。",
+    "lead_route_qualified": false,
+    "lead_route_note": "保留原成品包外部引线并增加受控外径软线；几何通道、PH抽出、TH1和接头空间通过。压接质量、极性、应力释放、动态形变及实物抓取未验收。",
+    "ntc": "保留C141588 / NTCLE100E3103JB0外贴；本体最大3.8×6×3mm，绝缘/贴附/引脚弯折占位另计",
+    "previous_route_status": "30..40mm original leads alone not accepted as sufficient",
+    "geometric_route_qualified_with_controlled_extensions": true,
+    "extension_design_default": {
+      "wire": "UL1571 28AWG",
+      "insulation_od_mm": [
+        0.85,
+        0.9
+      ],
+      "quantity": 4,
+      "blank_length_each_mm": 70,
+      "finished_effective_length_min_each_mm": 60,
+      "splice_max_diameter_length_mm": [
+        2,
+        8
+      ],
+      "source": "default",
+      "qualification": "受控加工要求；尚未验收实际线材或实物线束"
+    }
+  },
+  "mechanical": {
+    "status": "mechanical_candidate_passed_sampled_geometry_not_formal_manufacturing",
+    "review": "design/pup_cup_recovery/battery-adaptation-2026-12-01/motion-review.json",
+    "assembly": "design/pup_cup_recovery/battery-adaptation-2026-12-01/assembly-review.md",
+    "maximum_pack_mm": [
+      6.3,
+      26,
+      42.5
+    ],
+    "center_dog_mm": [
+      -13,
+      21.5,
+      -12.5
+    ],
+    "rotation_xyz_deg": [
+      2,
+      0,
+      0
+    ],
+    "full_build": {
+      "status": "passed",
+      "revision": "39a28d7aeb01cf7e4029bc8c653a9a3b766da318af87b2dfac556ed3ea6956cd"
+    },
+    "wire_chamber_skin_mm": 1.999999648809497,
+    "cover_exit_dog_positive_y_mm": 40,
+    "battery_exit_dog_positive_y_mm": 40,
+    "PH_first_withdraw_dog_positive_y_mm": 16,
+    "tail_missing_mm3": 0,
+    "exposed_tail_covered_by_expansion_mm3": 0,
+    "path_precision": {
+      "mesh_mm": 0.02,
+      "translation_step_mm": 0.25,
+      "vertex_weld_mm": 1e-05
+    },
+    "not_validated": [
+      "0.02mm mesh / 0.25mm translation sampling, not continuous exact sweep or FEA",
+      "PH/TH1 drawing-based envelopes; forces, elasticity, polarity, crimp and thermal coupling need sample",
+      "Cup contact residual 0.0000184mm3 is within mesh approximation, not exact zero",
+      "USB daughterboard/wiring not completely modeled; PCB draft assembly, not manufacturing release",
+      "0.075mm retained button-guide margin needs actual fit",
+      "Battery startup, undervoltage transients, ADC error, closed-case temperature not measured"
+    ]
+  },
+  "rejected_additional_candidate": {
+    "lcsc_code": "C54407788",
+    "mpn": "602040",
+    "capacity_mah": 450,
+    "stock": 9,
+    "unit_price_cny": 8.49,
+    "pack_max_mm": [
+      6.3,
+      21,
+      43.5
+    ],
+    "discharge_a": 0.45,
+    "low_temperature_charge_a": 0.09,
+    "reason": "0..16℃只允许0.2C=90mA充电，低于现有约100mA；450mA持续额定也不能覆盖现有限流上界加控制预留。1.25-2P也不是PH2.0。更改板上电阻/策略不符合当前优先级。",
+    "datasheet": "references/suppliers/c54407788/c54407788-datasheet.pdf",
+    "pages": [
+      4,
+      5
+    ],
+    "sha256": "abb63c24b1cac7fdf8e8058a9776ad3bf35e6c150f6af57bf2b6fd4883ca7040"
+  },
+  "disposition": "C5154897机械候选现已完整构建、检查并更新候选打印清单；原主料BOM身份保持，不能将历史400mAh包与此壳仓混用。先未通电实物试装，再启动/欠压/温升验收；不导出STEP、不发布、不下单。",
+  "previous_result": "preferred_domestic_candidate_identified_full_enclosure_build_failed_no_geometry_committed",
+  "previous_rejected_mechanical_attempt": {
+    "unchanged_outer_envelope_drop_in_found": false,
+    "unchanged_fit_screen_qualification": "有限姿态/包络筛查，未声称穷尽全部型号和所有六自由度布局",
+    "enlarged_torso_bulk_candidate": {
+      "center_dog_mm": [
+        -13,
+        21.5,
+        -12.5
+      ],
+      "rotation_xyz_deg": [
+        2,
+        0,
+        0
+      ],
+      "left_section_growth_mm": 8.5,
+      "rear_bezier_control_lift_mm": 15,
+      "torso_bbox_min_mm": [
+        -30.750900420047852,
+        1.4674703013368395,
+        -40.0000001
+      ],
+      "torso_bbox_max_mm": [
+        22.17235925748471,
+        45.80786655769856,
+        16.044024000177423
+      ],
+      "note": "控制点抬高15mm不是外壳后移15mm；与原躯干相比左侧外界约增加8.52mm、后界约增加8.25mm。这是已筛查的一组候选，未证明全局最小扩容量。"
+    },
+    "wall_guard": {
+      "cavity_clearance_per_side_mm": 0.5,
+      "target_wall_mm": 2,
+      "guard_mm": [
+        11.3,
+        31,
+        47.5
+      ],
+      "guard_radius_mm": 2.5,
+      "outside_candidate_torso_mm3": 0,
+      "status": "bulk_shape_only_not_finished_shell_or_strength_verification"
+    },
+    "pack_to_fixed_components_exact": {
+      "pcb_fullspeed_draft_review": 8.5049,
+      "button_guide": 4.15,
+      "button_retainer": 9.15,
+      "usb_c_receptacle": 5.35,
+      "delta_blower": 10.686407961958713
+    },
+    "all_listed_pack_component_shared_volume_mm3": 0,
+    "ntc_pocket_bulk_screen": {
+      "pocket_mm": [
+        3.4,
+        6.4,
+        8.4
+      ],
+      "guard_mm": [
+        7.4,
+        10.4,
+        12.4
+      ],
+      "guard_outside_candidate_body_mm3": 0,
+      "qualification": "只读建议，未计实际贴附厚度、最终弯折或写入CAD"
+    },
+    "proposed_cover": {
+      "width_mm": 33.25,
+      "height_mm": 48,
+      "center_x_mm": -3.875,
+      "center_z_mm": -13.5,
+      "latch_bottom_z_mm": -27.7,
+      "qualification": "候选代码未构建成功，不能作为打印或单向退出验收"
+    },
+    "full_build": {
+      "status": "failed",
+      "failure": "新躯干与头部连接处颈部圆角无法构建；R2、局部R0.8和限阶连续放样均失败。没有删掉圆角或关闭断言来冒充通过。",
+      "attempts": 4,
+      "first_attempt": "缩进错误已修正，随后3次均在颈部圆角停止",
+      "source_material": "design/pup_cup_recovery/battery-adaptation-2026-12-01/rejected-candidate.json"
+    },
+    "not_validated": [
+      "完成态外壳与盖体静态碰撞",
+      "尾巴外露轮廓是否完全保留",
+      "新电池与插合PH插头及线束",
+      "最终NTC安装与绝缘",
+      "锁扣弹性释放和新盖完整退出",
+      "新电池/主板维护取出路径",
+      "参考杯最终接触",
+      "启动峰值、低压瞬态和闭壳温升"
+    ],
+    "discarded_tail_difference_result": {
+      "value_mm3": 22176.00000283899,
+      "status": "not_used_unreliable_boolean_result",
+      "reason": "返回量与临时探盒全体积一致，不能用于尾根变化判定。尾根暴露与最终外形检查保留未验证。"
+    }
+  },
+  "next_step": "按候选打印清单与电池适配装配审查进行样件试装和线束实物核验，之后测试启动峰值、欠压与闭壳温升。",
+  "latest_user_disposition": {
+    "source": "user",
+    "value": "恢复原轮廓和Adafruit3898/PKCELL801735受保护400mAh电池，保留浅褐色、尾巴、主板/铜线/接口；采购及打印清单已同步",
+    "restore_status": "committed",
+    "restored_revision": "ac6f335bd7ae6082c25cdb941d14bc9c7c616e70e79e66da0807a6e93080a9ec",
+    "current_preview_still_expanded": false
+  },
+  "current_variant_applicability": "historical_C515_expansion_withdrawn_by_user",
+  "active_variant": false,
+  "last_expansion_candidate_revision": "39a28d7aeb01cf7e4029bc8c653a9a3b766da318af87b2dfac556ed3ea6956cd"
+}

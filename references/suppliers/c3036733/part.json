@@ -1,0 +1,33 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:54:06.248Z",
+  "lcsc_code": "C3036733",
+  "manufacturer": "KAMCY(康胜)",
+  "manufacturer_part_number": "502030-250mAh-3.7v",
+  "description": "KAMCY(康胜) 聚合物锂电池 3.7V 250mAh 1个",
+  "category": "聚合物锂电池",
+  "package": "-",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {},
+  "lcsc_stock": 48,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 6.31,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 5.95,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 4.81,
+      "currency": "CNY"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3588018.html",
+  "datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20220902/C213A363BC0917CDEEA67599D2ABEA33.pdf",
+  "datasheet_file": "references/suppliers/c3036733/c3036733-datasheet.pdf"
+}

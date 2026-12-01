@@ -1,0 +1,3 @@
+zig-global/
+zig-local/
+*.o

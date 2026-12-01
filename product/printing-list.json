@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "scope": "恢复扩容前固定尾巴外壳及原400mAh电池版，浅肤色原型试装；非正式制造放行",
+  "design_id": "pup_cup_recovery",
+  "revision": "086a7017d61e6310256d24370906b95961b3d74654dd8925115a75cbc0f46a5e",
+  "export_object_count": 9,
+  "physical_piece_count": 10,
+  "rigid_PETG_piece_count": 7,
+  "TPU_piece_count": 3,
+  "items": [
+    {
+      "bom_item_id": "print_main_shell",
+      "design_id": "pup_cup_recovery",
+      "object_id": "rigid_shell",
+      "name": "主壳（含尾巴、固定USB内侧鞍座）",
+      "quantity_per_product": 1,
+      "material": {
+        "value": "PETG",
+        "source": "default"
+      },
+      "layer_height_mm": 0.2,
+      "perimeters_min": 3,
+      "notes": "恢复原轮廓；浅肤色#F6E3D5显示参考；尾巴及固定USB鞍座一体。不与C515扩容版盖体混装，不统一缩放。",
+      "solids": 1,
+      "placed_bbox_mm": [
+        51.66512605302483,
+        70.8049401868814,
+        92.48017944653176
+      ],
+      "volume_mm3": 60617.67840421237,
+      "color_note": "浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选"
+    },
+    {
+      "bom_item_id": "print_head_rear_cover",
+      "design_id": "pup_cup_recovery",
+      "object_id": "rear_cover",
+      "name": "风机后盖",
+      "quantity_per_product": 1,
+      "material": {
+        "value": "PETG",
+        "source": "default"
+      },
+      "layer_height_mm": 0.2,
+      "perimeters_min": 3,
+      "notes": "恢复原400mAh版后盖；浅肤色；清理八个进气孔，保留上舌与下扣。",
+      "solids": 1,
+      "placed_bbox_mm": [
+        29.000000200000006,
+        23.23477950176021,
+        31.451986071451387
+      ],
+      "volume_mm3": 7053.347707051586,
+      "color_note": "浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选"
+    },
+    {
+      "bom_item_id": "print_lower_back_cover",
+      "design_id": "pup_cup_recovery",
+      "object_id": "lower_back_cover",
+      "name": "U形尾根避让下背盖",
+      "quantity_per_product": 1,
+      "material": {
+        "value": "PETG",
+        "source": "default"
+      },
+      "layer_height_mm": 0.2,
+      "perimeters_min": 3,
+      "notes": "恢复原U形尾根避让盖；浅肤色；1mm卡臂沿层内连续成形，保留0.30mm尾根缝和0.25mm盖缝，不与扩容主壳混装。",
+      "solids": 1,
+      "placed_bbox_mm": [
+        25.500000200000002,
+        32.204413310511924,
+        39.80890734825844
+      ],
+      "volume_mm3": 7698.717818460194,
+      "color_note": "浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选"
+    },
+    {
+      "bom_item_id": "print_fan_carrier",
+      "design_id": "pup_cup_recovery",
+      "object_id": "fan_carrier",
+      "name": "风机L形刚性托架",
+      "quantity_per_product": 1,
+      "material": {
+        "value": "PETG",
+        "source": "default"
+      },
+      "layer_height_mm": 0.2,
+      "perimeters_min": 3,
+      "notes": "不要堵住进气面、侧出风口及原厂出线角。",
+      "solids": 1,
+      "placed_bbox_mm": [
+        15.800000000000004,
+        8.40719386132547,
+        22.05346021006179
+      ],
+      "volume_mm3": 270.1999999999998,
+      "color_note": "浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选"
+    },
+    {
+      "bom_item_id": "print_fan_liner",
+      "design_id": "pup_cup_recovery",
+      "object_id": "fan_isolators",
+      "name": "风机L形柔性衬垫",
+      "quantity_per_product": 1,
+      "material": {
+        "value": "TPU 95A",
+        "source": "default"
+      },
+      "layer_height_mm": 0.2,
+      "perimeters_min": 3,
+      "notes": "当前模型为安装态包络；自由态预压须首样调试，不能把CAD小间隙当实测夹持力。",
+      "solids": 1,
+      "placed_bbox_mm": [
+        14.500000000000002,
+        7.626486784078944,
+        20.58614853665243
+      ],
+      "volume_mm3": 182.7661704754002,
+      "color_note": "内部功能软垫，颜色不限"
+    },
+    {
+      "bom_item_id": "print_fan_axial_pad",
+      "design_id": "pup_cup_recovery",
+      "object_id": "fan_axial_stops",
+      "name": "风机轴向柔性垫",
+      "quantity_per_product": 2,
+      "material": {
+        "value": "TPU 95A",
+        "source": "default"
+      },
+      "layer_height_mm": 0.2,
+      "perimeters_min": 3,
+      "notes": "一个导出对象含两个分离实体；切片时拆成两个零件，不要少打一件。",
+      "solids": 2,
+      "placed_bbox_mm": [
+        15.5,
+        4.842933897404782,
+        4.542544386583543
+      ],
+      "volume_mm3": 121.80000000000004,
+      "color_note": "内部功能软垫，颜色不限"
+    },
+    {
+      "bom_item_id": "button_cap",
+      "design_id": "pup_cup_recovery",
+      "object_id": "back_button",
+      "name": "背部按键帽/防转滑块一体件",
+      "quantity_per_product": 1,
+      "material": {
+        "value": "PETG",
+        "source": "default"
+      },
+      "layer_height_mm": 0.16,
+      "perimeters_min": 3,
+      "notes": "浅肤色，与主壳一致；按钮帽与防转滑块一体，不把历史开关代理当打印件。",
+      "solids": 1,
+      "placed_bbox_mm": [
+        7.999999999999998,
+        10.62808610253358,
+        8.914248879380711
+      ],
+      "volume_mm3": 141.23146224934666,
+      "color_note": "浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选"
+    },
+    {
+      "bom_item_id": "print_button_guide",
+      "design_id": "pup_cup_recovery",
+      "object_id": "button_guide",
+      "name": "按键导向盒",
+      "quantity_per_product": 1,
+      "material": {
+        "value": "PETG",
+        "source": "default"
+      },
+      "layer_height_mm": 0.16,
+      "perimeters_min": 3,
+      "notes": "清理导孔毛刺；主板侧现有0.075mm小裕量须实物试装。",
+      "solids": 1,
+      "placed_bbox_mm": [
+        11.399999999999999,
+        9.575892413500753,
+        11.418267428390088
+      ],
+      "volume_mm3": 232.89035940389755,
+      "color_note": "浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选"
+    },
+    {
+      "bom_item_id": "print_button_retainer",
+      "design_id": "pup_cup_recovery",
+      "object_id": "button_retainer",
+      "name": "按键T形传动夹",
+      "quantity_per_product": 1,
+      "material": {
+        "value": "PETG",
+        "source": "default"
+      },
+      "layer_height_mm": 0.16,
+      "perimeters_min": 3,
+      "notes": "很小的薄壁功能件，切片预览确认连续生成；建议另打2件备件。",
+      "solids": 1,
+      "placed_bbox_mm": [
+        5.25,
+        2.824844867358845,
+        4.45299022935407
+      ],
+      "volume_mm3": 12.589999999999971,
+      "color_note": "浅奶桃肤色，显示参考#F6E3D5，实际耗材按色卡选"
+    }
+  ],
+  "excluded_objects": [
+    "delta_blower",
+    "pcb_fullspeed_draft_review",
+    "battery_pack",
+    "control_board",
+    "tactile_switch_body",
+    "tactile_switch_actuator",
+    "usb_c_receptacle"
+  ],
+  "not_separate_prints": [
+    "尾巴属于rigid_shell",
+    "USB内侧鞍座属于rigid_shell",
+    "已移除的三件夹杯垫不属于当前模型",
+    "参考杯不是整机打印件"
+  ],
+  "defaults": {
+    "filament_diameter_mm": 1.75,
+    "source": "default",
+    "printer_not_selected": true,
+    "supports_orientation_and_material_profile": "由切片软件决定；本清单未生成打印板、支撑或G-code",
+    "scale": 1
+  },
+  "limits": [
+    "TPU现模型为安装态，首样调试自由态预压",
+    "卡扣实际释放力、回弹、层向强度及寿命未实测",
+    "真实USB子板、线束与打印公差未完成实物验收"
+  ],
+  "evidence": "design/pup_cup_recovery/original-outline-restore-2026-12-01/review.json",
+  "battery_replacement_notice": "已恢复Adafruit3898/PKCELL801735受保护400mAh版本，产品包络7.8×17×36mm；C5154897扩容已撤销，不可把较大电池装进此壳。原包国内现货/运输交付尚未确认。",
+  "geometry_baseline": "d4861654904193bb6d8a303812e6243183fa1eb7de06df5aa74ddb1941ffd194",
+  "geometry_changed_from_original_baseline": [],
+  "objects_restored_from_C515_expansion": [
+    "rigid_shell",
+    "rear_cover",
+    "lower_back_cover"
+  ],
+  "appearance_changed_objects": [
+    "rigid_shell",
+    "rear_cover",
+    "lower_back_cover",
+    "back_button"
+  ],
+  "appearance": {
+    "description": "很浅的肤色，偏奶白、略带桃色",
+    "source": "user",
+    "display_srgb": "#F6E3D5",
+    "display_color_source": "default",
+    "geometry_changed": false
+  }
+}

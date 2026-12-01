@@ -1,0 +1,73 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:18:31.909Z",
+  "lcsc_code": "C1525",
+  "manufacturer": "SAMSUNG(三星)",
+  "manufacturer_part_number": "CL05B104KO5NNNC",
+  "description": "100nF ±10% 16V Ceramic Capacitor X7R 0402",
+  "category": "贴片电容(MLCC)",
+  "package": "0402",
+  "jlcpcb_part_class": "basic",
+  "parameters": {
+    "Capacitance": "100nF",
+    "Temperature Coefficient": "X7R",
+    "Tolerance": "±10%",
+    "Voltage Rating": "16V"
+  },
+  "lcsc_stock": 118404,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0125,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0095,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.008,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0072,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0065,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0021,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0016,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0014,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0012,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0011,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/1877.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1525",
+  "datasheet_file": null
+}

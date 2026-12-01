@@ -1,0 +1,362 @@
+{
+  "scope": "Local unplaced footprint pad data; no board/source writes.",
+  "limits": "Direct comparison, no rigid alignment or electrical-equivalence inference. Small rounding differences alone do not establish a functional defect.",
+  "cases": {
+    "SW1": {
+      "standard_pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "at_mm_deg": [
+            -1.8,
+            -0.72
+          ],
+          "size_mm": [
+            1.4,
+            1.05
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": [
+            "0.2380952381"
+          ]
+        },
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "at_mm_deg": [
+            1.8,
+            -0.72
+          ],
+          "size_mm": [
+            1.4,
+            1.05
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": [
+            "0.2380952381"
+          ]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "at_mm_deg": [
+            -1.8,
+            0.72
+          ],
+          "size_mm": [
+            1.4,
+            1.05
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": [
+            "0.2380952381"
+          ]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "at_mm_deg": [
+            1.8,
+            0.72
+          ],
+          "size_mm": [
+            1.4,
+            1.05
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": [
+            "0.2380952381"
+          ]
+        }
+      ],
+      "current_generated_pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "at_mm_deg": [
+            -1.799996,
+            -0.724992,
+            180.0
+          ],
+          "size_mm": [
+            1.399997,
+            1.050011
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": []
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "at_mm_deg": [
+            -1.799996,
+            0.724992,
+            180.0
+          ],
+          "size_mm": [
+            1.399997,
+            1.050011
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": []
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "rect",
+          "at_mm_deg": [
+            1.799996,
+            -0.724992,
+            180.0
+          ],
+          "size_mm": [
+            1.399997,
+            1.050011
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": []
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "rect",
+          "at_mm_deg": [
+            1.799996,
+            0.724992,
+            180.0
+          ],
+          "size_mm": [
+            1.399997,
+            1.050011
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": []
+        }
+      ],
+      "raw_pad_definitions_identical": false,
+      "decision": "Do not install as a silk-only substitution; pad numbering/shape/size requires independent verification."
+    },
+    "J2": {
+      "standard_pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "at_mm_deg": [
+            -1.0,
+            -2.85
+          ],
+          "size_mm": [
+            1.0,
+            3.5
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": [
+            "0.25"
+          ]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "at_mm_deg": [
+            1.0,
+            -2.85
+          ],
+          "size_mm": [
+            1.0,
+            3.5
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": [
+            "0.25"
+          ]
+        },
+        {
+          "number": "MP",
+          "type": "smd",
+          "shape": "roundrect",
+          "at_mm_deg": [
+            -3.35,
+            2.9
+          ],
+          "size_mm": [
+            1.5,
+            3.4
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": [
+            "0.166667"
+          ]
+        },
+        {
+          "number": "MP",
+          "type": "smd",
+          "shape": "roundrect",
+          "at_mm_deg": [
+            3.35,
+            2.9
+          ],
+          "size_mm": [
+            1.5,
+            3.4
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": [
+            "0.166667"
+          ]
+        }
+      ],
+      "current_generated_pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "at_mm_deg": [
+            -0.999998,
+            -2.825064
+          ],
+          "size_mm": [
+            0.999998,
+            3.799992
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": []
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "at_mm_deg": [
+            0.999998,
+            -2.825064
+          ],
+          "size_mm": [
+            0.999998,
+            3.799992
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": []
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "rect",
+          "at_mm_deg": [
+            3.350006,
+            3.025064
+          ],
+          "size_mm": [
+            1.499997,
+            3.399993
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": []
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "rect",
+          "at_mm_deg": [
+            -3.350006,
+            3.025064
+          ],
+          "size_mm": [
+            1.499997,
+            3.399993
+          ],
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": [],
+          "roundrect_rratio": []
+        }
+      ],
+      "raw_pad_definitions_identical": false,
+      "decision": "Do not install as a silk-only substitution; pad numbering/shape/size requires independent verification."
+    }
+  }
+}

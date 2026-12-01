@@ -1,0 +1,68 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:17:43.677Z",
+  "lcsc_code": "C840104",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "SN74LVC1G74DCTR",
+  "description": "具有清零和预设功能的单路上升沿触发式D类触发器",
+  "category": "触发器",
+  "package": "MSOP-8",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Voltage - Supply": "1.65V~5.5V",
+    "Number of Bits per Element": "1",
+    "Output Type": "Complementary",
+    "Operating Temperature": "-40°C~+125°C",
+    "Series": "74LVC Series",
+    "Synchronous/Asynchronous": "Asynchronous",
+    "Number of Elements": "1",
+    "Current - Output High(IOH)": "32mA",
+    "Current - Output Low(IOL)": "32mA",
+    "Setup Time": "1.1ns",
+    "Quiescent Current": "10uA",
+    "Hold Time": "500ps",
+    "Propagation Delay": "6.4ns@5V,50pF",
+    "Trigger Type": "Rising Edge"
+  },
+  "lcsc_stock": null,
+  "price_breaks": [
+    {
+      "quantity": 3000,
+      "unitPrice": 2.1024,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.8392,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.6717,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.5896,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.5058,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.4566,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.4319,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/896080.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/37ec784655aa49a2ba9e5e969cce6bc8.pdf?productCode=C840104",
+  "datasheet_file": null
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-09-23",
+  "status": "partial_local_repair_blocked",
+  "changed_references": [
+    "C8",
+    "C12"
+  ],
+  "final_check_run": "ffb9395f-1b51-4f7c-bb4b-c823742ece54",
+  "unconnected_items": 105,
+  "copper_edge_errors": 4,
+  "manual_route_trial": {
+    "run": "4b13dae5-c6ba-4dab-ad51-c550165a1b89",
+    "error": "TSCIRCUIT_ROUTED_COPPER_IN_SOURCE",
+    "attempted_pairs": [
+      "U1.2-U1.3",
+      "U1.10-U1.11",
+      "U7.7-U7.8"
+    ],
+    "trial_removed": true
+  },
+  "needed_runtime_capability": "Supported editable source-owned manual copper routes retained by compile/check; do not bypass generated-file protections.",
+  "remaining_local_failure": "C12.1-U10.5 TEMP_SENSE remains unconnected after slot swap and pin-row alignment.",
+  "layout_sha256": "9848c7b1a01cee397988fe0ffb4d3de6cec14ed130ab3e0682c7e01e71ece323"
+}

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "status": "identities_and_architecture_ready_for_pcb_not_performance_verified",
+  "status": "fullspeed_single_mode_exact_parts_resolved_circuit_draft",
   "bom_ready": true,
-  "requirements_digest": "a901a252a2635aea3c060d3ae5c0d9ab492bf86d66cb563d8efceb9932aa89a4",
+  "requirements_digest": "f7e57a1b8a1bf7f58d46e89f90549b69dc159fb42b0d01276ca215e14e94056e",
   "scope": "Build72 electrical peripheral draft; no PCB/CAD edits",
   "items": [
     {
@@ -100,9 +100,9 @@
     },
     {
       "id": "mcu",
-      "role": "按键/PWM/FG/电压监控",
+      "role": "长按电源、FG、电压和状态监控",
       "name": "STM32C011F4U6TR",
-      "description": "16KB Flash、6KB RAM、48MHz、2–3.6V；不能沿用供应商标题32KB。",
+      "description": "保留STM32C011F4U6TR；取消PA6外部PWM输出，PA6未连接并设为模拟无上下拉。按键、FG输入、电压采样、运行请求及SWD接口不变。",
       "designators": [
         "U3"
       ],
@@ -129,7 +129,7 @@
       },
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
-      "selection_reason": "Density adjustment requested2026-09-23: same STM32C011F4 core16KB/6KB and GPIO functions; UFQFPN20 3x3 package instead of TSSOP20. DS13866rev3 p28,p88-89 visually reviewed. Renumber pins by signal, do not copyTSSOPnumbers. Extended exactsameMCUfunction; no Basic exact variant.",
+      "selection_reason": "保留既有3×3mm UFQFPN20精确型号和已核对管脚；长按单键、FG丢失停机、电池采样及故障后新按键重启仍需控制。取消调速无需新换IC，避免引入按键控制/转速看门狗替代链。",
       "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
       "part_identity": "c475fef690738f86",
       "evidence": {
@@ -145,7 +145,12 @@
         "U3": "pup_control"
       },
       "footprint": "jlcpcb:C5456188",
-      "source_url": "https://item.szlcsc.com/6367603.html"
+      "source_url": "https://item.szlcsc.com/6367603.html",
+      "single_speed_review": {
+        "status": "architecture_resolved_exact_quantity_updated",
+        "removed_refs": [],
+        "decision": "MCU retained; external PWM stage removed; no supplier substitution"
+      }
     },
     {
       "id": "logic_ldo",
@@ -416,15 +421,14 @@
     },
     {
       "id": "signal_npn",
-      "role": "PWM开集电极及USB检测",
+      "role": "USB检测与充电许可NPN",
       "name": "MMBT3904(RANGE:100-300)",
-      "description": "PWM open collector, raw USB detect, and CE pull-down temperature permit.",
+      "description": "Q2用于原始VBUS存在检测，Q3用于CE下拉；外部风机PWM晶体管Q1已删除。",
       "designators": [
-        "Q1",
         "Q2",
         "Q3"
       ],
-      "quantity": 3,
+      "quantity": 2,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "CJ",
       "part_number": "C20526",
@@ -447,7 +451,7 @@
       },
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
-      "selection_reason": "CJ确切料号。Q1用于风机PWM开集电极转换，Q2用于原始VBUS存在检测；不是电机功率开关。",
+      "selection_reason": "保留CJ精确料号用于Q2/Q3既有逻辑；不承担电机功率开关，全速蓝线单独绝缘不接。",
       "supply_risk": "Basic候选；仍需PCB封装与旋转核验。",
       "part_identity": "d6af9619cfadd7c8",
       "evidence": {
@@ -459,6 +463,13 @@
         "Q1": "pup_control",
         "Q2": "pup_control",
         "Q3": "pup_control"
+      },
+      "single_speed_review": {
+        "status": "architecture_resolved_exact_quantity_updated",
+        "removed_refs": [
+          "Q1"
+        ],
+        "decision": "MCU retained; external PWM stage removed; no supplier substitution"
       }
     },
     {
@@ -732,7 +743,6 @@
       "role": "r_10k",
       "name": "0402WGF1002TCE",
       "designators": [
-        "R11",
         "R13",
         "R17",
         "R18",
@@ -747,7 +757,7 @@
         "R31",
         "R38"
       ],
-      "quantity": 14,
+      "quantity": 13,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "UNI-ROYAL(厚声)",
       "part_number": "C25744",
@@ -770,7 +780,7 @@
       },
       "selection_status": "selected_for_electrical_draft_not_release",
       "required_user_evidence": [],
-      "selection_reason": "User requested density resolution on2026-09-23; same nominal value/tolerance in0402. Exact supplier lookup. Resistors at5.5V dissipate<=3.025mW vs62.5mW rating;16V X7R bypass capacitors used on<=5.5V rails. No topology change; board validation required.",
+      "selection_reason": "User requested density resolution on2026-09-23; same nominal value/tolerance in0402. Exact supplier lookup. Resistors at5.5V dissipate<=3.025mW vs62.5mW rating;16V X7R bypass capacitors used on<=5.5V rails. No topology change; board validation required. 全速单档移除R11，保留其余13颗原用途。",
       "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
       "evidence": {
         "supplier_observed_date": "2026-09-23",
@@ -795,7 +805,14 @@
         "R38": "pup_control"
       },
       "description": "10kΩ ±1%,62.5mW,50V,±100ppm/°C",
-      "footprint": "jlcpcb:C25744"
+      "footprint": "jlcpcb:C25744",
+      "single_speed_review": {
+        "status": "architecture_resolved_exact_quantity_updated",
+        "removed_refs": [
+          "R11"
+        ],
+        "decision": "MCU retained; external PWM stage removed; no supplier substitution"
+      }
     },
     {
       "id": "r_15k",
@@ -894,7 +911,6 @@
         "R8",
         "R9",
         "R10",
-        "R12",
         "R14",
         "R15",
         "R16",
@@ -907,7 +923,7 @@
         "R41",
         "R42"
       ],
-      "quantity": 16,
+      "quantity": 15,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "UNI-ROYAL(厚声)",
       "part_number": "C25741",
@@ -930,7 +946,7 @@
       },
       "selection_status": "selected_for_electrical_draft_not_release",
       "required_user_evidence": [],
-      "selection_reason": "User requested density resolution on2026-09-23; same nominal value/tolerance in0402. Exact supplier lookup. Resistors at5.5V dissipate<=3.025mW vs62.5mW rating;16V X7R bypass capacitors used on<=5.5V rails. No topology change; board validation required.",
+      "selection_reason": "User requested density resolution on2026-09-23; same nominal value/tolerance in0402. Exact supplier lookup. Resistors at5.5V dissipate<=3.025mW vs62.5mW rating;16V X7R bypass capacitors used on<=5.5V rails. No topology change; board validation required. Q1删除后其基极下拉R12同时移除，保留其余15颗原用途。",
       "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
       "evidence": {
         "supplier_observed_date": "2026-09-23",
@@ -1648,7 +1664,7 @@
       "id": "fan_interface_validation",
       "owner": "electrical_design",
       "design_critical": false,
-      "description": "Q1 PWM上升/下降沿<500ns及实际风机启动峰值未验证；电感已选，不再列作缺料。",
+      "description": "全速蓝线独立绝缘不接，外部PWM边沿要求不再适用；仍需最低电池电压下的启动峰值、5V建立、FG启动/堵转及断电停机测试。",
       "status": "acceptance_pending_not_bom_identity_blocker",
       "target_stage": "prototype_acceptance",
       "blocks_pcb_authoring": false
@@ -1668,8 +1684,8 @@
     "核心IC多数Extended；不得把库存、商品参数或catalog库别当作装配验证。",
     "无已核验的直接替代充电/升压/MCU；替换必须重算外围与接口。"
   ],
-  "report": "product/electrical-peripheral-design.md",
-  "selection_review_status": "regular_draft_not_independently_reviewed",
+  "report": "design/pup_control/single-speed-circuit-review-2026-11-08.md",
+  "selection_review_status": "exact_existing_identities_retained_fullspeed_quantities_synchronized",
   "peripheral_report": "product/electrical-peripheral-design.md",
   "protection_followup": "product/electrical-protection-followup.json",
   "architecture_research": {
@@ -1772,5 +1788,5 @@
       }
     }
   ],
-  "readiness_scope": "component choices and two-board architecture;not fabrication,fit,or100mA/20uA performance acceptance"
+  "readiness_scope": "本版元件身份、数量与机械接口已确定，可编译和重新布局；不代表布线、保护性能、量产或制板通过。"
 }

@@ -1,0 +1,84 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:16:55.011Z",
+  "lcsc_code": "C5456188",
+  "manufacturer": "ST(意法半导体)",
+  "manufacturer_part_number": "STM32C011F4U6TR",
+  "description": "2个通用同步/异步收发器(USART)、定时器、模数转换器(ADC)、通信接口(I/F)、工作电压2-3.6 V",
+  "category": "单片机(MCU/MPU/SOC)",
+  "package": "UFQFPN-20(3x3)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "ADC (Bit)": "12bit",
+    "Number of I/O": "18",
+    "Operating Temperature": "-40°C~+85°C",
+    "Program Memory Type": "FLASH",
+    "Voltage - Supply": "2V~3.6V",
+    "Program Storage Size": "16KB",
+    "CPU Core": "ARM Cortex-M0+",
+    "Core Size": "32 Bit",
+    "CPU Maximum Speed": "48MHz",
+    "Oscillator Type": "Built-in+External"
+  },
+  "lcsc_stock": null,
+  "price_breaks": [
+    {
+      "quantity": 10,
+      "unitPrice": 11.7391,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 10.5395,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 9.2297,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 8.3277,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 7.888,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.9497,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.6331,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.4335,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.2305,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.1396,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.099,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/6367603.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6bc92ad68b4bfc45acfcd0f881fd7124.pdf?productCode=C5456188",
+  "datasheet_file": null
+}

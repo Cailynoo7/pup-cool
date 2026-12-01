@@ -1,0 +1,83 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:18:01.592Z",
+  "lcsc_code": "C2760466",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TLV7042DGKR",
+  "description": "小尺寸、毫微功耗、低电压比较器",
+  "category": "比较器",
+  "package": "VSSOP-8",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Number of Channels": "2",
+    "Input Offset Current(Ios)": "1pA",
+    "Operating Temperature": "-40°C~+125°C",
+    "Ib - Input Bias Current": "2pA",
+    "Output Type": "Open-drain",
+    "Propagation Delay(tpd)": "3us",
+    "Common Mode Rejection Ratio(CMRR)": "73dB",
+    "Input Hysteresis Voltage (Vhys)": "10mV",
+    "Quiescent Current(Iq)": "315nA",
+    "Vos - Input Offset Voltage": "100uV",
+    "Maximum Power Supply Range (Vdd-Vss)": "7V",
+    "Rail to Rail": "Rail-to-rail input",
+    "Single Supply": "1.6V~6.5V",
+    "Response Time (tr)": "4.5ns"
+  },
+  "lcsc_stock": 392,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 10.88,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 9.3,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 8.31,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 7.29,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.7976,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.5366,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.373,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.2045,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.1285,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.0955,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/2881340.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/fd7b92be3fa88cc991f575a7824e1dfb.pdf?productCode=C2760466",
+  "datasheet_file": null
+}

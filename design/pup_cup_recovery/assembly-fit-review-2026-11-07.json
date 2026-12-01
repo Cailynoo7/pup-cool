@@ -1,0 +1,175 @@
+{
+  "date": "2026-11-07",
+  "scope": "Rebuild reference cup and inspect the existing recovery assembly; no CAD geometry changes and no STEP export requested.",
+  "dog_revision": "26cc44d270cf8b84646b3d817e1e5b9cab74b6870a800bc531c9872f98c96662",
+  "cup_revision": "7680603e71366589f8d9f5df2cd380121e0e67bf6b22a39df729d7b8f82858aa",
+  "reference_cup": {
+    "rebuild": "cad.open succeeded with a current preview",
+    "inner_diameter_mm": 80,
+    "wall_mm": 3.5,
+    "height_mm": 65,
+    "cup_top_z_in_dog_design_frame_mm": 0.001,
+    "shared_scene_translation_x_mm": 130
+  },
+  "internal_assembly": {
+    "method": "cad.inspect analysis collision on all 15 published objects",
+    "pairs": 105,
+    "interferences": 0,
+    "undetermined": 0,
+    "pushrod_switch_resting_gap_mm": 0.14999999999999564,
+    "board_model": "Mechanical reference; a populated PCB assembly is not present."
+  },
+  "cup_fit": {
+    "method": "Read-only cad.inspect eval, using an exact analytic copy of the rebuilt cup source and its 0.001mm scene Z offset. Contact-region checks also use the matching cup cylinder retained by dog_shell. Object placements, rather than the historical pose solver output, define the installed pose.",
+    "analytic_cup_volume_mm3": 81840.72906010285,
+    "shell_cup_overlap_mm3": 0,
+    "shell_cup_minimum_gap_mm": 1.0682282404255453e-14,
+    "hind_feet_gap_mm": [
+      2.0827528960079435e-06,
+      2.0827528962582256e-06
+    ],
+    "full_forepaw_cup_gap_mm": [
+      2.241956175498794e-12,
+      3.031560759414729e-11
+    ],
+    "straight_forearm_inner_rim_gap_mm": [
+      0.7144972339748813,
+      0.71449723397488
+    ],
+    "straight_forearm_any_cup_gap_mm": [
+      0.363388508626044,
+      0.3633885086260422
+    ],
+    "interpretation": "Both hooks contact the rim and both hind feet are numerically tangent to the outer wall. The straight forearms do not touch the inner rim. No claim of all intended surfaces simultaneously carrying load.",
+    "other_published_objects_against_cup_body": {
+      "objects": 14,
+      "overlap_mm3": 0,
+      "minimum_gap_mm": 6.936699801223245,
+      "nearest_object": "battery_pack",
+      "method": "Read-only exact eval against dog_shell.contact_mug (matching cylindrical cup body). Full cup including handle was used for whole-shell overlap; the handle lies clear of internal component positions."
+    }
+  },
+  "not_verified": [
+    "Preload, friction, center of gravity and vibration stability",
+    "Other cup diameters or rim thicknesses",
+    "Populated controller/USB board and cable clearance",
+    "Physical button actuation, overtravel, tolerance and return"
+  ],
+  "step_export_performed": false,
+  "export_note": "Explicitly omitted at the user's request; the remaining export-required report is expected.",
+  "visual_review": {
+    "views_inspected": [
+      "restored cup iso",
+      "recovery full iso/front/right",
+      "recovery internal right/back with outer covers hidden"
+    ],
+    "finding": "Existing exterior and component arrangement retained. The cup relationship is supported by exact contact measurements, not a new combined-scene render.",
+    "dog_observation": ".work/cache/cad-workbench/designs/pup_cup_recovery/observations/26cc44d270cf8b84646b3d817e1e5b9cab74b6870a800bc531c9872f98c96662/look-a9b941b224be6b80b9551680",
+    "cup_observation": ".work/cache/cad-workbench/designs/recovery_reference_mug/observations/7680603e71366589f8d9f5df2cd380121e0e67bf6b22a39df729d7b8f82858aa/look-83f6f4148fc25b61eba0ae2a"
+  },
+  "populated_board_retention_screen": {
+    "method": "Current PCB compiled courtyard/body bounding boxes with rotation, extruded0.4mm off board faces; exact read-only intersection with existing CAD guide solids. Conservative screen, not a released populated model.",
+    "board_check_run": "7f08efb5-4d25-4198-ad59-905e07f1bc34",
+    "cad_revision": "26cc44d270cf8b84646b3d817e1e5b9cab74b6870a800bc531c9872f98c96662",
+    "component_count": 111,
+    "guide_bands_board_mm": {
+      "x_ranges": [
+        [
+          -18,
+          -16.5
+        ],
+        [
+          16.5,
+          18
+        ]
+      ],
+      "y_range": [
+        -7.5,
+        3.5
+      ],
+      "slot_total_clearance_mm": 0.3,
+      "clearance_per_face_mm": 0.15
+    },
+    "intersections": [],
+    "prior_flags_closed_in_screen": [
+      "U14",
+      "Q2",
+      "R29",
+      "C13",
+      "C14",
+      "C24",
+      "C31"
+    ],
+    "fixed_interfaces_preserved": 15,
+    "limitation": "Full actual-height components, harness/connector insertion and powered/vibration assembly still unverified. Exterior and guides unchanged.",
+    "STEP_export_performed": false,
+    "board_source_sha256": {
+      "main.tsx": "99e202202d05209fb95741c15836cb1f098cb3f5ad81948e9149e90f7aa6ac3a",
+      "layout.ts": "6b74a0d36d75fe62bb47645c4ca0c75a2442f84cd0b659fc84360fda0fc219e5",
+      "pcb.config.json": "48642495b0bb8d3603bcd32d4e501f110dba003f5773993483de6b9eda443977"
+    },
+    "diagnostic_height_mm": 0.4,
+    "full_actual_height_fit_verified": false
+  },
+  "earlier_populated_board_retention_screen": {
+    "method": "Read-only exact intersection with dog_shell.pcb_rail_set, using diagnostic0.4mm-high body envelopes rather than a released populated PCB. Envelopes:0603=1.6x0.8mm,0402=1.0x0.5mm. Board frame mapping is recorded in controller README. These screens do not prove full assembly clearance.",
+    "guide_bands_board_mm": {
+      "x_ranges": [
+        [
+          -18,
+          -16.5
+        ],
+        [
+          16.5,
+          18
+        ]
+      ],
+      "y_range": [
+        -7.5,
+        3.5
+      ],
+      "slot_total_clearance_mm": 0.3,
+      "clearance_per_face_mm": 0.15
+    },
+    "before_overlap_mm3": {
+      "R35": 0.06,
+      "R38": 0.0625,
+      "R13": 0.0625,
+      "R39": 0.125,
+      "C1": 0.068925
+    },
+    "source_repair": "Move R35/R36/R33/R38/R13/R39/C1/C11/C28 inward or into free lower rows. Keep exterior, board outline, fixed SW1/J2 and guide geometry unchanged. C1/C11 rotate90deg; C28 moves to reset network lower row. U3 ultimately retains original position.",
+    "after_envelope_overlap_mm3": {
+      "R35": 0,
+      "R36": 0,
+      "R38": 0,
+      "R13": 0,
+      "R39": 0,
+      "C1": 0,
+      "C11": 0,
+      "C28": 0
+    },
+    "placement_preview_run": "f7bb58ec-34e9-44d7-a840-674d98dac1f3",
+    "limitation": "Complete populated PCB and actual harness/connector insertion path remain unverified.",
+    "additional_existing_envelope_flags": {
+      "method": "Whole-board PCB copper/body bounds screen intersects end-guide bands; conservative assembly flags, not a released component STEP collision. Exact 0.4mm body-envelope checks additionally requested for R29,C13,C14,C24,C31.",
+      "refs": [
+        "U14",
+        "Q2",
+        "R29",
+        "C13",
+        "C14",
+        "C24",
+        "C31"
+      ],
+      "status": "Requires functional-block re-layout or actual vendor-body clearance review before populated fit can pass. Fixed exterior/guide geometry has not been edited.",
+      "exact_diagnostic_envelope_overlap_mm3": {
+        "R29": 0.125,
+        "C13": 0.04354125,
+        "C14": 0.125,
+        "C24": 0.25558,
+        "C31": 0.03987
+      }
+    }
+  }
+}

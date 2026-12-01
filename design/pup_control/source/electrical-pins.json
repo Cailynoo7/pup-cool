@@ -1,0 +1,1460 @@
+{
+  "U1": {
+    "manufacturerPartNumber": "BQ24074RGTR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C54313"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "TS",
+        "pin1"
+      ],
+      "pin2": [
+        "BAT_1",
+        "pin2"
+      ],
+      "pin3": [
+        "BAT_2",
+        "pin3"
+      ],
+      "pin4": [
+        "CE_N",
+        "pin4"
+      ],
+      "pin5": [
+        "EN2",
+        "pin5"
+      ],
+      "pin6": [
+        "EN1",
+        "pin6"
+      ],
+      "pin7": [
+        "PGOOD_N",
+        "pin7"
+      ],
+      "pin8": [
+        "VSS",
+        "pin8"
+      ],
+      "pin9": [
+        "CHG_N",
+        "pin9"
+      ],
+      "pin10": [
+        "OUT_1",
+        "pin10"
+      ],
+      "pin11": [
+        "OUT_2",
+        "pin11"
+      ],
+      "pin12": [
+        "ILIM",
+        "pin12"
+      ],
+      "pin13": [
+        "IN",
+        "pin13"
+      ],
+      "pin14": [
+        "TMR",
+        "pin14"
+      ],
+      "pin15": [
+        "ITERM",
+        "pin15"
+      ],
+      "pin16": [
+        "ISET",
+        "pin16"
+      ],
+      "pin17": [
+        "THERMAL_GND",
+        "pin17"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "pin4": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin6": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin7": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUseOpenDrain": true,
+        "isUsingOpenDrain": true,
+        "needsExternalPullup": true
+      },
+      "pin8": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin9": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUseOpenDrain": true,
+        "isUsingOpenDrain": true,
+        "needsExternalPullup": true
+      },
+      "pin10": {
+        "mustBeConnected": true,
+        "providesPower": true
+      },
+      "pin11": {
+        "isPassive": true,
+        "mustBeConnected": true
+      },
+      "pin12": {
+        "mustBeConnected": true,
+        "isPassive": true
+      },
+      "pin13": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      },
+      "pin14": {
+        "mustBeConnected": true,
+        "isPassive": true
+      },
+      "pin15": {
+        "mustBeConnected": true,
+        "isPassive": true
+      },
+      "pin16": {
+        "mustBeConnected": true,
+        "isPassive": true
+      },
+      "pin17": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      }
+    },
+    "internallyConnectedPins": [
+      [
+        "pin2",
+        "pin3"
+      ],
+      [
+        "pin10",
+        "pin11"
+      ]
+    ]
+  },
+  "U2": {
+    "manufacturerPartNumber": "TPS61023DRLR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C919459"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "FB",
+        "pin1"
+      ],
+      "pin2": [
+        "EN",
+        "pin2"
+      ],
+      "pin3": [
+        "VIN",
+        "pin3"
+      ],
+      "pin4": [
+        "GND",
+        "pin4"
+      ],
+      "pin5": [
+        "SW",
+        "pin5"
+      ],
+      "pin6": [
+        "VOUT",
+        "pin6"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      },
+      "pin4": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "providesPower": true
+      },
+      "pin6": {
+        "mustBeConnected": true,
+        "providesPower": true
+      }
+    }
+  },
+  "U3": {
+    "manufacturerPartNumber": "STM32C011F4U6TR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C5456188"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "PC15_NC",
+        "pin1"
+      ],
+      "pin2": [
+        "VDD_VDDA",
+        "pin2"
+      ],
+      "pin3": [
+        "VSS_VSSA",
+        "pin3"
+      ],
+      "pin4": [
+        "PF2_NRST",
+        "pin4"
+      ],
+      "pin5": [
+        "PA0_BUTTON",
+        "pin5"
+      ],
+      "pin6": [
+        "PA1_ADC",
+        "pin6"
+      ],
+      "pin7": [
+        "PA2_SENSE_EN",
+        "pin7"
+      ],
+      "pin8": [
+        "PA3_RUN_ALLOW",
+        "pin8"
+      ],
+      "pin9": [
+        "PA4_CLK",
+        "pin9"
+      ],
+      "pin10": [
+        "PA5_USB_ABSENT",
+        "pin10"
+      ],
+      "pin11": [
+        "PA6_NC",
+        "pin11"
+      ],
+      "pin12": [
+        "PA7_FG",
+        "pin12"
+      ],
+      "pin13": [
+        "PA8_BOOST_FAULT_N",
+        "pin13"
+      ],
+      "pin14": [
+        "PA11_PGOOD_N",
+        "pin14"
+      ],
+      "pin15": [
+        "PA12_CHG_N",
+        "pin15"
+      ],
+      "pin16": [
+        "PA13_SWDIO",
+        "pin16"
+      ],
+      "pin17": [
+        "PA14_SWCLK_BOOT0",
+        "pin17"
+      ],
+      "pin18": [
+        "PB6_NC",
+        "pin18"
+      ],
+      "pin19": [
+        "PB7_NC",
+        "pin19"
+      ],
+      "pin20": [
+        "PC14_NC",
+        "pin20"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "doNotConnect": true,
+        "mustBeConnected": false
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin4": {
+        "mustBeConnected": true,
+        "isBidirectional": true
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin6": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin7": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUsePushPull": true,
+        "isUsingPushPull": true
+      },
+      "pin8": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUsePushPull": true,
+        "isUsingPushPull": true
+      },
+      "pin9": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUsePushPull": true,
+        "isUsingPushPull": true
+      },
+      "pin10": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin11": {
+        "doNotConnect": true,
+        "mustBeConnected": false
+      },
+      "pin12": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin13": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin14": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin15": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin16": {
+        "mustBeConnected": true,
+        "isBidirectional": true
+      },
+      "pin17": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin18": {
+        "doNotConnect": true,
+        "mustBeConnected": false
+      },
+      "pin19": {
+        "doNotConnect": true,
+        "mustBeConnected": false
+      },
+      "pin20": {
+        "doNotConnect": true,
+        "mustBeConnected": false
+      }
+    }
+  },
+  "U4": {
+    "manufacturerPartNumber": "TPS7A0228PDBVR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C5220176"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "IN",
+        "pin1"
+      ],
+      "pin2": [
+        "GND",
+        "pin2"
+      ],
+      "pin3": [
+        "EN",
+        "pin3"
+      ],
+      "pin4": [
+        "NC",
+        "pin4"
+      ],
+      "pin5": [
+        "OUT",
+        "pin5"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin4": {
+        "doNotConnect": true,
+        "mustBeConnected": false
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "providesPower": true
+      }
+    }
+  },
+  "U12": {
+    "manufacturerPartNumber": "TPS7A0228PDBVR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C5220176"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "IN",
+        "pin1"
+      ],
+      "pin2": [
+        "GND",
+        "pin2"
+      ],
+      "pin3": [
+        "EN",
+        "pin3"
+      ],
+      "pin4": [
+        "NC",
+        "pin4"
+      ],
+      "pin5": [
+        "OUT",
+        "pin5"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin4": {
+        "doNotConnect": true,
+        "mustBeConnected": false
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "providesPower": true
+      }
+    }
+  },
+  "U5": {
+    "manufacturerPartNumber": "TPS3839G33DBZR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C485802"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "GND",
+        "pin1"
+      ],
+      "pin2": [
+        "RESET_N",
+        "pin2"
+      ],
+      "pin3": [
+        "VDD",
+        "pin3"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUsePushPull": true,
+        "isUsingPushPull": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      }
+    }
+  },
+  "U13": {
+    "manufacturerPartNumber": "TPS3839G25DBZR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C702201"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "GND",
+        "pin1"
+      ],
+      "pin2": [
+        "RESET_N",
+        "pin2"
+      ],
+      "pin3": [
+        "VDD",
+        "pin3"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUsePushPull": true,
+        "isUsingPushPull": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      }
+    }
+  },
+  "U6": {
+    "manufacturerPartNumber": "SN74LVC1G11DCKR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C529281"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "A",
+        "pin1"
+      ],
+      "pin2": [
+        "GND",
+        "pin2"
+      ],
+      "pin3": [
+        "B",
+        "pin3"
+      ],
+      "pin4": [
+        "Y",
+        "pin4"
+      ],
+      "pin5": [
+        "VCC",
+        "pin5"
+      ],
+      "pin6": [
+        "C",
+        "pin6"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin4": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUsePushPull": true,
+        "isUsingPushPull": true
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      },
+      "pin6": {
+        "mustBeConnected": true,
+        "isInput": true
+      }
+    }
+  },
+  "U16": {
+    "manufacturerPartNumber": "SN74LVC1G11DCKR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C529281"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "A",
+        "pin1"
+      ],
+      "pin2": [
+        "GND",
+        "pin2"
+      ],
+      "pin3": [
+        "B",
+        "pin3"
+      ],
+      "pin4": [
+        "Y",
+        "pin4"
+      ],
+      "pin5": [
+        "VCC",
+        "pin5"
+      ],
+      "pin6": [
+        "C",
+        "pin6"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin4": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUsePushPull": true,
+        "isUsingPushPull": true
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      },
+      "pin6": {
+        "mustBeConnected": true,
+        "isInput": true
+      }
+    }
+  },
+  "U7": {
+    "manufacturerPartNumber": "SN74LVC1G74DCTR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C840104"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "CLK",
+        "pin1"
+      ],
+      "pin2": [
+        "D",
+        "pin2"
+      ],
+      "pin3": [
+        "Q_N_UNUSED",
+        "pin3"
+      ],
+      "pin4": [
+        "GND",
+        "pin4"
+      ],
+      "pin5": [
+        "Q",
+        "pin5"
+      ],
+      "pin6": [
+        "CLR_N",
+        "pin6"
+      ],
+      "pin7": [
+        "PRE_N",
+        "pin7"
+      ],
+      "pin8": [
+        "VCC",
+        "pin8"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin3": {
+        "doNotConnect": true,
+        "mustBeConnected": false,
+        "isOutput": true
+      },
+      "pin4": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUsePushPull": true,
+        "isUsingPushPull": true
+      },
+      "pin6": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin7": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin8": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      }
+    }
+  },
+  "U8": {
+    "manufacturerPartNumber": "TPS22919DCKR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C2149796"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "VIN",
+        "pin1"
+      ],
+      "pin2": [
+        "GND",
+        "pin2"
+      ],
+      "pin3": [
+        "ON",
+        "pin3"
+      ],
+      "pin4": [
+        "NC",
+        "pin4"
+      ],
+      "pin5": [
+        "VOUT_1",
+        "pin5"
+      ],
+      "pin6": [
+        "VOUT_2",
+        "pin6"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin4": {
+        "doNotConnect": true,
+        "mustBeConnected": false
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "providesPower": true
+      },
+      "pin6": {
+        "isPassive": true,
+        "mustBeConnected": true
+      }
+    },
+    "internallyConnectedPins": [
+      [
+        "pin5",
+        "pin6"
+      ]
+    ]
+  },
+  "U9": {
+    "manufacturerPartNumber": "TPS22919DCKR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C2149796"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "VIN",
+        "pin1"
+      ],
+      "pin2": [
+        "GND",
+        "pin2"
+      ],
+      "pin3": [
+        "ON",
+        "pin3"
+      ],
+      "pin4": [
+        "NC",
+        "pin4"
+      ],
+      "pin5": [
+        "VOUT_1",
+        "pin5"
+      ],
+      "pin6": [
+        "VOUT_2",
+        "pin6"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin4": {
+        "doNotConnect": true,
+        "mustBeConnected": false
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "providesPower": true
+      },
+      "pin6": {
+        "isPassive": true,
+        "mustBeConnected": true
+      }
+    },
+    "internallyConnectedPins": [
+      [
+        "pin5",
+        "pin6"
+      ]
+    ]
+  },
+  "U10": {
+    "manufacturerPartNumber": "TLV7042DGKR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C2760466"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "OUT_A",
+        "pin1"
+      ],
+      "pin2": [
+        "IN_A_N",
+        "pin2"
+      ],
+      "pin3": [
+        "IN_A_P",
+        "pin3"
+      ],
+      "pin4": [
+        "VEE",
+        "pin4"
+      ],
+      "pin5": [
+        "IN_B_P",
+        "pin5"
+      ],
+      "pin6": [
+        "IN_B_N",
+        "pin6"
+      ],
+      "pin7": [
+        "OUT_B",
+        "pin7"
+      ],
+      "pin8": [
+        "VCC",
+        "pin8"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUseOpenDrain": true,
+        "isUsingOpenDrain": true,
+        "needsExternalPullup": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin4": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin6": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin7": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUseOpenDrain": true,
+        "isUsingOpenDrain": true,
+        "needsExternalPullup": true
+      },
+      "pin8": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      }
+    }
+  },
+  "U11": {
+    "manufacturerPartNumber": "TPS2553DBVR-1",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C111738"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "IN",
+        "pin1"
+      ],
+      "pin2": [
+        "GND",
+        "pin2"
+      ],
+      "pin3": [
+        "EN",
+        "pin3"
+      ],
+      "pin4": [
+        "FAULT_N",
+        "pin4"
+      ],
+      "pin5": [
+        "ILIM",
+        "pin5"
+      ],
+      "pin6": [
+        "OUT",
+        "pin6"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin4": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUseOpenDrain": true,
+        "isUsingOpenDrain": true,
+        "needsExternalPullup": true
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "isPassive": true
+      },
+      "pin6": {
+        "mustBeConnected": true,
+        "providesPower": true
+      }
+    }
+  },
+  "U14": {
+    "manufacturerPartNumber": "TPS22950YBHR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C3230039"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "A1",
+        "pin1"
+      ],
+      "pin2": [
+        "A2",
+        "pin2"
+      ],
+      "pin3": [
+        "B1",
+        "pin3"
+      ],
+      "pin4": [
+        "B2",
+        "pin4"
+      ],
+      "pin5": [
+        "C1",
+        "pin5"
+      ],
+      "pin6": [
+        "C2",
+        "pin6"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUseOpenDrain": true,
+        "isUsingOpenDrain": true,
+        "needsExternalPullup": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      },
+      "pin4": {
+        "mustBeConnected": true,
+        "providesPower": true
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin6": {
+        "mustBeConnected": true,
+        "isPassive": true
+      }
+    }
+  },
+  "U15": {
+    "manufacturerPartNumber": "TMUX1511PWR",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C2866750"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "SEL1",
+        "pin1"
+      ],
+      "pin2": [
+        "S1",
+        "pin2"
+      ],
+      "pin3": [
+        "D1",
+        "pin3"
+      ],
+      "pin4": [
+        "SEL2",
+        "pin4"
+      ],
+      "pin5": [
+        "S2",
+        "pin5"
+      ],
+      "pin6": [
+        "D2",
+        "pin6"
+      ],
+      "pin7": [
+        "GND",
+        "pin7"
+      ],
+      "pin8": [
+        "D3",
+        "pin8"
+      ],
+      "pin9": [
+        "S3",
+        "pin9"
+      ],
+      "pin10": [
+        "SEL3",
+        "pin10"
+      ],
+      "pin11": [
+        "D4",
+        "pin11"
+      ],
+      "pin12": [
+        "S4",
+        "pin12"
+      ],
+      "pin13": [
+        "SEL4",
+        "pin13"
+      ],
+      "pin14": [
+        "VDD",
+        "pin14"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "pin4": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin5": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "pin6": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "pin7": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin8": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "pin9": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "pin10": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin11": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "pin12": {
+        "mustBeConnected": true,
+        "isBidirectional": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "pin13": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin14": {
+        "mustBeConnected": true,
+        "requiresPower": true,
+        "shouldHaveDecouplingCapacitor": true
+      }
+    }
+  },
+  "Q2": {
+    "manufacturerPartNumber": "MMBT3904(RANGE:100-300)",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C20526"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "B",
+        "pin1"
+      ],
+      "pin2": [
+        "E",
+        "pin2"
+      ],
+      "pin3": [
+        "C",
+        "pin3"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUseOpenCollector": true,
+        "isUsingOpenCollector": true,
+        "needsExternalPullup": true
+      }
+    }
+  },
+  "Q3": {
+    "manufacturerPartNumber": "MMBT3904(RANGE:100-300)",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C20526"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "B",
+        "pin1"
+      ],
+      "pin2": [
+        "E",
+        "pin2"
+      ],
+      "pin3": [
+        "C",
+        "pin3"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "isInput": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "requiresGround": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "isOutput": true,
+        "canUseOpenCollector": true,
+        "isUsingOpenCollector": true,
+        "needsExternalPullup": true
+      }
+    }
+  },
+  "SW1": {
+    "manufacturerPartNumber": "EVQP7A01P",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C79167"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "A_1",
+        "pin1"
+      ],
+      "pin2": [
+        "B_1",
+        "pin2"
+      ],
+      "pin3": [
+        "A_2",
+        "pin3"
+      ],
+      "pin4": [
+        "B_2",
+        "pin4"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "isPassive": true
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "isPassive": true
+      },
+      "pin3": {
+        "mustBeConnected": true,
+        "isPassive": true
+      },
+      "pin4": {
+        "mustBeConnected": true,
+        "isPassive": true
+      }
+    }
+  },
+  "J2": {
+    "manufacturerPartNumber": "S2B-PH-SM4-TB(LF)(SN)",
+    "supplierPartNumbers": {
+      "jlcpcb": [
+        "C295747"
+      ]
+    },
+    "pinLabels": {
+      "pin1": [
+        "BAT",
+        "pin1"
+      ],
+      "pin2": [
+        "GND",
+        "pin2"
+      ],
+      "pin3": [
+        "ANCHOR_1",
+        "pin3"
+      ],
+      "pin4": [
+        "ANCHOR_2",
+        "pin4"
+      ]
+    },
+    "pinAttributes": {
+      "pin1": {
+        "mustBeConnected": true,
+        "providesPower": true,
+        "isPassive": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "pin2": {
+        "mustBeConnected": true,
+        "providesGround": true,
+        "isPassive": true,
+        "canUsePushPull": false,
+        "isUsingPushPull": false
+      },
+      "pin3": {
+        "doNotConnect": true,
+        "mustBeConnected": false
+      },
+      "pin4": {
+        "doNotConnect": true,
+        "mustBeConnected": false
+      }
+    }
+  }
+}

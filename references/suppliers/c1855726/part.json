@@ -1,0 +1,69 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:17:46.595Z",
+  "lcsc_code": "C1855726",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPD2E2U06DCKR",
+  "description": "12.4VC Clamp 5.5A@8/20us Ipp TVS DIODE SC-70-3",
+  "category": "静电和浪涌保护(TVS/ESD)",
+  "package": "SC-70-3",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Clamping Voltage": "12.4V",
+    "Operating Temperature": "-40°C~+125°C",
+    "Peak Pulse Current (Ipp)": "5.5A@8/20us",
+    "Peak Pulse Power Dissipation (Ppp)": "75W@8/20us",
+    "Number of Channels": "2",
+    "Voltage - Breakdown": "6.5V",
+    "type": "TVS",
+    "Reverse Leakage Current (Ir)": "10nA",
+    "Polarity": "Bidirectional",
+    "Reverse Stand-Off Voltage (Vrwm)": "5.5V"
+  },
+  "lcsc_stock": null,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 0.7642,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.7507,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.7416,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.7326,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.1262,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.124,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.1225,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.121,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/1946539.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/91df222c66cac1493b2ab5a5aa737745.pdf?productCode=C1855726",
+  "datasheet_file": null
+}

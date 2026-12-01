@@ -1,0 +1,537 @@
+{
+  "date": "2026-11-07",
+  "scope": "Routing and ground repair of the existing controller while preserving exterior, board outline, fixed electromechanical/service interfaces, part identities and electrical topology. No PCB release or CAD STEP export requested.",
+  "observations": [
+    {
+      "run_id": "2796f000-d886-484b-a202-460a71f9e319",
+      "kind": "new-runtime baseline after placement-gate repairs",
+      "router_unrouted": 94,
+      "normalized_missing_connections": 85,
+      "fragmented_pours": 2,
+      "undeclared_via_in_smd_pad": 3,
+      "other_drc_errors": 0
+    },
+    {
+      "run_id": "061d0e94-1247-4e1f-ab9a-0cb7c15c63dc",
+      "kind": "power areas plus7 diagnosed GND bridges,all50 non-ground nets rerouted",
+      "router_unrouted": 88,
+      "normalized_missing_connections": 92,
+      "fragmented_pours": 1,
+      "undeclared_via_in_smd_pad": 0,
+      "other_drc_errors": 0
+    },
+    {
+      "run_id": "bac765d0-d37d-4c68-83a3-eedc2a72683a",
+      "kind": "BAT/USB fanout corrections and local functional placement repair",
+      "router_unrouted": 82,
+      "normalized_missing_connections": 91,
+      "fragmented_pours": 2,
+      "undeclared_via_in_smd_pad": 0,
+      "other_drc_errors": 1,
+      "other_error": "W_USB_G starved thermal"
+    },
+    {
+      "run_id": "7376c90f-1177-4f7c-8eb7-dc958b21cdfb",
+      "kind": "resistor grouping repair and unsupported return-plane intent trial",
+      "router_unrouted": 72,
+      "normalized_missing_connections": 87,
+      "fragmented_pours": 2,
+      "undeclared_via_in_smd_pad": 2,
+      "other_drc_errors": 1,
+      "other_error": "W_USB_G starved thermal",
+      "unsupported_intent": "In1 still carries26 non-ground track segments; source-only unbroken/useThermalReliefs props removed."
+    },
+    {
+      "run_id": "7b325105-0302-4ea4-a194-aae80e30ed4a",
+      "kind": "0.5/0.3mm density-driven signal vias,0.6/0.3mm targeted USB ground bridges",
+      "router_unrouted": 75,
+      "normalized_missing_connections": 87,
+      "fragmented_pours": 2,
+      "undeclared_via_in_smd_pad": 3,
+      "other_drc_errors": 0,
+      "power_actual_widths_mm": {
+        "AON_2V8": 0.5,
+        "BAT": 0.5,
+        "BOOST_IN": 0.5,
+        "BOOST_OUT": 0.5,
+        "RAW_VBUS": 0.5,
+        "SYS": 0.5,
+        "USB_LIMITED": 0.5,
+        "BAT_MON": 0.3,
+        "RUN_2V8": 0.3,
+        "TEMP_2V8": 0.3
+      },
+      "rescue_via_root_cause": "The two offending via positions both belong to GND; alternate clear positions exist inside the same filled GND components on both faces and In1. Add source-owned ground bridges rather than permit via-in-pad."
+    },
+    {
+      "run_id": "8582d3b1-360b-46a3-a04f-aa925548f022",
+      "kind": "targeted GND replacements with completed-net cache reuse",
+      "normalized_missing_connections": 79,
+      "fragmented_pours": 3,
+      "undeclared_via_in_smd_pad": 2,
+      "other_drc_errors": 4,
+      "defects_to_repair": [
+        "SW1_C27 bridge at y5.50 is too close to the board notch; move to y5.25",
+        "USB_FLT_N autowidth0.1848mm violates0.20mm floor; add local fanout without lowering the floor"
+      ],
+      "note": "Failed trial, not a passing Build; next source corrects these defects before six-layer validation."
+    },
+    {
+      "run_id": "7a770d15-b6dc-4c33-86d3-603311b90707",
+      "kind": "six-layer validation with USB_FLT_N fanout and corrected notch via",
+      "router_unrouted": 65,
+      "normalized_missing_connections": 77,
+      "fragmented_pours": 2,
+      "undeclared_via_in_smd_pad": 1,
+      "other_drc_errors": 0,
+      "remaining_via_component": "C16",
+      "visual_review": "Top,bottom,schematic and all four inner layers inspected. Added inner layers still sparse; dense-pad fanout rather than long-route space is the next hypothesis."
+    },
+    {
+      "run_id": "17680f4d-8bf5-4528-8815-a4d1c86ad41c",
+      "kind": "0.25mm CPU IO trial and C16 GND bridge",
+      "router_unrouted": 81,
+      "normalized_missing_connections": 81,
+      "fragmented_pours": 2,
+      "undeclared_via_in_smd_pad": 2,
+      "other_drc_errors": 0,
+      "note": "Did not improve total connectivity; source widths remain ordinary CPU-IO defaults, not proof of a passing layout. GND auto-rescue moved to R9/J2. SW/BOOST_IN still require direct power-stage connections."
+    },
+    {
+      "run_id": "d439ecfd-de2c-4da1-84d3-29c4561d126a",
+      "kind": "SW direct copper strap and BOOST_IN supply areas",
+      "router_unrouted": 62,
+      "normalized_missing_connections": 87,
+      "fragmented_pours": 3,
+      "undeclared_via_in_smd_pad": 1,
+      "remaining_via_component": "C28",
+      "other_drc_errors": 2,
+      "other_errors": "Two intersecting same-net zones of equal priority. Source now replaces the three BOOST_IN zones with their geometric union.",
+      "copper_root_cause": "The initially continuous SW/input areas are split by routed FB, BOOST_OUT, RUN_Q, USB_LIMITED or BOOST_ILIM traces during final zone refill. No passing connectivity claim."
+    },
+    {
+      "run_id": "c6034d0b-5e2d-4173-8433-d9f4b22f0ecf",
+      "kind": "feedback/enable placement repair and merged BOOST_IN area",
+      "router_unrouted": 64,
+      "normalized_missing_connections": 79,
+      "fragmented_pours": 3,
+      "undeclared_via_in_smd_pad": 1,
+      "remaining_via_component": "C21",
+      "other_drc_errors": 0
+    },
+    {
+      "run_id": "d293c7f0-f3c6-4fce-8d80-2005cab7344d",
+      "kind": "end-guide component avoidance repair and rerouted affected networks",
+      "router_unrouted": 82,
+      "other_drc_errors": 0,
+      "normalized_missing_connections": 74,
+      "fragmented_pours": 3,
+      "undeclared_via_in_smd_pad": 0
+    },
+    {
+      "run_id": "56a83085-0e04-46c7-95b5-03a12db108c4",
+      "kind": "additional In4 GND return pour, unchanged-net copper reuse",
+      "execution": "completed",
+      "validation": "failed",
+      "router_unrouted": 75,
+      "other_drc_errors": 0,
+      "normalized_missing_connections": 74,
+      "fragmented_pours": 3,
+      "undeclared_via_in_smd_pad": 1,
+      "remaining_via_component": "C31",
+      "conclusion": "Still blocked:74 missing connections and3 fragmented ground pours, same as the previous layout check. Extra return copper did not resolve connectivity and automatic rescue again created a via in C31. Do not fabricate; no release generated."
+    }
+  ],
+  "source_changes": {
+    "placement": "Small U7/U10 shifts resolve new courtyard findings; L1/C23 rotations shorten boost paths; feedback, driver, protection and pullup resistors moved toward their active pins. R35/R36 moved together to the service face near U14. Fixed SW1/J2 and all wire/service pad poses unchanged.",
+    "copper": "12 local supply/signal copper areas (three overlapping BOOST_IN areas combined) and12 GND stitching vias. The final fill must be checked: other-net routing can clip these areas.",
+    "via_geometry_review": "design/pup_control/manufacturing-geometry-review-2026-11-07.json",
+    "SW1_body_permission": "allowOffBoard applies only to the side actuator intentionally overhanging the existing notch; supplier lands and copper-edge rule remain unchanged.",
+    "logic_widths": {
+      "nets": [
+        "ADC_BAT",
+        "BUTTON",
+        "MCU_PWM",
+        "NRST",
+        "SWDIO",
+        "SWCLK",
+        "CLK",
+        "CHG_N",
+        "PGOOD_N",
+        "BOOST_FAULT_N",
+        "FG",
+        "MCU_RUN_ALLOW",
+        "SENSE_EN",
+        "USB_ABSENT",
+        "BASE_PERMIT",
+        "RUN_CLEAR_N",
+        "RUN_Q",
+        "TEMP_OK",
+        "TEMP_RESET_N",
+        "CE"
+      ],
+      "nominal_mm": 0.25,
+      "minimum_mm": 0.25,
+      "source": "default",
+      "rationale": "Documented CPU-I/O width; preserve power widths and manufacturing floor. ADC_BAT classified sensitive_analog."
+    },
+    "boost_iteration": "R6/R7 feedback divider moved above SW, R8 enable resistor moved to service face; R5/R43 move to vacated top slots; R28 driver moves to oldR43 service slot. R32 moves next to U11 pin5 and C9 moves closer to U11 input. All component identities, pin bindings and fixed interfaces retained.",
+    "retention_repair": {
+      "source": "research",
+      "evidence": "Exact restored-shell pcb_rail_set, revision26cc44d, 0.4mm diagnostic body envelopes",
+      "refs": [
+        "R35",
+        "R36",
+        "R33",
+        "R38",
+        "R13",
+        "R39",
+        "C1",
+        "C11",
+        "C28"
+      ],
+      "change": "Move parts out of end-guide bands; C1/C11 rotate90deg near the MCU east-side supply pads; C28/reset pullup move into the lower row. U3 and J2 remain at their original poses.",
+      "ground_bridge_move": "GND via(-10.5,-7) moves to(-9.9,-7) to retain clearance after R36 moves inward.",
+      "preview_run": "f7bb58ec-34e9-44d7-a840-674d98dac1f3",
+      "preview_errors": 0,
+      "diagnostic_envelope_overlap_mm3": 0,
+      "full_populated_assembly_verified": false
+    },
+    "return_plane_trial": {
+      "source": "default",
+      "ground_layers": [
+        "top",
+        "inner1",
+        "inner4",
+        "bottom"
+      ],
+      "reason": "Use the added near-service-face inner layer for GND return as well as the original In1 pour. Existing routed copper is reused for unchanged nets; filling must prove continuity. No claim that these layers are router-reserved planes."
+    }
+  },
+  "not_verified": [
+    "MCU firmware on hardware",
+    "Populated PCB and harness clearance against enclosure",
+    "Physical button tolerance/overtravel",
+    "Fan performance, charging, leakage, thermal or battery measurements"
+  ],
+  "cad_revision_preserved": "26cc44d270cf8b84646b3d817e1e5b9cab74b6870a800bc531c9872f98c96662",
+  "preserved": {
+    "exterior": "No CAD geometry edited",
+    "board_outline": "Byte-equivalent outline coordinates to HEAD;36x16mm notched shape",
+    "fixed_interfaces": "SW1,J2,all W_/TP_ placements equal HEAD",
+    "electrical_topology": "All explicit trace endpoint pairs equal HEAD",
+    "thickness_mm": 1.6,
+    "absolute_minimum_track_mm": 0.2,
+    "minimum_clearance_mm": 0.15,
+    "copper_edge_mm": 0.3
+  },
+  "source_sha256": {
+    "main.tsx": "99e202202d05209fb95741c15836cb1f098cb3f5ad81948e9149e90f7aa6ac3a",
+    "layout.ts": "6b74a0d36d75fe62bb47645c4ca0c75a2442f84cd0b659fc84360fda0fc219e5",
+    "pcb.config.json": "48642495b0bb8d3603bcd32d4e501f110dba003f5773993483de6b9eda443977"
+  },
+  "final_validation": {
+    "run_id": "7f08efb5-4d25-4198-ad59-905e07f1bc34",
+    "profile": "check",
+    "summary": "check blocked with 3 error(s).",
+    "source_sha256": {
+      "main.tsx": "99e202202d05209fb95741c15836cb1f098cb3f5ad81948e9149e90f7aa6ac3a",
+      "layout.ts": "6b74a0d36d75fe62bb47645c4ca0c75a2442f84cd0b659fc84360fda0fc219e5",
+      "pcb.config.json": "48642495b0bb8d3603bcd32d4e501f110dba003f5773993483de6b9eda443977"
+    },
+    "normalized_missing_connections": 47,
+    "fragmented_pours": 2,
+    "other_drc_errors": 0,
+    "raw_unconnected_findings": 49,
+    "via_in_pad": 0,
+    "fragmented_zones": [
+      {
+        "name": "makit_area_U4_SYS_PARALLEL_INPUTS_C2",
+        "net": "SYS",
+        "pieces": 2
+      },
+      {
+        "name": "makit_area_U1_BQ_ILIM_TO_R43",
+        "net": "BQ_ILIM",
+        "pieces": 2
+      }
+    ],
+    "raw_missing_by_net": {
+      "AON_2V8": 1,
+      "GND": 1,
+      "USB_LIMITED": 6,
+      "TEMP_SENSE": 1,
+      "RUN_Q": 1,
+      "BOOST_OUT": 1,
+      "SYS": 6,
+      "TEMP_OK": 2,
+      "SENSE_EN": 2,
+      "RUN_2V8": 1,
+      "TEMP_2V8": 1,
+      "COLD_REF": 2,
+      "RUN_CLEAR_N": 1,
+      "UV_OK": 1,
+      "USB_ABSENT": 1,
+      "NRST": 1,
+      "HOT_REF": 1,
+      "TEMP_RESET_N": 2,
+      "FG": 2,
+      "BOOST_FAULT_N": 3,
+      "Q3_B": 2,
+      "RAW_VBUS": 1,
+      "CHG_N": 2,
+      "FAN_PWM": 1,
+      "BAT": 2,
+      "PGOOD_N": 2,
+      "BQ_ILIM": 1,
+      "ITERM": 1
+    },
+    "routed_copper_reuse": {
+      "reusedNets": [],
+      "dropped": [
+        {
+          "net": "ADC_BAT",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BAT_MON",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BOOST_FAULT_N",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BOOST_ILIM",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BOOST_OUT",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BUTTON",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "CE",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "CLK",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "FB",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "FG",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "GND",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "ISET",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "MCU_PWM",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "MCU_RUN_ALLOW",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "NRST",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "Q1_B",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "Q2_B",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "RAW_VBUS",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "RUN_2V8",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "SW",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "SWDIO",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "TEMP_2V8",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "TMR",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "TS",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "TS_NORMAL",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "USB_ABSENT",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "USB_FLT_N",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "USB_ILIM",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "USB_ILIM_MID",
+          "reason": "forced_reroute"
+        }
+      ]
+    },
+    "router_summary": {
+      "passCount": 36,
+      "finalScore": 930.06,
+      "finalUnroutedCount": 34,
+      "peakHeapMb": 576.47
+    }
+  },
+  "final_board_measurement": {
+    "width_mm": 36,
+    "height_mm": 16,
+    "thickness_mm": 1.6,
+    "copper_layers": 6,
+    "footprints": 111,
+    "actual_vias": [
+      {
+        "diameter_mm": 0.35,
+        "drill_mm": 0.2,
+        "count": 74
+      },
+      {
+        "diameter_mm": 0.5,
+        "drill_mm": 0.3,
+        "count": 3
+      },
+      {
+        "diameter_mm": 0.6,
+        "drill_mm": 0.3,
+        "count": 18
+      }
+    ],
+    "method": "pcb.measure current routed board,2026-11-07"
+  },
+  "actual_power_track_widths_mm": {
+    "AON_2V8": [
+      0.5
+    ],
+    "BAT": [
+      0.5
+    ],
+    "RAW_VBUS": [
+      0.5
+    ],
+    "SYS": [
+      0.5
+    ],
+    "USB_LIMITED": [
+      0.5
+    ],
+    "SW": [
+      0.5
+    ],
+    "BOOST_OUT": []
+  },
+  "actual_power_width_limit": "Existing track widths do not establish whole-net connectivity/current capacity. BOOST_OUT local area is continuous but trunk remains unconnected.",
+  "visual_review": {
+    "run_id": "7f08efb5-4d25-4198-ad59-905e07f1bc34",
+    "views": [
+      "F.Cu/F.SilkS top",
+      "B.Cu/B.SilkS bottom",
+      "In1.Cu",
+      "In2.Cu",
+      "In3.Cu",
+      "In4.Cu",
+      "schematic"
+    ],
+    "images": [
+      ".work/cache/visual-observations/pcb/6796a6b3-3b68-44e6-bdab-3ba0b1460ced/top.png",
+      ".work/cache/visual-observations/pcb/50f4de7c-fcda-4751-b49e-d63e8223feed/bottom.png",
+      ".work/cache/visual-observations/pcb/a6f9e4fb-420a-476a-b98c-bde497e7eb80/top.png",
+      ".work/cache/visual-observations/pcb/e6e371d6-3295-4380-909e-ba326cc55e86/top.png",
+      ".work/cache/visual-observations/pcb/d1f8e594-6e81-4858-a252-e3ade8e1b34d/top.png",
+      ".work/cache/visual-observations/pcb/ed158dd3-9f96-4c74-a93a-964c7579d9e1/top.png",
+      ".work/pcb/pup_control/previews/schematic.png"
+    ],
+    "finding": "Dense outer pin escapes; broad In1/In4 ground with routing channels, sparse In2/In3 routing. U1 BAT neck is continuous; appearance is not connectivity acceptance. Schematic viewed for unchanged topology; no new electrical signoff."
+  },
+  "remaining_mechanical_flags": {
+    "guide_body_envelope_intersections": [],
+    "component_count": 111,
+    "diagnostic_height_mm": 0.4,
+    "full_populated_fit_verified": false,
+    "limitation": "Actual full component heights, all shell/cable clearances and insertion path not verified."
+  },
+  "release_generated": false,
+  "cad_step_export_performed": false,
+  "earlier_final_validation": {
+    "run_id": "56a83085-0e04-46c7-95b5-03a12db108c4",
+    "kind": "additional In4 GND return pour, unchanged-net copper reuse",
+    "execution": "completed",
+    "validation": "failed",
+    "router_unrouted": 75,
+    "other_drc_errors": 0,
+    "normalized_missing_connections": 74,
+    "fragmented_pours": 3,
+    "undeclared_via_in_smd_pad": 1,
+    "remaining_via_component": "C31",
+    "conclusion": "Still blocked:74 missing connections and3 fragmented ground pours, same as the previous layout check. Extra return copper did not resolve connectivity and automatic rescue again created a via in C31. Do not fabricate; no release generated."
+  },
+  "current_review": "ce-ground-repair-review-2026-11-07.json",
+  "earlier_mechanical_flags": {
+    "R29": 0.125,
+    "C13": 0.04354125,
+    "C14": 0.125,
+    "C24": 0.25558,
+    "C31": 0.03987,
+    "units": "mm3, diagnostic0.4mm-high standard-package body envelope vs exact guide solids",
+    "additional_bbox_flags": [
+      "U14",
+      "Q2"
+    ],
+    "next_repair": "Repack existing USB protection/boost-output and adjacent passives away from end-guide bands, checking actual bodies. Preserve fixed interfaces and board outline. Full populated fit is not verified."
+  },
+  "earlier_visual_review": {
+    "run_id": "56a83085-0e04-46c7-95b5-03a12db108c4",
+    "views": [
+      "routed top,from_top",
+      "routed bottom,from_bottom",
+      "In1.Cu",
+      "In2.Cu",
+      "In3.Cu",
+      "In4.Cu",
+      "schematic"
+    ],
+    "finding": "Outer layers are congested and GND return channels remain split. In1 carries non-ground tracks; In4 now has broad GND copper with routed channels. Extra routing layers are sparse. Appearance does not establish net completion. No footprint orientation or electrical-topology change."
+  },
+  "fabrication_release_generated": false,
+  "STEP_export_performed": false
+}

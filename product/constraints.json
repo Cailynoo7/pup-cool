@@ -300,7 +300,7 @@
     },
     {
       "id": "fan_acoustics",
-      "mitigation": "elastomer fan cradle and PWM frequencies above audible band where motor supports it"
+      "mitigation": "保留弹性风机托架；全速单档需验证封壳后的噪声和振动，无外部PWM调制。"
     },
     {
       "id": "battery_thermal",
@@ -374,7 +374,7 @@
       ]
     }
   },
-  "requirements_digest": "a901a252a2635aea3c060d3ae5c0d9ab492bf86d66cb563d8efceb9932aa89a4",
+  "requirements_digest": "f7e57a1b8a1bf7f58d46e89f90549b69dc159fb42b0d01276ca215e14e94056e",
   "electronics_cavity_build313": {
     "source": "user",
     "design_id": "pup_cup_cooler",
@@ -820,8 +820,8 @@
     }
   },
   "electrical": {
-    "status": "numbered_connections_written_ordinary_evidence_pending",
-    "report": "product/electrical-peripheral-design.md",
+    "status": "fullspeed_connectivity_repair_not_qualified",
+    "report": "design/pup_control/local-repack-2026-11-09.md",
     "selection": "product/component-selection.json",
     "scope": {
       "value": "只做电气选型/BOM/约束；Build72不变、暂不画PCB",
@@ -975,24 +975,24 @@
     },
     "firmware": {
       "pwm_hz": {
-        "value": 25000,
-        "source": "default"
+        "value": null,
+        "source": "default",
+        "note": "No external PWM waveform; blue lead insulated/disconnected."
       },
       "fan_active_duty_percent": {
         "value": [
-          40,
-          65,
           100
         ],
-        "source": "default"
+        "source": "user"
       },
       "startup_duty_percent": {
         "value": 100,
         "source": "default"
       },
       "startup_time_ms": {
-        "value": 300,
-        "source": "default"
+        "value": null,
+        "source": "default",
+        "note": "No fullspeed-to-selected-duty transition in single-mode design."
       },
       "long_press_s": {
         "value": 1.5,
@@ -1016,7 +1016,12 @@
       },
       "restart_requires_button": true,
       "adc_fg_pwm_swd_pin_assignment": "product/electrical-peripheral-networks.json#mcu_interfaces",
-      "no_new_led_or_shell_opening": true
+      "no_new_led_or_shell_opening": true,
+      "fg_startup_mask_s": {
+        "value": 3,
+        "source": "default",
+        "note": "Engineering initial setting informed by Delta p10 typical recommended FG read timing; confirm physical startup, not a guaranteed worst-case delay."
+      }
     },
     "standby": {
       "target_ua": {
@@ -1060,7 +1065,6 @@
         "2V8",
         "5V_FAN",
         "EN",
-        "PWM",
         "FG",
         "SWDIO",
         "SWCLK",
@@ -1099,7 +1103,7 @@
         "id": "fan_interface_validation",
         "owner": "electrical_design",
         "design_critical": false,
-        "description": "Q1 PWM上升/下降沿<500ns及实际风机启动峰值未验证；电感已选，不再列作缺料。",
+        "description": "外部PWM支路已移除；全速启动、FG延迟/堵转、5V建立及断电放电需实测。",
         "status": "acceptance_pending_not_bom_identity_blocker",
         "target_stage": "prototype_acceptance",
         "blocks_pcb_authoring": false
@@ -1271,7 +1275,36 @@
         "USB transient and final limits"
       ],
       "no_purchasing": true
-    }
+    },
+    "single_speed_redesign": {
+      "requirement": {
+        "value": "100%全速单档",
+        "source": "user"
+      },
+      "status": "source_compiled_preview_ready_not_routed",
+      "no_speed_cycle": true,
+      "fan_pwm_blue_lead": "独立绝缘不接；内置上拉使其全速，原厂PDF物理第9页",
+      "stop_method": "切断风机供电；保留USB/欠压/故障关断行为",
+      "baseline_circuit_files": "electrical-peripheral-networks.json及pup_control源已为全速单档revision4；旧布线报告不适用。",
+      "candidate_remove_refs": [],
+      "remaining_Q2_Q3_not_removed": true,
+      "MCU_removal_not_assumed": true,
+      "layers_not_frozen_by_single_speed_choice": true,
+      "export_STEP": false,
+      "removed_refs": [
+        "Q1",
+        "R11",
+        "R12"
+      ],
+      "MCU_decision": "retain exactSTM32C011F4U6TR for power/FG/ADC/fault logic",
+      "protected_functions_retained": true,
+      "spare_W_FAN_4": "physical land retained, unconnected; do not solder blue wire"
+    },
+    "pin_footprint_layout_review": {
+      "review": "design/pup_control/pin-footprint-review-2026-11-08.json",
+      "scope": "Earlier pin/footprint checks; latest routing/layout is in current_connectivity_review"
+    },
+    "current_connectivity_review": "design/pup_control/regression-recovery-2026-11-11.json"
   },
   "authorized_button_linkage_revision": {
     "source": "user",

@@ -1,71 +1,83 @@
-# 独立固件控制逻辑（主机验证版）
+# 全速单档主机固件与硬件适配层
 
-状态：C99 核心和主机逻辑测试已实现；**不是可烧录 STM32 固件，不是实物验收通过**。不依赖 PCB 布线，无 GPIO、HAL、ADC、定时器、充电器驱动及实际低功耗操作。没有改 PCB、规则、BOM 或 Build72。
+更新日期：2026-11-27。C99控制核心、GPIO命令适配层和主机模拟测试已统一为全速单档。**现已增加STM32目标驱动，生成可烧录格式候选ELF/HEX/BIN；尚未烧录或通过实物验收。** 本轮未改PCB、R8=10k、充电/升压区地回流、真实引脚属性、外观、板框、接口或BOM，未导出STEP。
 
-## 来源与默认值边界
+只有开/关两种风扇功率请求。蓝色PWM线仍独立绝缘且不接板，风扇由既有供电开关控制；代码没有档位、占空比、调速定时器或Q1动作。短按不改变运行状态，新长按开/关机；复位、USB插入、硬件故障及软件欠压/FG超时后不恢复旧运行状态。
 
-| 行为/参数 | 来源 | 实现/测试 |
-|---|---|---|
-| 单键，短按低/中/高循环、长按开关机 | product/requirements.json /requirements/controls，source=user | QUALIFY/RUNNING；short_off、three_speeds、long_off_once |
-| 1.5秒长按、开机后低/中/高/低 | 同文件 /requirements/acceptance_controls，source=default；本次用户上下文沿用该验收目标 | 1500ms，threshold_and_startup |
-| USB插入停止，拔出不自动重启 | product/constraints.json /electrical/hardware_interlock；electrical-peripheral-networks.json /sequence/6 | 任意阶段优先停止；usb_all_phases、usb_priority_and_rearm |
-| 欠压/硬件故障后不自动重启 | 同上及 /sequence/7 | LOCKOUT；faults_no_restart、uv_continuous |
-| 40/65/100%风扇高电平占空比、300ms全速启动 | constraints.json /electrical/firmware，均为已有 default | duties、STARTUP；不是经实测校准的风量档位 |
-| PWM 25kHz | 同上，default | 保留为 HAL 集成目标；核心不生成波形，主机未验证频率 |
-| 3.5V启动资格、低于3.3V连续1秒停止、启动后FG丢失1秒 | 同上，default；sequence/2、7 | eligibility、uv_continuous、fg_timeout |
-| 感测启用后等待400ms；风扇电源建立后至少100ms不调制 | electrical-peripheral-networks.json /sequence/2、4，既有工程顺序 | QUALIFY与长按计时重叠；电源ready后300ms保持全速，包含100ms不调制要求 |
-| 复位不恢复运行，按键唤醒与复位分开 | sequence/0、1、8 | reset_held_and_wake |
+## 控制过程
 
-未修改原需求的 source 标签。已有默认值仍是默认，不因本次测试变成用户确认或实测数据。
-
-**本次新增实现假设（source=default，仅本模块）：**20ms按下/释放消抖；启动总是低档且不保存档位；WAIT_POWER超时1000ms；电池读数无效时停止；电源ready丢失时停止；FAULT与USB优先于用户事件；STARTUP期间短按忽略；启动长按的释放不算换档；未知复位原因按普通复位处理，需释放再重新长按。默认值集中在controller.c常量及状态分支中，可后续修改，未写回PRD/BOM。
-
-## 状态与接口
-
-| 状态 | 输出/退出条件 |
+| 阶段 | 当前实现 |
 |---|---|
-| OFF | 所有输出安全关闭；新的有效按下进入QUALIFY |
-| QUALIFY | 仅sense_enable；持续消抖后长按≥1500ms且感测已等待≥400ms，电池≥3500mV、uv_ok、无USB/故障后启动；提前释放取消 |
-| WAIT_POWER | run_allow=true，一次clock_event，全速逻辑请求；等待power_ready，1000ms超时锁定 |
-| STARTUP | 从power_ready首次确认起300ms全速，不调制；之后进入RUNNING |
-| RUNNING | 40/65/100%短按释放循环；新长按停止；监测软件欠压和FG |
-| LOCKOUT | 所有输出关闭；故障解除本身不启动，必须观察到无故障的稳定释放，再收到新的长按 |
+| 初始化/停机 | RUN_ALLOW低 → CLK低 → 至少1ms清零保持 → SENSE低 → 感测输入高阻；下一次调用才处理按键 |
+| 开机资格 | 按下消抖20ms后启用感测；连续长按1.5s，并有至少400ms连续合格的电池采样（≥3.5V）、有效USB/FAULT状态、无禁止事件 |
+| CLK | RUN_ALLOW高完成后等待≥10µs → CLK高完成后等待≥10µs → CLK低完成后保持≥10µs；仅发一次，不因短按或故障解除重新发出 |
+| 起转观察 | 从CLK高命令完成标记计时，屏蔽FG启动判定3s；随后连续1s无新FG锁定停机。此标记不是RUN_Q实测，也不是升压就绪 |
+| 运行 | 全速功率请求不变；电池<3.3V持续1s、FG超时、采样失效、USB/故障事件、调度超时等撤销许可 |
+| 再启动/低功耗 | 目标每次复位或Shutdown唤醒均先观察稳定释放，再新长按；故障解除不自动启动，安全空闲5秒后尝试Shutdown |
 
-controller_step接受原始按钮、归一化USB/硬件故障/UV、电池有效标志与mV值、power_ready、FG边沿事件，使用外部单调uint64毫秒时钟。按钮由核心消抖，安全输入不消抖。在同一调用中USB/硬件故障优先于启动、换档和clock_event。
+资格判断从感测真正启用后的新采样开始，资格窗内电压不足、采样无效或状态未知都会重新计时；1.5s决策点尚不合格即锁定，恢复读数本身不会启动。按键原始释放即取消启动，不等释放消抖结束后才取消。
 
-clock_event是**一次性动作请求，不是GPIO电平**。适配层必须依序建立sense、保持Q1关闭、置RUN_ALLOW，再产生一次满足硬件时序的CLK脉冲。fan_duty是风扇高电平百分比；现有反相驱动的MCU高占空比是100-fan_duty。关闭时fan_duty=0是“无风扇功率请求”哨兵，不能反相为MCU 100%；应先撤销RUN_ALLOW，关闭CLK/PWM驱动，再关闭SENSE_EN。这组物理动作的先后和延时未由纯逻辑核心实现。
+时间基准统一为**扩展的单调64位微秒**，不能把原来的毫秒参数直接传入。默认主循环≤5ms调用，活动阶段任意调用间隔>20ms安全锁定；CLK高命令阶段最长10ms，包含低命令完成时间检查。Apply必须有界执行并在GPIO命令完成后提供真实计时器时间戳，同一调用总预算1ms。精确接口和失败行为见adapter-contract.md。
 
-主循环/适配层前提：
-- 建议≤5ms调用周期（本次集成默认）；所有计时从消抖确认/首次采样时刻算起，实际长按时间包含20ms及采样误差，不声称1.500秒物理精度。
-- HAL负责32位tick扩展到64位，不能直接把回绕后的低32位传入。核心对时间倒退安全停止，但这不是自动时钟恢复机制。
-- battery_valid须代表新鲜且经校准的测量；power_ready必须代表风扇电源确已建立，不能用软件使能请求冒充。当前可用硬件如何提供/资格化这个信号仍需集成解决，未新增传感器或改BOM。
-- USB/故障瞬态必须由硬件互锁及HAL事件锁存捕获；单纯采样不能捕捉调用之间消失的脉冲。uv_ok在启动资格时读取，OFF感测未启用时不据此永久禁止资格检查。
-- fg_edge是自上次调用以来已捕获的边沿；HAL负责中断竞态、去伪脉冲、时间戳及溢出扩展。启动期不累计FG超时，进入RUNNING后给予1000ms观察窗口。
-- 普通reset/brownout/watchdog调用init(...,false)：按键已按住也不会自动启动。仅确知Shutdown按键唤醒才允许init(...,true)，仍需新的1500ms资格。STOP/LOCKOUT跨复位持久化未实现；普通复位仍安全关闭。
-- 充电温度窗口/NTC开短路/USB限流由既有硬件负责；核心没有充电使能接口，不以软件代替独立保护。
+## 采用的证据与默认值
 
-## 主机测试
+全速单档、取消外部PWM、保留外观/板框/接口来自用户要求。长按1.5s、3.5V启动、3.3V/1s软件停机、3s启动屏蔽和1s无FG停机沿用项目工程默认；20ms消抖、20ms采样年龄/调度上限、10µs CLK各阶段、1ms清零保持、1ms回调预算和1s发脉冲超时是本实现默认值，集中于timing.h，未改变产品需求。
 
-在项目根目录运行：
+- TPS3839资料第7–8页：G33欠压门限最坏3.126V，释放延时120–350ms。连续≥3.5V采样400ms提供软件资格窗口；U5的UV_OK没有接入MCU，软件不伪造该输入。采样间短暂跌落仍由硬件异步清零处理，软件不宣称观察到了这些瞬态。
+- SN74LVC1G74资料第7页：CLK高/低宽度、CLR恢复/建立要求为纳秒量级；10µs保护等待用于正常有效电源下的命令实现。GPIO边沿、实际RUN_CLEAR_N、RUN_Q和部分上电仍需示波器验证，不能用等待替代有效电源保证。
+- Delta风扇资料物理第9–10页：断开控制线时最大转速，启动/FG图是典型条件。3s屏蔽及随后1s观察仍是工程默认，风扇启动峰值和最坏起转时间未测得。
+
+## 与真实主板的边界
+
+现有板没有BOOST_OUT电压检测输入，也没有RUN_Q或UV_OK到MCU的反馈。本版删除了原来无法落地的PowerEvidence/ready/off依赖，使用同一感测周期的新鲜ADC与USB/FAULT快照完成资格，并以FG检测运行。没有把延时、运行许可、充电器PGOOD或FG静止伪装为升压电压证据。
+
+停机完成只表示控制命令已顺序执行，**不表示BOOST_OUT已归零或叶轮已停**。即使硬件UV清除了U7而MCU尚未察觉，适配层也不会自动重发CLK；ADC或FG检测会撤销软件运行请求。独立硬件互锁一直是安全前提，R8的未界定EN漏电/部分掉电风险仍保留。
+
+已增加STM32C011F4U6的CMSIS/LL目标实现、复位启动向量和16KB Flash/6KB RAM链接脚本：HSI48/4的12MHz时钟，TIM3的1MHz/64位扩展计时，SysTick的1ms空闲唤醒，GPIO安全初值和快速推挽控制输出，PA5/PA8/PA7下降沿EXTI事件，ADC自校准及工厂VREFINT校准值换算，通道切换CCRDY等待、转换超时锁定，主循环独立喂IWDG。CLK发出前后均检查禁止电平/EXTI待处理事件，并对快照与GPIO写入使用临界区；外部硬件异步保护仍不可替代，未保证任意短暂瞬态下零能量脉冲。
+
+本版实现真正Shutdown入口：控制顺序关闭、按键稳定释放且空闲5秒后，配置PA0/WKUP1下降沿唤醒，保持PA2/3/4低功耗下拉，关闭ADC/调压器、SysTick、TIM3和普通中断，再进入Shutdown。nRST_SHDW选项位不允许进入时上报并保持清醒；不自动改写选项字节。正式镜像睡眠会丢失SWD连接；可用独立PUP_DEBUG_AWAKE=1构建保持清醒，不能用它验收待机电流。
+
+**关机后操作：按键唤醒 → 松键 → 5秒窗口内再长按1.5秒开机。** 若一直按住，保持清醒直到释放；释放后保留5秒操作窗口。该工程默认用于同时保持“冷上电持键不误启动”：RM0490第98/101页表明Shutdown丢失SRAM和寄存器，唤醒后SBF=0，无法可靠区别于冷上电。所有目标启动仍按普通复位处理，保存RCC/PWR原始标志供诊断，不伪造单次按钮唤醒原因，也不频繁写Flash保存运行状态。
+
+IWDG在运行时继续由主循环喂狗；RM0490规定Shutdown停止全部振荡器，不借助改写IWDG_STOP/STDBY选项字节实现关机。是否实际进入及无周期复位仍需实物验证，整机≤20µA未通过。Shutdown期间电压监测不可用，低电量/供电斜坡风险仍保留。
+
+## 主机验证
+
+在项目根目录执行：
 
 ```sh
 sh design/pup_firmware/tests/run_host_tests.sh
+sh design/pup_firmware/tests/run_adapter_tests.sh
+sh design/pup_firmware/tests/run_power_tests.sh
 ```
 
-依赖C99编译器和AddressSanitizer/UndefinedBehaviorSanitizer，不依赖第三方库。测试二进制只写临时目录并自动删除。macOS脚本显式使用SDK（可通过SDKROOT覆盖）；不会调用任何PCB工具或构建MCU镜像。
+14组核心、17组适配及4组关机策略测试通过，含地址/未定义行为检查。覆盖全速及短按无重发、1.5s与资格窗边界、原始释放取消、FG屏蔽/超时/过期及迟到事件、欠压、普通复位和按钮唤醒、USB/FAULT各CLK阶段优先级、所有GPIO动作失败、回调完成时间/延迟、CLK宽度/调度上限、采样未来/过期/错周期、关机保持、持键和睡眠门控、32位时间边界及100000次核心伪随机输入。它们不是硬件时序、并发或状态空间的穷举证明。
 
-16组测试：1499/1500ms长按、启动300ms边界、三档循环、连续持键不重复动作、消抖、USB同时事件及全部活动阶段、故障解除不自启、3499/3500mV启动、3299/3300mV和999/1000ms欠压、FG窗口/超时、电源就绪超时/丢失、普通复位与按钮唤醒、无效传感/倒退时钟、跨32位时间界限，以及100000次确定性伪随机输入安全不变量。随机测试不是穷举或形式化证明；定向测试负责覆盖活动状态。
+验证记录为host-validation.json和adapter-validation.json；其中列出当前源码及被保护硬件文件哈希。现有PCB检查仍受原来的8项引脚模型冲突和路由中间报告矛盾阻挡，本次没有重复布线、生成制造文件或提交Git。
 
-## 软件验证与实物验证分界
+## 目标构建与候选程序
 
-已验证：同一C核心在主机上的状态转移、命令输出、时间边界和停止后重新操作要求；无PCB依赖。
+ST官方CMSIS器件头及LL定义保存在vendor，文件来源和哈希记录在vendor/sources.json；许可证随依赖保存。推荐Arm GNU Toolchain14.3.Rel1，Zig0.14.1的Clang/LLD也可用于交叉构建。构建脚本不联网；先安装编译器，再在项目根目录运行：
 
-**仍需实物验证，未执行：**
-- 关机松键≤20µA、USB≤100mA及测量条件；实际低功耗唤醒和跨电源域漏电。
-- 充电10–40°C窗口、滞回、NTC断短路和独立硬件禁充。
-- PWM频率/极性/上升下降沿，启动电源建立后≥100ms无调制、300ms全速及能否可靠起转。
-- ADC电压精度、3.3/3.5V阈值、欠压和USB异步关断延迟、FG捕获与堵转响应。
-- CLK实际脉宽、RUN_Q互锁、电源跌落复位、按钮机械消抖及所有接口电平。
-- 真实风量、噪声、温升、续航；任何布线DRC或制造可行性。
+```sh
+ARM_CC=arm-none-eabi-gcc python3 design/pup_firmware/build_target.py
+# 备用：ZIG=/path/to/zig python3 design/pup_firmware/build_target.py
+```
 
-交付边界：可移植逻辑核心，不是可烧录固件。下一步可独立设计HAL接口适配，但不得在未验证引脚、时钟、电源就绪来源和停机顺序前声称可上板。
+生成候选ELF/BIN/HEX及容量/校验记录，默认在固件artifacts目录；PUP_BUILD_DIR可改输出目录。按芯片真实16KB/6KB约束链接，检查ARM ELF、初始SP、复位入口、Flash及静态RAM容量和未定义强符号；至少保留1KB栈，但未测量最坏实际栈峰值。历史主机验证JSON仅绑定当时主机源码；当前目标构建和保护文件检查见target-validation.json。
+
+可用SWD在受控台架上烧录候选HEX；本轮未连接硬件、未烧录、未改选项字节。烧录前确认3.3V等级兼容的SWD探针、目标AON_2V8参考、GND/SWDIO/SWCLK/NRST，禁止探针向本电源轨强送3.3V；先断开风扇功率并用限流电源验证控制，再接入负载测启动峰值/停机/温度保护。此处为后续验证条件，不代表当前板已取得制造验收。
+
+## 当前候选的SWD与台架规程
+
+bench-acceptance-2026-11-27.md及伴随JSON给出现有测点、冻结镜像、SWD接线/烧录校验、20项执行卡和通过条件；bench-results-2026-11-27.csv为待填结果。所有实物测试尚未执行，多点ADC数值误差缺少遥测手段，不计通过。本规程不改变固件、主板或已有保护/制造状态。
+
+## 故障恢复修订
+
+Apply现在返回APPLY_OK、APPLY_USB_VETO、APPLY_FAULT_VETO或APPLY_ERROR；只允许CLK_HIGH携带合格时间戳报告预期禁止事件。USB/故障及其CLK临界禁止进入普通可恢复LOCKOUT，清零关机后先松键、新长按并重新资格化；USB拔出、电池回弹或故障释放本身不发CLK。持续USB或低电池时新长按仍受阻。无效时间戳、真正GPIO失败、服务时基错误仍锁住适配层，不以重按掩盖硬件/驱动异常。
+
+硬件UV_OK/RUN_Q没有接入MCU，短暂硬件欠压仍可能先清掉U7、随后由ADC或FG才被软件察觉；未新增检测引脚或自动补发CLK。新版目标与测试证据见recovery-shutdown-validation-2026-11-27.json和target-validation.json，台架规程已重新绑定新版镜像及诊断地址，原主机验证记录作为历史证据保留。
+
+## 独立ADC台架诊断候选
+
+本轮另增adc-diagnostic中的静态ADC诊断镜像、只读SWD采集说明、双快照解码器和50次待测记录表。它固定关闭风扇许可，持续供电感测，不能验收正式时序或关机电流。正式候选artifacts及原B13历史状态不变；重新构建正式配置得到完全相同ELF/HEX/BIN。新版诊断仅完成构建/主机检查，实机测量未执行；具体镜像绑定和保护文件核对见adc-diagnostic/validation.json。

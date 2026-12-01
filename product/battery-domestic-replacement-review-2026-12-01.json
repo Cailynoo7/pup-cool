@@ -1,0 +1,820 @@
+{
+  "date": "2026-12-01",
+  "user_request": {
+    "value": "是否能替换成其他国内可买到的电池包；用户没有已备或准备购买的电池包，由设计方继续选型",
+    "source": "user"
+  },
+  "scope": "国内替代电池成品包选型；不改CAD、PCB、铜线、固件或既有要求",
+  "baseline": {
+    "battery_id": "battery",
+    "part": "Adafruit3898 / PKCELL LIPO801735",
+    "pack_max_mm": [
+      7.8,
+      17,
+      36
+    ],
+    "capacity_mah": 400,
+    "continuous_discharge_a": 0.6,
+    "jack": "2-pin JST-PH2.0",
+    "cad_revision": "d4861654904193bb6d8a303812e6243183fa1eb7de06df5aa74ddb1941ffd194",
+    "power_evidence": "design/pup_control/fullspeed-power-return-review-2026-11-26.json",
+    "conditional_highest_steady_allocation_a": 0.355,
+    "boost_input_limiter_range_a": [
+      0.418,
+      0.527
+    ],
+    "no_startup_waveform": true
+  },
+  "catalog_search": {
+    "query": "聚合物锂电池",
+    "reported_total_rows": 83,
+    "pages_checked": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "stock_filtered_rows_returned": 51,
+    "pages4and5_empty": true,
+    "note": "分类检索，不声称覆盖所有中国市场；型号编码仅用于初筛，实际尺寸和电流从规格书核对。"
+  },
+  "primary_candidate": "更新：C5154897为优先机械适配候选，未替换原主料；完整扩容模型重建未通过",
+  "qualified_drop_in_candidate": null,
+  "reviewed_candidates": [
+    {
+      "code": "C5182588",
+      "mpn": "FLY.602035.400",
+      "capacity_mah": 400,
+      "cell_max_mm": [
+        6.3,
+        21,
+        36
+      ],
+      "max_discharge_a": 0.4,
+      "disposition": "not_drop_in",
+      "reasons": [
+        "电芯宽度已超现有17mm；不能按型号数字推断成品尺寸",
+        "最大放电400mA不足以覆盖既有418..527mA升压输入限流范围及其他用电/启动余量",
+        "PDF第12页成品长32.5mm与第4/5页电芯最长36mm矛盾，不能用32.5mm作为确定的装配包络",
+        "预装引线镀锡端，未配原PH2.0插头"
+      ],
+      "pages": [
+        4,
+        5,
+        12,
+        13
+      ]
+    },
+    {
+      "code": "C426289",
+      "mpn": "602030",
+      "capacity_mah": 300,
+      "cell_max_mm": [
+        6.2,
+        20.5,
+        30.5
+      ],
+      "max_discharge_a": 0.3,
+      "disposition": "reject_for_current_fullspeed_design",
+      "reasons": [
+        "300mA放电限值低于现有条件稳态预算最高约355mA",
+        "宽20.5mm超出现有17mm",
+        "PDF第4页型号602535与封面/商城602030不一致；未给出明确完整成品包尺寸"
+      ],
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "code": "C5182590",
+      "mpn": "FLY.601520.130",
+      "capacity_mah": 130,
+      "cell_max_mm": [
+        6.3,
+        16,
+        21
+      ],
+      "max_discharge_a": 0.13,
+      "disposition": "reject_for_current_fullspeed_design",
+      "reasons": [
+        "较小电芯仍需成品保护包外形证据",
+        "130mA最大放电明显不满足全速供电，不以缩小容量换取勉强装入"
+      ],
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "code": "C5154897",
+      "mpn": "FLY.602540.450",
+      "datasheet_model": "FLY602540-600mAh",
+      "capacity_mah_per_pdf": 600,
+      "pack_max_mm": [
+        6.3,
+        26,
+        42.5
+      ],
+      "max_discharge_a": 0.6,
+      "max_charge_a": 0.3,
+      "terminal": "预镀锡引线，非PH2.0成品插头",
+      "disposition": "preferred_adaptation_candidate_full_build_failed_not_drop_in",
+      "reasons": [
+        "商品标题、原厂规格和成品图均为600mAh，商城MPN尾数450保留原文；收货核对具体标识",
+        "更薄但更宽/长，需要新仓和PH引线端接",
+        "-10..55℃放电600mA、0..45℃充电300mA优于低温限流候选",
+        "整壳在颈部圆角连续重建失败，原模型及主料保留",
+        "启动峰值、低压瞬态、温升与新维护路径未验收"
+      ],
+      "pages": [
+        4,
+        5,
+        12
+      ]
+    },
+    {
+      "code": "C22395133",
+      "mpn": "FLY.802040.600",
+      "capacity_mah": 600,
+      "pack_nominal_mm": [
+        8,
+        20,
+        42.5
+      ],
+      "pack_max_mm": [
+        8.5,
+        21,
+        43.5
+      ],
+      "max_continuous_discharge_a": 0.6,
+      "max_instantaneous_discharge_a": 0.9,
+      "pulse_duration_specified": false,
+      "max_charge_a": 0.3,
+      "protection": "BQ8261-G3JS + 8205A, XBL-1538-V1",
+      "terminal": "XHR-3PIN-2.54，反向；红P+黑P-黄NTC，UL3239-28#；线长85±5mm",
+      "disposition": "deprioritized_due_to_below_16C_120mA_discharge_limit",
+      "temperature_limits": {
+        "charge_0_to_45C_a": 0.12,
+        "charge_16_to_45C_a": 0.3,
+        "discharge_minus10_to_55C_a": 0.12,
+        "discharge_16_to_55C_a": 0.6,
+        "note": "不能把16℃以下的120mA规格当作全速600mA能力；未修改温度策略或固件。"
+      },
+      "reasons": [
+        "有国内明确料号/库存/单价证据，保留1S3.7V/4.2V供电及保护包形式",
+        "8.5×21×43.5mm比既有7.8×17×36mm大，旧位置最大包络与现有结构/元件相交",
+        "三针XH2.54不是现有两针PH2.0，必须明确适配线、正负极及独立TH1保留方案，不能按线色猜板端极性",
+        "正常室温下持续600mA与原包相当，但温度范围受限；需与全速/温度行为核对",
+        "启动测试及保护反复接通/断开仍未验证，不作完整电气兼容结论"
+      ],
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "code": "C3036734",
+      "mpn": "602030-300mAh-3.7V",
+      "capacity_mah": 300,
+      "pack_max_mm": [
+        6.5,
+        20.5,
+        33
+      ],
+      "max_continuous_work_a": 0.3,
+      "terminal": "UL1571 26#红黑两线，未给出PH成品插头",
+      "disposition": "reject_for_current_fullspeed_design",
+      "reasons": [
+        "最大持续工作1C即300mA，低于条件稳态最高355mA",
+        "最大宽度20.5mm，非原包络直接替换"
+      ],
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "code": "C5154883",
+      "mpn": "FLY.702030.500",
+      "capacity_mah_per_pdf": 350,
+      "pack_max_mm": [
+        7.3,
+        21,
+        32.5
+      ],
+      "max_discharge_a": 0.175,
+      "disposition": "reject_for_current_fullspeed_design",
+      "reasons": [
+        "PDF最大放电0.5C=175mA，不可拿商城MPN尾数500推断放电能力或容量",
+        "宽度21mm仍超原包络"
+      ],
+      "pages": [
+        5,
+        12
+      ]
+    }
+  ],
+  "supplier_details": [
+    {
+      "code": "C5182588",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C5182588",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:e542aaa5dbf8246949135c34174acf3ec3827227bddae392c2ec9315c5158aa7",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:35:39.237Z"
+        },
+        "warnings": [
+          "lcsc_no_parameter_table: LCSC has no parameter table for C5182588; read dimensions and ratings from the datasheet."
+        ],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:35:39.237Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C5182588",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C5182588",
+        "manufacturer": "FLYOUNG(远阳)",
+        "manufacturerPartNumber": "FLY.602035.400",
+        "description": "FLYOUNG(远阳) 聚合物锂电池 3.7V 400mAh 1个",
+        "category": "聚合物锂电池",
+        "productUrl": "https://item.szlcsc.com/5843758.html",
+        "imageUrl": "https://alimg.szlcsc.com/upload/public/product/middle/20230105/64AED14802434220CFD3736765967EF7.jpg",
+        "datasheetUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20220929/BFF81A46969F8538580E2FD64EAE803D.pdf",
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:35:39.237Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 12
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 6.78,
+            "currency": "CNY"
+          }
+        ],
+        "packaging": "-",
+        "jlcSmtLibrary": "unknown",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:35:39.237Z"
+      },
+      "datasheet": {
+        "status": "downloaded",
+        "path": "references/suppliers/c5182588/c5182588-datasheet.pdf",
+        "bytes": 1011587,
+        "content_type": "application/pdf"
+      },
+      "part_record": "references/suppliers/c5182588/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "code": "C426289",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C426289",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:e2fd31a3ae7184d70c29bef63105b3933fa3486881b323cacaab83ca83a089f3",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:35:36.724Z"
+        },
+        "warnings": [
+          "lcsc_no_parameter_table: LCSC has no parameter table for C426289; read dimensions and ratings from the datasheet."
+        ],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:35:36.724Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C426289",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C426289",
+        "manufacturer": "Taisko(台思科)",
+        "manufacturerPartNumber": "602030",
+        "description": "Taisko(台思科) 锂聚合物电池 3.7V 300mAh 1个 (内置保护板)",
+        "category": "聚合物锂电池",
+        "productUrl": "https://item.szlcsc.com/419942.html",
+        "imageUrl": "https://alimg.szlcsc.com/upload/public/product/middle/20230317/C7650EF428713CCA90B17EB074C300D3.jpg",
+        "datasheetUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20190909/C426289_604216F2E565BF0CDE17D755FC4A480F.pdf",
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:35:36.724Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 17
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 5.37,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 4.93,
+            "currency": "CNY"
+          }
+        ],
+        "packaging": "-",
+        "jlcSmtLibrary": "unknown",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:35:36.724Z"
+      },
+      "datasheet": {
+        "status": "downloaded",
+        "path": "references/suppliers/c426289/c426289-datasheet.pdf",
+        "bytes": 503279,
+        "content_type": "application/pdf"
+      },
+      "part_record": "references/suppliers/c426289/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "code": "C5182590",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C5182590",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:f16f936185648b4a62558cad813632f8e2b584ba922be1fc7ff96ab90915b08b",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:35:34.379Z"
+        },
+        "warnings": [
+          "lcsc_no_parameter_table: LCSC has no parameter table for C5182590; read dimensions and ratings from the datasheet."
+        ],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:35:34.379Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C5182590",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C5182590",
+        "manufacturer": "FLYOUNG(远阳)",
+        "manufacturerPartNumber": "FLY.601520.130",
+        "description": "FLYOUNG(远阳) 聚合物锂电池 3.7V 130mAh 1个",
+        "category": "聚合物锂电池",
+        "productUrl": "https://item.szlcsc.com/5843760.html",
+        "imageUrl": "https://alimg.szlcsc.com/upload/public/product/middle/20230105/28A9B2A13817506235C5A7085393CA59.jpg",
+        "datasheetUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20220929/16FE2931E2F483CCD939C4C508C82C13.pdf",
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:35:34.379Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 13
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 7.27,
+            "currency": "CNY"
+          }
+        ],
+        "packaging": "-",
+        "jlcSmtLibrary": "unknown",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:35:34.379Z"
+      },
+      "datasheet": {
+        "status": "downloaded",
+        "path": "references/suppliers/c5182590/c5182590-datasheet.pdf",
+        "bytes": 887384,
+        "content_type": "application/pdf"
+      },
+      "part_record": "references/suppliers/c5182590/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "code": "C5154897",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C5154897",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:7304db4352de0e1ca305228a276eae0c95e72247195ab132b68aa8835ae9ac09",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:37:19.874Z"
+        },
+        "warnings": [
+          "lcsc_no_parameter_table: LCSC has no parameter table for C5154897; read dimensions and ratings from the datasheet."
+        ],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:37:19.874Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C5154897",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C5154897",
+        "manufacturer": "FLYOUNG(远阳)",
+        "manufacturerPartNumber": "FLY.602540.450",
+        "description": "FLYOUNG(远阳) 聚合物锂电池 3.7V 600mAh 1个",
+        "category": "聚合物锂电池",
+        "productUrl": "https://item.szlcsc.com/5783014.html",
+        "imageUrl": "https://alimg.szlcsc.com/upload/public/product/middle/20230105/93EFE8EC85778248CACF4F2AB6839ACC.jpg",
+        "datasheetUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20220914/9CF9465D1BC4A8477302A0DBBCF0C1C2.pdf",
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:37:19.874Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 19
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 9.67,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 9.07,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 216,
+            "unitPrice": 7.21,
+            "currency": "CNY"
+          }
+        ],
+        "packaging": "-",
+        "jlcSmtLibrary": "unknown",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:37:19.874Z"
+      },
+      "datasheet": {
+        "status": "downloaded",
+        "path": "references/suppliers/c5154897/c5154897-datasheet.pdf",
+        "bytes": 1006974,
+        "content_type": "application/pdf"
+      },
+      "part_record": "references/suppliers/c5154897/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "code": "C22395133",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C22395133",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:0f3dc8faf6bd205e46c79470e7284db9a7b91bd3acc00063150ed958c29b415a",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:37:17.954Z"
+        },
+        "warnings": [
+          "lcsc_no_parameter_table: LCSC has no parameter table for C22395133; read dimensions and ratings from the datasheet."
+        ],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:37:17.954Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C22395133",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C22395133",
+        "manufacturer": "FLYOUNG(远阳)",
+        "manufacturerPartNumber": "FLY.802040.600",
+        "description": "FLYOUNG(远阳) 聚合物锂电池 3.7V 600mAh 1个",
+        "category": "聚合物锂电池",
+        "productUrl": "https://item.szlcsc.com/23992147.html",
+        "imageUrl": "https://alimg.szlcsc.com/upload/public/product/middle/20240601/6A2F9100F491D648EACF67892E15FDBC.jpg",
+        "datasheetUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20240508/DE7CC1C0DCD52A077C93539B18E7AB77.pdf",
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:37:17.954Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 39
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 8.63,
+            "currency": "CNY"
+          }
+        ],
+        "packaging": "-",
+        "jlcSmtLibrary": "unknown",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:37:17.954Z"
+      },
+      "datasheet": {
+        "status": "downloaded",
+        "path": "references/suppliers/c22395133/c22395133-datasheet.pdf",
+        "bytes": 742742,
+        "content_type": "application/pdf"
+      },
+      "exact_match_count": 1
+    },
+    {
+      "code": "C3036734",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C3036734",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:df4186b1e9036b5fac97b82f81d6e49f65d716755ea90be800e0f98687f92987",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:38:15.838Z"
+        },
+        "warnings": [
+          "lcsc_no_parameter_table: LCSC has no parameter table for C3036734; read dimensions and ratings from the datasheet."
+        ],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:38:15.838Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C3036734",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C3036734",
+        "manufacturer": "KAMCY(康胜)",
+        "manufacturerPartNumber": "602030-300mAh-3.7V",
+        "description": "KAMCY(康胜) 聚合物锂电池 3.7V 300mAh 1个",
+        "category": "聚合物锂电池",
+        "productUrl": "https://item.szlcsc.com/3588019.html",
+        "imageUrl": "https://alimg.szlcsc.com/upload/public/product/middle/20230106/1E593AA2F4047EF597DE646D0A04D7B9.jpg",
+        "datasheetUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20220902/E6C0B393C778827DC3414537781CFD1F.pdf",
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:38:15.838Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 17
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 4.74,
+            "currency": "CNY"
+          }
+        ],
+        "packaging": "-",
+        "jlcSmtLibrary": "unknown",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:38:15.838Z"
+      },
+      "datasheet": {
+        "status": "downloaded",
+        "path": "references/suppliers/c3036734/c3036734-datasheet.pdf",
+        "bytes": 1048895,
+        "content_type": "application/pdf"
+      },
+      "part_record": "references/suppliers/c3036734/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "code": "C5154883",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C5154883",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:caea9198c7ca2ba77f05ae5ccff6ff31f3e94e63a9f15feb5a952ca6bebd9646",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:38:18.028Z"
+        },
+        "warnings": [
+          "lcsc_no_parameter_table: LCSC has no parameter table for C5154883; read dimensions and ratings from the datasheet."
+        ],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:38:18.028Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C5154883",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C5154883",
+        "manufacturer": "FLYOUNG(远阳)",
+        "manufacturerPartNumber": "FLY.702030.500",
+        "description": "FLYOUNG(远阳) 聚合物锂电池 3.7V 350mAh 1个",
+        "category": "聚合物锂电池",
+        "productUrl": "https://item.szlcsc.com/5783000.html",
+        "imageUrl": "https://alimg.szlcsc.com/upload/public/product/middle/20230105/FB5C07BB77891CB9E2D257653E23381B.jpg",
+        "datasheetUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20220914/E0D89C01AC148C84650C1B83287E5AB7.pdf",
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:38:18.028Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 49
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 9.67,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 9.07,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 200,
+            "unitPrice": 7.21,
+            "currency": "CNY"
+          }
+        ],
+        "packaging": "-",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:38:18.028Z"
+      },
+      "datasheet": {
+        "status": "downloaded",
+        "path": "references/suppliers/c5154883/c5154883-datasheet.pdf",
+        "bytes": 977412,
+        "content_type": "application/pdf"
+      },
+      "part_record": "references/suppliers/c5154883/part.json",
+      "exact_match_count": 1
+    }
+  ],
+  "conclusion": "没有已验证直接替换件；优先候选改为C5154897，完成电流/温度/端子复核及体积级扩容筛查；完整外壳颈部圆角重建失败，未改当前CAD或主料。详见continuation_review。",
+  "not_performed": [
+    "battery main identity replacement",
+    "requirements lowering",
+    "CAD geometry/placement edit",
+    "PCB/copper edit",
+    "firmware edit",
+    "STEP export",
+    "formal release",
+    "order",
+    "Git commit"
+  ],
+  "continuation_review": "product/battery-domestic-adaptation-review-2026-12-01.json",
+  "current_variant_applicability": "historical_C515_expansion_withdrawn_by_user",
+  "active_variant": false,
+  "latest_user_disposition": {
+    "source": "user",
+    "value": "恢复原轮廓和Adafruit3898/PKCELL801735受保护400mAh电池，保留浅褐色、尾巴、主板/铜线/接口；采购及打印清单已同步",
+    "restore_status": "committed",
+    "restored_revision": "ac6f335bd7ae6082c25cdb941d14bc9c7c616e70e79e66da0807a6e93080a9ec",
+    "current_preview_still_expanded": false
+  }
+}

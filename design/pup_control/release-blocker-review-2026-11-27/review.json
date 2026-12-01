@@ -1,0 +1,76 @@
+{
+  "kind": "release_blocker_review_not_readiness_override",
+  "date": "2026-11-27",
+  "run_id": "3436df24-5eeb-46ee-aa26-e024e31d8bc8",
+  "check_request": {
+    "cached": true,
+    "new_compilation": false,
+    "new_gate_evaluation_proven": false,
+    "reroute_requested": false,
+    "source_unchanged": true
+  },
+  "fresh_independent_native_checks": {
+    "ERC": {
+      "warning:unconnected_wire_endpoint": 70,
+      "warning:pin_to_pin": 8
+    },
+    "DRC": {
+      "warning:silk_edge_clearance": 7,
+      "warning:lib_footprint_mismatch": 13,
+      "warning:silk_overlap": 2
+    },
+    "unconnected": 0,
+    "KiCad": "10.0.5",
+    "ERC_stderr": "Fontconfig could not load default config; exit 0, report complete."
+  },
+  "unresolved_app_errors": {
+    "freerouting_unrouted_items": 1,
+    "freerouting_unrouted_nets": 1,
+    "kicad_erc_pin_to_pin": 8
+  },
+  "same_eight_pairs_reconfirmed": true,
+  "datasheet_evidence_hashes_match": true,
+  "stage_comparison": {
+    "intermediate_unrouted_items": 61,
+    "intermediate_BAT_partial": "J2-1",
+    "current_compiled_BAT_query": "routed=true, seven pads; not a substitute for physical DRC",
+    "fresh_final_filled_board_unconnected": 0,
+    "no_permission_to_drop_other_checks": true
+  },
+  "supported_source_repair_found": false,
+  "rejected_workarounds": [
+    "Fake pin properties or remove external battery power boundary",
+    "Disconnect or reroute BAT/GND",
+    "Lower severities/add exclusions",
+    "Modify generated artifacts, installed application or cache",
+    "Cosmetic source edit to invalidate failed-run cache",
+    "Release before check passes"
+  ],
+  "needed_application_resolution": [
+    "Interpret bidirectional terminals and external battery boundary accurately; do not label this pair as two active push-pull outputs.",
+    "Reconcile intermediate routing diagnostics with final source copper and zone connectivity; identify any actual remaining physical open.",
+    "Clarify how checker-policy changes reevaluate an unchanged source; current request only replays the old verdict."
+  ],
+  "preservation": {
+    "files_compared": 900,
+    "all_existing_durable_files_unchanged": true,
+    "native_board_source_copper_rules_CAD_BOM_firmware_unchanged": true,
+    "only_existing_file_changed": [
+      ".work/pcb/pup_control/generated/current/state.json"
+    ],
+    "changed_state_fields_only": [
+      "cached",
+      "summary"
+    ],
+    "native_board_sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17"
+  },
+  "not_performed": [
+    "source_edit",
+    "rerouting",
+    "firmware_work",
+    "STEP_export",
+    "manufacturing_release",
+    "Git_commit",
+    "external_issue_submission"
+  ]
+}

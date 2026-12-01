@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-27",
+  "run_id": "6fe8e989-ea47-4aef-adb2-4f8631ffbfcf",
+  "archive": "support-repro-2026-11-27.zip",
+  "sha256": "9410d0735c5855ab9997b38491f5d99b7bed64c1a6082eebcbdaedb7bfd959f3",
+  "bytes": 551979,
+  "zip_crc_check": true,
+  "unpacked_offline_verify": {
+    "evidence_hashes": "matched",
+    "pin_pairs": 8,
+    "intermediate_unrouted": 61,
+    "intermediate_partial_net": "BAT/J2-1",
+    "final_unconnected": 0,
+    "geometry_DRC_errors": 0,
+    "angle_gate_findings": 0,
+    "overall_pipeline": "blocked",
+    "scope": "Evidence assertions only; not a new Makit check or manufacturing approval"
+  },
+  "corrupted_file_rejected": true,
+  "existing_project_files_unchanged": 525,
+  "original_board_and_source_unchanged": true,
+  "native_snapshot_checks": {
+    "KiCad": "10.0.5",
+    "DRC_errors": 0,
+    "DRC_unconnected": 0,
+    "DRC_warnings": 29,
+    "ERC_pin_warnings": 8,
+    "ERC_wire_endpoint_warnings": 70
+  },
+  "submitted_externally": false,
+  "STEP_export": false
+}

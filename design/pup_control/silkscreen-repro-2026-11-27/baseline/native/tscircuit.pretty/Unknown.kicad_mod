@@ -1,0 +1,57 @@
+(footprint
+  "Unknown"
+  (version 20240108)
+  (generator pcbnew)
+  (generator_version "8.0")
+  (layer F.Cu)
+  (at 0 0 0)
+  (descr "")
+  (tags "")
+  (embedded_fonts no)
+  (property "Reference" "REF**"
+    (at 0 -0.5 0)
+    (layer F.SilkS)
+    (uuid 4d5587ec-7ff8-d5b4-4d47-33541a9590f4)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Value" "Val**"
+    (at 0 0.5 0)
+    (layer F.Fab)
+    (uuid 2ae94e48-4c6c-1458-3c3e-89083b16d998)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer F.Fab)
+    (hide yes)
+    (uuid 7d1978c0-5034-e4e0-1d83-4280152e5fe0)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Description" ""
+    (at 0 0 0)
+    (layer F.Fab)
+    (hide yes)
+    (uuid 37f49ace-7b38-d6f2-2e66-48b21e6c458e)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+)

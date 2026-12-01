@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "designId": "pup_control",
+  "generatedAt": "2026-11-27T11:58:59.249Z",
+  "boardPath": ".work/pcb/pup_control/kicad/pup_control.kicad_pcb",
+  "boardSha256": "c443ccc245aacb9671abfd36c590dc6343babc937e3c4de0b46966f9f5da79f9",
+  "circuitJsonPath": ".work/pcb/pup_control/build/circuit.json",
+  "circuitJsonSha256": "e1325d049dc790f3a48ed501559bce0dbaa22a5ccabfe145423a4bb81eb00b85",
+  "compiledCircuitJsonSha256": "7ccdabc264e09f714edcc2ac4edf47cbae4d05593681649451f8deddfc0d0af1"
+}

@@ -1,0 +1,534 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-27",
+  "scope": "Frozen firmware SWD/bench procedure only. No board/firmware edits,no STEP,no actualflash orbenchexecution.",
+  "board_run_id": "960f6e4d-4913-45a7-9b62-b4013e31b554",
+  "firmware_build": {
+    "target": "STM32C011F4U6",
+    "flash_bytes": 5692,
+    "flash_limit": 16384,
+    "static_ram_bytes": 208,
+    "ram_limit": 6144,
+    "stack_reserved_min": 1024,
+    "initial_sp": "0x20001800",
+    "reset_vector": "0x80014a5",
+    "undefined_link_symbols": 0,
+    "compiler": "arm-none-eabi-gcc (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+    "outputs": {
+      "pup-fullspeed.elf": "8142a4f4920faa249404965d8910bff10f198582e82f47fcadc7b0aeb65514bf",
+      "pup-fullspeed.bin": "15642a486bd437eb7ce2757813192eb6c4197157c34b32cbd8ac991468b2bc00",
+      "pup-fullspeed.hex": "cbb13052b0aef5b4e3b41f877f0277daf55315940b4b87b9dae927fcc238ab17"
+    },
+    "hardware_tested": false,
+    "shutdown_enabled": true
+  },
+  "source_binding": {
+    "design/pup_firmware/source/controller.c": "2b5ef7893e41794a53310e872a5e46538e0e6fe372cf80ca09f3ec225230acd2",
+    "design/pup_firmware/source/adapter.h": "887cf9ae53bf6411d49edb1db040c1999eb93c9876b0a8fa16b3fecb990525a3",
+    "design/pup_firmware/source/timing.h": "f5066295a7c91e59cdb887115f73161c699e2712451cc06098b2464f00b2e355",
+    "design/pup_firmware/source/power_policy.h": "8d5dcdb79903dbd3c716969e2641f4e722f1861492285dc6b2ef0e743b241884",
+    "design/pup_firmware/source/controller.h": "a8801e5f954aae883eab7d61672db8184abbf4f896dfd2dee031cc22660dbde9",
+    "design/pup_firmware/source/adapter.c": "a99ace0e596d91c6a01bd12c759b03c97a2fadcd934dccf7d9b2ce030799169a",
+    "design/pup_firmware/source/power_policy.c": "61bb080d42fe75f0fcbb05cfad5ddbd32538ff344bcd615b26cdf88467138369",
+    "design/pup_firmware/target/runtime.c": "f93ca28bd147c444e26ec849978ce9ae696948dd7e2a5817d4c57a713cfd0155",
+    "design/pup_firmware/target/link.ld": "dacb79924b339ee1da3c5738dbf92580b4e06309f00f71651d595149527af31e",
+    "design/pup_firmware/target/main.c": "8f97e1cb13493bb6fdc8e3d4ee5ed9be4535912b1994fe00663a743dd9cd1644",
+    "design/pup_firmware/target/startup.c": "ef5087dc8316c61ae28121b5983e4ee549a608fa0743861fda7322b66c2ec0a3",
+    "design/pup_firmware/target/include/string.h": "42a812c405500e3a45c7d324d00844094a55e79b5fc6b39943974b99ca7d8e6a"
+  },
+  "pass_limit_policy": "Firmware/datasheet facts and newly proposed bench screening defaults are labelled separately. Defaults do not revise requirements; missing bounds remain not qualified.",
+  "points": [
+    {
+      "net": "GND",
+      "endpoint": "TP_GND-1",
+      "side": "top",
+      "note": "所有单端探头的地；不要将接地夹接BAT+或SW"
+    },
+    {
+      "net": "AON_2V8 / VTref",
+      "endpoint": "TP_AON_2V8-1",
+      "side": "top",
+      "note": "探针参考电压输入，非探针3.3V供电输出"
+    },
+    {
+      "net": "SWDIO",
+      "endpoint": "TP_SWDIO-1 / U3-16 PA13",
+      "side": "top",
+      "note": "SWD数据"
+    },
+    {
+      "net": "SWCLK",
+      "endpoint": "TP_SWCLK-1 / U3-17 PA14",
+      "side": "top",
+      "note": "调试时钟，与运行CLK不同"
+    },
+    {
+      "net": "NRST",
+      "endpoint": "TP_NRST-1 / U3-4",
+      "side": "top",
+      "note": "连接探针复位；运行测试应释放"
+    },
+    {
+      "net": "CLK",
+      "endpoint": "R10-1 / U7-1",
+      "side": "top",
+      "note": "运行锁存时钟，优先在U7输入脚复核边沿"
+    },
+    {
+      "net": "MCU_RUN_ALLOW",
+      "endpoint": "R9-1 / U3-8 PA3",
+      "side": "top",
+      "note": "软件许可"
+    },
+    {
+      "net": "SENSE_EN",
+      "endpoint": "R30-1 / U3-7 PA2",
+      "side": "top",
+      "note": "感测域使能"
+    },
+    {
+      "net": "RUN_Q",
+      "endpoint": "R8-1 / U7-5",
+      "side": "top",
+      "note": "R8保留10k，U11-3/U2-2共用"
+    },
+    {
+      "net": "RUN_CLEAR_N",
+      "endpoint": "U7-6 / U16-4",
+      "side": "top(U7) / bottom(U16)",
+      "note": "异步清零路径，细脚需固定微探针"
+    },
+    {
+      "net": "UV_OK",
+      "endpoint": "U5-2 / U6-1",
+      "side": "top",
+      "note": "真实硬件欠压输出，MCU未直接读取"
+    },
+    {
+      "net": "BAT_MON",
+      "endpoint": "R18-1 / U5-3",
+      "side": "bottom",
+      "note": "硬件欠压的实际被测电压"
+    },
+    {
+      "net": "ADC_BAT",
+      "endpoint": "R19-1 / R18-2 / U3-6 PA1",
+      "side": "bottom",
+      "note": "高阻测量，约BAT_MON/2"
+    },
+    {
+      "net": "RUN_2V8",
+      "endpoint": "R31-1 / U7-8",
+      "side": "bottom / top(U7)",
+      "note": "实际逻辑域供电"
+    },
+    {
+      "net": "USB_ABSENT",
+      "endpoint": "R15-2 / U3-10 PA5",
+      "side": "bottom",
+      "note": "USB插入时低；感测未上电时不判有效"
+    },
+    {
+      "net": "BOOST_FAULT_N",
+      "endpoint": "R31-2 / U11-4",
+      "side": "bottom / top(U11)",
+      "note": "仅允许外部开漏拉低注入"
+    },
+    {
+      "net": "BAT",
+      "endpoint": "J2-1 / C19-1",
+      "side": "bottom",
+      "note": "BAT正；J2-2是GND，J2-3/4仅机械焊盘"
+    },
+    {
+      "net": "SYS",
+      "endpoint": "C21-1 / U11-1",
+      "side": "bottom / top(U11)",
+      "note": "功率路径供电"
+    },
+    {
+      "net": "BOOST_IN",
+      "endpoint": "C22-1 / U11-6",
+      "side": "top",
+      "note": "U11限流输出，启动电流应在U11输入/输出分别辨识"
+    },
+    {
+      "net": "BOOST_OUT",
+      "endpoint": "C24-1 / W_FAN_1",
+      "side": "top / bottom(接口)",
+      "note": "风机5V；W_FAN_2=GND"
+    },
+    {
+      "net": "FG",
+      "endpoint": "W_FAN_3 / U3-12 PA7",
+      "side": "bottom",
+      "note": "风机开集输出；无风机阶段可由开漏夹具模拟"
+    },
+    {
+      "net": "RAW_VBUS",
+      "endpoint": "W_USB_P",
+      "side": "bottom",
+      "note": "USB原始输入；W_USB_G=GND"
+    }
+  ],
+  "cases": [
+    {
+      "id": "B00",
+      "title": "接线、限流与离线检查",
+      "priority": "P0",
+      "setup": "USB和实电池断开，风机先拔下；板外电池模拟器3.7V/50mA起步。",
+      "steps": "核对J2极性、无明显桥连；测BAT-GND随电容充电变化，不能以某个固定欧姆数代替短路判断。接好断电状态下的夹具，再缓升电源；若50mA触发CC只允许断电查因，查明后最多放到100mA完成逻辑级测试。",
+      "channels": "BAT,AON_2V8,NRST,RUN_Q,输入电流",
+      "pass_criteria": "无持续CC、发热或异味；AON_2V8首轮筛查2.70–2.90V、NRST释放、无按钮时RUN_Q低且无CLK上升沿。任一条件不满足停止后续功率测试。",
+      "basis": "2.70–2.90V为工程筛查窗，非替代U4原厂完整精度预算。",
+      "record_fields": "供电实测、电流、环境温度、板号、探针版本",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B01",
+      "title": "SWD烧录与完整性",
+      "priority": "P0",
+      "setup": "B00通过，风机仍断开；目标供电来自板，VTref连接AON_2V8。",
+      "steps": "按下文SWD步骤先备份、再写HEX并verify；保存工具日志。断开调试后冷启动，分别松键、持键上电。",
+      "channels": "SWD五点,NRST,R10-1,R8-1",
+      "pass_criteria": "器件识别STM32C011、16KB型号匹配；工具verify成功、烧录文件SHA256一致；松键和持键冷启动均无自动CLK/RUN_Q置位；须松键再长按才启动。",
+      "basis": "官方STM32CubeProgrammer接口；镜像绑定不代表电气验收。",
+      "record_fields": "序列号、工具版本、文件SHA256、烧录日志",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B02",
+      "title": "启动资格和单档行为",
+      "priority": "P0",
+      "setup": "BAT=3.7V，USB无；无风机时FG夹具可输出100Hz开漏方波。",
+      "steps": "0.5s短按、1.4s按下后释放、再正常长按；正常运行后短按5次；电压暂低于3.5V后恢复，需重新满足资格。",
+      "channels": "BUTTON(U3-5),SENSE_EN,MCU_RUN_ALLOW,CLK,RUN_Q,BAT_MON",
+      "pass_criteria": "短按/原始释放不产生启动CLK；消抖后1.5s长按且连续400ms合格才许可；一次启动仅一个CLK上升沿，运行短按不重发。首轮实时时间以固件标称±5%加2ms采样误差筛查，实际时基另记录。",
+      "basis": "固件时值为工程默认；±5%+2ms为本台架筛查默认，不重写产品需求。",
+      "record_fields": "按钮/资格窗/首个CLK时间、重复次数",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B03",
+      "title": "CLK及异步清零电平",
+      "priority": "P0",
+      "setup": "B02通过；示波器≥200MHz、≥1GS/s，低电容短接地探头，分别检查R10及U7脚。",
+      "steps": "用RUN_ALLOW触发；先低速长记录捕捉完整启停，再高采样抓CLK边沿。重复10次；同时观察RUN_2V8、/PRE与RUN_CLEAR_N有效时刻。",
+      "channels": "RUN_ALLOW,CLK,RUN_CLEAR_N,RUN_Q；另组RUN_2V8",
+      "pass_criteria": "只一个CLK上升沿；稳定逻辑域内高≥2.0V、低≤0.7V、10–90%边沿≤20ns为保守工程筛查；RUN_ALLOW建立、CLK高、CLK低保持标称至少10µs，通常主循环约100µs以上，最低实测不得小于9.5µs。CLK高超过10.5ms或有毛刺不通过；所有未知供电区单独归类，不套正常域结论。",
+      "basis": "U7脉宽/建立/恢复原厂要求为ns级，见原厂第7页；上述µs及电平/边沿窗为更保守台架默认，±5%对应未校时固件时基。",
+      "record_fields": "每次高/低宽度、建立时间、边沿、电平、触发位置、带宽",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B04",
+      "title": "正常停机顺序",
+      "priority": "P0",
+      "setup": "正常运行，使用真实FG或夹具，SWD断开。",
+      "steps": "新长按关机；记录RUN_ALLOW低、CLK低、SENSE低顺序，反复5次。",
+      "channels": "RUN_ALLOW,CLK,SENSE_EN,RUN_Q；另组BOOST_OUT,FG",
+      "pass_criteria": "RUN_ALLOW撤销且CLK保持低，感测域在其后至少标称1ms保持（首轮实测≥0.95ms）才关闭；RUN_Q不得因域下降再次抬高。不把此时刻当VOUT=0或转子停转，另记录其衰减时间。",
+      "basis": "固件停止顺序/默认计时；清零和放电是不同验收项。",
+      "record_fields": "清零保持、输出降至2V/0.5V的时间、最后FG边沿",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B05",
+      "title": "USB稳态插拔关断",
+      "priority": "P0",
+      "setup": "只用能吸收充电电流的电池模拟器；BAT=3.7V，USB源5.0V/100mA限流，先无负载再风机。",
+      "steps": "运行中接USB；等停止后拔USB，不按键观察至少10s；再松键、新长按；重复10次。",
+      "channels": "RAW_VBUS,USB_ABSENT,RUN_CLEAR_N,RUN_Q；另组RUN_ALLOW,BOOST_OUT",
+      "pass_criteria": "USB_ABSENT实际有效下降沿到RUN_Q低≤100µs（工程筛查），MCU撤销许可≤5ms（工程筛查）；USB未移除时不得产生可运行CLK。拔USB后10s无自动重启。实际充电电流/USB限流状态同时记录；不能把USB物理接触到检测门限的斜坡时间混入门链延迟。",
+      "basis": "USB为硬件异步禁止；100µs/5ms是待实测工程目标，非器件保证。",
+      "record_fields": "t检测、t清零、tQ低、t许可低、VOUT衰减、IUSB",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B06",
+      "title": "USB/故障与CLK竞争",
+      "priority": "P0",
+      "setup": "与B05相同，使用可重复事件夹具，不从信号发生器推挽驱动板上开漏网络。",
+      "steps": "分别在QUALIFY、RUN_SETUP、CLK高、CLK低保持、RUNNING触发USB；也对FAULT注入执行相同阶段，允许相位扫描。每阶段至少5次。",
+      "channels": "CLK,RUN_CLEAR_N,RUN_Q,USB_ABSENT或FAULT_N",
+      "pass_criteria": "禁止事件期间不得持续RUN_Q高或后续自动重发CLK；窄供电脉冲仍须原始波形证明，不能用随后关闭当通过。正常CLK临界USB/故障禁止不得锁io_failed，关断并清理完成、事件解除后，松键再长按应重新资格化并恢复；只有真实GPIO或时基错误仍需复位排查。",
+      "basis": "当前镜像含写前/写后检查，但外部事件与总线写不是物理零窗口保证。",
+      "record_fields": "相位偏移、最窄Q脉冲、故障码、恢复方式",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B07",
+      "title": "软件欠压及ADC停机门限",
+      "priority": "P0",
+      "setup": "先3.7V启动；无风机时使用FG夹具保持运行，USB无。",
+      "steps": "用10mV粗步、5mV细步扫描3.3V附近；每个候选点保持1.2s；每次从3.7V新启动，避免锁定状态复用。另测试低压0.5s后恢复。",
+      "channels": "BAT(DMM),BAT_MON,ADC_BAT,RUN_ALLOW,RUN_Q,FG",
+      "pass_criteria": "正常ADC域内低压连续约1s后撤销许可；短暂0.5s低压且不触及硬UV不应单因累计时间停止。下降停机边界与3.300V偏差的工程筛查|偏差|+仪器不确定度≤50mV；恢复电压本身不重启。时窗采用标称1s±5%+2ms筛查。",
+      "basis": "3.3V/1s是固件默认，50mV为台架等效门限误差预算；非全量ADC精度承诺。",
+      "record_fields": "上/下夹逼电压、DMM误差、步长、停止延时、故障码",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B08",
+      "title": "真实硬件欠压清零",
+      "priority": "P0",
+      "setup": "B03/B07通过；BAT先3.7V运行；限流源须不先CC，记录AON与NRST。",
+      "steps": "用快速受控电压步进向3.0V附近下降，低压保持约20ms后恢复；重新启动后在3.003–3.126V附近做多次步进夹逼，测U5的BAT_MON脚实际电压。不能靠正常慢扫，因为软件3.3V/1s会先停。",
+      "channels": "BAT_MON,UV_OK,RUN_CLEAR_N,RUN_Q；另组AON_2V8,NRST",
+      "pass_criteria": "在MCU未复位且逻辑域有效的记录中，U5下降翻转点应在3.003–3.126V（计仪器误差）；UV_OK低到RUN_Q低≤100µs工程筛查。BAT越阈到UV_OK延迟记录但不得将20µs典型值当最大保证；恢复后不自行CLK/重启。若先掉AON/NRST，则仅属于掉电测试，本项未完成。",
+      "basis": "TPS3839G33第7–8页；U5硬件与软件欠压必须分开辨识。",
+      "record_fields": "U5脚电压、阈值夹逼区间、UV传播、NRST/AON状态",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B09",
+      "title": "开漏故障注入",
+      "priority": "P0",
+      "setup": "风机断开；在R31-2接隔离开漏夹具到GND，关断时高阻；串330Ω保护，先确认低电平≤0.3V。",
+      "steps": "在运行时拉低5ms，释放后观察10s；再新长按。禁止拉低RUN_Q或推挽灌高。",
+      "channels": "FAULT_N,RUN_CLEAR_N,RUN_Q,RUN_ALLOW",
+      "pass_criteria": "FAULT_N有效低到RUN_Q低≤100µs工程筛查；随后软件停止，释放不自动重启；新操作可恢复（CLK临界IO_FAILURE单列B06）。此项仅验证故障链，不等于U11过流保护通过。",
+      "basis": "硬件门链/固件路径，注入器不得改变输出电气角色。",
+      "record_fields": "注入低电平、脉宽、门链延迟、重启行为",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B10",
+      "title": "U11实际限流/锁断",
+      "priority": "P0",
+      "setup": "实际电池断开，用BAT模拟器3.7V/0.60A；无风机，BOOST_OUT接≥5W电子负载，不用裸短路。",
+      "steps": "从0.10A缓升输出负载，接近故障以小步进，最大0.35A/20ms脉冲；捕获U11输入及输出电流、SYS和BOOST_IN。源先CC、SYS先塌陷或MCU先复位立即停止并记无效，不能据此宣称U11通过。",
+      "channels": "I_U11_IN/OUT,FAULT_N,SYS,BOOST_IN,RUN_Q",
+      "pass_criteria": "稳定可辨识的U11限流平台应落于既有56k/1%计算418–527mA（模型不含额外温漂，温度超预算单列）；持续超过限流后FAULT去抖5–10ms，随后锁断；解除负载不重启。2µs短路响应是典型而非台架总延迟上限；未形成可辨识平台则只报告波形，不强行判过流值通过。",
+      "basis": "TPS2553-1第7/14–15页及既有电流预算；实际电路的C22放电与电源折返必须区分。",
+      "record_fields": "限流平台、过流持续、FAULT下降、温度、PSU CC标志",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B11",
+      "title": "全速实际风机启动峰值",
+      "priority": "P0",
+      "setup": "前序通过后接原风机：红BOOST_OUT、黑GND、黄FG、蓝线独立绝缘；电池模拟器0.60A，USB无。",
+      "steps": "BAT=3.5/3.7/4.2V各10次冷/温启动；按同一1.5s操作，记录输出残压后再重启；每轮至少间隔10s并确认电压/叶轮稳定。不因失败提高R32限流。",
+      "channels": "I_BAT,I_U11/BOOST_IN,BOOST_OUT,RUN_Q,FAULT_N,FG",
+      "pass_criteria": "30次均无误锁、无复位，3s屏蔽后至4s之前有合格连续FG；稳态BOOST_OUT工程目标4.75–5.25V，任何瞬态峰值加测量不确定度不得超过风机5.5V工作上限。记录Ipeak/脉宽/积分，不能将150mA平均值或418mA DC门限当启动瞬时峰值限额。若源CC，判启动能力未完成而非风机失败。实电池脉冲能力未获证据前，实电池启动安全仍未通过。 3.5V处若未取得启动许可，应归入B12门限/资格边界，不能算电机起转失败，也不能标该电压启动能力通过；可加测3.6V观察合格窗口，3.5V目标保持未完成直到校准闭环。",
+      "basis": "风机原厂平均电流排除峰值；U2软启动700µs为无载典型；5%稳态窗是工程筛查不是全角落保证。",
+      "record_fields": "每次输入/输出峰值、脉宽、稳态V/I、FG开始、温度、源限流",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B12",
+      "title": "ADC启动边界误差",
+      "priority": "P0",
+      "setup": "SWD断开；BAT模拟器、DMM在J2端与BAT_MON端同时核实，先用FG夹具。",
+      "steps": "在3.5V附近10mV粗扫/5mV细扫；每点冷启动、松键后新长按，三轮夹逼“最高未许可/最低许可”的区间。先记录电压保持≥400ms后的结果，不在斜坡中比对。",
+      "channels": "BAT/BAT_MON(DMM),ADC_BAT,RUN_ALLOW,CLK",
+      "pass_criteria": "启动边界与3.500V的工程筛查|偏差|+仪器不确定度+半步长≤50mV；R18/R19分压在约0.495–0.505加仪器误差范围；禁止把输入低于门限的结果当ADC坏数据时重打时间戳。启动决定同时受USB/FAULT影响，必须证明这两者有效且允许。",
+      "basis": "无ADC遥测时可测到的门限等效误差；50mV为本台架工程默认，不修改固件阈值。",
+      "record_fields": "夹逼区间、源/DMM精度、分压比、三次重复性",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B13",
+      "title": "多点ADC数值误差",
+      "priority": "P1",
+      "setup": "现有冻结镜像不具数值遥测；不在本轮更改固件。",
+      "steps": "多点设计为3.20/3.30/3.50/3.70/4.20V，分别采RAW_BAT、RAW_VREF、工厂CAL、计算值及DMM。需要另行建立经验证的无扰动读取方式或带标记的测试镜像后才执行；测试镜像不能代替冻结镜像的B00–B12复测。",
+      "channels": "ADC_BAT,BAT_MON,BAT,数值遥测",
+      "pass_criteria": "当前状态BLOCKED_INSTRUMENTATION，不标通过；冻结镜像B07/B12仅提供两个门限的等效误差。后续多点工程目标|V计算−VDMM|+测量不确定度≤50mV，并独立检查过渡/过期采样。",
+      "basis": "当前ELF无ADC诊断输出，不能凭DMM测分压就声称ADC已校准。",
+      "record_fields": "待建立遥测后的原始ADC、VREF、计算值、DMM、偏差",
+      "status": "BLOCKED_INSTRUMENTATION",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B14",
+      "title": "FG丢失与陈旧事件",
+      "priority": "P1",
+      "setup": "无风机阶段FG用隔离开漏100Hz、50%占空比；幅度由板内上拉决定。",
+      "steps": "运行稳定后停FG，检查约1s停机；再从启动开始一直无FG，检查约4s锁定；短按不得重发CLK。不要用SWCLK或推挽5V模拟FG。",
+      "channels": "FG,CLK,RUN_Q,RUN_ALLOW",
+      "pass_criteria": "最后合格下降沿后约1s、或启动3s屏蔽后再1s无FG则停机，首轮时间筛查±5%+2ms；恢复FG不自动启动。输入100µs去毛刺为工程默认，不能证明噪声下的实际转速正确。",
+      "basis": "固件FG时间戳和去毛刺默认。",
+      "record_fields": "FG最后边沿、关断、首个启动沿、噪声/脉宽条件",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B15",
+      "title": "看门狗与复位不误启",
+      "priority": "P1",
+      "setup": "风机先断开，SWD调试会改变运行；不改选项字节/DBG冻结位。",
+      "steps": "先记录pup_reset_flags，诊断阶段故意暂停主循环且确认IWDG未被冻结，记录复位；若需区分暂停核与中断活跃下卡主循环，后者需要专门故障注入方式，不能混同。随后断开调试、松键冷启动和持键复位。",
+      "channels": "NRST,AON_2V8,RUN_Q,CLK；复位标志",
+      "pass_criteria": "IWDG产生复位标志且复位后无自动CLK/RUN_Q；约1s仅LSI标称，初筛0.5–2.0s工程窗，正式上限按该温度LSI最坏值重算。若调试器冻结IWDG，测试无效。普通复位必须松键再新长按。",
+      "basis": "当前IWDG PR256/RLR124；调试暂停试验不等于所有死锁注入已覆盖。",
+      "record_fields": "冻结位、LSI/环境温度、复位延迟、RCC标志",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B16",
+      "title": "R8与部分掉电残留",
+      "priority": "P0",
+      "setup": "仅限流台架、无风机，电压斜坡受控，不外部反灌RUN_2V8。",
+      "steps": "完整上/下电和受控BAT跌落/恢复；使用USB使MCU域供电变化的试验另与B05结合。捕获RUN_2V8穿越1.65V及以下区域时的RUN_Q、BOOST_OUT；不加新的CLK，至少各10次。",
+      "channels": "RUN_2V8,RUN_Q,AON_2V8,CLK；另组BOOST_OUT",
+      "pass_criteria": "输出有可用电源时，关断RUN_Q目标≤0.30V（低于U2下降门限最小0.35V并留测量余量）；若任何供电组合出现非意图Q/输出脉冲则失败。0.107V仅已知泄漏预算非实测标准；未覆盖电源/温度组合必须保持未验证。",
+      "basis": "R8=10k证据复核，U2 EN漏电和U7部分上电无完整保证。",
+      "record_fields": "最大off电压、斜坡、供电组合、脉冲宽度、温度",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B17",
+      "title": "停止后的输出衰减/回流",
+      "priority": "P1",
+      "setup": "先电子负载后真实风机；USB无，探针供电输出断开。",
+      "steps": "正常/USB/故障停止分别记录BOOST_OUT到2.0V和0.5V的时间、FG末沿、BAT反向电流。",
+      "channels": "BOOST_OUT,RUN_Q,FG,I_BAT",
+      "pass_criteria": "RUN_Q低后不得出现自重启；分别报告电气关断、输出放电、机械停转时间，不设数据手册未给出的统一瞬时归零上限。若有持续反向供电或高电压维持则失败并查因；时间上限仍需产品验收目标后收敛。",
+      "basis": "真负载断开不等于输出主动放电；本项不得凭EN低通过。",
+      "record_fields": "衰减时间、反向电流、风机续转、负载条件",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B18",
+      "title": "充电温度与轻睡眠的边界记录",
+      "priority": "P2",
+      "setup": "前序通过；此项不是本轮优先项的替代。",
+      "steps": "温度/NTC开短路试验按既有保护复核执行，记录CE、TEMP_OK、TS和充电电流。空闲电流在断SWD/仪器反灌后测量。",
+      "channels": "CE,TEMP_OK,TS,I_BAT,空闲输入电流",
+      "pass_criteria": "充电保护另行实测；新候选在安全关机、松键和5秒空闲后尝试Shutdown，当前不得将此代码请求直接当≤20µA通过。选项位阻止/调试保持清醒与真实Shutdown分别记录。",
+      "basis": "当前候选已接入Shutdown入口；RM0490第98–102页。实际选项位、唤醒和电流均需台架验证。",
+      "record_fields": "NTC条件、温度、充电电流、空闲电流",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    },
+    {
+      "id": "B19",
+      "title": "Shutdown与按键唤醒/晚到按键",
+      "priority": "P0",
+      "setup": "新版正式候选，探针断开，不改选项字节。",
+      "steps": "检查nRST_SHDW允许、正常停机松键，观察5秒后电流；关机保持至少30秒，再按键唤醒、松开并5秒内长按1.5秒。持键唤醒、松键后不再按、以及入睡边界前后按键各重复10次。",
+      "channels": "BAT电流,SENSE_EN,RUN_ALLOW,CLK,RUN_Q,NRST",
+      "pass_criteria": "真正进入后无约1秒IWDG周期复位、无自起转；只有完成释放/新长按才运行，持键期间不反复睡眠/复位；入睡边界的按键不导致非意图CLK。记5秒操作窗和实际睡眠电流。≤20µA整机目标只有实测达标且含全部板级漏电才通过；不支持的选项位应拒绝进入并报状态1，不自动改写。",
+      "basis": "RM0490第98–102页，GPIO/PWR和IWDG顺序；代码构建不等于硅上验证。",
+      "record_fields": "选项位只读值、按键相位、电流、唤醒/再入睡时刻、复位标志",
+      "status": "NOT_RUN",
+      "measurements": null,
+      "waveform_files": []
+    }
+  ],
+  "physical_results": "NOT_RUN",
+  "sources": [
+    {
+      "title": "ST official CubeProgrammer main window",
+      "url": "https://dev.st.com/stm32cube-docs/prog/2.23.0/en/docs/markup/CubeProg_UserManual/Main_window.html"
+    },
+    {
+      "title": "ST official CubeProgrammer CLI",
+      "url": "https://dev.st.com/stm32cube-docs/prog/2.23.0/en/docs/markup/CubeProg_Command_Lines.html"
+    },
+    {
+      "file": "references/suppliers/c111738/c111738-datasheet.pdf",
+      "pages": [
+        7,
+        14,
+        15
+      ]
+    },
+    {
+      "file": "references/suppliers/c485802/c485802-datasheet.pdf",
+      "pages": [
+        7,
+        8
+      ]
+    },
+    {
+      "file": "references/suppliers/c840104/c840104-datasheet.pdf",
+      "pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "file": "product/references/BSB0205HP-00EFG.pdf",
+      "pages": [
+        3,
+        9,
+        10
+      ]
+    }
+  ],
+  "point_evidence": {
+    "method": "Read-only pcb.measure of actual routed board this session; endpoint networks cross-checked with circuit-data and firmware pins.",
+    "ref_batches": [
+      [
+        "TP_GND",
+        "TP_AON_2V8",
+        "TP_SWDIO",
+        "TP_SWCLK",
+        "TP_NRST",
+        "J2"
+      ],
+      [
+        "R8",
+        "R9",
+        "R10",
+        "R18",
+        "R19",
+        "R30"
+      ],
+      [
+        "C19",
+        "C21",
+        "C22",
+        "C24",
+        "R15",
+        "R31"
+      ],
+      [
+        "U3",
+        "U5",
+        "U7",
+        "U16"
+      ]
+    ],
+    "board_run_id": "960f6e4d-4913-45a7-9b62-b4013e31b554",
+    "unmeasured_pin_alternatives": "Named chip-pin alternatives use source netlist; do not assume a larger accessible test pad exists."
+  }
+}

@@ -1,0 +1,655 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-27T13:24:53.382Z",
+  "nets": [
+    {
+      "net": "ADC_BAT",
+      "class": "sensitive_analog",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "AON_2V8",
+      "class": "power",
+      "declaredNominalMm": 0.5,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": true,
+      "withinProcessFloor": true,
+      "declaredEscape": true
+    },
+    {
+      "net": "BASE_PERMIT",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "BAT",
+      "class": "power",
+      "declaredNominalMm": 0.5,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.5
+      ],
+      "narrowestMm": 0.5,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": true
+    },
+    {
+      "net": "BAT_MON",
+      "class": "power",
+      "declaredNominalMm": 0.5,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.3
+      ],
+      "narrowestMm": 0.3,
+      "relaxed": true,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "BOOST_FAULT_N",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "BOOST_ILIM",
+      "class": "signal",
+      "declaredNominalMm": 0.3,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.3
+      ],
+      "narrowestMm": 0.3,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "BOOST_IN",
+      "class": "power",
+      "declaredNominalMm": 0.5,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25,
+        0.5
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": true,
+      "withinProcessFloor": true,
+      "declaredEscape": true
+    },
+    {
+      "net": "BOOST_OUT",
+      "class": "power",
+      "declaredNominalMm": 0.5,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.5
+      ],
+      "narrowestMm": 0.5,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": true
+    },
+    {
+      "net": "BQ_ILIM",
+      "class": "signal",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "BUTTON",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "CE",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "CHG_N",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "CLK",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "COLD_REF",
+      "class": "signal",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "FB",
+      "class": "signal",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "FG",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "GND",
+      "class": "ground",
+      "declaredNominalMm": 0.5,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.5
+      ],
+      "narrowestMm": 0.5,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "HOT_REF",
+      "class": "signal",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "ISET",
+      "class": "signal",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "ITERM",
+      "class": "signal",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "MCU_RUN_ALLOW",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "NRST",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "PGOOD_N",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "Q2_B",
+      "class": "signal",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "Q3_B",
+      "class": "signal",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "RAW_VBUS",
+      "class": "power",
+      "declaredNominalMm": 0.5,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.5
+      ],
+      "narrowestMm": 0.5,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": true
+    },
+    {
+      "net": "RUN_2V8",
+      "class": "power",
+      "declaredNominalMm": 0.5,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.3
+      ],
+      "narrowestMm": 0.3,
+      "relaxed": true,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "RUN_CLEAR_N",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "RUN_Q",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "SENSE_EN",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "SW",
+      "class": "power",
+      "declaredNominalMm": 0.5,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.5
+      ],
+      "narrowestMm": 0.5,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": true
+    },
+    {
+      "net": "SWCLK",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "SWDIO",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "SYS",
+      "class": "power",
+      "declaredNominalMm": 0.5,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.5
+      ],
+      "narrowestMm": 0.5,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": true
+    },
+    {
+      "net": "TEMP_2V8",
+      "class": "power",
+      "declaredNominalMm": 0.5,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.3
+      ],
+      "narrowestMm": 0.3,
+      "relaxed": true,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "TEMP_OK",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "TEMP_RESET_N",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "TEMP_SENSE",
+      "class": "signal",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "TMR",
+      "class": "signal",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "TS",
+      "class": "signal",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "TS_NORMAL",
+      "class": "signal",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "USB_ABSENT",
+      "class": "cpu_io",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "USB_FLT_N",
+      "class": "signal",
+      "declaredNominalMm": 0.2,
+      "declaredMinimumMm": 0.2,
+      "actualWidthsMm": [
+        0.2
+      ],
+      "narrowestMm": 0.2,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "USB_ILIM",
+      "class": "signal",
+      "declaredNominalMm": 0.2,
+      "declaredMinimumMm": 0.2,
+      "actualWidthsMm": [
+        0.2
+      ],
+      "narrowestMm": 0.2,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "USB_ILIM_MID",
+      "class": "signal",
+      "declaredNominalMm": 0.3,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.3
+      ],
+      "narrowestMm": 0.3,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    },
+    {
+      "net": "USB_LIMITED",
+      "class": "power",
+      "declaredNominalMm": 0.5,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.2808,
+        0.5
+      ],
+      "narrowestMm": 0.2808,
+      "relaxed": true,
+      "withinProcessFloor": true,
+      "declaredEscape": true
+    },
+    {
+      "net": "UV_OK",
+      "class": "signal",
+      "declaredNominalMm": 0.25,
+      "declaredMinimumMm": 0.25,
+      "actualWidthsMm": [
+        0.25
+      ],
+      "narrowestMm": 0.25,
+      "relaxed": false,
+      "withinProcessFloor": true,
+      "declaredEscape": false
+    }
+  ],
+  "vias": {
+    "declaredDiameterMm": 0.35,
+    "declaredDrillMm": 0.2,
+    "actual": [
+      {
+        "count": 133,
+        "diameterMm": 0.35,
+        "drillMm": 0.2
+      },
+      {
+        "count": 2,
+        "diameterMm": 0.5,
+        "drillMm": 0.3
+      },
+      {
+        "count": 16,
+        "diameterMm": 0.6,
+        "drillMm": 0.3
+      }
+    ],
+    "matchesDeclared": false
+  },
+  "processFloorMm": 0.2
+}

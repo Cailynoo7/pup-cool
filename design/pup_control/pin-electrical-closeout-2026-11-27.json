@@ -1,0 +1,1556 @@
+{
+  "date": "2026-11-27",
+  "scope": "evidence_closeout_of_eight_pin_conflicts",
+  "engineering_review": "No unsupported active-driver short found in these eight pairs; retain existing wiring and true pin roles. This does not validate the entire board.",
+  "automatic_gate_status": "not_cleared",
+  "PCB_check_run_id": "476c4997-fb54-4b10-aa56-1b98da1bf012",
+  "source_changes": [],
+  "protected_existing_file_count": 518,
+  "all_existing_hashes_match": true,
+  "evidence": [
+    {
+      "id": "bq24074",
+      "ref": "U1",
+      "mpn": "BQ24074RGTR",
+      "lcsc": "C54313",
+      "path": "references/suppliers/c54313/c54313-datasheet.pdf",
+      "url": "https://www.ti.com/cn/lit/ds/symlink/bq24074.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "finding": "Table 7-1 explicitly specifies BAT pins 2 and 3 as I/O: charge power-stage output and battery voltage sensing input; both connect to battery positive. The power-stage battery terminal is not a digital push-pull GPIO.",
+      "sha256": "43e87bbb1254f71b16b0f972923f3b101aed7049b89207bf5b7e1213b1c99856"
+    },
+    {
+      "id": "tmux1511",
+      "ref": "U15",
+      "mpn": "TMUX1511PWR",
+      "lcsc": "C2866750",
+      "path": "references/suppliers/c2866750/c2866750-datasheet.pdf",
+      "url": "https://www.ti.com/cn/lit/ds/symlink/tmux1511.pdf",
+      "pages": [
+        3,
+        20
+      ],
+      "finding": "PW14 S/D terminals are bidirectional analog/digital switch I/O. SEL low opens its channel. Valid signal voltage includes GND. Page 20 functional diagram and section 7.3.1 show bidirectional switching, not active push-pull drivers. No explicit unused-pin grounding recommendation was found; retaining grounding is an engineering conclusion from the allowed voltage and channel-off state.",
+      "sha256": "7499161beb70b7fcd069bdff2c05a69106508ed535b41aace7f1dbda5b99610e"
+    },
+    {
+      "id": "jst-ph",
+      "ref": "J2",
+      "mpn": "S2B-PH-SM4-TB(LF)(SN)",
+      "lcsc": "C295747",
+      "path": "references/suppliers/c295747/c295747-datasheet.pdf",
+      "url": "https://atta.szlcsc.com//upload/public/pdf/source/20210203/C295747_344B2E64535E381E727D98C302AB61C7.pdf",
+      "pages": [
+        1,
+        3
+      ],
+      "finding": "Passive copper-alloy connector contacts, no active output stage. providesPower/providesGround describe the attached external protected battery boundary, not connector silicon.",
+      "sha256": "19ec5596816894cd526c3f2e0dd6752e9ea68bd5ff4886ab93bc2966da4677ca"
+    }
+  ],
+  "endpoint_review": [
+    {
+      "endpoint": "U1-2",
+      "peer": "J2-1",
+      "net": "BAT",
+      "compiled_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_1",
+        "name": "BAT_1",
+        "pin_number": 2,
+        "port_hints": [
+          "BAT_1",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_0",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+      },
+      "peer_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_285",
+        "name": "BAT",
+        "pin_number": 1,
+        "port_hints": [
+          "BAT",
+          "pin1",
+          "1"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_power": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+      },
+      "engineering_disposition": "retain_true_bidirectional_non_push_pull_and_external_source_boundary",
+      "electrical_short_between_active_drivers_found": false,
+      "model_warning_not_cleared": true
+    },
+    {
+      "endpoint": "U1-3",
+      "peer": "J2-1",
+      "net": "BAT",
+      "compiled_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_2",
+        "name": "BAT_2",
+        "pin_number": 3,
+        "port_hints": [
+          "BAT_2",
+          "pin3",
+          "3"
+        ],
+        "source_component_id": "source_component_0",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+      },
+      "peer_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_285",
+        "name": "BAT",
+        "pin_number": 1,
+        "port_hints": [
+          "BAT",
+          "pin1",
+          "1"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_power": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net1"
+      },
+      "engineering_disposition": "retain_true_bidirectional_non_push_pull_and_external_source_boundary",
+      "electrical_short_between_active_drivers_found": false,
+      "model_warning_not_cleared": true
+    },
+    {
+      "endpoint": "U15-5",
+      "peer": "J2-2",
+      "net": "GND",
+      "compiled_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_109",
+        "name": "S2",
+        "pin_number": 5,
+        "port_hints": [
+          "S2",
+          "pin5",
+          "5"
+        ],
+        "source_component_id": "source_component_14",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "peer_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_286",
+        "name": "GND",
+        "pin_number": 2,
+        "port_hints": [
+          "GND",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_ground": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "engineering_disposition": "retain_true_bidirectional_non_push_pull_and_external_source_boundary",
+      "electrical_short_between_active_drivers_found": false,
+      "model_warning_not_cleared": true
+    },
+    {
+      "endpoint": "U15-6",
+      "peer": "J2-2",
+      "net": "GND",
+      "compiled_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_110",
+        "name": "D2",
+        "pin_number": 6,
+        "port_hints": [
+          "D2",
+          "pin6",
+          "6"
+        ],
+        "source_component_id": "source_component_14",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "peer_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_286",
+        "name": "GND",
+        "pin_number": 2,
+        "port_hints": [
+          "GND",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_ground": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "engineering_disposition": "retain_true_bidirectional_non_push_pull_and_external_source_boundary",
+      "electrical_short_between_active_drivers_found": false,
+      "model_warning_not_cleared": true
+    },
+    {
+      "endpoint": "U15-8",
+      "peer": "J2-2",
+      "net": "GND",
+      "compiled_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_112",
+        "name": "D3",
+        "pin_number": 8,
+        "port_hints": [
+          "D3",
+          "pin8",
+          "8"
+        ],
+        "source_component_id": "source_component_14",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "peer_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_286",
+        "name": "GND",
+        "pin_number": 2,
+        "port_hints": [
+          "GND",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_ground": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "engineering_disposition": "retain_true_bidirectional_non_push_pull_and_external_source_boundary",
+      "electrical_short_between_active_drivers_found": false,
+      "model_warning_not_cleared": true
+    },
+    {
+      "endpoint": "U15-9",
+      "peer": "J2-2",
+      "net": "GND",
+      "compiled_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_113",
+        "name": "S3",
+        "pin_number": 9,
+        "port_hints": [
+          "S3",
+          "pin9",
+          "9"
+        ],
+        "source_component_id": "source_component_14",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "peer_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_286",
+        "name": "GND",
+        "pin_number": 2,
+        "port_hints": [
+          "GND",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_ground": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "engineering_disposition": "retain_true_bidirectional_non_push_pull_and_external_source_boundary",
+      "electrical_short_between_active_drivers_found": false,
+      "model_warning_not_cleared": true
+    },
+    {
+      "endpoint": "U15-11",
+      "peer": "J2-2",
+      "net": "GND",
+      "compiled_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_115",
+        "name": "D4",
+        "pin_number": 11,
+        "port_hints": [
+          "D4",
+          "pin11",
+          "11"
+        ],
+        "source_component_id": "source_component_14",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "peer_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_286",
+        "name": "GND",
+        "pin_number": 2,
+        "port_hints": [
+          "GND",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_ground": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "engineering_disposition": "retain_true_bidirectional_non_push_pull_and_external_source_boundary",
+      "electrical_short_between_active_drivers_found": false,
+      "model_warning_not_cleared": true
+    },
+    {
+      "endpoint": "U15-12",
+      "peer": "J2-2",
+      "net": "GND",
+      "compiled_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_116",
+        "name": "S4",
+        "pin_number": 12,
+        "port_hints": [
+          "S4",
+          "pin12",
+          "12"
+        ],
+        "source_component_id": "source_component_14",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_bidirectional": true,
+        "must_be_connected": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "peer_attributes": {
+        "type": "source_port",
+        "source_port_id": "source_port_286",
+        "name": "GND",
+        "pin_number": 2,
+        "port_hints": [
+          "GND",
+          "pin2",
+          "2"
+        ],
+        "source_component_id": "source_component_94",
+        "subcircuit_id": "subcircuit_source_group_0",
+        "is_passive": true,
+        "must_be_connected": true,
+        "provides_ground": true,
+        "can_use_push_pull": false,
+        "is_using_push_pull": false,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net3"
+      },
+      "engineering_disposition": "retain_true_bidirectional_non_push_pull_and_external_source_boundary",
+      "electrical_short_between_active_drivers_found": false,
+      "model_warning_not_cleared": true
+    }
+  ],
+  "fresh_native_ERC": {
+    "report_sha256": "8a4fb15156076ed38ec45b74b584e16251aed6533c6f9850e6358a8c0a86f784",
+    "date": "2026-11-27T10:18:50",
+    "error_count": 0,
+    "pin_type_warnings": [
+      {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U1 Pin 2 [BAT_1, Bidirectional, Line]",
+            "pos": {
+              "x": 2.5527,
+              "y": 2.5781
+            },
+            "uuid": "1de8b1ad-c219-4589-ad93-10fd6c4e5226"
+          },
+          {
+            "description": "Symbol J2 Pin 1 [BAT, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.1976
+            },
+            "uuid": "d84067d9-bcd4-4345-ab35-621feb3e9e29"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U1 Pin 3 [BAT_2, Bidirectional, Line]",
+            "pos": {
+              "x": 2.5527,
+              "y": 2.6162
+            },
+            "uuid": "11edaa16-50be-49fd-b3f0-928702dcbbd8"
+          },
+          {
+            "description": "Symbol J2 Pin 1 [BAT, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.1976
+            },
+            "uuid": "d84067d9-bcd4-4345-ab35-621feb3e9e29"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U15 Pin 5 [S2, Bidirectional, Line]",
+            "pos": {
+              "x": 9.5631,
+              "y": 3.0226
+            },
+            "uuid": "4a930ca7-8706-4b7f-8853-d3d73f5ede42"
+          },
+          {
+            "description": "Symbol J2 Pin 2 [GND, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.223
+            },
+            "uuid": "13bf227f-a987-4026-bfe6-bb3845c2858f"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U15 Pin 6 [D2, Bidirectional, Line]",
+            "pos": {
+              "x": 9.5631,
+              "y": 3.0607
+            },
+            "uuid": "f29fdbdc-6095-4d3a-8c4c-c81522ac8684"
+          },
+          {
+            "description": "Symbol J2 Pin 2 [GND, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.223
+            },
+            "uuid": "13bf227f-a987-4026-bfe6-bb3845c2858f"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U15 Pin 12 [S4, Bidirectional, Line]",
+            "pos": {
+              "x": 9.8806,
+              "y": 2.9718
+            },
+            "uuid": "3d77db48-cbe6-4676-a902-b562efead96c"
+          },
+          {
+            "description": "Symbol J2 Pin 2 [GND, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.223
+            },
+            "uuid": "13bf227f-a987-4026-bfe6-bb3845c2858f"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U15 Pin 11 [D4, Bidirectional, Line]",
+            "pos": {
+              "x": 9.8806,
+              "y": 2.9972
+            },
+            "uuid": "3549e576-d3d7-4abb-b81b-737c22f084b2"
+          },
+          {
+            "description": "Symbol J2 Pin 2 [GND, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.223
+            },
+            "uuid": "13bf227f-a987-4026-bfe6-bb3845c2858f"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U15 Pin 9 [S3, Bidirectional, Line]",
+            "pos": {
+              "x": 9.8806,
+              "y": 3.0607
+            },
+            "uuid": "afae6c9b-5e59-4908-b451-6504f8f26f1d"
+          },
+          {
+            "description": "Symbol J2 Pin 2 [GND, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.223
+            },
+            "uuid": "13bf227f-a987-4026-bfe6-bb3845c2858f"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      },
+      {
+        "description": "Pins of type Bidirectional and Power output are connected",
+        "items": [
+          {
+            "description": "Symbol U15 Pin 8 [D3, Bidirectional, Line]",
+            "pos": {
+              "x": 9.8806,
+              "y": 3.0861
+            },
+            "uuid": "e175bd3b-f41a-4706-a073-b37e6c8f07d3"
+          },
+          {
+            "description": "Symbol J2 Pin 2 [GND, Power output, Line]",
+            "pos": {
+              "x": 6.985,
+              "y": 6.223
+            },
+            "uuid": "13bf227f-a987-4026-bfe6-bb3845c2858f"
+          }
+        ],
+        "severity": "warning",
+        "type": "pin_to_pin"
+      }
+    ],
+    "other_warning_counts": {
+      "unconnected_wire_endpoint": 70
+    },
+    "meaning": "Fresh native check reproduces warning wording. App prior report promoted these same bidirectional/power-output pairs to errors. No severity changes made."
+  },
+  "current_pipeline": {
+    "status": "blocked",
+    "error_count": 35,
+    "error_codes": {
+      "declared_trace_sharp_angle": 35
+    },
+    "angle_errors": [
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "SYS",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "SYS",
+          "layer": "top",
+          "xMm": -7.979,
+          "yMm": -1.02,
+          "angleDeg": 90,
+          "traces": [
+            "SYS_C9_U11_LOCAL_BRIDGE",
+            "SYS_C9_RETAINED_TOP"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "SYS"
+        },
+        "message": "Trace SYS_C9_U11_LOCAL_BRIDGE, SYS_C9_RETAINED_TOP (SYS on top) has a 90.0° corner/junction at (-7.979, -1.02) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "SYS",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "SYS",
+          "layer": "top",
+          "xMm": 6.55,
+          "yMm": 1.352,
+          "angleDeg": 90,
+          "traces": [
+            "SYS_U4_RETAINED_SUPPLY",
+            "SYS_U4_RETAINED_PARALLEL_PIN"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "SYS"
+        },
+        "message": "Trace SYS_U4_RETAINED_SUPPLY, SYS_U4_RETAINED_PARALLEL_PIN (SYS on top) has a 90.0° corner/junction at (6.55, 1.352) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "SYS",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "SYS",
+          "layer": "top",
+          "xMm": 8.45,
+          "yMm": 1.352,
+          "angleDeg": 90,
+          "traces": [
+            "SYS_U4_RETAINED_SUPPLY"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "SYS"
+        },
+        "message": "Trace SYS_U4_RETAINED_SUPPLY (SYS on top) has a 90.0° corner/junction at (8.45, 1.352) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "SYS",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "SYS",
+          "layer": "inner2",
+          "xMm": -5.425,
+          "yMm": 0.914,
+          "angleDeg": 90,
+          "traces": [
+            "SYS_C2_RETAINED_MAIN_INNER2",
+            "C32_SYS_INNER_MAIN"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "SYS"
+        },
+        "message": "Trace SYS_C2_RETAINED_MAIN_INNER2, C32_SYS_INNER_MAIN (SYS on inner2) has a 90.0° corner/junction at (-5.425, 0.914) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "Q3_B",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "Q3_B",
+          "layer": "inner1",
+          "xMm": -4.15,
+          "yMm": 6.6,
+          "angleDeg": 90,
+          "traces": [
+            "Q3_B_RESISTOR_INNER_BYPASS"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "Q3_B"
+        },
+        "message": "Trace Q3_B_RESISTOR_INNER_BYPASS (Q3_B on inner1) has a 90.0° corner/junction at (-4.15, 6.6) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "FG",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "FG",
+          "layer": "bottom",
+          "xMm": 11.523,
+          "yMm": -4.758,
+          "angleDeg": 90,
+          "traces": [
+            "FG_VERIFIED_REUSE_SEGMENT_4",
+            "FG_VERIFIED_REUSE_SEGMENT_5"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "FG"
+        },
+        "message": "Trace FG_VERIFIED_REUSE_SEGMENT_4, FG_VERIFIED_REUSE_SEGMENT_5 (FG on bottom) has a 90.0° corner/junction at (11.523, -4.758) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "TEMP_OK",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "TEMP_OK",
+          "layer": "top",
+          "xMm": -2.283,
+          "yMm": 6.05,
+          "angleDeg": 90,
+          "traces": [
+            "TEMP_OK_VERIFIED_SEGMENT_5",
+            "TEMP_OK_VERIFIED_SEGMENT_7"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "TEMP_OK"
+        },
+        "message": "Trace TEMP_OK_VERIFIED_SEGMENT_5, TEMP_OK_VERIFIED_SEGMENT_7 (TEMP_OK on top) has a 90.0° corner/junction at (-2.283, 6.05) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "TEMP_OK",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "TEMP_OK",
+          "layer": "bottom",
+          "xMm": -3.025,
+          "yMm": 2.154,
+          "angleDeg": 90,
+          "traces": [
+            "TEMP_OK_VERIFIED_SEGMENT_9",
+            "TEMP_OK_VERIFIED_SEGMENT_10",
+            "TEMP_OK_VERIFIED_SEGMENT_12"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "TEMP_OK"
+        },
+        "message": "Trace TEMP_OK_VERIFIED_SEGMENT_9, TEMP_OK_VERIFIED_SEGMENT_10, TEMP_OK_VERIFIED_SEGMENT_12 (TEMP_OK on bottom) has a 90.0° corner/junction at (-3.025, 2.154) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "TEMP_OK",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "TEMP_OK",
+          "layer": "inner1",
+          "xMm": -4.028,
+          "yMm": 2.154,
+          "angleDeg": 90,
+          "traces": [
+            "TEMP_OK_VERIFIED_SEGMENT_17",
+            "TEMP_OK_INNER_COLD_VIA_BYPASS"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "TEMP_OK"
+        },
+        "message": "Trace TEMP_OK_VERIFIED_SEGMENT_17, TEMP_OK_INNER_COLD_VIA_BYPASS (TEMP_OK on inner1) has a 90.0° corner/junction at (-4.028, 2.154) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "TEMP_RESET_N",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "TEMP_RESET_N",
+          "layer": "top",
+          "xMm": 1.203,
+          "yMm": -0.1,
+          "angleDeg": 90,
+          "traces": [
+            "TEMP_RESET_N_VERIFIED_SEGMENT_2",
+            "TEMP_RESET_N_VERIFIED_SEGMENT_5"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "TEMP_RESET_N"
+        },
+        "message": "Trace TEMP_RESET_N_VERIFIED_SEGMENT_2, TEMP_RESET_N_VERIFIED_SEGMENT_5 (TEMP_RESET_N on top) has a 90.0° corner/junction at (1.203, -0.1) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "TEMP_RESET_N",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "TEMP_RESET_N",
+          "layer": "top",
+          "xMm": -1.417,
+          "yMm": 5.503,
+          "angleDeg": 90,
+          "traces": [
+            "TEMP_RESET_N_VERIFIED_SEGMENT_3",
+            "TEMP_RESET_N_VERIFIED_SEGMENT_4"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "TEMP_RESET_N"
+        },
+        "message": "Trace TEMP_RESET_N_VERIFIED_SEGMENT_3, TEMP_RESET_N_VERIFIED_SEGMENT_4 (TEMP_RESET_N on top) has a 90.0° corner/junction at (-1.417, 5.503) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "COLD_REF",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "COLD_REF",
+          "layer": "top",
+          "xMm": -3.4,
+          "yMm": 3.733,
+          "angleDeg": 90,
+          "traces": [
+            "COLD_REF_R22_R21_SHORT_TOP"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "COLD_REF"
+        },
+        "message": "Trace COLD_REF_R22_R21_SHORT_TOP (COLD_REF on top) has a 90.0° corner/junction at (-3.4, 3.733) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "CE",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "CE",
+          "layer": "top",
+          "xMm": 7.383,
+          "yMm": -2.447,
+          "angleDeg": 90,
+          "traces": [
+            "CE_TURN_START_REUSE_SEGMENT_1",
+            "CE_TURN_START_REUSE_SEGMENT_7"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "CE"
+        },
+        "message": "Trace CE_TURN_START_REUSE_SEGMENT_1, CE_TURN_START_REUSE_SEGMENT_7 (CE on top) has a 90.0° corner/junction at (7.383, -2.447) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "BOOST_IN",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "BOOST_IN",
+          "layer": "inner3",
+          "xMm": -13.3,
+          "yMm": -1.55,
+          "angleDeg": 45,
+          "traces": [
+            "BOOST_IN_TURN_START_REUSE_SEGMENT_7",
+            "BOOST_IN_U2_TO_EXISTING_INPUT_DROP"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "BOOST_IN"
+        },
+        "message": "Trace BOOST_IN_TURN_START_REUSE_SEGMENT_7, BOOST_IN_U2_TO_EXISTING_INPUT_DROP (BOOST_IN on inner3) has a 45.0° corner/junction at (-13.3, -1.55) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "BAT",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "BAT",
+          "layer": "bottom",
+          "xMm": 4.948,
+          "yMm": -4.75,
+          "angleDeg": 90,
+          "traces": [
+            "BAT_TURN_START_REUSE_SEGMENT_2",
+            "BAT_TURN_START_REUSE_SEGMENT_6"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "BAT"
+        },
+        "message": "Trace BAT_TURN_START_REUSE_SEGMENT_2, BAT_TURN_START_REUSE_SEGMENT_6 (BAT on bottom) has a 90.0° corner/junction at (4.948, -4.75) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "BAT",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "BAT",
+          "layer": "bottom",
+          "xMm": 4.83,
+          "yMm": -3.1,
+          "angleDeg": 90,
+          "traces": [
+            "BAT_TURN_START_REUSE_SEGMENT_3",
+            "BAT_TURN_START_REUSE_SEGMENT_9"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "BAT"
+        },
+        "message": "Trace BAT_TURN_START_REUSE_SEGMENT_3, BAT_TURN_START_REUSE_SEGMENT_9 (BAT on bottom) has a 90.0° corner/junction at (4.83, -3.1) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "BAT",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "BAT",
+          "layer": "inner4",
+          "xMm": 7.5,
+          "yMm": -1.2,
+          "angleDeg": 90,
+          "traces": [
+            "BAT_J2_REVIEWED_INNER_LINK"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "BAT"
+        },
+        "message": "Trace BAT_J2_REVIEWED_INNER_LINK (BAT on inner4) has a 90.0° corner/junction at (7.5, -1.2) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "USB_LIMITED",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "USB_LIMITED",
+          "layer": "top",
+          "xMm": -8.472,
+          "yMm": -6.38,
+          "angleDeg": 90,
+          "traces": [
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_2",
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_3"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "USB_LIMITED"
+        },
+        "message": "Trace USB_LIMITED_VERIFIED_REUSE_SEGMENT_2, USB_LIMITED_VERIFIED_REUSE_SEGMENT_3 (USB_LIMITED on top) has a 90.0° corner/junction at (-8.472, -6.38) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "USB_LIMITED",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "USB_LIMITED",
+          "layer": "top",
+          "xMm": 0.575,
+          "yMm": -7.277,
+          "angleDeg": 90,
+          "traces": [
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_4",
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_5"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "USB_LIMITED"
+        },
+        "message": "Trace USB_LIMITED_VERIFIED_REUSE_SEGMENT_4, USB_LIMITED_VERIFIED_REUSE_SEGMENT_5 (USB_LIMITED on top) has a 90.0° corner/junction at (0.575, -7.277) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "USB_LIMITED",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "USB_LIMITED",
+          "layer": "bottom",
+          "xMm": -11.55,
+          "yMm": -0.573,
+          "angleDeg": 90,
+          "traces": [
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_9",
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_10"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "USB_LIMITED"
+        },
+        "message": "Trace USB_LIMITED_VERIFIED_REUSE_SEGMENT_9, USB_LIMITED_VERIFIED_REUSE_SEGMENT_10 (USB_LIMITED on bottom) has a 90.0° corner/junction at (-11.55, -0.573) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "USB_LIMITED",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "USB_LIMITED",
+          "layer": "bottom",
+          "xMm": -0.948,
+          "yMm": -4.75,
+          "angleDeg": 90,
+          "traces": [
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_11",
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_14",
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_21"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "USB_LIMITED"
+        },
+        "message": "Trace USB_LIMITED_VERIFIED_REUSE_SEGMENT_11, USB_LIMITED_VERIFIED_REUSE_SEGMENT_14, USB_LIMITED_VERIFIED_REUSE_SEGMENT_21 (USB_LIMITED on bottom) has a 90.0° corner/junction at (-0.948, -4.75) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "USB_LIMITED",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "USB_LIMITED",
+          "layer": "bottom",
+          "xMm": -1.85,
+          "yMm": -6.65,
+          "angleDeg": 90,
+          "traces": [
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_13",
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_25"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "USB_LIMITED"
+        },
+        "message": "Trace USB_LIMITED_VERIFIED_REUSE_SEGMENT_13, USB_LIMITED_VERIFIED_REUSE_SEGMENT_25 (USB_LIMITED on bottom) has a 90.0° corner/junction at (-1.85, -6.65) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "USB_LIMITED",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "USB_LIMITED",
+          "layer": "bottom",
+          "xMm": -0.948,
+          "yMm": -6.65,
+          "angleDeg": 90,
+          "traces": [
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_13",
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_21"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "USB_LIMITED"
+        },
+        "message": "Trace USB_LIMITED_VERIFIED_REUSE_SEGMENT_13, USB_LIMITED_VERIFIED_REUSE_SEGMENT_21 (USB_LIMITED on bottom) has a 90.0° corner/junction at (-0.948, -6.65) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "USB_LIMITED",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "USB_LIMITED",
+          "layer": "bottom",
+          "xMm": -12.92,
+          "yMm": 0.2,
+          "angleDeg": 45,
+          "traces": [
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_16",
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_24"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "USB_LIMITED"
+        },
+        "message": "Trace USB_LIMITED_VERIFIED_REUSE_SEGMENT_16, USB_LIMITED_VERIFIED_REUSE_SEGMENT_24 (USB_LIMITED on bottom) has a 45.0° corner/junction at (-12.92, 0.2) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "USB_LIMITED",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "USB_LIMITED",
+          "layer": "bottom",
+          "xMm": 0.5,
+          "yMm": -3.977,
+          "angleDeg": 90,
+          "traces": [
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_22",
+            "USB_LIMITED_VERIFIED_REUSE_SEGMENT_23"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "USB_LIMITED"
+        },
+        "message": "Trace USB_LIMITED_VERIFIED_REUSE_SEGMENT_22, USB_LIMITED_VERIFIED_REUSE_SEGMENT_23 (USB_LIMITED on bottom) has a 90.0° corner/junction at (0.5, -3.977) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "USB_LIMITED",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "USB_LIMITED",
+          "layer": "inner3",
+          "xMm": -13,
+          "yMm": -6.8,
+          "angleDeg": 90,
+          "traces": [
+            "USB_LIMITED_R26_INPUT_MAIN_JOIN"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "USB_LIMITED"
+        },
+        "message": "Trace USB_LIMITED_R26_INPUT_MAIN_JOIN (USB_LIMITED on inner3) has a 90.0° corner/junction at (-13, -6.8) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "USB_LIMITED",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "USB_LIMITED",
+          "layer": "inner3",
+          "xMm": -11.084,
+          "yMm": -6.8,
+          "angleDeg": 90,
+          "traces": [
+            "USB_LIMITED_R26_INPUT_MAIN_JOIN"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "USB_LIMITED"
+        },
+        "message": "Trace USB_LIMITED_R26_INPUT_MAIN_JOIN (USB_LIMITED on inner3) has a 90.0° corner/junction at (-11.084, -6.8) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "NRST",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "NRST",
+          "layer": "top",
+          "xMm": 16.192,
+          "yMm": 5.7,
+          "angleDeg": 90,
+          "traces": [
+            "NRST_VERIFIED_REUSE_1",
+            "NRST_VERIFIED_REUSE_8"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "NRST"
+        },
+        "message": "Trace NRST_VERIFIED_REUSE_1, NRST_VERIFIED_REUSE_8 (NRST on top) has a 90.0° corner/junction at (16.192, 5.7) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "NRST",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "NRST",
+          "layer": "top",
+          "xMm": 14.5,
+          "yMm": -4.98,
+          "angleDeg": 45,
+          "traces": [
+            "NRST_VERIFIED_REUSE_2",
+            "NRST_C28_TOP_JOIN"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "NRST"
+        },
+        "message": "Trace NRST_VERIFIED_REUSE_2, NRST_C28_TOP_JOIN (NRST on top) has a 45.0° corner/junction at (14.5, -4.98) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "NRST",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "NRST",
+          "layer": "top",
+          "xMm": 16.4,
+          "yMm": 3.823,
+          "angleDeg": 90,
+          "traces": [
+            "NRST_VERIFIED_REUSE_3",
+            "NRST_VERIFIED_REUSE_4"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "NRST"
+        },
+        "message": "Trace NRST_VERIFIED_REUSE_3, NRST_VERIFIED_REUSE_4 (NRST on top) has a 90.0° corner/junction at (16.4, 3.823) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "BOOST_OUT",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "BOOST_OUT",
+          "layer": "top",
+          "xMm": -8,
+          "yMm": -5.175,
+          "angleDeg": 90,
+          "traces": [
+            "BOOST_OUT_ORIGINAL_VERIFIED_REUSE_1",
+            "BOOST_OUT_ORIGINAL_VERIFIED_REUSE_3"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "BOOST_OUT"
+        },
+        "message": "Trace BOOST_OUT_ORIGINAL_VERIFIED_REUSE_1, BOOST_OUT_ORIGINAL_VERIFIED_REUSE_3 (BOOST_OUT on top) has a 90.0° corner/junction at (-8, -5.175) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "BOOST_OUT",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "BOOST_OUT",
+          "layer": "top",
+          "xMm": -8,
+          "yMm": -4.373,
+          "angleDeg": 90,
+          "traces": [
+            "BOOST_OUT_ORIGINAL_VERIFIED_REUSE_3",
+            "BOOST_OUT_ORIGINAL_VERIFIED_REUSE_4"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "BOOST_OUT"
+        },
+        "message": "Trace BOOST_OUT_ORIGINAL_VERIFIED_REUSE_3, BOOST_OUT_ORIGINAL_VERIFIED_REUSE_4 (BOOST_OUT on top) has a 90.0° corner/junction at (-8, -4.373) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "BOOST_OUT",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "BOOST_OUT",
+          "layer": "inner4",
+          "xMm": -10.7,
+          "yMm": -5,
+          "angleDeg": 90,
+          "traces": [
+            "BOOST_OUT_FAN_INNER4_MAIN"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "BOOST_OUT"
+        },
+        "message": "Trace BOOST_OUT_FAN_INNER4_MAIN (BOOST_OUT on inner4) has a 90.0° corner/junction at (-10.7, -5) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "CE",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "CE",
+          "layer": "inner4",
+          "xMm": -11.8,
+          "yMm": -6.5,
+          "angleDeg": 90,
+          "traces": [
+            "CE_R26_REPACK_MAIN_REJOIN"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "CE"
+        },
+        "message": "Trace CE_R26_REPACK_MAIN_REJOIN (CE on inner4) has a 90.0° corner/junction at (-11.8, -6.5) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      },
+      {
+        "stage": "freerouting",
+        "code": "declared_trace_sharp_angle",
+        "severity": "error",
+        "tier": "gate",
+        "file": "source/pcb.config.json",
+        "netName": "CE",
+        "nextAction": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points.",
+        "details": {
+          "net": "CE",
+          "layer": "inner4",
+          "xMm": -9.95,
+          "yMm": -6.5,
+          "angleDeg": 90,
+          "traces": [
+            "CE_R26_REPACK_MAIN_REJOIN"
+          ]
+        },
+        "source": {
+          "path": "source/pcb.config.json",
+          "net": "CE"
+        },
+        "message": "Trace CE_R26_REPACK_MAIN_REJOIN (CE on inner4) has a 90.0° corner/junction at (-9.95, -6.5) mm; angles <= 100° are forbidden.",
+        "fix": "Replace the 90° or acute corner/junction with 45° transitions (> 100°) in the trace points."
+      }
+    ],
+    "kicad_drc_ran": false,
+    "app_ERC_gate_reran": false,
+    "old_app_ERC_report_sha256": "5d5cbe16f34f1ebcc5fc02c826eeedcb6e9fc64ce71a1ca004a5b42ea1f3cbb9",
+    "old_app_ERC_generated_at": "2026-11-26T09:44:19.640Z"
+  },
+  "copper_preservation": {
+    "authoritative_main_layout_rules_pin_model_unchanged": true,
+    "retained_routed_dump": {
+      "tracks": 822,
+      "vias": 154,
+      "sha256": "37457b49b3582ab89bc11348b23d2c5f3d9fdee0d2585b8d154e1fed15f5bffe"
+    },
+    "retained_cache_sha256": "026d5b910c6f84bd5222137de856976d28edc2db92c8c89f0736400a9e8c4378",
+    "current_intermediate_board_counts": {
+      "segment": 0,
+      "via": 0,
+      "zone": 8,
+      "footprint": 108
+    },
+    "warning": "Current failed check intermediate board contains no tracks/vias. Old routed records retained; no claim that latest board has zero opens or current DRC pass."
+  },
+  "runtime_model_issue": "Public source accurately carries bidirectional/passive/non-push-pull attributes; do not remove external supply/ground declaration or misclassify analog pins to suppress warnings. Classification/promotion needs Makit support.",
+  "not_performed": [
+    "pin_attribute_change",
+    "net_topology_change",
+    "component_move",
+    "trace_or_via_source_edit",
+    "severity_lowering",
+    "exception_or_waiver",
+    "STEP_export",
+    "release",
+    "hardware_test",
+    "Git_commit"
+  ]
+}

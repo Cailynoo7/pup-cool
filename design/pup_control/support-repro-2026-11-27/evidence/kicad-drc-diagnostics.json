@@ -1,0 +1,2075 @@
+{
+  "schemaVersion": 1,
+  "backend": "tscircuit-kicad",
+  "designId": "pup_control",
+  "status": "ready",
+  "generatedAt": "2026-11-27T11:59:00.692Z",
+  "sourceEntry": "source/main.tsx",
+  "circuitJson": "build/circuit.json",
+  "diagnostics": [
+    {
+      "stage": "kicad-drc",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "kicad_drc_warnings",
+      "message": "Found 0 DRC error(s), 29 warning(s) (0 blocking), 0 exclusion(s), and 0 logical unconnected item(s) from 0 raw KiCad finding(s).",
+      "file": "reports/kicad-drc.json",
+      "nextAction": "Review and clean DRC warnings before production release when practical."
+    },
+    {
+      "stage": "kicad-drc",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "board_edge_overhang",
+      "message": "Board-edge lint: R37 is close to the board edge by 0.159mm on top (top); C23 is close to the board edge by 0.125mm on bottom (top); C15 is close to the board edge by 0.085mm on top (top); R36 is close to the board edge by 0.095mm on bottom (top) (+7 more).",
+      "file": "reports/board-edge-lint.json",
+      "nextAction": "Verify whether each overhang is an intentional connector/USB/FPC insertion opening in the board edge; otherwise adjust placement in tscircuit source.",
+      "details": {
+        "findings": [
+          {
+            "ref": "R37",
+            "side": "top",
+            "kind": "near_edge",
+            "distanceMm": 0.159,
+            "edges": [
+              "top"
+            ]
+          },
+          {
+            "ref": "C23",
+            "side": "top",
+            "kind": "near_edge",
+            "distanceMm": 0.125,
+            "edges": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C15",
+            "side": "top",
+            "kind": "near_edge",
+            "distanceMm": 0.085,
+            "edges": [
+              "top"
+            ]
+          },
+          {
+            "ref": "R36",
+            "side": "top",
+            "kind": "near_edge",
+            "distanceMm": 0.095,
+            "edges": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C32",
+            "side": "top",
+            "kind": "near_edge",
+            "distanceMm": 0.075,
+            "edges": [
+              "top"
+            ]
+          },
+          {
+            "ref": "R43",
+            "side": "bottom",
+            "kind": "near_edge",
+            "distanceMm": 0.195,
+            "edges": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C20",
+            "side": "bottom",
+            "kind": "near_edge",
+            "distanceMm": 0.295,
+            "edges": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "R35",
+            "side": "bottom",
+            "kind": "near_edge",
+            "distanceMm": 0.295,
+            "edges": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "C21",
+            "side": "bottom",
+            "kind": "near_edge",
+            "distanceMm": 0.175,
+            "edges": [
+              "bottom"
+            ]
+          },
+          {
+            "ref": "J2",
+            "side": "bottom",
+            "kind": "near_edge",
+            "distanceMm": 0.09,
+            "edges": [
+              "top"
+            ]
+          },
+          {
+            "ref": "R5",
+            "side": "bottom",
+            "kind": "near_edge",
+            "distanceMm": 0.195,
+            "edges": [
+              "top"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "previews": [],
+  "nextActions": [
+    "KiCad DRC is clean; continue Gerber, drill, placement, and STEP export."
+  ],
+  "drcDigest": {
+    "rawReport": {
+      "$schema": "https://schemas.kicad.org/drc.v1.json",
+      "coordinate_units": "mm",
+      "date": "2026-11-27T11:59:02",
+      "ignored_checks": [
+        {
+          "description": "Footprint has no courtyard defined",
+          "key": "missing_courtyard"
+        },
+        {
+          "description": "Track endpoint not centered on via",
+          "key": "track_not_centered_on_via"
+        },
+        {
+          "description": "Tuning profile track geometries",
+          "key": "tuning_profile_track_geometries"
+        },
+        {
+          "description": "Footprint doesn't match symbol's footprint filters",
+          "key": "footprint_filters_mismatch"
+        },
+        {
+          "description": "Footprint component type doesn't match footprint pads",
+          "key": "footprint_type_mismatch"
+        }
+      ],
+      "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "kicad_version": "10.0.5",
+      "schematic_parity": [
+        {
+          "description": "Value (TP_AON_2V8) doesn't match symbol value ()",
+          "items": [
+            {
+              "description": "Footprint TP_AON_2V8",
+              "pos": {
+                "x": 111.6,
+                "y": 95.4
+              },
+              "uuid": "595be74e-17ff-08ee-295d-d5726abab3d2"
+            }
+          ],
+          "severity": "warning",
+          "type": "footprint_symbol_mismatch"
+        },
+        {
+          "description": "Value (TP_GND) doesn't match symbol value ()",
+          "items": [
+            {
+              "description": "Footprint TP_GND",
+              "pos": {
+                "x": 110,
+                "y": 95.4
+              },
+              "uuid": "6fd0895e-247f-0462-4731-6dde4d1e1fe2"
+            }
+          ],
+          "severity": "warning",
+          "type": "footprint_symbol_mismatch"
+        },
+        {
+          "description": "Value (TP_NRST) doesn't match symbol value ()",
+          "items": [
+            {
+              "description": "Footprint TP_NRST",
+              "pos": {
+                "x": 116.4,
+                "y": 95.4
+              },
+              "uuid": "62e6ea42-218a-0be2-1fd2-d27e612fb0de"
+            }
+          ],
+          "severity": "warning",
+          "type": "footprint_symbol_mismatch"
+        },
+        {
+          "description": "Value (TP_SWCLK) doesn't match symbol value ()",
+          "items": [
+            {
+              "description": "Footprint TP_SWCLK",
+              "pos": {
+                "x": 114.8,
+                "y": 95.4
+              },
+              "uuid": "395f31c0-07fd-aca0-495a-8b00754896a0"
+            }
+          ],
+          "severity": "warning",
+          "type": "footprint_symbol_mismatch"
+        },
+        {
+          "description": "Value (TP_SWDIO) doesn't match symbol value ()",
+          "items": [
+            {
+              "description": "Footprint TP_SWDIO",
+              "pos": {
+                "x": 113.2,
+                "y": 95.4
+              },
+              "uuid": "7d1c6030-4186-c170-0029-e3104132fb50"
+            }
+          ],
+          "severity": "warning",
+          "type": "footprint_symbol_mismatch"
+        },
+        {
+          "description": "Value (W_FAN_1) doesn't match symbol value ()",
+          "items": [
+            {
+              "description": "Footprint W_FAN_1",
+              "pos": {
+                "x": 91,
+                "y": 94.65
+              },
+              "uuid": "596d6b20-273a-4f1f-581d-f6a22889c39d"
+            }
+          ],
+          "severity": "warning",
+          "type": "footprint_symbol_mismatch"
+        },
+        {
+          "description": "Value (W_FAN_2) doesn't match symbol value ()",
+          "items": [
+            {
+              "description": "Footprint W_FAN_2",
+              "pos": {
+                "x": 93.3,
+                "y": 94.65
+              },
+              "uuid": "492c1420-5389-e9c1-5de7-bf6268459503"
+            }
+          ],
+          "severity": "warning",
+          "type": "footprint_symbol_mismatch"
+        },
+        {
+          "description": "Value (W_FAN_3) doesn't match symbol value ()",
+          "items": [
+            {
+              "description": "Footprint W_FAN_3",
+              "pos": {
+                "x": 95.6,
+                "y": 94.65
+              },
+              "uuid": "40ff1260-36a1-3cbf-2c43-671e21e5917d"
+            }
+          ],
+          "severity": "warning",
+          "type": "footprint_symbol_mismatch"
+        },
+        {
+          "description": "Value (W_FAN_4) doesn't match symbol value ()",
+          "items": [
+            {
+              "description": "Footprint W_FAN_4",
+              "pos": {
+                "x": 97.9,
+                "y": 94.65
+              },
+              "uuid": "2119ae8a-2043-2fd6-61a0-0e365d03136a"
+            }
+          ],
+          "severity": "warning",
+          "type": "footprint_symbol_mismatch"
+        },
+        {
+          "description": "Value (W_NTC_1) doesn't match symbol value ()",
+          "items": [
+            {
+              "description": "Footprint W_NTC_1",
+              "pos": {
+                "x": 90.3,
+                "y": 94.7
+              },
+              "uuid": "2a2ddca0-348b-b241-3ee9-87e249475d83"
+            }
+          ],
+          "severity": "warning",
+          "type": "footprint_symbol_mismatch"
+        },
+        {
+          "description": "Value (W_NTC_2) doesn't match symbol value ()",
+          "items": [
+            {
+              "description": "Footprint W_NTC_2",
+              "pos": {
+                "x": 92.5,
+                "y": 94.7
+              },
+              "uuid": "7771e580-6d14-0fdf-62b6-3a3e5858649d"
+            }
+          ],
+          "severity": "warning",
+          "type": "footprint_symbol_mismatch"
+        },
+        {
+          "description": "Value (W_USB_G) doesn't match symbol value ()",
+          "items": [
+            {
+              "description": "Footprint W_USB_G",
+              "pos": {
+                "x": 87.04,
+                "y": 104.8
+              },
+              "uuid": "63ed8b16-2622-35ca-4fce-09563a41b78a"
+            }
+          ],
+          "severity": "warning",
+          "type": "footprint_symbol_mismatch"
+        },
+        {
+          "description": "Value (W_USB_P) doesn't match symbol value ()",
+          "items": [
+            {
+              "description": "Footprint W_USB_P",
+              "pos": {
+                "x": 84.5,
+                "y": 104.8
+              },
+              "uuid": "12b92fa0-1d17-0541-2774-dae231d2b083"
+            }
+          ],
+          "severity": "warning",
+          "type": "footprint_symbol_mismatch"
+        }
+      ],
+      "source": "pup_control.kicad_pcb",
+      "unconnected_items": [],
+      "violations": [
+        {
+          "description": "Via is not connected or connected on only one layer",
+          "items": [
+            {
+              "description": "Via [GND] on F.Cu - B.Cu",
+              "pos": {
+                "x": 86.35,
+                "y": 104.3
+              },
+              "uuid": "6405ec45-359d-4ecc-8fb2-5ae5f63e939c"
+            }
+          ],
+          "severity": "warning",
+          "type": "via_dangling"
+        },
+        {
+          "description": "Track has unconnected end",
+          "items": [
+            {
+              "description": "Track [CE] on F.Cu, length 0.4267 mm",
+              "pos": {
+                "x": 107.3828,
+                "y": 101.9
+              },
+              "uuid": "5a2e5a6e-f867-4f6a-8616-9dfa93cd3e88"
+            }
+          ],
+          "severity": "warning",
+          "type": "track_dangling"
+        },
+        {
+          "description": "Via is not connected or connected on only one layer",
+          "items": [
+            {
+              "description": "Via [TMR] on F.Cu - B.Cu",
+              "pos": {
+                "x": 90.6906,
+                "y": 92.9
+              },
+              "uuid": "b75d14e6-90d6-4b18-abc0-3c5caea02273"
+            }
+          ],
+          "severity": "warning",
+          "type": "via_dangling"
+        },
+        {
+          "description": "Silkscreen clipped by board edge",
+          "items": [
+            {
+              "description": "Segment on Edge.Cuts",
+              "pos": {
+                "x": 106.25,
+                "y": 94.1
+              },
+              "uuid": "c04d50b4-a714-4eb0-83f3-cc29e9ce6f45"
+            },
+            {
+              "description": "Segment of SW1 on F.Silkscreen",
+              "pos": {
+                "x": 101.244702,
+                "y": 94.149991
+              },
+              "uuid": "7c01d54f-0800-4ca3-9190-832e7333e7ed"
+            }
+          ],
+          "severity": "warning",
+          "type": "silk_edge_clearance"
+        },
+        {
+          "description": "Silkscreen clipped by board edge",
+          "items": [
+            {
+              "description": "Segment on Edge.Cuts",
+              "pos": {
+                "x": 106.25,
+                "y": 94.1
+              },
+              "uuid": "c04d50b4-a714-4eb0-83f3-cc29e9ce6f45"
+            },
+            {
+              "description": "Segment of SW1 on F.Silkscreen",
+              "pos": {
+                "x": 102.1447,
+                "y": 93.500005
+              },
+              "uuid": "2b5cbbc2-13ec-4903-a0b0-6c870076045f"
+            }
+          ],
+          "severity": "warning",
+          "type": "silk_edge_clearance"
+        },
+        {
+          "description": "Silkscreen clipped by board edge",
+          "items": [
+            {
+              "description": "Segment on Edge.Cuts",
+              "pos": {
+                "x": 106.25,
+                "y": 94.1
+              },
+              "uuid": "c04d50b4-a714-4eb0-83f3-cc29e9ce6f45"
+            },
+            {
+              "description": "Segment of SW1 on F.Silkscreen",
+              "pos": {
+                "x": 102.1447,
+                "y": 94.149991
+              },
+              "uuid": "6c566532-445f-4e33-b985-ac47a5a0def6"
+            }
+          ],
+          "severity": "warning",
+          "type": "silk_edge_clearance"
+        },
+        {
+          "description": "Silkscreen clipped by board edge",
+          "items": [
+            {
+              "description": "Segment on Edge.Cuts",
+              "pos": {
+                "x": 106.25,
+                "y": 94.1
+              },
+              "uuid": "c04d50b4-a714-4eb0-83f3-cc29e9ce6f45"
+            },
+            {
+              "description": "Segment of SW1 on F.Silkscreen",
+              "pos": {
+                "x": 103.844697,
+                "y": 94.149991
+              },
+              "uuid": "e317cfd0-2095-4a22-bf97-6899086240ec"
+            }
+          ],
+          "severity": "warning",
+          "type": "silk_edge_clearance"
+        },
+        {
+          "description": "Silkscreen clipped by board edge",
+          "items": [
+            {
+              "description": "Segment on Edge.Cuts",
+              "pos": {
+                "x": 106.25,
+                "y": 94.1
+              },
+              "uuid": "c04d50b4-a714-4eb0-83f3-cc29e9ce6f45"
+            },
+            {
+              "description": "Segment of SW1 on F.Silkscreen",
+              "pos": {
+                "x": 104.744695,
+                "y": 94.149991
+              },
+              "uuid": "b859301e-1abd-451d-9120-c8a7aafaf997"
+            }
+          ],
+          "severity": "warning",
+          "type": "silk_edge_clearance"
+        },
+        {
+          "description": "Silkscreen clipped by board edge",
+          "items": [
+            {
+              "description": "Segment on Edge.Cuts",
+              "pos": {
+                "x": 106.25,
+                "y": 94.1
+              },
+              "uuid": "c04d50b4-a714-4eb0-83f3-cc29e9ce6f45"
+            },
+            {
+              "description": "Segment of SW1 on F.Silkscreen",
+              "pos": {
+                "x": 104.744695,
+                "y": 94.169879
+              },
+              "uuid": "1b94402b-2bc4-4927-b332-e68c888f3ce2"
+            }
+          ],
+          "severity": "warning",
+          "type": "silk_edge_clearance"
+        },
+        {
+          "description": "Silkscreen clipped by board edge",
+          "items": [
+            {
+              "description": "Segment on Edge.Cuts",
+              "pos": {
+                "x": 118,
+                "y": 92
+              },
+              "uuid": "9bda0076-3c2c-4b1a-9fcb-4e7d08952fda"
+            },
+            {
+              "description": "Segment of J2 on B.Silkscreen",
+              "pos": {
+                "x": 114.399995,
+                "y": 92.115003
+              },
+              "uuid": "a0fffde2-f35b-4513-acf1-de12638ab290"
+            }
+          ],
+          "severity": "warning",
+          "type": "silk_edge_clearance"
+        },
+        {
+          "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2021 mm)",
+          "items": [
+            {
+              "description": "PTH pad 1 [GND] of W_USB_G",
+              "pos": {
+                "x": 87.04,
+                "y": 104.8
+              },
+              "uuid": "3129aba0-1bc1-ed9f-065a-2f9e0f0d8e63"
+            },
+            {
+              "description": "Via [GND] on F.Cu - B.Cu",
+              "pos": {
+                "x": 86.35,
+                "y": 104.3
+              },
+              "uuid": "6405ec45-359d-4ecc-8fb2-5ae5f63e939c"
+            }
+          ],
+          "severity": "warning",
+          "type": "hole_to_hole"
+        },
+        {
+          "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2016 mm)",
+          "items": [
+            {
+              "description": "PTH pad 1 [GND] of W_USB_G",
+              "pos": {
+                "x": 87.04,
+                "y": 104.8
+              },
+              "uuid": "3129aba0-1bc1-ed9f-065a-2f9e0f0d8e63"
+            },
+            {
+              "description": "Via [GND] on F.Cu - B.Cu",
+              "pos": {
+                "x": 87.525,
+                "y": 104.099999
+              },
+              "uuid": "fed1b5fb-5ad7-47d1-bafe-81b989e6b4fe"
+            }
+          ],
+          "severity": "warning",
+          "type": "hole_to_hole"
+        },
+        {
+          "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2021 mm)",
+          "items": [
+            {
+              "description": "PTH pad 1 [GND] of W_USB_G",
+              "pos": {
+                "x": 87.04,
+                "y": 104.8
+              },
+              "uuid": "3129aba0-1bc1-ed9f-065a-2f9e0f0d8e63"
+            },
+            {
+              "description": "Via [GND] on F.Cu - B.Cu",
+              "pos": {
+                "x": 86.35,
+                "y": 104.3
+              },
+              "uuid": "6405ec45-359d-4ecc-8fb2-5ae5f63e939c"
+            }
+          ],
+          "severity": "warning",
+          "type": "hole_to_hole"
+        },
+        {
+          "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2016 mm)",
+          "items": [
+            {
+              "description": "PTH pad 1 [GND] of W_USB_G",
+              "pos": {
+                "x": 87.04,
+                "y": 104.8
+              },
+              "uuid": "3129aba0-1bc1-ed9f-065a-2f9e0f0d8e63"
+            },
+            {
+              "description": "Via [GND] on F.Cu - B.Cu",
+              "pos": {
+                "x": 87.525,
+                "y": 104.099999
+              },
+              "uuid": "fed1b5fb-5ad7-47d1-bafe-81b989e6b4fe"
+            }
+          ],
+          "severity": "warning",
+          "type": "hole_to_hole"
+        },
+        {
+          "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+          "items": [
+            {
+              "description": "Footprint W_NTC_1",
+              "pos": {
+                "x": 90.3,
+                "y": 94.7
+              },
+              "uuid": "2a2ddca0-348b-b241-3ee9-87e249475d83"
+            }
+          ],
+          "severity": "warning",
+          "type": "lib_footprint_mismatch"
+        },
+        {
+          "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+          "items": [
+            {
+              "description": "Footprint TP_SWCLK",
+              "pos": {
+                "x": 114.8,
+                "y": 95.4
+              },
+              "uuid": "395f31c0-07fd-aca0-495a-8b00754896a0"
+            }
+          ],
+          "severity": "warning",
+          "type": "lib_footprint_mismatch"
+        },
+        {
+          "description": "Footprint 'TPS7A0228PDBVR' does not match copy in library 'tscircuit'",
+          "items": [
+            {
+              "description": "Footprint U4",
+              "pos": {
+                "x": 107.5,
+                "y": 98.45
+              },
+              "uuid": "4f49dd60-44ec-07bf-3a8e-321e30305c7d"
+            }
+          ],
+          "severity": "warning",
+          "type": "lib_footprint_mismatch"
+        },
+        {
+          "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+          "items": [
+            {
+              "description": "Footprint TP_AON_2V8",
+              "pos": {
+                "x": 111.6,
+                "y": 95.4
+              },
+              "uuid": "595be74e-17ff-08ee-295d-d5726abab3d2"
+            }
+          ],
+          "severity": "warning",
+          "type": "lib_footprint_mismatch"
+        },
+        {
+          "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+          "items": [
+            {
+              "description": "Footprint TP_NRST",
+              "pos": {
+                "x": 116.4,
+                "y": 95.4
+              },
+              "uuid": "62e6ea42-218a-0be2-1fd2-d27e612fb0de"
+            }
+          ],
+          "severity": "warning",
+          "type": "lib_footprint_mismatch"
+        },
+        {
+          "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+          "items": [
+            {
+              "description": "Footprint TP_GND",
+              "pos": {
+                "x": 110,
+                "y": 95.4
+              },
+              "uuid": "6fd0895e-247f-0462-4731-6dde4d1e1fe2"
+            }
+          ],
+          "severity": "warning",
+          "type": "lib_footprint_mismatch"
+        },
+        {
+          "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+          "items": [
+            {
+              "description": "Footprint W_NTC_2",
+              "pos": {
+                "x": 92.5,
+                "y": 94.7
+              },
+              "uuid": "7771e580-6d14-0fdf-62b6-3a3e5858649d"
+            }
+          ],
+          "severity": "warning",
+          "type": "lib_footprint_mismatch"
+        },
+        {
+          "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+          "items": [
+            {
+              "description": "Footprint TP_SWDIO",
+              "pos": {
+                "x": 113.2,
+                "y": 95.4
+              },
+              "uuid": "7d1c6030-4186-c170-0029-e3104132fb50"
+            }
+          ],
+          "severity": "warning",
+          "type": "lib_footprint_mismatch"
+        },
+        {
+          "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+          "items": [
+            {
+              "description": "Footprint W_FAN_4",
+              "pos": {
+                "x": 97.9,
+                "y": 94.65
+              },
+              "uuid": "2119ae8a-2043-2fd6-61a0-0e365d03136a"
+            }
+          ],
+          "severity": "warning",
+          "type": "lib_footprint_mismatch"
+        },
+        {
+          "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+          "items": [
+            {
+              "description": "Footprint W_FAN_3",
+              "pos": {
+                "x": 95.6,
+                "y": 94.65
+              },
+              "uuid": "40ff1260-36a1-3cbf-2c43-671e21e5917d"
+            }
+          ],
+          "severity": "warning",
+          "type": "lib_footprint_mismatch"
+        },
+        {
+          "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+          "items": [
+            {
+              "description": "Footprint W_FAN_2",
+              "pos": {
+                "x": 93.3,
+                "y": 94.65
+              },
+              "uuid": "492c1420-5389-e9c1-5de7-bf6268459503"
+            }
+          ],
+          "severity": "warning",
+          "type": "lib_footprint_mismatch"
+        },
+        {
+          "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+          "items": [
+            {
+              "description": "Footprint W_FAN_1",
+              "pos": {
+                "x": 91,
+                "y": 94.65
+              },
+              "uuid": "596d6b20-273a-4f1f-581d-f6a22889c39d"
+            }
+          ],
+          "severity": "warning",
+          "type": "lib_footprint_mismatch"
+        },
+        {
+          "description": "Footprint 'TPS7A0228PDBVR' does not match copy in library 'tscircuit'",
+          "items": [
+            {
+              "description": "Footprint U12",
+              "pos": {
+                "x": 99.25,
+                "y": 105.7
+              },
+              "uuid": "790f1aa0-6eb1-44ff-6453-6f5e59f599bd"
+            }
+          ],
+          "severity": "warning",
+          "type": "lib_footprint_mismatch"
+        },
+        {
+          "description": "Silkscreen clearance",
+          "items": [
+            {
+              "description": "Segment of C28 on F.Silkscreen",
+              "pos": {
+                "x": 115.00249,
+                "y": 106.121385
+              },
+              "uuid": "333d941e-7bcd-44d6-a789-5334b05a5168"
+            },
+            {
+              "description": "Segment of C11 on F.Silkscreen",
+              "pos": {
+                "x": 115.097535,
+                "y": 105.628615
+              },
+              "uuid": "b43ba2e1-8cfb-4be9-abf3-3d1a10434ca0"
+            }
+          ],
+          "severity": "warning",
+          "type": "silk_overlap"
+        },
+        {
+          "description": "Silkscreen clearance",
+          "items": [
+            {
+              "description": "Segment of C3 on F.Silkscreen",
+              "pos": {
+                "x": 113.878615,
+                "y": 99.50249
+              },
+              "uuid": "6cdb9f56-4f51-4ab1-8760-88b061b40845"
+            },
+            {
+              "description": "Segment of U5 on F.Silkscreen",
+              "pos": {
+                "x": 115.056154,
+                "y": 99.625822
+              },
+              "uuid": "8ce222c9-5672-48aa-a3e5-998593ada0ef"
+            }
+          ],
+          "severity": "warning",
+          "type": "silk_overlap"
+        }
+      ]
+    },
+    "rawViolations": [
+      {
+        "description": "Via is not connected or connected on only one layer",
+        "items": [
+          {
+            "description": "Via [GND] on F.Cu - B.Cu",
+            "pos": {
+              "x": 86.35,
+              "y": 104.3
+            },
+            "uuid": "6405ec45-359d-4ecc-8fb2-5ae5f63e939c"
+          }
+        ],
+        "severity": "warning",
+        "type": "via_dangling"
+      },
+      {
+        "description": "Track has unconnected end",
+        "items": [
+          {
+            "description": "Track [CE] on F.Cu, length 0.4267 mm",
+            "pos": {
+              "x": 107.3828,
+              "y": 101.9
+            },
+            "uuid": "5a2e5a6e-f867-4f6a-8616-9dfa93cd3e88"
+          }
+        ],
+        "severity": "warning",
+        "type": "track_dangling"
+      },
+      {
+        "description": "Via is not connected or connected on only one layer",
+        "items": [
+          {
+            "description": "Via [TMR] on F.Cu - B.Cu",
+            "pos": {
+              "x": 90.6906,
+              "y": 92.9
+            },
+            "uuid": "b75d14e6-90d6-4b18-abc0-3c5caea02273"
+          }
+        ],
+        "severity": "warning",
+        "type": "via_dangling"
+      },
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            },
+            "uuid": "c04d50b4-a714-4eb0-83f3-cc29e9ce6f45"
+          },
+          {
+            "description": "Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 101.244702,
+              "y": 94.149991
+            },
+            "uuid": "7c01d54f-0800-4ca3-9190-832e7333e7ed"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            },
+            "uuid": "c04d50b4-a714-4eb0-83f3-cc29e9ce6f45"
+          },
+          {
+            "description": "Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 102.1447,
+              "y": 93.500005
+            },
+            "uuid": "2b5cbbc2-13ec-4903-a0b0-6c870076045f"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            },
+            "uuid": "c04d50b4-a714-4eb0-83f3-cc29e9ce6f45"
+          },
+          {
+            "description": "Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 102.1447,
+              "y": 94.149991
+            },
+            "uuid": "6c566532-445f-4e33-b985-ac47a5a0def6"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            },
+            "uuid": "c04d50b4-a714-4eb0-83f3-cc29e9ce6f45"
+          },
+          {
+            "description": "Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 103.844697,
+              "y": 94.149991
+            },
+            "uuid": "e317cfd0-2095-4a22-bf97-6899086240ec"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            },
+            "uuid": "c04d50b4-a714-4eb0-83f3-cc29e9ce6f45"
+          },
+          {
+            "description": "Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 104.744695,
+              "y": 94.149991
+            },
+            "uuid": "b859301e-1abd-451d-9120-c8a7aafaf997"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            },
+            "uuid": "c04d50b4-a714-4eb0-83f3-cc29e9ce6f45"
+          },
+          {
+            "description": "Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 104.744695,
+              "y": 94.169879
+            },
+            "uuid": "1b94402b-2bc4-4927-b332-e68c888f3ce2"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Silkscreen clipped by board edge",
+        "items": [
+          {
+            "description": "Segment on Edge.Cuts",
+            "pos": {
+              "x": 118,
+              "y": 92
+            },
+            "uuid": "9bda0076-3c2c-4b1a-9fcb-4e7d08952fda"
+          },
+          {
+            "description": "Segment of J2 on B.Silkscreen",
+            "pos": {
+              "x": 114.399995,
+              "y": 92.115003
+            },
+            "uuid": "a0fffde2-f35b-4513-acf1-de12638ab290"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_edge_clearance"
+      },
+      {
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2021 mm)",
+        "items": [
+          {
+            "description": "PTH pad 1 [GND] of W_USB_G",
+            "pos": {
+              "x": 87.04,
+              "y": 104.8
+            },
+            "uuid": "3129aba0-1bc1-ed9f-065a-2f9e0f0d8e63"
+          },
+          {
+            "description": "Via [GND] on F.Cu - B.Cu",
+            "pos": {
+              "x": 86.35,
+              "y": 104.3
+            },
+            "uuid": "6405ec45-359d-4ecc-8fb2-5ae5f63e939c"
+          }
+        ],
+        "severity": "warning",
+        "type": "hole_to_hole"
+      },
+      {
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2016 mm)",
+        "items": [
+          {
+            "description": "PTH pad 1 [GND] of W_USB_G",
+            "pos": {
+              "x": 87.04,
+              "y": 104.8
+            },
+            "uuid": "3129aba0-1bc1-ed9f-065a-2f9e0f0d8e63"
+          },
+          {
+            "description": "Via [GND] on F.Cu - B.Cu",
+            "pos": {
+              "x": 87.525,
+              "y": 104.099999
+            },
+            "uuid": "fed1b5fb-5ad7-47d1-bafe-81b989e6b4fe"
+          }
+        ],
+        "severity": "warning",
+        "type": "hole_to_hole"
+      },
+      {
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2021 mm)",
+        "items": [
+          {
+            "description": "PTH pad 1 [GND] of W_USB_G",
+            "pos": {
+              "x": 87.04,
+              "y": 104.8
+            },
+            "uuid": "3129aba0-1bc1-ed9f-065a-2f9e0f0d8e63"
+          },
+          {
+            "description": "Via [GND] on F.Cu - B.Cu",
+            "pos": {
+              "x": 86.35,
+              "y": 104.3
+            },
+            "uuid": "6405ec45-359d-4ecc-8fb2-5ae5f63e939c"
+          }
+        ],
+        "severity": "warning",
+        "type": "hole_to_hole"
+      },
+      {
+        "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2016 mm)",
+        "items": [
+          {
+            "description": "PTH pad 1 [GND] of W_USB_G",
+            "pos": {
+              "x": 87.04,
+              "y": 104.8
+            },
+            "uuid": "3129aba0-1bc1-ed9f-065a-2f9e0f0d8e63"
+          },
+          {
+            "description": "Via [GND] on F.Cu - B.Cu",
+            "pos": {
+              "x": 87.525,
+              "y": 104.099999
+            },
+            "uuid": "fed1b5fb-5ad7-47d1-bafe-81b989e6b4fe"
+          }
+        ],
+        "severity": "warning",
+        "type": "hole_to_hole"
+      },
+      {
+        "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+        "items": [
+          {
+            "description": "Footprint W_NTC_1",
+            "pos": {
+              "x": 90.3,
+              "y": 94.7
+            },
+            "uuid": "2a2ddca0-348b-b241-3ee9-87e249475d83"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      },
+      {
+        "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+        "items": [
+          {
+            "description": "Footprint TP_SWCLK",
+            "pos": {
+              "x": 114.8,
+              "y": 95.4
+            },
+            "uuid": "395f31c0-07fd-aca0-495a-8b00754896a0"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      },
+      {
+        "description": "Footprint 'TPS7A0228PDBVR' does not match copy in library 'tscircuit'",
+        "items": [
+          {
+            "description": "Footprint U4",
+            "pos": {
+              "x": 107.5,
+              "y": 98.45
+            },
+            "uuid": "4f49dd60-44ec-07bf-3a8e-321e30305c7d"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      },
+      {
+        "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+        "items": [
+          {
+            "description": "Footprint TP_AON_2V8",
+            "pos": {
+              "x": 111.6,
+              "y": 95.4
+            },
+            "uuid": "595be74e-17ff-08ee-295d-d5726abab3d2"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      },
+      {
+        "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+        "items": [
+          {
+            "description": "Footprint TP_NRST",
+            "pos": {
+              "x": 116.4,
+              "y": 95.4
+            },
+            "uuid": "62e6ea42-218a-0be2-1fd2-d27e612fb0de"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      },
+      {
+        "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+        "items": [
+          {
+            "description": "Footprint TP_GND",
+            "pos": {
+              "x": 110,
+              "y": 95.4
+            },
+            "uuid": "6fd0895e-247f-0462-4731-6dde4d1e1fe2"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      },
+      {
+        "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+        "items": [
+          {
+            "description": "Footprint W_NTC_2",
+            "pos": {
+              "x": 92.5,
+              "y": 94.7
+            },
+            "uuid": "7771e580-6d14-0fdf-62b6-3a3e5858649d"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      },
+      {
+        "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+        "items": [
+          {
+            "description": "Footprint TP_SWDIO",
+            "pos": {
+              "x": 113.2,
+              "y": 95.4
+            },
+            "uuid": "7d1c6030-4186-c170-0029-e3104132fb50"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      },
+      {
+        "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+        "items": [
+          {
+            "description": "Footprint W_FAN_4",
+            "pos": {
+              "x": 97.9,
+              "y": 94.65
+            },
+            "uuid": "2119ae8a-2043-2fd6-61a0-0e365d03136a"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      },
+      {
+        "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+        "items": [
+          {
+            "description": "Footprint W_FAN_3",
+            "pos": {
+              "x": 95.6,
+              "y": 94.65
+            },
+            "uuid": "40ff1260-36a1-3cbf-2c43-671e21e5917d"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      },
+      {
+        "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+        "items": [
+          {
+            "description": "Footprint W_FAN_2",
+            "pos": {
+              "x": 93.3,
+              "y": 94.65
+            },
+            "uuid": "492c1420-5389-e9c1-5de7-bf6268459503"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      },
+      {
+        "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+        "items": [
+          {
+            "description": "Footprint W_FAN_1",
+            "pos": {
+              "x": 91,
+              "y": 94.65
+            },
+            "uuid": "596d6b20-273a-4f1f-581d-f6a22889c39d"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      },
+      {
+        "description": "Footprint 'TPS7A0228PDBVR' does not match copy in library 'tscircuit'",
+        "items": [
+          {
+            "description": "Footprint U12",
+            "pos": {
+              "x": 99.25,
+              "y": 105.7
+            },
+            "uuid": "790f1aa0-6eb1-44ff-6453-6f5e59f599bd"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      },
+      {
+        "description": "Silkscreen clearance",
+        "items": [
+          {
+            "description": "Segment of C28 on F.Silkscreen",
+            "pos": {
+              "x": 115.00249,
+              "y": 106.121385
+            },
+            "uuid": "333d941e-7bcd-44d6-a789-5334b05a5168"
+          },
+          {
+            "description": "Segment of C11 on F.Silkscreen",
+            "pos": {
+              "x": 115.097535,
+              "y": 105.628615
+            },
+            "uuid": "b43ba2e1-8cfb-4be9-abf3-3d1a10434ca0"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_overlap"
+      },
+      {
+        "description": "Silkscreen clearance",
+        "items": [
+          {
+            "description": "Segment of C3 on F.Silkscreen",
+            "pos": {
+              "x": 113.878615,
+              "y": 99.50249
+            },
+            "uuid": "6cdb9f56-4f51-4ab1-8760-88b061b40845"
+          },
+          {
+            "description": "Segment of U5 on F.Silkscreen",
+            "pos": {
+              "x": 115.056154,
+              "y": 99.625822
+            },
+            "uuid": "8ce222c9-5672-48aa-a3e5-998593ada0ef"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_overlap"
+      }
+    ],
+    "rawUnconnectedItems": [],
+    "violationTotals": {
+      "errors": 0,
+      "warnings": 29
+    },
+    "violationGroups": [
+      {
+        "type": "via_dangling",
+        "severity": "warning",
+        "count": 2,
+        "samples": [
+          {
+            "description": "Via is not connected or connected on only one layer — Via [GND] on F.Cu - B.Cu",
+            "pos": {
+              "x": 86.35,
+              "y": 104.3
+            }
+          },
+          {
+            "description": "Via is not connected or connected on only one layer — Via [TMR] on F.Cu - B.Cu",
+            "pos": {
+              "x": 90.6906,
+              "y": 92.9
+            }
+          }
+        ]
+      },
+      {
+        "type": "track_dangling",
+        "severity": "warning",
+        "count": 1,
+        "samples": [
+          {
+            "description": "Track has unconnected end — Track [CE] on F.Cu, length 0.4267 mm",
+            "pos": {
+              "x": 107.3828,
+              "y": 101.9
+            }
+          }
+        ]
+      },
+      {
+        "type": "silk_edge_clearance",
+        "severity": "warning",
+        "count": 7,
+        "samples": [
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            }
+          },
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            }
+          },
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            }
+          },
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            }
+          },
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            }
+          },
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of SW1 on F.Silkscreen",
+            "pos": {
+              "x": 106.25,
+              "y": 94.1
+            }
+          },
+          {
+            "description": "Silkscreen clipped by board edge — Segment on Edge.Cuts ↔ Segment of J2 on B.Silkscreen",
+            "pos": {
+              "x": 118,
+              "y": 92
+            }
+          }
+        ]
+      },
+      {
+        "type": "hole_to_hole",
+        "severity": "warning",
+        "count": 4,
+        "samples": [
+          {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2021 mm) — PTH pad 1 [GND] of W_USB_G ↔ Via [GND] on F.Cu - B.Cu",
+            "pos": {
+              "x": 87.04,
+              "y": 104.8
+            }
+          },
+          {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2016 mm) — PTH pad 1 [GND] of W_USB_G ↔ Via [GND] on F.Cu - B.Cu",
+            "pos": {
+              "x": 87.04,
+              "y": 104.8
+            }
+          },
+          {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2021 mm) — PTH pad 1 [GND] of W_USB_G ↔ Via [GND] on F.Cu - B.Cu",
+            "pos": {
+              "x": 87.04,
+              "y": 104.8
+            }
+          },
+          {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2016 mm) — PTH pad 1 [GND] of W_USB_G ↔ Via [GND] on F.Cu - B.Cu",
+            "pos": {
+              "x": 87.04,
+              "y": 104.8
+            }
+          }
+        ]
+      },
+      {
+        "type": "silk_overlap",
+        "severity": "warning",
+        "count": 2,
+        "samples": [
+          {
+            "description": "Silkscreen clearance — Segment of C28 on F.Silkscreen ↔ Segment of C11 on F.Silkscreen",
+            "pos": {
+              "x": 115.00249,
+              "y": 106.121385
+            }
+          },
+          {
+            "description": "Silkscreen clearance — Segment of C3 on F.Silkscreen ↔ Segment of U5 on F.Silkscreen",
+            "pos": {
+              "x": 113.878615,
+              "y": 99.50249
+            }
+          }
+        ]
+      },
+      {
+        "type": "footprint_symbol_mismatch",
+        "severity": "warning",
+        "count": 13,
+        "samples": [
+          {
+            "description": "Value (TP_AON_2V8) doesn't match symbol value () — Footprint TP_AON_2V8",
+            "pos": {
+              "x": 111.6,
+              "y": 95.4
+            }
+          },
+          {
+            "description": "Value (TP_GND) doesn't match symbol value () — Footprint TP_GND",
+            "pos": {
+              "x": 110,
+              "y": 95.4
+            }
+          },
+          {
+            "description": "Value (TP_NRST) doesn't match symbol value () — Footprint TP_NRST",
+            "pos": {
+              "x": 116.4,
+              "y": 95.4
+            }
+          },
+          {
+            "description": "Value (TP_SWCLK) doesn't match symbol value () — Footprint TP_SWCLK",
+            "pos": {
+              "x": 114.8,
+              "y": 95.4
+            }
+          },
+          {
+            "description": "Value (TP_SWDIO) doesn't match symbol value () — Footprint TP_SWDIO",
+            "pos": {
+              "x": 113.2,
+              "y": 95.4
+            }
+          },
+          {
+            "description": "Value (W_FAN_1) doesn't match symbol value () — Footprint W_FAN_1",
+            "pos": {
+              "x": 91,
+              "y": 94.65
+            }
+          },
+          {
+            "description": "Value (W_FAN_2) doesn't match symbol value () — Footprint W_FAN_2",
+            "pos": {
+              "x": 93.3,
+              "y": 94.65
+            }
+          },
+          {
+            "description": "Value (W_FAN_3) doesn't match symbol value () — Footprint W_FAN_3",
+            "pos": {
+              "x": 95.6,
+              "y": 94.65
+            }
+          },
+          {
+            "description": "Value (W_FAN_4) doesn't match symbol value () — Footprint W_FAN_4",
+            "pos": {
+              "x": 97.9,
+              "y": 94.65
+            }
+          },
+          {
+            "description": "Value (W_NTC_1) doesn't match symbol value () — Footprint W_NTC_1",
+            "pos": {
+              "x": 90.3,
+              "y": 94.7
+            }
+          },
+          {
+            "description": "Value (W_NTC_2) doesn't match symbol value () — Footprint W_NTC_2",
+            "pos": {
+              "x": 92.5,
+              "y": 94.7
+            }
+          },
+          {
+            "description": "Value (W_USB_G) doesn't match symbol value () — Footprint W_USB_G",
+            "pos": {
+              "x": 87.04,
+              "y": 104.8
+            }
+          },
+          {
+            "description": "Value (W_USB_P) doesn't match symbol value () — Footprint W_USB_P",
+            "pos": {
+              "x": 84.5,
+              "y": 104.8
+            }
+          }
+        ]
+      }
+    ],
+    "viaStats": {
+      "count": 154,
+      "sizes": [
+        {
+          "size": "0.35",
+          "drill": "0.2",
+          "count": 135
+        },
+        {
+          "size": "0.6",
+          "drill": "0.3",
+          "count": 16
+        },
+        {
+          "size": "0.5",
+          "drill": "0.3",
+          "count": 3
+        }
+      ]
+    }
+  },
+  "netReport": {
+    "coordinates": "board",
+    "open": {},
+    "nets": {
+      "columns": [
+        "net",
+        "lengthMm",
+        "vias",
+        "layers",
+        "widthsMm"
+      ],
+      "rows": [
+        [
+          "ADC_BAT",
+          8.51,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "AON_2V8",
+          35.31,
+          7,
+          "top/inner1/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "BASE_PERMIT",
+          13.57,
+          2,
+          "top/inner2/bottom",
+          "0.25"
+        ],
+        [
+          "BAT",
+          33.69,
+          3,
+          "inner4/bottom",
+          "0.5"
+        ],
+        [
+          "BAT_MON",
+          25.89,
+          2,
+          "top/inner2/bottom",
+          "0.3"
+        ],
+        [
+          "BOOST_FAULT_N",
+          40.97,
+          2,
+          "top/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "BOOST_ILIM",
+          2.18,
+          0,
+          "top",
+          "0.3"
+        ],
+        [
+          "BOOST_IN",
+          17.24,
+          3,
+          "top/inner3",
+          "0.25/0.5"
+        ],
+        [
+          "BOOST_OUT",
+          21.98,
+          2,
+          "top/inner4/bottom",
+          "0.5"
+        ],
+        [
+          "BQ_ILIM",
+          2.52,
+          0,
+          "bottom",
+          "0.25"
+        ],
+        [
+          "BUTTON",
+          24.89,
+          3,
+          "top/inner1/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "CE",
+          54.38,
+          5,
+          "top/inner2/inner3/inner4/bottom",
+          "0.25"
+        ],
+        [
+          "CHG_N",
+          33.8,
+          3,
+          "inner3/inner4/bottom",
+          "0.25"
+        ],
+        [
+          "CLK",
+          24.55,
+          3,
+          "top/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "COLD_REF",
+          7.99,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "FB",
+          3.02,
+          0,
+          "top",
+          "0.25"
+        ],
+        [
+          "FG",
+          34.69,
+          4,
+          "top/inner1/inner2/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "GND",
+          13.36,
+          36,
+          "inner2",
+          "0.5"
+        ],
+        [
+          "HOT_REF",
+          23.43,
+          2,
+          "top/inner2/bottom",
+          "0.25"
+        ],
+        [
+          "ISET",
+          3.37,
+          0,
+          "bottom",
+          "0.25"
+        ],
+        [
+          "ITERM",
+          1.46,
+          0,
+          "bottom",
+          "0.25"
+        ],
+        [
+          "MCU_RUN_ALLOW",
+          14.53,
+          2,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "NRST",
+          17.21,
+          3,
+          "top/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "PGOOD_N",
+          22.52,
+          3,
+          "inner3/inner4/bottom",
+          "0.25"
+        ],
+        [
+          "Q2_B",
+          7.06,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "Q3_B",
+          11.73,
+          3,
+          "inner1/bottom",
+          "0.25"
+        ],
+        [
+          "RAW_VBUS",
+          11.42,
+          2,
+          "top/inner2/bottom",
+          "0.5"
+        ],
+        [
+          "RUN_2V8",
+          51.37,
+          9,
+          "top/inner1/inner3/inner4/bottom",
+          "0.3"
+        ],
+        [
+          "RUN_CLEAR_N",
+          11.97,
+          3,
+          "top/inner3/inner4/bottom",
+          "0.25"
+        ],
+        [
+          "RUN_Q",
+          20.84,
+          4,
+          "top/inner1/inner2/inner4",
+          "0.25"
+        ],
+        [
+          "SENSE_EN",
+          23.93,
+          5,
+          "top/inner1/inner2/inner4/bottom",
+          "0.25"
+        ],
+        [
+          "SW",
+          1.39,
+          0,
+          "top",
+          "0.5"
+        ],
+        [
+          "SWCLK",
+          11.4,
+          2,
+          "top/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "SWDIO",
+          9.69,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "SYS",
+          69.69,
+          5,
+          "top/inner2/inner4/bottom",
+          "0.5"
+        ],
+        [
+          "TEMP_2V8",
+          44.79,
+          5,
+          "top/inner1/inner3/inner4/bottom",
+          "0.3"
+        ],
+        [
+          "TEMP_OK",
+          22.2,
+          3,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "TEMP_RESET_N",
+          10.82,
+          2,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "TEMP_SENSE",
+          29.28,
+          3,
+          "top/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "TMR",
+          18.74,
+          3,
+          "inner1/bottom",
+          "0.25"
+        ],
+        [
+          "TS",
+          9.79,
+          2,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "TS_NORMAL",
+          3.31,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "USB_ABSENT",
+          35.67,
+          3,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "USB_FLT_N",
+          8.2,
+          2,
+          "top/inner1",
+          "0.2"
+        ],
+        [
+          "USB_ILIM",
+          8.23,
+          0,
+          "bottom",
+          "0.2"
+        ],
+        [
+          "USB_ILIM_MID",
+          2.13,
+          1,
+          "top/bottom",
+          "0.3"
+        ],
+        [
+          "USB_LIMITED",
+          42.37,
+          7,
+          "top/inner1/inner2/inner3/bottom",
+          "0.2808/0.5"
+        ],
+        [
+          "UV_OK",
+          7.38,
+          0,
+          "top",
+          "0.25"
+        ]
+      ]
+    }
+  }
+}

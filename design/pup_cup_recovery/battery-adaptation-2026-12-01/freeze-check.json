@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-01",
+  "revision": "39a28d7aeb01cf7e4029bc8c653a9a3b766da318af87b2dfac556ed3ea6956cd",
+  "PCB_source_unchanged": true,
+  "firmware_unchanged": true,
+  "manufacturing_unchanged": true,
+  "STEP_generated_or_modified": false,
+  "native_pcb_sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+  "imported_draft_step_sha256": "ae24b2750160af94b20f981a1ce52baeacdfa583df5732f76c4a0349af3dff3f",
+  "changed_from_turn_start": [
+    "product/printing-list.csv",
+    "product/printing-list.md",
+    "product/battery-domestic-adaptation-review-2026-12-01.md",
+    "product/printing-list.json",
+    "product/battery-domestic-adaptation-review-2026-12-01.json",
+    "design/pup_cup_recovery/README.md",
+    "design/pup_cup_recovery/source/design.json",
+    "design/pup_cup_recovery/source/parts/battery_pack/000-battery_pack.py",
+    "design/pup_cup_recovery/source/parts/dog_shell/005-lower_back_service.py",
+    "design/pup_cup_recovery/source/parts/dog_shell/001-muzzle_seam_finish.py",
+    "design/pup_cup_recovery/source/parts/dog_shell/000-dog_shell.py",
+    "design/pup_cup_recovery/source/parts/dog_shell/003-rear_service.py",
+    "design/pup_cup_recovery/source/parts/dog_shell/004-electronics_retention.py"
+  ],
+  "new_review_files": [
+    "design/pup_cup_recovery/battery-adaptation-2026-12-01/motion-review.json",
+    "design/pup_cup_recovery/battery-adaptation-2026-12-01/assembly-review.md",
+    "design/pup_cup_recovery/battery-adaptation-2026-12-01/validated-motion.py"
+  ],
+  "printing_objects": 9,
+  "printing_pieces": 10,
+  "print_list_json_csv_agree": true,
+  "review_python_syntax_valid": true,
+  "requirements_and_primary_bom_unchanged": true
+}

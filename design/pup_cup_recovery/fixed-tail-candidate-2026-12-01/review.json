@@ -1,0 +1,146 @@
+{
+  "kind": "fixed_tail_single_axis_cover_candidate_geometry_review",
+  "date": "2026-12-01",
+  "baseline_revision": "2a87d2a5d6ff748f9b40c751dddf3f4d39533a85b3e086dfbc0b57f6d79443d9",
+  "candidate_revision": "d4861654904193bb6d8a303812e6243183fa1eb7de06df5aa74ddb1941ffd194",
+  "user_scope": {
+    "fixed_tail_on_main_shell": true,
+    "single_direction_cover_exit": true,
+    "allowed_local_tail_root_seam_change": true,
+    "preserve_body_outer_form_tail_geometry_board_copper_interfaces": true,
+    "formal_manufacturing_release": false
+  },
+  "construction": {
+    "changed_objects": [
+      "rigid_shell",
+      "lower_back_cover"
+    ],
+    "tail_exact_original_solid_transferred_to_fixed_shell": true,
+    "tail_missing_from_fixed_shell_mm3": 0,
+    "fixed_shell_and_cover_each_one_valid_solid": true,
+    "tail_clear_channel": "Convex XZ projection of exact tail tessellation plus stationary USB saddle envelope, extruded parallel to dog-local Y. Only the negative partition tool uses the projection; the tail stays analytic and unchanged.",
+    "projection_tessellation_mm": 0.01,
+    "projection_allowance_mm": 0.02,
+    "nominal_tail_seam_mm": 0.3,
+    "exact_tail_cover_min_distance_mm": 0.30968764184822706,
+    "cover_wing_width_lower_bound_in_X_mm": 7.8171669999999995,
+    "USB_saddle_transferred_to_main_shell": true,
+    "USB_interface_pose_unchanged": true,
+    "USB_saddle_bridge_height_mm": 2.2,
+    "USB_saddle_anchor_overlap_mm3": 6.612000000000034,
+    "exact_saddle_cover_min_distance_mm": 0.3378099293201382,
+    "obsolete_moving_USB_sweep_cut_removed": true,
+    "tail_to_unchanged_fixed_base_joint_overlap_mm3": 410.1207845415863
+  },
+  "wall_review": {
+    "tail_not_trimmed": true,
+    "detent_slot_and_keeper_2mm_outer_skin_guards_outside_body_mm3": [
+      0,
+      0
+    ],
+    "battery_and_PCB_2mm_guard_residual_mm3": [
+      2.0320580201337183e-06,
+      2.748893571890653e-06
+    ],
+    "J2_2mm_guard_outside_mm3": 0,
+    "cover_Y_ray_sections_at_X_plusminus_6_7_Z_minus28_26_24_22_mm_range": [
+      11.225639227545464,
+      14.542546971022674
+    ],
+    "ray_limit": "These are local directional sections around the new seam, not a global minimum wall-thickness or stress certificate.",
+    "unchanged_intentional_thin_features": "1mm compliant beam and 1.2mm guide/USB stop are functional internal features, not 2mm outer walls.",
+    "added_USB_bridge_outside_original_body_mm3": 0
+  },
+  "latch": {
+    "beam_L_T_W_mm": [
+      10,
+      1,
+      5
+    ],
+    "nominal_engagement_mm": 0.3,
+    "held_tip_release_minus_X_mm": 0.5,
+    "unreleased_first_sampled_overlap_Y_mm": 0.35,
+    "unreleased_overlap_at_Y1_mm3": 0.1979998340605813,
+    "release_in_place_from_0_to_05_step005_mm_max_overlap_mm3": 0,
+    "strain_screen": 0.0075,
+    "model": "End-loaded cantilever curve f²(3-f)/2; hook translated at tip displacement. Geometry only; no material law, hook rotation, force or fatigue validation."
+  },
+  "complete_cover_exit": {
+    "moving": [
+      "lower_back_cover",
+      "back_button",
+      "button_guide",
+      "button_retainer"
+    ],
+    "fixed": [
+      "rigid_shell",
+      "rear_cover",
+      "fan_axial_stops",
+      "delta_blower",
+      "pcb_fullspeed_draft_review",
+      "fan_carrier",
+      "fan_isolators",
+      "battery_pack",
+      "usb_c_receptacle"
+    ],
+    "direction": "dog-local +Y; use existing installed pose rotation Rx27.3641357421875deg to convert to design/world direction",
+    "hold_release_through_first_7mm": true,
+    "tested_hold_release_entire_travel_mm": 32,
+    "sample_step_mm": 0.25,
+    "mesh_tolerance_mm": 0.02,
+    "mesh_vertex_weld_grid_mm": 1e-05,
+    "maximum_sampled_overlap_mm3": 0,
+    "spring_recovery_from_Y7_to_Y32_max_overlap_mm3": 0,
+    "end_moving_min_Y_mm": 51.5,
+    "fixed_shell_max_Y_mm": 42.084861755371094,
+    "end_axis_separation_lower_bound_mm": 9.415138244628906,
+    "accepted_as_sampled_geometric_candidate": true,
+    "limits": "Sampled tessellated motion, not a continuous exact sweep, elastic FEA or physical service validation. Wires/plugs/real USB daughterboard not modeled."
+  },
+  "static": {
+    "physical_objects": 13,
+    "pairs": 78,
+    "interference": 0,
+    "undetermined": 0,
+    "excluded_historical_duplicate_proxies": [
+      "control_board",
+      "tactile_switch_body",
+      "tactile_switch_actuator"
+    ],
+    "main_board_cover_clearance_mm": 0.2322,
+    "unchanged_small_board_button_guide_margin_mm": 0.075
+  },
+  "internal_service_regression": {
+    "old_PCB_straight_24mm_path": "Blocked by fixed tail; first contact15.404mm.",
+    "old_battery_straight_32mm_path": "Blocked by fixed tail; first contact11.736mm.",
+    "PCB_alternative": "Remove cover/cartridge; pull14mm dog+Y, shift6.5mm dog+X, pull18mm dog+Y. Real populated draft STEP, no component placement changes.",
+    "PCB_alternative_min_shell_gap_mm": 0.15,
+    "battery_alternative": "Remove cover/cartridge; pull11mm along existing Rx-5deg battery guide, shift3.4mm dog-X, pull24mm along same guide.",
+    "battery_alternative_min_shell_gap_mm": 0.2,
+    "alternative_contact_or_overlap": false,
+    "alternative_mesh_tolerance_mm": 0.02,
+    "alternative_step_mm": 0.25,
+    "physical_tolerance_and_wiring_not_validated": true
+  },
+  "not_performed": [
+    "PCB/copper edits",
+    "tail geometry/pose edits",
+    "component installed pose edits",
+    "firmware changes",
+    "STEP export",
+    "formal manufacturing release",
+    "Git commit"
+  ],
+  "preservation": {
+    "existing_files_checked": 877,
+    "existing_files_changed": [
+      "design/pup_cup_recovery/README.md",
+      "design/pup_cup_recovery/source/design.json",
+      "design/pup_cup_recovery/source/parts/dog_shell/005-lower_back_service.py"
+    ],
+    "missing_existing_files": [],
+    "all_other_existing_files_unchanged": true,
+    "PCB_and_copper_native_sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+    "draft_STEP_sha256": "ae24b2750160af94b20f981a1ce52baeacdfa583df5732f76c4a0349af3dff3f"
+  }
+}

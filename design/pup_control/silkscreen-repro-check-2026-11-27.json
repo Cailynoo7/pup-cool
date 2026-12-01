@@ -1,0 +1,30 @@
+{
+  "scope": "Local silkscreen blocker support package only",
+  "package": "design/pup_control/silkscreen-repro-2026-11-27",
+  "archive": "design/pup_control/silkscreen-repro-2026-11-27.zip",
+  "archive_sha256": "3f9132e50f6a70588e1b3a9de81ca5dfc02c56c7210515fbbd582268aa5e6d8a",
+  "archive_size_bytes": 860795,
+  "manifest_files": 91,
+  "offline_verifier": {
+    "integrity": "PASS",
+    "files_verified": 91,
+    "baseline_run_id": "3436df24-5eeb-46ee-aa26-e024e31d8bc8",
+    "independent_DRC": {
+      "opens": 0,
+      "geometry_errors": 0,
+      "warnings": 22
+    },
+    "silk_findings": 9,
+    "two_standard_substitutions_rejected": true,
+    "limits": "Does not repeat the historical style experiment or supplier HTTP requests; not manufacturing approval."
+  },
+  "zip_CRC_check": "PASS",
+  "unpacked_verifier": "PASS",
+  "tampered_evidence_rejected": true,
+  "unapplied_patch_context_check": "PASS",
+  "preexisting_files_checked": 800,
+  "preexisting_files_changed": [],
+  "STEP_files_in_package": 0,
+  "external_submission": false,
+  "git_commit": false
+}

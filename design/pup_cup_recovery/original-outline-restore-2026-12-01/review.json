@@ -1,0 +1,532 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "design_id": "pup_cup_recovery",
+  "restored_revision": "ac6f335bd7ae6082c25cdb941d14bc9c7c616e70e79e66da0807a6e93080a9ec",
+  "original_geometry_baseline": "d4861654904193bb6d8a303812e6243183fa1eb7de06df5aa74ddb1941ffd194",
+  "withdrawn_expanded_revision": "1386c7644218822eb4274cc5ff50bbca5666c002e168cb64ba8d794cb27e47e3",
+  "user_request": "恢复扩容前外壳和原电池版本；保留浅褐色、固定尾巴、主板、铜线和接口；同步采购和打印清单。",
+  "result": "original_geometry_and_400mAh_pack_restored_with_tan_finish",
+  "comparison": {
+    "added": [],
+    "changed": [
+      "back_button",
+      "lower_back_cover",
+      "rear_cover",
+      "rigid_shell"
+    ],
+    "removed": [],
+    "topologyChanges": [
+      {
+        "objectId": "back_button",
+        "topologyChanged": false,
+        "geometryChanged": false,
+        "bboxChanged": false,
+        "countDelta": {
+          "faceCount": 0,
+          "edgeCount": 0,
+          "vertexCount": 0,
+          "shapeCount": 0
+        }
+      },
+      {
+        "objectId": "lower_back_cover",
+        "topologyChanged": false,
+        "geometryChanged": false,
+        "bboxChanged": false,
+        "countDelta": {
+          "faceCount": 0,
+          "edgeCount": 0,
+          "vertexCount": 0,
+          "shapeCount": 0
+        }
+      },
+      {
+        "objectId": "rear_cover",
+        "topologyChanged": false,
+        "geometryChanged": false,
+        "bboxChanged": false,
+        "countDelta": {
+          "faceCount": 0,
+          "edgeCount": 0,
+          "vertexCount": 0,
+          "shapeCount": 0
+        }
+      },
+      {
+        "objectId": "rigid_shell",
+        "topologyChanged": false,
+        "geometryChanged": false,
+        "bboxChanged": false,
+        "countDelta": {
+          "faceCount": 0,
+          "edgeCount": 0,
+          "vertexCount": 0,
+          "shapeCount": 0
+        }
+      }
+    ]
+  },
+  "layout": {
+    "cavity": [
+      -5.5,
+      16.5,
+      -8.3,
+      -5
+    ],
+    "pack": [
+      -5.5,
+      16.5,
+      -8.3,
+      -5
+    ],
+    "wall_guards_mm3": [
+      2.0320580201337183e-06,
+      2.748893571890653e-06,
+      0
+    ],
+    "tail_missing_mm3": 0
+  },
+  "inventory": {
+    "rigid_shell": {
+      "solids": 1,
+      "valid": true,
+      "size_mm": [
+        51.66512605302483,
+        70.8049401868814,
+        92.48017944653176
+      ],
+      "volume_mm3": 60617.67840421237
+    },
+    "rear_cover": {
+      "solids": 1,
+      "valid": true,
+      "size_mm": [
+        29.000000200000006,
+        23.23477950176021,
+        31.451986071451387
+      ],
+      "volume_mm3": 7053.347707051586
+    },
+    "fan_axial_stops": {
+      "solids": 2,
+      "valid": true,
+      "size_mm": [
+        15.5,
+        4.842933897404782,
+        4.542544386583543
+      ],
+      "volume_mm3": 121.80000000000004
+    },
+    "lower_back_cover": {
+      "solids": 1,
+      "valid": true,
+      "size_mm": [
+        25.500000200000002,
+        32.204413310511924,
+        39.80890734825844
+      ],
+      "volume_mm3": 7698.717818460194
+    },
+    "fan_carrier": {
+      "solids": 1,
+      "valid": true,
+      "size_mm": [
+        15.800000000000004,
+        8.40719386132547,
+        22.05346021006179
+      ],
+      "volume_mm3": 270.1999999999998
+    },
+    "fan_isolators": {
+      "solids": 1,
+      "valid": true,
+      "size_mm": [
+        14.500000000000002,
+        7.626486784078944,
+        20.58614853665243
+      ],
+      "volume_mm3": 182.7661704754002
+    },
+    "back_button": {
+      "solids": 1,
+      "valid": true,
+      "size_mm": [
+        7.999999999999998,
+        10.62808610253358,
+        8.914248879380711
+      ],
+      "volume_mm3": 141.23146224934666
+    },
+    "button_guide": {
+      "solids": 1,
+      "valid": true,
+      "size_mm": [
+        11.399999999999999,
+        9.575892413500753,
+        11.418267428390088
+      ],
+      "volume_mm3": 232.89035940389755
+    },
+    "button_retainer": {
+      "solids": 1,
+      "valid": true,
+      "size_mm": [
+        5.25,
+        2.824844867358845,
+        4.45299022935407
+      ],
+      "volume_mm3": 12.589999999999971
+    },
+    "battery_pack": {
+      "solids": 1,
+      "valid": true,
+      "size_mm": [
+        7.800000000000001,
+        27.587375697081754,
+        37.92893890703976
+      ],
+      "volume_mm3": 4340.038825692023
+    }
+  },
+  "finish": {
+    "srgb": "#C9A67E",
+    "objects": [
+      "rigid_shell",
+      "rear_cover",
+      "lower_back_cover",
+      "back_button"
+    ],
+    "color_name": {
+      "value": "浅褐色",
+      "source": "user"
+    },
+    "specific_srgb": {
+      "value": "#C9A67E",
+      "source": "default"
+    }
+  },
+  "battery": {
+    "identity": "Adafruit3898 / PKCELL LIPO801735 protected 3.7V 400mAh pack",
+    "nominal_design_envelope_mm": [
+      7.8,
+      17,
+      36
+    ],
+    "center_dog_local_mm": [
+      -5.5,
+      16.5,
+      -8.3
+    ],
+    "pitch_deg": -5,
+    "preinstalled_PH_plug": true,
+    "dimensions_qualification": "原产品包络和供应商约尺寸，收货复测；CAD是旧版圆角机械参考，不代表实物批次验收。"
+  },
+  "clearance": {
+    "pairs": [
+      {
+        "a": "rigid_shell",
+        "b": "lower_back_cover",
+        "status": "separated",
+        "min_distance_mm": 0.2
+      },
+      {
+        "a": "rigid_shell",
+        "b": "pcb_fullspeed_draft_review",
+        "status": "separated",
+        "min_distance_mm": 0.2
+      },
+      {
+        "a": "lower_back_cover",
+        "b": "pcb_fullspeed_draft_review",
+        "status": "separated",
+        "min_distance_mm": 0.2322
+      },
+      {
+        "a": "battery_pack",
+        "b": "pcb_fullspeed_draft_review",
+        "status": "separated",
+        "min_distance_mm": 0.2549
+      },
+      {
+        "a": "battery_pack",
+        "b": "rigid_shell",
+        "status": "separated",
+        "min_distance_mm": 0.3
+      },
+      {
+        "a": "battery_pack",
+        "b": "lower_back_cover",
+        "status": "separated",
+        "min_distance_mm": 0.3
+      }
+    ],
+    "precision": {
+      "method": "triangle meshes (Manifold)",
+      "mesh_tolerance_mm": 0.02,
+      "note": "Flat faces are exact; curved faces are within 0.02 mm of the true surface, so a distance up to 0.02 mm counts as contact. Depth is sampled at about 0.2 mm spacing."
+    },
+    "query_ms": 213
+  },
+  "pcb_path": {
+    "moving": [
+      "pcb_fullspeed_draft_review"
+    ],
+    "path_length_mm": 46.5,
+    "first_contact": null,
+    "first_overlap": null,
+    "objects": [
+      {
+        "object_id": "rigid_shell",
+        "min_clearance_mm": 0.15,
+        "min_clearance_at": {
+          "step": 1,
+          "fraction": 0.9107,
+          "travel_mm": 12.75,
+          "offset_mm": [
+            0,
+            11.323,
+            5.86
+          ]
+        }
+      },
+      {
+        "object_id": "usb_c_receptacle",
+        "min_clearance_mm": 1.55,
+        "min_clearance_at": {
+          "step": 1,
+          "fraction": 0.6429,
+          "travel_mm": 9,
+          "offset_mm": [
+            0,
+            7.993,
+            4.137
+          ]
+        }
+      },
+      {
+        "object_id": "rear_cover",
+        "min_clearance_mm": 3,
+        "min_clearance_at": {
+          "step": 2,
+          "fraction": 0.2308,
+          "travel_mm": 15.5,
+          "offset_mm": [
+            1.5,
+            12.433,
+            6.435
+          ]
+        }
+      },
+      {
+        "object_id": "delta_blower",
+        "min_clearance_mm": 8.631,
+        "min_clearance_at": {
+          "step": 1,
+          "fraction": 0.1429,
+          "travel_mm": 2,
+          "offset_mm": [
+            0,
+            1.776,
+            0.919
+          ]
+        }
+      },
+      {
+        "object_id": "fan_axial_stops",
+        "min_clearance_mm": 9.4086,
+        "min_clearance_at": {
+          "step": 1,
+          "fraction": 0.5714,
+          "travel_mm": 8,
+          "offset_mm": [
+            0,
+            7.105,
+            3.677
+          ]
+        }
+      }
+    ],
+    "objects_never_within": {
+      "mm": 10,
+      "count": 2
+    },
+    "precision": {
+      "method": "triangle meshes (Manifold)",
+      "mesh_tolerance_mm": 0.02,
+      "note": "Flat faces are exact; curved faces are within 0.02 mm of the true surface, so a distance up to 0.02 mm counts as contact. Depth is sampled at about 0.2 mm spacing.",
+      "step_mm": 0.25,
+      "poses": 187,
+      "contact_located_within_mm": 0.001,
+      "sampling": "No point of the moving objects travels more than 0.25 mm between two poses. A contact shorter than that along the path can fall between poses, and a smallest clearance is within that much of the smallest over the poses. Inside a run of overlapping poses one pose in up to 6 is measured and the run counts as overlapping throughout; the swept overlap is the union of up to 32 of the overlapping poses, spread evenly along them."
+    },
+    "query_ms": 3564
+  },
+  "battery_path": {
+    "moving": [
+      "battery_pack"
+    ],
+    "path_length_mm": 46.4,
+    "first_contact": null,
+    "first_overlap": null,
+    "objects": [
+      {
+        "object_id": "rigid_shell",
+        "min_clearance_mm": 0.2,
+        "min_clearance_at": {
+          "step": 3,
+          "fraction": 0,
+          "travel_mm": 14.4,
+          "offset_mm": [
+            -3.4,
+            10.173,
+            4.185
+          ]
+        }
+      },
+      {
+        "object_id": "pcb_fullspeed_draft_review",
+        "min_clearance_mm": 0.2549,
+        "min_clearance_at": {
+          "step": 1,
+          "fraction": 0,
+          "travel_mm": 0,
+          "offset_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "object_id": "usb_c_receptacle",
+        "min_clearance_mm": 0.3246,
+        "min_clearance_at": {
+          "step": 2,
+          "fraction": 0,
+          "travel_mm": 11,
+          "offset_mm": [
+            0,
+            10.173,
+            4.185
+          ]
+        }
+      },
+      {
+        "object_id": "rear_cover",
+        "min_clearance_mm": 3.9785,
+        "min_clearance_at": {
+          "step": 1,
+          "fraction": 0,
+          "travel_mm": 0,
+          "offset_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "object_id": "delta_blower",
+        "min_clearance_mm": 9.0134,
+        "min_clearance_at": {
+          "step": 1,
+          "fraction": 0,
+          "travel_mm": 0,
+          "offset_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "objects_never_within": {
+      "mm": 10,
+      "count": 3
+    },
+    "precision": {
+      "method": "triangle meshes (Manifold)",
+      "mesh_tolerance_mm": 0.02,
+      "note": "Flat faces are exact; curved faces are within 0.02 mm of the true surface, so a distance up to 0.02 mm counts as contact. Depth is sampled at about 0.2 mm spacing.",
+      "step_mm": 0.25,
+      "poses": 187,
+      "contact_located_within_mm": 0.001,
+      "sampling": "No point of the moving objects travels more than 0.25 mm between two poses. A contact shorter than that along the path can fall between poses, and a smallest clearance is within that much of the smallest over the poses. Inside a run of overlapping poses one pose in up to 6 is measured and the run counts as overlapping throughout; the swept overlap is the union of up to 32 of the overlapping poses, spread evenly along them."
+    },
+    "query_ms": 762
+  },
+  "cover_release_path": {
+    "evidence": "design/pup_cup_recovery/fixed-tail-candidate-2026-12-01/review.json",
+    "travel_dog_y_mm": 32,
+    "held_release_x_mm": -0.5,
+    "hold_first_y_mm": 7,
+    "status": "inherited_prior_sampled_review_after_exact_geometry_and_pose_comparison; not rerun this turn",
+    "qualification": "只复用同一几何/姿态的旧采样运动学结论，不是弹性力、回弹或寿命实测。"
+  },
+  "intermediate_failure_and_repair": {
+    "single_axis_set_x_failed_wall_guard_mm3": 0.029577159976620186,
+    "final_cavity_layout_authority": "battery_pack part; cavity references all four existing battery pose parameters together",
+    "guards_unchanged": true,
+    "guard_threshold_mm3": 0.001
+  },
+  "physical_validation_pending": [
+    "真实PH插合/抓取与25mm原装引线/TH1实际走线",
+    "真实USB子板、线束、打印公差和按钮导向盒0.075mm裕量",
+    "卡扣释放力、回弹、层向强度/寿命",
+    "启动峰值、ADC、欠压及闭壳温升"
+  ],
+  "formal_manufacturing_release": false,
+  "STEP_exported": false,
+  "primary_BOM_identity_changed": false,
+  "file_and_list_validation": {
+    "original_object_transforms_and_imported_assets_unchanged": true,
+    "PCB_source_and_native_copper_unchanged": true,
+    "USB_board_and_firmware_and_manufacturing_unchanged": true,
+    "requirements_constraints_contract_unchanged": true,
+    "requirements_digest_retained": "f7e57a1b8a1bf7f58d46e89f90549b69dc159fb42b0d01276ca215e14e94056e",
+    "original_battery_identity_digest_retained": "788ca712a798a849",
+    "BOM_rows": 56,
+    "printing_objects": 9,
+    "printing_pieces": 10,
+    "PETG_pieces": 7,
+    "TPU_pieces": 3,
+    "BOM_CSV_and_purchase_CSV_identical_and_match_JSON": true,
+    "all_existing_JSON_image_URLs_retained_in_CSV": true,
+    "withdrawn_candidate_purchase_rows_zero": 3,
+    "new_STEP_generated": false,
+    "changed_input_files": [
+      "product/printing-list.csv",
+      "product/purchase-list.csv",
+      "product/bom.json",
+      "product/bom.csv",
+      "product/battery-domestic-replacement-review-2026-12-01.md",
+      "product/c5154897-first-article-acceptance-2026-12-01.md",
+      "product/print-object-inventory-2026-12-01.json",
+      "product/printing-list.md",
+      "product/c5154897-first-article-acceptance-2026-12-01.json",
+      "product/battery-domestic-replacement-review-2026-12-01.json",
+      "product/battery-adaptation-purchase-candidates.csv",
+      "product/purchase-list.md",
+      "product/battery-domestic-adaptation-review-2026-12-01.md",
+      "product/domestic-source-leads-2026-12-01.json",
+      "product/printing-list.json",
+      "product/battery-domestic-adaptation-review-2026-12-01.json",
+      "design/pup_cup_recovery/README.md",
+      "design/pup_cup_recovery/original-outline-restore-2026-12-01/candidate.json",
+      "design/pup_cup_recovery/source/design.json",
+      "design/pup_cup_recovery/source/parts/battery_pack/000-battery_pack.py",
+      "design/pup_cup_recovery/source/parts/dog_shell/005-lower_back_service.py",
+      "design/pup_cup_recovery/source/parts/dog_shell/001-muzzle_seam_finish.py",
+      "design/pup_cup_recovery/source/parts/dog_shell/000-dog_shell.py",
+      "design/pup_cup_recovery/source/parts/dog_shell/003-rear_service.py",
+      "design/pup_cup_recovery/source/parts/dog_shell/004-electronics_retention.py",
+      "design/pup_cup_recovery/source/parts/button_cartridge/000-button_cartridge.py"
+    ],
+    "new_review_files": [
+      "product/original-battery-restoration-sourcing-2026-12-01.json",
+      "design/pup_cup_recovery/original-outline-restore-2026-12-01/previous-design-brief.md",
+      "design/pup_cup_recovery/original-outline-restore-2026-12-01/review.json"
+    ]
+  }
+}

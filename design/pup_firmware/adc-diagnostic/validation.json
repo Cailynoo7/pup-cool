@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-27",
+  "scope": "static_ADC_diagnostic_candidate_only_not_board_tested",
+  "diagnostic_build": {
+    "target": "STM32C011F4U6",
+    "flash_bytes": 2228,
+    "flash_limit": 16384,
+    "static_ram_bytes": 96,
+    "ram_limit": 6144,
+    "stack_reserved_min": 1024,
+    "initial_sp": "0x20001800",
+    "reset_vector": "0x8000691",
+    "undefined_link_symbols": 0,
+    "compiler": "arm-none-eabi-gcc (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+    "outputs": {
+      "pup-adc-static.hex": "fa60f9ca3ab083531f1ca8011c03a97cfe54c45cd46384680ba4f52f11f49a91",
+      "pup-adc-static.bin": "8866fb39e4f3a4a03fe35dd84040944392a3842e99a454cbf1c2aba9ac541f55",
+      "pup-adc-static.elf": "79ad8071bbc6af13a68a1b0ee7e400ddb66750e74a46bd9efa47ecb257563081"
+    },
+    "hardware_tested": false,
+    "shutdown_enabled": false,
+    "image_role": "ADC_STATIC_BENCH_MOTOR_INHIBITED",
+    "telemetry": {
+      "symbol": "pup_adc_diagnostic",
+      "address": "0x20000000",
+      "size_bytes": 64,
+      "schema_version": 1
+    }
+  },
+  "formal_image_hashes_retained": {
+    "pup-fullspeed.elf": "8142a4f4920faa249404965d8910bff10f198582e82f47fcadc7b0aeb65514bf",
+    "pup-fullspeed.bin": "15642a486bd437eb7ce2757813192eb6c4197157c34b32cbd8ac991468b2bc00",
+    "pup-fullspeed.hex": "cbb13052b0aef5b4e3b41f877f0277daf55315940b4b87b9dae927fcc238ab17"
+  },
+  "formal_rebuild_byte_identical": true,
+  "protected_existing_files_match": 492,
+  "hardware_CAD_BOM_interfaces_unchanged": true,
+  "formal_artifacts_and_original_bench_records_unchanged": true,
+  "overwrite_guard_test_exit": 1,
+  "tests": [
+    {
+      "command": [
+        "sh",
+        "design/pup_firmware/tests/run_host_tests.sh"
+      ],
+      "groups": 14,
+      "exit_code": 0,
+      "stdout": "PASS fullspeed_only\nPASS long_threshold_and_release\nPASS qualification_window\nPASS startup_mask_and_fg_loss\nPASS fresh_fg\nPASS late_fg_cannot_hide_timeout\nPASS long_off_once\nPASS veto_all_phases\nPASS uv_continuous\nPASS clock_ack_and_timeout\nPASS invalid_sample_and_service\nPASS resets_and_bounce\nPASS extended_microsecond_clock\nPASS randomized_invariants\n14 controller test groups passed\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "sh",
+        "design/pup_firmware/tests/run_adapter_tests.sh"
+      ],
+      "groups": 17,
+      "exit_code": 0,
+      "stdout": "PASS exact_gpio_order\nPASS fullspeed_no_short_press_reclock\nPASS stale_future_epoch_and_settle\nPASS qualify_from_actual_samples\nPASS veto_each_clock_phase\nPASS stop_guard_and_no_discharge_dependency\nPASS held_key_no_restart_and_sleep\nPASS events_during_stop_and_wake_flags\nPASS every_callback_failure\nPASS clock_high_and_scheduler_bounds\nPASS fg_epoch_and_original_event_time\nPASS epoch_overflow\nPASS continuing_inhibit_blocks_rearm\nPASS clock_veto_manual_recovery\nPASS uv_then_button_recovery\nPASS gpio_completion_guards\nPASS missing_or_bad_completion_timestamp\n17 adapter test groups passed\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "sh",
+        "design/pup_firmware/tests/run_power_tests.sh"
+      ],
+      "groups": 4,
+      "exit_code": 0,
+      "stdout": "PASS idle_window_once_and_rearm\nPASS held_key_defers_shutdown\nPASS backward_clock_blocks_shutdown\nPASS reset_release_then_hold\n4 power-policy test groups passed\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "sh",
+        "design/pup_firmware/tests/run_adc_tests.sh"
+      ],
+      "groups": 5,
+      "exit_code": 0,
+      "stdout": "PASS nominal_same_integer_formula\nPASS full_battery_code_range\nPASS invalid_inputs_no_divide_by_zero\nPASS errors_never_publish_valid_voltage\nPASS sequence_wrap\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "design/pup_firmware/tests/test_adc_decode.py"
+      ],
+      "groups": 5,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.000s\n\nOK\n"
+    }
+  ],
+  "total_host_groups": 45,
+  "source_hashes": {
+    "source/controller.c": "2b5ef7893e41794a53310e872a5e46538e0e6fe372cf80ca09f3ec225230acd2",
+    "source/adc_diagnostic.h": "63ea6ecbb8fd6306a80b3c934664e34b7ee43f5391cd67fce332f5adb82024d2",
+    "source/adapter.h": "887cf9ae53bf6411d49edb1db040c1999eb93c9876b0a8fa16b3fecb990525a3",
+    "source/timing.h": "f5066295a7c91e59cdb887115f73161c699e2712451cc06098b2464f00b2e355",
+    "source/power_policy.h": "8d5dcdb79903dbd3c716969e2641f4e722f1861492285dc6b2ef0e743b241884",
+    "source/controller.h": "a8801e5f954aae883eab7d61672db8184abbf4f896dfd2dee031cc22660dbde9",
+    "source/adc_diagnostic.c": "bd94afb679b0433880f0afca990627e3d13dd90a65e69aa7b7ce428cc5e96fb0",
+    "source/adapter.c": "a99ace0e596d91c6a01bd12c759b03c97a2fadcd934dccf7d9b2ce030799169a",
+    "source/power_policy.c": "61bb080d42fe75f0fcbb05cfad5ddbd32538ff344bcd615b26cdf88467138369",
+    "target/runtime.c": "f93ca28bd147c444e26ec849978ce9ae696948dd7e2a5817d4c57a713cfd0155",
+    "target/adc_diagnostic.inc": "4d1a98d91802bbf818fc0b45b9b23ed46345df4943686c4b16656d1354152273",
+    "target/link.ld": "dacb79924b339ee1da3c5738dbf92580b4e06309f00f71651d595149527af31e",
+    "target/main.c": "6d625da26ca6ae488bc92c8e322469b7843f6a69f63d5b5b114ef9f8d7dc29dd",
+    "target/startup.c": "ef5087dc8316c61ae28121b5983e4ee549a608fa0743861fda7322b66c2ec0a3",
+    "target/include/string.h": "42a812c405500e3a45c7d324d00844094a55e79b5fc6b39943974b99ca7d8e6a",
+    "adc-diagnostic/results-template.csv": "d36be652351a44cf87e1d845313a549b28ee2a81b49894c6c9ea456b63a8d4ec",
+    "adc-diagnostic/README.md": "6f6cb8ef78df7c40c4213c1ba67c8c577030a638f9c474500f7ba35f423d5e77",
+    "adc-diagnostic/decode.py": "cbb211324944b63896d5495ec73ae86b96497aab8bec0342d7dba0c8d3ad626b"
+  },
+  "build_script_sha256": "04e909d65e1879d0d3ebd308d8809b1a5f8c5ce14829135a6e7c756842a5bad5",
+  "HEX_checksums_passed": true,
+  "physical_tests_performed": false,
+  "B13": "diagnostic_instrumentation_candidate_built; hardware_capture_and_all_measurements_NOT_RUN",
+  "formal_board_manufacturing_status": "unchanged; no new PCB check or release",
+  "not_performed": [
+    "hardware_flash",
+    "DMM_or_SWD_measurements",
+    "option_byte_changes",
+    "PCB_CAD_changes",
+    "STEP_export",
+    "Git_commit"
+  ],
+  "official_CLI_evidence": "https://dev.st.com/stm32cube-docs/prog/2.23.0/en/docs/markup/CubeProg_Command_Lines.html"
+}

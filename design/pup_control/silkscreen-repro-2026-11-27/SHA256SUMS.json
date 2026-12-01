@@ -1,0 +1,370 @@
+{
+  "algorithm": "SHA-256",
+  "scope": "All package files except this manifest; integrity check, not a signed authenticity attestation.",
+  "files": {
+    "README.md": {
+      "sha256": "d6325b725b2334db1f235927037286c7f2bbd7ed058127ce2aa144820b796d41",
+      "size_bytes": 3090
+    },
+    "baseline/compiled-circuit.json": {
+      "sha256": "7cebea00a5f671386e9e2fd14bd0ab3da5d7c7eff5c807c3fac7f04ca7b457bc",
+      "size_bytes": 2738496
+    },
+    "baseline/native/fp-lib-table": {
+      "sha256": "5cee20e7ee8d3380826a60138eeb5719307bc317761235029c523f0841e26160",
+      "size_bytes": 167
+    },
+    "baseline/native/pup_control-symbols.kicad_sym": {
+      "sha256": "34212e88065406aa73bb65e15cdc2239db999453a6ca781fb6dbe7e824c47096",
+      "size_bytes": 216474
+    },
+    "baseline/native/pup_control.kicad_pcb": {
+      "sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+      "size_bytes": 1260512
+    },
+    "baseline/native/pup_control.kicad_pro": {
+      "sha256": "8b1c2015f56032b124d2627e9a4baad0305a31b96d3efe13b629b893d5a31602",
+      "size_bytes": 15365
+    },
+    "baseline/native/pup_control.kicad_sch": {
+      "sha256": "cd4d452abadf28d7148fabdf0267c88734c81aedf0deb27a6974cee3bd084546",
+      "size_bytes": 685242
+    },
+    "baseline/native/sym-lib-table": {
+      "sha256": "263b6c5c9651b7e246568f4679fba77702685915f3cabdc15ed5cae5c2e30b38",
+      "size_bytes": 191
+    },
+    "baseline/native/tscircuit.pretty/0402WGF1002TCE.kicad_mod": {
+      "sha256": "8193ed0cd8f3b1ae2de207278884dcc1ca610e5adaf1ba73b5505d72c220e977",
+      "size_bytes": 1728
+    },
+    "baseline/native/tscircuit.pretty/0402WGF1003TCE.kicad_mod": {
+      "sha256": "a54f75bf63da9bc20d40ba61d9e5dfd6d876c3e52be5547abc708fe70ff01e97",
+      "size_bytes": 1720
+    },
+    "baseline/native/tscircuit.pretty/0603WAF5101T5E.kicad_mod": {
+      "sha256": "c31581b7ea0cee77597031a8fc5d8f03a728a0bc9f3199cf3fda3cde2ef82478",
+      "size_bytes": 2193
+    },
+    "baseline/native/tscircuit.pretty/0603WAF5602T5E.kicad_mod": {
+      "sha256": "43ef850c72cfdc20dfc96574db8b26efe57634f9f81902914a4244832b1cef3a",
+      "size_bytes": 2114
+    },
+    "baseline/native/tscircuit.pretty/BQ24074RGTR.kicad_mod": {
+      "sha256": "725743c6929675216e7fb23377a33c334ebbda4d2d0e74877e08ca47320a4a2f",
+      "size_bytes": 7185
+    },
+    "baseline/native/tscircuit.pretty/CL05B104KO5NNNC.kicad_mod": {
+      "sha256": "4af61bd5b0313589c9854ebfde7b2ad57ffc8d1e0f6161b699e5ee5785a25c3a",
+      "size_bytes": 2104
+    },
+    "baseline/native/tscircuit.pretty/CL10A105KB8NNNC.kicad_mod": {
+      "sha256": "d38b7bfd6fc114bf7d4e0f0d2d24b700a2a74d66bed0b2f6910e65c4f550f53c",
+      "size_bytes": 2180
+    },
+    "baseline/native/tscircuit.pretty/CL21A106KAYNNNE.kicad_mod": {
+      "sha256": "1a6a45afa3a79d3189825f6a1e1b95706ae5c6654b6dc62babc344286c15c4b0",
+      "size_bytes": 2093
+    },
+    "baseline/native/tscircuit.pretty/CL21A226MAQNNNE.kicad_mod": {
+      "sha256": "57ecdad0bc41dcdb83930abaa2884d017978f37a9e03749035a5e06132b46667",
+      "size_bytes": 2091
+    },
+    "baseline/native/tscircuit.pretty/EVQP7A01P.kicad_mod": {
+      "sha256": "a483d35bf11671b1cbc38f1bc70bd7204aa39ba260691d37980b1b782c6c5e13",
+      "size_bytes": 5196
+    },
+    "baseline/native/tscircuit.pretty/MMBT3904(RANGE_100-300).kicad_mod": {
+      "sha256": "d9fa6d2f35ef8c009f5ae02f643c80b8f1044b73e1fe11bd4100e72c8099ce07",
+      "size_bytes": 3306
+    },
+    "baseline/native/tscircuit.pretty/MMBT3904_RANGE_100-300.kicad_mod": {
+      "sha256": "7610272a996fec6bc316caefd9c84b7056bc05c1e6c3ae0d0ca5dd4f9121dfba",
+      "size_bytes": 2945
+    },
+    "baseline/native/tscircuit.pretty/RC0603FR-0715KL.kicad_mod": {
+      "sha256": "f5a10e6e43a993ad5fb09066b63fcea7849dd8b240033d55ec7425c383379ba7",
+      "size_bytes": 2115
+    },
+    "baseline/native/tscircuit.pretty/RC0603FR-0733KL.kicad_mod": {
+      "sha256": "bd6c4c2c8583f47a69922e1091437ec2fd500188657dd5919b8536d5f13c3be2",
+      "size_bytes": 2111
+    },
+    "baseline/native/tscircuit.pretty/RC0603FR-0768K1L.kicad_mod": {
+      "sha256": "0a2de43ff28ea024f0a1692cb19e5de8014f8444e270ba10c546f0872e38a155",
+      "size_bytes": 2195
+    },
+    "baseline/native/tscircuit.pretty/RC0603FR-07732KL.kicad_mod": {
+      "sha256": "be3819b207c05dc6b09c079023a0043621b387455077d5c5b4734a22f386bdec",
+      "size_bytes": 2116
+    },
+    "baseline/native/tscircuit.pretty/RC0603FR-078K66L.kicad_mod": {
+      "sha256": "ed3b5160e38c213587ed506d9702fc30d5832c9a4613e7acd2fcc7e20195b8b0",
+      "size_bytes": 2199
+    },
+    "baseline/native/tscircuit.pretty/RC0603FR-078K87L.kicad_mod": {
+      "sha256": "1d83e3b6548fe90f93aed3af478e3280ca2dcc0f63dde4e244cff849c31c370d",
+      "size_bytes": 2199
+    },
+    "baseline/native/tscircuit.pretty/S2B-PH-SM4-TB(LF)(SN).kicad_mod": {
+      "sha256": "73c471fe65f9b0d189f7822289d7b861528a705f58ecbece9d2a69f8ba3291e0",
+      "size_bytes": 4366
+    },
+    "baseline/native/tscircuit.pretty/S2B-PH-SM4-TB_LF_SN.kicad_mod": {
+      "sha256": "aa472a3c15a088123dd6088e592e5e31013c7213ed2459956afeeec142af3b84",
+      "size_bytes": 4002
+    },
+    "baseline/native/tscircuit.pretty/SN74LVC1G11DCKR.kicad_mod": {
+      "sha256": "0445d84fb915927a4e1807b02466195121a2591cdb20241a1befb4080d35bd73",
+      "size_bytes": 2739
+    },
+    "baseline/native/tscircuit.pretty/SN74LVC1G74DCTR.kicad_mod": {
+      "sha256": "5cc22f72f436c42f56f06409ee1f712a456b5c68d1d070bec7eb2651df06b78e",
+      "size_bytes": 3966
+    },
+    "baseline/native/tscircuit.pretty/STM32C011F4U6TR.kicad_mod": {
+      "sha256": "30d23ec150b75f5d155f1af258547e8db98c6f7a8946b5e3e4cbc9e47fef16f5",
+      "size_bytes": 9005
+    },
+    "baseline/native/tscircuit.pretty/TLV7042DGKR.kicad_mod": {
+      "sha256": "573ffe5618acba1aa8257c9a833af02dd94058affb1151e1f888fd02506d8407",
+      "size_bytes": 3214
+    },
+    "baseline/native/tscircuit.pretty/TMUX1511PWR.kicad_mod": {
+      "sha256": "112a76ac87ad356a979bdbcd16586e1f58e4f5b8796a0a6abe00e255dfb479cf",
+      "size_bytes": 6615
+    },
+    "baseline/native/tscircuit.pretty/TPS22919DCKR.kicad_mod": {
+      "sha256": "2b5b894366cf9b206d99611ced9291b987f12c0b9a724215bbd80bf94f697681",
+      "size_bytes": 2828
+    },
+    "baseline/native/tscircuit.pretty/TPS22950YBHR.kicad_mod": {
+      "sha256": "7d37ae2fab5cd833dc47cfce2026f4fce3c87208609a040f870eb7b730e9f3e9",
+      "size_bytes": 2653
+    },
+    "baseline/native/tscircuit.pretty/TPS2553DBVR-1.kicad_mod": {
+      "sha256": "2f3c12080d72dc690e82e681593332ae71adf3bdb6511a131253e75efc62373a",
+      "size_bytes": 2753
+    },
+    "baseline/native/tscircuit.pretty/TPS3839G25DBZR.kicad_mod": {
+      "sha256": "5ab2462c46e2d7ce309ade9c2e0e151f8b76c0c99e4fc5ab6fc222c3d6fcae77",
+      "size_bytes": 3297
+    },
+    "baseline/native/tscircuit.pretty/TPS3839G33DBZR.kicad_mod": {
+      "sha256": "17b98f3b673ea101078a4e704ead403e975c7a0e9ae65194f445ed1841c27aa9",
+      "size_bytes": 2848
+    },
+    "baseline/native/tscircuit.pretty/TPS61023DRLR.kicad_mod": {
+      "sha256": "e63b74adfae34641e31e67582e71ce843809718626b3d0271f2be40d24034c11",
+      "size_bytes": 2945
+    },
+    "baseline/native/tscircuit.pretty/TPS7A0228PDBVR.kicad_mod": {
+      "sha256": "2c9eddbb4b6da55eab0b34d24913518320c4dce2f7fe5e1de0ba7537afc5e00f",
+      "size_bytes": 3008
+    },
+    "baseline/native/tscircuit.pretty/Unknown.kicad_mod": {
+      "sha256": "6e79f5b0de35054f59832386a5f780f05b5f4faad931afa7f97d6c77173349ba",
+      "size_bytes": 1018
+    },
+    "baseline/native/tscircuit.pretty/XEL4030-102MEC.kicad_mod": {
+      "sha256": "ee11c2554debbac4c4681832be81440789022116a16a1e559b05bf0be0c63231",
+      "size_bytes": 3207
+    },
+    "baseline/native/tscircuit.pretty/chip.kicad_mod": {
+      "sha256": "4489450ac8f001d6e939887a3d7ac28e654ffb0f06d450db79fcd8c059907a50",
+      "size_bytes": 1241
+    },
+    "baseline/reports/build-diagnostics.json": {
+      "sha256": "074804d38261ee8fd49096cbf5ae832a67ea4422a7ac7bb872bc7654cf20f270",
+      "size_bytes": 35967
+    },
+    "baseline/reports/freerouting-diagnostics.json": {
+      "sha256": "0da94724a581a937595d77670bf3d2acc9dfaea069f45f033f7dcb5f5199f0a0",
+      "size_bytes": 155062
+    },
+    "baseline/reports/kicad-drc-diagnostics.json": {
+      "sha256": "f15f2f568e06e05fc529afe9e4b7b1c30a3de64a892d1564b973e4c4c6b5098b",
+      "size_bytes": 45472
+    },
+    "baseline/reports/kicad-drc.json": {
+      "sha256": "4cb2e2c8f3d5ffc652248ae0d2b44bf029699d455ed8a714dc95ca53a873954c",
+      "size_bytes": 21329
+    },
+    "baseline/reports/kicad-erc-diagnostics.json": {
+      "sha256": "6823be0f141bace3ad316c38e66cdd037c17dba1e81bd643d6c925245f67ea83",
+      "size_bytes": 81338
+    },
+    "baseline/reports/kicad-erc.json": {
+      "sha256": "7b83afd41b939d18eecea6987bd56e1a6a709765b155772bdd0cb7c85f39a3c6",
+      "size_bytes": 52347
+    },
+    "baseline/reports/routed-view-provenance.json": {
+      "sha256": "1768821063806b1a6c7fade58ca11652c99ad49d54efa7bf4b5c2d39d3b7c7ca",
+      "size_bytes": 507
+    },
+    "baseline/reports/routing-actuals.json": {
+      "sha256": "80bef6bafa0aac4b688cb97fbf545530bc011b08b7bca8a61352b1c62219efb1",
+      "size_bytes": 14428
+    },
+    "baseline/reports/silkscreen-generation.json": {
+      "sha256": "97cb4fb9219f6c478c76e08ab8f368b2177abf7da211d91cc44dbfbda75c744c",
+      "size_bytes": 13149
+    },
+    "baseline/reports/state.json": {
+      "sha256": "355afb5ec629e8a993083ea52a241a3edcff9a5f5524806738482802d3fd6d02",
+      "size_bytes": 257581
+    },
+    "baseline/silk-findings.json": {
+      "sha256": "e7c994d254528e56f0fdbce361611ef721fab79187a70cc16c6001e0956378f0",
+      "size_bytes": 5424
+    },
+    "baseline/source/circuit-data.json": {
+      "sha256": "81d8e80f49a8235ad52d243b6d6d526003213189f1bcb28447874e142ff28678",
+      "size_bytes": 18748
+    },
+    "baseline/source/electrical-pins.json": {
+      "sha256": "a841407cff3c39c61dfac5f0ea16bde6edd2974886ce85cb606959230439d342",
+      "size_bytes": 27071
+    },
+    "baseline/source/layout.ts": {
+      "sha256": "77edb2a8d47c5d627b8002dd28d3776079db2a88d04e6689aebe626218f9d0b9",
+      "size_bytes": 13094
+    },
+    "baseline/source/lib/footprints/BuiltinCoreBoardModels.ts": {
+      "sha256": "366f52407487e960027ddd6e367e98c48810620678e861797fd7f627a0a2a1c9",
+      "size_bytes": 2251
+    },
+    "baseline/source/lib/footprints/DevelopmentBoards.tsx": {
+      "sha256": "508dcbe3ff68c3ea9a684036e0bfe959e98d1350825b8cdc14939ddb47b1b04b",
+      "size_bytes": 24932
+    },
+    "baseline/source/lib/footprints/EspressifEsp32Modules.tsx": {
+      "sha256": "253ce6bf661478f1fd5b70f467ca1104ed7790d3d3598c80782f05c40db220b6",
+      "size_bytes": 3216
+    },
+    "baseline/source/lib/footprints/HotSwapKeySwitch.tsx": {
+      "sha256": "23efcaa7d00248643dee070907b808dda1b2c6aa6d40dff7637a14c4c6fc86d2",
+      "size_bytes": 28695
+    },
+    "baseline/source/lib/footprints/XiaoEsp32S3.tsx": {
+      "sha256": "c113fd7db0fcc60e62238a1b13be8b708466ab02d288b250c132e6e51df22d10",
+      "size_bytes": 13484
+    },
+    "baseline/source/lib/footprints/board-models.json": {
+      "sha256": "9f06ccd72c1d094c582eb21ab62d365d717436dd467ac46bf898e155ac9ec5d7",
+      "size_bytes": 25283
+    },
+    "baseline/source/lib/footprints/index.ts": {
+      "sha256": "cb268058ebeb06c3b6bed04654dca9c7b7f75233e89f9a7c49d4b5505addb855",
+      "size_bytes": 1089
+    },
+    "baseline/source/lib/makit-pcb.ts": {
+      "sha256": "6dc1adeae8706c136ba878f8060dee85b992f133c3078882a99a58c72b1564b7",
+      "size_bytes": 5076
+    },
+    "baseline/source/lib/replicator-pcb.ts": {
+      "sha256": "0b504b94740b4fd197fa3ba6e03920d24b13dfd35c47d69f88f295de8c137d9e",
+      "size_bytes": 5078
+    },
+    "baseline/source/main.tsx": {
+      "sha256": "40c99ad2aa01c4befd683b13d857e38bd17b8175fea5102a6bed5537c7aedead",
+      "size_bytes": 36212
+    },
+    "baseline/source/pcb.config.json": {
+      "sha256": "06a2edc62727ed356a25fa58adbf2ed7d2ffa6208fbb9a0dcbb5fc257628a673",
+      "size_bytes": 560111
+    },
+    "case-A-outline/README.md": {
+      "sha256": "e634d71ab0365b2796eeb08012baf7cc9d603319b231682d1f1b288c121bcc07",
+      "size_bytes": 1716
+    },
+    "case-A-outline/baseline-SW1-graphics.json": {
+      "sha256": "d287b40e87df1138e181e518d3557b62f834b9d53e64c0a752463d91271fffcc",
+      "size_bytes": 3146
+    },
+    "case-A-outline/observation.json": {
+      "sha256": "5b4d470c6ce82ae064d4875d9d12ce963d227866301dc1d8c123f238bee958f9",
+      "size_bytes": 1433
+    },
+    "case-A-outline/trial-unapplied.patch": {
+      "sha256": "8c96d8ada07d51b0feb1d6ecfb0e3d0ce4e7eab780b5f43ef653e921983c90c9",
+      "size_bytes": 1039
+    },
+    "case-B-supplier/README.md": {
+      "sha256": "7154cd64f83fbbfce817ac84ccd858788d24c2bc589e2ecb28b5ee3efef431f9",
+      "size_bytes": 953
+    },
+    "case-B-supplier/requests.json": {
+      "sha256": "30d801543d02d85fd3011bb29422611e790aa8c6b708dc2e722f12d2c64f72e9",
+      "size_bytes": 1017
+    },
+    "case-C-README.md": {
+      "sha256": "18ddd8aacb9f185be17c961aee82d5649ef1edf3ab8083fc1ebb07bf39a5d2bf",
+      "size_bytes": 1700
+    },
+    "case-C-pad-mismatch.json": {
+      "sha256": "50b66f81602359a2a584174a93d5b3f0d8a2921f9209e1bc27993cce060e77c0",
+      "size_bytes": 7657
+    },
+    "compare_pads.py": {
+      "sha256": "8671016e0959779a296d1afae675d63f28437f8fb0242f8b044bed0f136a0177",
+      "size_bytes": 2541
+    },
+    "context.json": {
+      "sha256": "25c998d68ab4b6235af2c244fddb29bdcc1cf31eca322b85e39982b6df7a897f",
+      "size_bytes": 2698
+    },
+    "historical/preview-tool-result.txt": {
+      "sha256": "61edf74ff7e7677dc17d80ddc141086edddadc9a1a56cf51797ae32f71939c6a",
+      "size_bytes": 20033
+    },
+    "historical/source-blocker.json": {
+      "sha256": "2089b93e5251809d4da3c110b738855d91d2416bff65c1cd905c60d187c17b68",
+      "size_bytes": 8171
+    },
+    "historical/source-blocker.md": {
+      "sha256": "d865b7638229b6ddb608318985f69185970dec7f1f20434dacbf9d9367a48170",
+      "size_bytes": 2494
+    },
+    "standard-library/J2.kicad_mod": {
+      "sha256": "47c7b317c6e5f13694f33abcd6383353999e07e54c02739b006a9a771f436e3c",
+      "size_bytes": 5855
+    },
+    "standard-library/SW1.kicad_mod": {
+      "sha256": "5054a9ea0fd5020b765d793470383f518c271ca7e965ce8ecd0e9a255d8d89ac",
+      "size_bytes": 5190
+    },
+    "standard-library/provenance.json": {
+      "sha256": "0b704832bc68ea916f93d4eb01052a0dd3f6164c04baa49369eb8644f92cd4bd",
+      "size_bytes": 480
+    },
+    "supplier/c295747-part.json": {
+      "sha256": "ffc25e8b66af189beaea62a0edc74a2a0ad0dcdeef5b2c6e7f08393c8f4eca4c",
+      "size_bytes": 2323
+    },
+    "supplier/c79167-part.json": {
+      "sha256": "6bf2f6ea945009cd59dda3d17f0af67ed962bc0c0d7993f01ff99689d2d0d554",
+      "size_bytes": 2082
+    },
+    "verification/native-check.json": {
+      "sha256": "119789db2fb4adb7c74b020b21a04e6639cb049136e88387d073651111563c54",
+      "size_bytes": 812
+    },
+    "verification/native-drc.json": {
+      "sha256": "10bd185c319686370643beb798cd08ec986360d31b4b7310f80aafef411a8279",
+      "size_bytes": 14810
+    },
+    "verification/patch-check.json": {
+      "sha256": "43faac9fdf3fdaa6433df74e41ad366fc18bb26f2b3a3a8b8dfdddb99452d530",
+      "size_bytes": 300
+    },
+    "verification/preservation.json": {
+      "sha256": "4b6f1f650584292453c6630f9c09c6f982387344f5b8bde4468355e00a67eacb",
+      "size_bytes": 1353
+    },
+    "verify.py": {
+      "sha256": "50a04453737aed4b3f27f34dcf1064de93d8e7bc2c3a16e89896ccd79fa3bc6a",
+      "size_bytes": 3056
+    }
+  }
+}

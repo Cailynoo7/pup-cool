@@ -1,0 +1,1580 @@
+{
+  "date": "2026-11-25",
+  "scope": "Preserve closed control/temperature/C21/C34, coordinate U11/C9/C32 and BAT-area power placement to open through-layer space; preserve reusable copper, exterior, outline and interfaces; no STEP.",
+  "run_id": "9004fa75-3740-476f-ab09-9896abc5763d",
+  "status": "blocked",
+  "baseline": {
+    "missing_connections": 12,
+    "explicit_fragmented_pour_findings": 1,
+    "other_DRC_errors": 0,
+    "part_pin_ERC_conflicts": 8,
+    "open_counts": {
+      "BOOST_IN": 1,
+      "BOOST_OUT": 1,
+      "USB_LIMITED": 1,
+      "NRST": 1,
+      "SYS": 3,
+      "RAW_VBUS": 1,
+      "PGOOD_N": 2,
+      "BAT": 2
+    }
+  },
+  "final": {
+    "missing_connections": 10,
+    "explicit_fragmented_pour_findings": 2,
+    "other_DRC_errors": 0,
+    "part_pin_ERC_conflicts": 8,
+    "open_counts": {
+      "BOOST_IN": 1,
+      "BOOST_OUT": 1,
+      "USB_LIMITED": 1,
+      "NRST": 1,
+      "SYS": 1,
+      "RAW_VBUS": 1,
+      "PGOOD_N": 2,
+      "BAT": 2
+    }
+  },
+  "retained_placement_changes": {},
+  "trial_history": [
+    {
+      "check": 1,
+      "run_id": "e139494e-b29d-4c8f-9e0b-7e770e19a550",
+      "result": {
+        "missing_connections": 14,
+        "explicit_fragmented_pour_findings": 1,
+        "other_DRC_errors": 3,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "RUN_Q": 1,
+          "BOOST_IN": 3,
+          "GND": 1,
+          "BOOST_OUT": 1,
+          "BOOST_ILIM": 1,
+          "USB_LIMITED": 1,
+          "NRST": 1,
+          "RAW_VBUS": 1,
+          "PGOOD_N": 2,
+          "BAT": 2
+        }
+      },
+      "decision": "Rotate U11; move C9/R32: SYS closes but RUN_Q/BOOST_ILIM, boost input and ground regress; R32 shorts old Q3 ground via. Rejected."
+    },
+    {
+      "check": 2,
+      "run_id": "36afa151-84d3-4c95-85ae-a7b202bdc9e0",
+      "result": {
+        "missing_connections": 17,
+        "explicit_fragmented_pour_findings": 0,
+        "other_DRC_errors": 0,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "BOOST_IN": 3,
+          "GND": 1,
+          "BOOST_OUT": 1,
+          "FG": 2,
+          "BOOST_ILIM": 1,
+          "USB_LIMITED": 1,
+          "NRST": 1,
+          "COLD_REF": 1,
+          "SYS": 2,
+          "PGOOD_N": 2,
+          "BAT": 2
+        }
+      },
+      "decision": "Restore U11; move C9/C32/R32 and Q3 GND via: FG/COLD_REF/BOOST_ILIM/ground regress. Rejected."
+    },
+    {
+      "check": 3,
+      "run_id": "8130f2f6-b83e-4af1-a1c3-0e3c60fe577c",
+      "result": {
+        "missing_connections": 17,
+        "explicit_fragmented_pour_findings": 1,
+        "other_DRC_errors": 0,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "RUN_Q": 1,
+          "BOOST_IN": 3,
+          "BOOST_OUT": 1,
+          "BOOST_ILIM": 1,
+          "USB_LIMITED": 4,
+          "NRST": 1,
+          "SYS": 1,
+          "RAW_VBUS": 1,
+          "PGOOD_N": 2,
+          "BAT": 2
+        }
+      },
+      "decision": "Rotate U11 and C9, add RUN_Q access; C32 restored: RUN_Q/U2, boost input/ILIM and USB regress. Rejected."
+    },
+    {
+      "check": 4,
+      "run_id": "b33421dd-3aa3-48cb-9c7c-888a079e1259",
+      "result": {
+        "missing_connections": 17,
+        "explicit_fragmented_pour_findings": 2,
+        "other_DRC_errors": 0,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "BOOST_IN": 2,
+          "GND": 1,
+          "BOOST_OUT": 1,
+          "RUN_2V8": 1,
+          "USB_LIMITED": 1,
+          "NRST": 1,
+          "SYS": 3,
+          "RAW_VBUS": 1,
+          "SENSE_EN": 1,
+          "PGOOD_N": 2,
+          "BAT": 1,
+          "CHG_N": 2
+        }
+      },
+      "decision": "Move C18 and flip C31 with J2/U8 BAT access: J2 BAT branch closes, CHG_N/RUN_2V8/SENSE_EN regress. Rejected."
+    },
+    {
+      "check": 5,
+      "run_id": "c2b9fcce-34e2-4636-8ad2-936a4f10c2da",
+      "result": {
+        "missing_connections": 13,
+        "explicit_fragmented_pour_findings": 2,
+        "other_DRC_errors": 0,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "BOOST_IN": 1,
+          "BOOST_OUT": 1,
+          "USB_LIMITED": 1,
+          "NRST": 1,
+          "SYS": 4,
+          "RAW_VBUS": 1,
+          "PGOOD_N": 2,
+          "BAT": 2
+        }
+      },
+      "decision": "Restore all placement, narrow J2 BAT access: control restored, BAT still2, C34 regresses. Rejected."
+    },
+    {
+      "check": 6,
+      "run_id": "2459eeaf-27fa-4d06-a789-330b2edf06af",
+      "result": {
+        "missing_connections": 11,
+        "explicit_fragmented_pour_findings": 2,
+        "other_DRC_errors": 0,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "BOOST_IN": 1,
+          "BOOST_OUT": 1,
+          "USB_LIMITED": 1,
+          "NRST": 1,
+          "SYS": 2,
+          "RAW_VBUS": 1,
+          "PGOOD_N": 2,
+          "BAT": 2
+        }
+      },
+      "decision": "Retained correction: source SYS C9/U11 bridge and two RUN_Q escapes. RUN_Q/ISET recover, C9/U11 join main. C34 regression must be restored."
+    },
+    {
+      "check": 7,
+      "run_id": "ff0281e0-9cef-484e-9c63-ffc6ba9f48f7",
+      "result": {
+        "missing_connections": 11,
+        "explicit_fragmented_pour_findings": 2,
+        "other_DRC_errors": 0,
+        "part_pin_ERC_conflicts": 8,
+        "open_counts": {
+          "BOOST_IN": 1,
+          "BOOST_OUT": 1,
+          "USB_LIMITED": 1,
+          "NRST": 1,
+          "SYS": 2,
+          "RAW_VBUS": 1,
+          "PGOOD_N": 2,
+          "BAT": 2
+        }
+      },
+      "decision": "Freeze verified C34/main paths: C34 recovers; U4 partial-net regression remains. Add its verified original branch."
+    }
+  ],
+  "retained_repair": "Original component poses restored. Source-fixed SYS C9/U11 bridge plus off-pad RUN_Q exits at U11/U2 remove the former top-layer crossing. Reuse verified C21/C34/C2/U4/main copper as source-fixed branches to prevent partial-net regressions. No retained BAT modifications.",
+  "preservation": {
+    "unchanged_component_count": 108,
+    "unchanged_net_count": 48,
+    "all_poses_unchanged": true,
+    "fixed_interfaces": 15,
+    "actual_interface_pad_geometry_unchanged": true,
+    "net_membership_and_pin_source_unchanged": true,
+    "BOM_items_and_requirements_digest_unchanged": true,
+    "outline_manufacturing_copper_areas_and_global_rules_unchanged": true,
+    "other_designs_and_assembly_unchanged": true,
+    "C21_fixed_segments_present": true,
+    "protected_nets_closed": [
+      "UV_OK",
+      "RUN_Q",
+      "BOOST_FAULT_N",
+      "CHG_N",
+      "CE",
+      "TEMP_SENSE",
+      "TEMP_2V8",
+      "FG",
+      "TEMP_OK",
+      "TEMP_RESET_N",
+      "RUN_2V8",
+      "RUN_CLEAR_N",
+      "SENSE_EN",
+      "COLD_REF",
+      "HOT_REF",
+      "TS",
+      "TS_NORMAL",
+      "BOOST_ILIM",
+      "ISET"
+    ],
+    "protected_SYS_loads_closed": [
+      "C21",
+      "C34",
+      "C9",
+      "U11",
+      "U4",
+      "C2"
+    ],
+    "C6_local_branch_closed": true
+  },
+  "actual_copper_comparison": {
+    "fully_retained_baseline_non_GND_nets": [
+      "FB",
+      "SW",
+      "BOOST_OUT",
+      "RUN_2V8",
+      "FG",
+      "CLK",
+      "TEMP_RESET_N",
+      "TEMP_OK",
+      "AON_2V8",
+      "NRST",
+      "RUN_CLEAR_N",
+      "ADC_BAT",
+      "BUTTON",
+      "TS",
+      "TS_NORMAL",
+      "TEMP_2V8",
+      "CE",
+      "TEMP_SENSE",
+      "UV_OK",
+      "USB_ABSENT",
+      "BASE_PERMIT",
+      "MCU_RUN_ALLOW",
+      "USB_ILIM_MID",
+      "COLD_REF",
+      "BAT_MON",
+      "SWCLK",
+      "BOOST_ILIM",
+      "HOT_REF",
+      "RAW_VBUS",
+      "USB_FLT_N",
+      "Q2_B",
+      "BOOST_FAULT_N",
+      "SENSE_EN",
+      "SWDIO",
+      "Q3_B",
+      "BAT",
+      "BQ_ILIM",
+      "TMR",
+      "CHG_N",
+      "ITERM",
+      "USB_ILIM"
+    ],
+    "exactly_unchanged_baseline_non_GND_nets": [
+      "FB",
+      "SW",
+      "BOOST_OUT",
+      "RUN_2V8",
+      "FG",
+      "CLK",
+      "TEMP_RESET_N",
+      "TEMP_OK",
+      "AON_2V8",
+      "NRST",
+      "RUN_CLEAR_N",
+      "ADC_BAT",
+      "BUTTON",
+      "TS",
+      "TS_NORMAL",
+      "TEMP_2V8",
+      "CE",
+      "TEMP_SENSE",
+      "UV_OK",
+      "USB_ABSENT",
+      "BASE_PERMIT",
+      "MCU_RUN_ALLOW",
+      "USB_ILIM_MID",
+      "COLD_REF",
+      "BAT_MON",
+      "SWCLK",
+      "BOOST_ILIM",
+      "HOT_REF",
+      "RAW_VBUS",
+      "USB_FLT_N",
+      "Q2_B",
+      "BOOST_FAULT_N",
+      "SENSE_EN",
+      "SWDIO",
+      "Q3_B",
+      "BAT",
+      "BQ_ILIM",
+      "TMR",
+      "CHG_N",
+      "ITERM",
+      "USB_ILIM"
+    ]
+  },
+  "routing_reuse": {
+    "reusedNets": [
+      "ADC_BAT",
+      "AON_2V8",
+      "BASE_PERMIT",
+      "BAT_MON",
+      "BOOST_FAULT_N",
+      "BOOST_ILIM",
+      "BQ_ILIM",
+      "BUTTON",
+      "CE",
+      "CHG_N",
+      "CLK",
+      "COLD_REF",
+      "FB",
+      "FG",
+      "GND",
+      "HOT_REF",
+      "ISET",
+      "ITERM",
+      "MCU_RUN_ALLOW",
+      "NRST",
+      "Q2_B",
+      "Q3_B",
+      "RUN_2V8",
+      "RUN_CLEAR_N",
+      "RUN_Q",
+      "SENSE_EN",
+      "SW",
+      "SWCLK",
+      "SWDIO",
+      "TEMP_2V8",
+      "TEMP_OK",
+      "TEMP_RESET_N",
+      "TEMP_SENSE",
+      "TMR",
+      "TS",
+      "TS_NORMAL",
+      "USB_ABSENT",
+      "USB_FLT_N",
+      "USB_ILIM",
+      "USB_ILIM_MID",
+      "UV_OK"
+    ],
+    "dropped": []
+  },
+  "source_fixed_traces": [
+    {
+      "name": "SYS_U1_TO_C21_BOTTOM_LINK",
+      "net": "SYS",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        "SYS_U1_OUTPUT_DROP",
+        [
+          -6.9625,
+          -6.4875
+        ],
+        [
+          -6.35,
+          -6.4875
+        ],
+        [
+          -5.7375,
+          -7.1
+        ],
+        "C21-1"
+      ],
+      "rationale": "Reviewed short local repair of the actual SYS U1-output/C21 open connection. C21 is rotated180deg in its existing courtyard so SYS pad1 is at(-3.69,-7.1); ground moves to the upper land. Route remains0.50mm and passes between the unchanged CHG_N land/via and GND via with measured conservative minimum0.1625mm clearance, above unchanged0.15mm floor. All same-layer pads/other-net copper and through-vias screened from current filled board; final KiCad DRC and net_report must verify."
+    },
+    {
+      "name": "RUN_Q_U11_EAST_ESCAPE",
+      "net": "RUN_Q",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        "U11-3",
+        "RUN_Q_U11_EAST_DROP"
+      ],
+      "rationale": "Reviewed short eastward escape from U11 pin3 into clear off-pad via, avoiding the C9/SYS west corridor. All original pads and other-net copper clear; final DRC and whole-net check required."
+    },
+    {
+      "name": "SYS_C9_U11_LOCAL_BRIDGE",
+      "net": "SYS",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        "C9-1",
+        [
+          -7.97898,
+          -1.020116
+        ],
+        "U11-1"
+      ],
+      "rationale": "Reviewed local power bridge between the actual C9-1 and U11-1 open endpoints:0.50mm width, horizontal plus45deg diagonal. Original fixed pads/areas/vias clear; existing RUN_Q routed copper crosses and must reroute through the newly declared local access. No component, outline, interface, floor or global pour changes. Accept only with restored RUN_Q/ISET/temperature/C21/C34 and fewer SYS opens after final KiCad DRC."
+    },
+    {
+      "name": "SYS_C34_RETAINED_TOP",
+      "net": "SYS",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          6.075,
+          -3.2
+        ],
+        [
+          7.407699,
+          -4.532699
+        ],
+        [
+          8.4874,
+          -4.532699
+        ],
+        [
+          9.0756,
+          -5.120899
+        ],
+        [
+          9.0756,
+          -6.4115
+        ],
+        [
+          9.8265,
+          -7.162399
+        ]
+      ],
+      "rationale": "Retain verified real copper as source-fixed0.50mm tracks so a partial-net reroute cannot drop the already-connected C21/C34/C9/U11 supply branches. C34 branch matches initial accepted local copper; C9/main matches checked2459eeaf, with the final collinear C2 diagonal extended0.1932mm to its original via to avoid duplicate overlapping drills. All paths screened against current non-SYS copper and pads; final KiCad DRC and whole-net report remain authoritative."
+    },
+    {
+      "name": "SYS_C34_RETAINED_INNER2",
+      "net": "SYS",
+      "layer": "inner2",
+      "widthMm": 0.5,
+      "points": [
+        [
+          9.8265,
+          -7.162399
+        ],
+        [
+          10.0062,
+          -7.3421
+        ],
+        [
+          15.02,
+          -7.3421
+        ],
+        [
+          15.5782,
+          -6.783899
+        ],
+        [
+          15.5782,
+          -6.2909
+        ],
+        [
+          14.966,
+          -5.678699
+        ],
+        [
+          14.7336,
+          -5.678699
+        ],
+        [
+          13.7312,
+          -4.6763
+        ],
+        [
+          13.7312,
+          -4.0161
+        ],
+        [
+          15.714,
+          -2.0333
+        ],
+        [
+          15.714,
+          -0.627699
+        ],
+        [
+          13.6603,
+          1.426
+        ],
+        [
+          8.7495,
+          1.426
+        ],
+        [
+          8.1869,
+          0.8634
+        ],
+        [
+          5.4891,
+          0.8634
+        ]
+      ],
+      "rationale": "Retain verified real copper as source-fixed0.50mm tracks so a partial-net reroute cannot drop the already-connected C21/C34/C9/U11 supply branches. C34 branch matches initial accepted local copper; C9/main matches checked2459eeaf, with the final collinear C2 diagonal extended0.1932mm to its original via to avoid duplicate overlapping drills. All paths screened against current non-SYS copper and pads; final KiCad DRC and whole-net report remain authoritative."
+    },
+    {
+      "name": "SYS_C34_RETAINED_C2_BOTTOM",
+      "net": "SYS",
+      "layer": "bottom",
+      "widthMm": 0.5,
+      "points": [
+        [
+          5.4891,
+          0.8634
+        ],
+        [
+          5.6257,
+          1
+        ],
+        [
+          6.079884,
+          1
+        ]
+      ],
+      "rationale": "Retain verified real copper as source-fixed0.50mm tracks so a partial-net reroute cannot drop the already-connected C21/C34/C9/U11 supply branches. C34 branch matches initial accepted local copper; C9/main matches checked2459eeaf, with the final collinear C2 diagonal extended0.1932mm to its original via to avoid duplicate overlapping drills. All paths screened against current non-SYS copper and pads; final KiCad DRC and whole-net report remain authoritative."
+    },
+    {
+      "name": "SYS_C9_RETAINED_TOP",
+      "net": "SYS",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -8.4,
+          -1.020116
+        ],
+        [
+          -7.97898,
+          -1.020116
+        ],
+        [
+          -7.7589,
+          -0.8
+        ],
+        [
+          -7.138601,
+          -0.8
+        ]
+      ],
+      "rationale": "Retain verified real copper as source-fixed0.50mm tracks so a partial-net reroute cannot drop the already-connected C21/C34/C9/U11 supply branches. C34 branch matches initial accepted local copper; C9/main matches checked2459eeaf, with the final collinear C2 diagonal extended0.1932mm to its original via to avoid duplicate overlapping drills. All paths screened against current non-SYS copper and pads; final KiCad DRC and whole-net report remain authoritative."
+    },
+    {
+      "name": "SYS_RETAINED_OUTPUT_MAIN",
+      "net": "SYS",
+      "layer": "inner4",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -7.138601,
+          -0.8
+        ],
+        [
+          -7.1,
+          -0.8386
+        ],
+        [
+          -7.1,
+          -6.35
+        ]
+      ],
+      "rationale": "Retain verified real copper as source-fixed0.50mm tracks so a partial-net reroute cannot drop the already-connected C21/C34/C9/U11 supply branches. C34 branch matches initial accepted local copper; C9/main matches checked2459eeaf, with the final collinear C2 diagonal extended0.1932mm to its original via to avoid duplicate overlapping drills. All paths screened against current non-SYS copper and pads; final KiCad DRC and whole-net report remain authoritative."
+    },
+    {
+      "name": "SYS_C2_RETAINED_MAIN_INNER2",
+      "net": "SYS",
+      "layer": "inner2",
+      "widthMm": 0.5,
+      "points": [
+        [
+          -7.138601,
+          -0.8
+        ],
+        [
+          -5.4248,
+          0.913801
+        ],
+        [
+          0.5995,
+          0.913801
+        ],
+        [
+          1.2236,
+          0.2897
+        ],
+        [
+          4.915399,
+          0.2897
+        ],
+        [
+          5.4891,
+          0.8634
+        ]
+      ],
+      "rationale": "Retain verified real copper as source-fixed0.50mm tracks so a partial-net reroute cannot drop the already-connected C21/C34/C9/U11 supply branches. C34 branch matches initial accepted local copper; C9/main matches checked2459eeaf, with the final collinear C2 diagonal extended0.1932mm to its original via to avoid duplicate overlapping drills. All paths screened against current non-SYS copper and pads; final KiCad DRC and whole-net report remain authoritative."
+    },
+    {
+      "name": "SYS_U4_RETAINED_SUPPLY",
+      "net": "SYS",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          5.4891,
+          0.8634
+        ],
+        [
+          5.9773,
+          1.3516
+        ],
+        [
+          6.5502,
+          1.3516
+        ],
+        [
+          8.4498,
+          1.3516
+        ],
+        [
+          8.4498,
+          0.4499
+        ]
+      ],
+      "rationale": "Freeze the original verified U4 SYS pins1/3 supply branch from baseline1d842a35 into the same C2 through-via used by retained C34/main copper. This prevents a partial-net route from stranding U4 after the C9/U11 repair. Actual original copper coordinates, unchanged0.50mm width and pads; no other-net collision in2459eeaf screen. Validate final DRC and whole-net continuity."
+    },
+    {
+      "name": "SYS_U4_RETAINED_PARALLEL_PIN",
+      "net": "SYS",
+      "layer": "top",
+      "widthMm": 0.5,
+      "points": [
+        [
+          6.5502,
+          0.4499
+        ],
+        [
+          6.5502,
+          1.3516
+        ]
+      ],
+      "rationale": "Freeze the original verified U4 SYS pins1/3 supply branch from baseline1d842a35 into the same C2 through-via used by retained C34/main copper. This prevents a partial-net route from stranding U4 after the C9/U11 repair. Actual original copper coordinates, unchanged0.50mm width and pads; no other-net collision in2459eeaf screen. Validate final DRC and whole-net continuity."
+    }
+  ],
+  "source_fixed_vias_added": [
+    {
+      "name": "RUN_Q_U11_EAST_DROP",
+      "net": "RUN_Q",
+      "xMm": -4.5,
+      "yMm": -1.949096,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Off-pad alternate U11 pin3 escape east, screened with original placed pads and all existing copper: no conflicts and conservative paste gap0.209mm. Keep original package pose; permit RUN_Q to use inner copper while a short SYS bridge removes the prior top-layer crossing. Verify actual whole-net continuity and final DRC."
+    },
+    {
+      "name": "RUN_Q_U2_LOCAL_DROP",
+      "net": "RUN_Q",
+      "xMm": -8.5,
+      "yMm": -2.75,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Off-pad via inside original U2 RUN_Q local fanout; all-pad gap0.2008mm, no fixed-area or via conflict. Existing bottom ISET copper crosses the site and must reroute locally. Preserve net topology, pin attributes and0.35/0.20mm via process; final DRC and complete ISET/RUN_Q connectivity required."
+    },
+    {
+      "name": "SYS_C34_SOUTH_DROP",
+      "net": "SYS",
+      "xMm": 9.8265,
+      "yMm": -7.162399,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Freeze a verified SYS branch via from the actual checked copper, outside paste and other-net copper. C34 path comes from initial checked build1d842a35; C9/main path from2459eeaf. Rechecked against2459eeaf non-SYS copper. No rule or footprint changes; verify final DRC and actual branch continuity."
+    },
+    {
+      "name": "SYS_C2_RETURN_DROP",
+      "net": "SYS",
+      "xMm": 5.4891,
+      "yMm": 0.8634,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Freeze a verified SYS branch via from the actual checked copper, outside paste and other-net copper. C34 path comes from initial checked build1d842a35; C9/main path from2459eeaf. Rechecked against2459eeaf non-SYS copper. No rule or footprint changes; verify final DRC and actual branch continuity."
+    },
+    {
+      "name": "SYS_C9_MAIN_DROP",
+      "net": "SYS",
+      "xMm": -7.138601,
+      "yMm": -0.8,
+      "diameterMm": 0.35,
+      "drillMm": 0.2,
+      "rationale": "Freeze a verified SYS branch via from the actual checked copper, outside paste and other-net copper. C34 path comes from initial checked build1d842a35; C9/main path from2459eeaf. Rechecked against2459eeaf non-SYS copper. No rule or footprint changes; verify final DRC and actual branch continuity."
+    }
+  ],
+  "current_net_report": {
+    "coordinates": "board",
+    "open": {
+      "BOOST_IN": [
+        [
+          {
+            "item": "U2-3",
+            "xMm": -9.4,
+            "yMm": -2.235,
+            "layer": "top"
+          },
+          {
+            "item": "track",
+            "xMm": -10.401,
+            "yMm": 0.557,
+            "layer": "inner3",
+            "reaches": [
+              "C22-1",
+              "L1-1",
+              "U11-6"
+            ]
+          }
+        ]
+      ],
+      "BOOST_OUT": [
+        [
+          {
+            "item": "W_FAN_1-1",
+            "xMm": -9,
+            "yMm": 5.35,
+            "layer": "bottom"
+          },
+          {
+            "item": "U2-6",
+            "xMm": -10.9,
+            "yMm": -3.235,
+            "layer": "top"
+          }
+        ]
+      ],
+      "USB_LIMITED": [
+        [
+          {
+            "item": "track",
+            "xMm": 0.5,
+            "yMm": -3.125,
+            "layer": "bottom",
+            "reaches": [
+              "C10-1",
+              "C14-1",
+              "C20-1",
+              "C30-1"
+            ]
+          },
+          {
+            "item": "R26-1",
+            "xMm": 6.517,
+            "yMm": -1.9,
+            "layer": "top"
+          }
+        ]
+      ],
+      "NRST": [
+        [
+          {
+            "item": "C28-1",
+            "xMm": 14.5,
+            "yMm": -4.98,
+            "layer": "top"
+          },
+          {
+            "item": "U3-4",
+            "xMm": 15.2,
+            "yMm": -4.758,
+            "layer": "bottom"
+          }
+        ]
+      ],
+      "SYS": [
+        [
+          {
+            "item": "track",
+            "xMm": -5.425,
+            "yMm": 0.914,
+            "layer": "inner2",
+            "reaches": [
+              "C2-1",
+              "C21-1",
+              "C34-1",
+              "C9-1"
+            ]
+          },
+          {
+            "item": "C32-1",
+            "xMm": -4.95,
+            "yMm": 3.3,
+            "layer": "top"
+          }
+        ]
+      ],
+      "RAW_VBUS": [
+        [
+          {
+            "item": "C29-1",
+            "xMm": -13.25,
+            "yMm": -1.475,
+            "layer": "bottom"
+          },
+          {
+            "item": "R42-1",
+            "xMm": -10.9,
+            "yMm": -0.583,
+            "layer": "top"
+          }
+        ]
+      ],
+      "PGOOD_N": [
+        [
+          {
+            "item": "U1-7",
+            "xMm": -5.61,
+            "yMm": -4.4,
+            "layer": "bottom"
+          },
+          {
+            "item": "R40-2",
+            "xMm": 3.667,
+            "yMm": -6.3,
+            "layer": "bottom"
+          }
+        ],
+        [
+          {
+            "item": "R40-2",
+            "xMm": 3.667,
+            "yMm": -6.3,
+            "layer": "bottom"
+          },
+          {
+            "item": "U3-14",
+            "xMm": 12.3,
+            "yMm": -3.758,
+            "layer": "bottom"
+          }
+        ]
+      ],
+      "BAT": [
+        [
+          {
+            "item": "area makit_area_U8_BAT_INPUT_FANOUT",
+            "xMm": 3.284,
+            "yMm": -3.447,
+            "layer": "top",
+            "reaches": [
+              "C31-1",
+              "C6-1",
+              "U8-1"
+            ]
+          },
+          {
+            "item": "area makit_area_U1_BAT_PARALLEL_PINS",
+            "xMm": -7.48,
+            "yMm": -3,
+            "layer": "top",
+            "reaches": [
+              "C19-1",
+              "U1-2",
+              "U1-3"
+            ]
+          }
+        ],
+        [
+          {
+            "item": "J2-1",
+            "xMm": 11,
+            "yMm": 0.135,
+            "layer": "bottom"
+          },
+          {
+            "item": "track",
+            "xMm": 4.83,
+            "yMm": -3.1,
+            "layer": "bottom",
+            "reaches": [
+              "C31-1",
+              "C6-1",
+              "U8-1"
+            ]
+          }
+        ]
+      ]
+    },
+    "nets": {
+      "columns": [
+        "net",
+        "lengthMm",
+        "vias",
+        "layers",
+        "widthsMm"
+      ],
+      "rows": [
+        [
+          "ADC_BAT",
+          8.51,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "AON_2V8",
+          35.3,
+          7,
+          "top/inner1/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "BASE_PERMIT",
+          13.57,
+          2,
+          "top/inner2/bottom",
+          "0.25"
+        ],
+        [
+          "BAT",
+          4.75,
+          0,
+          "bottom",
+          "0.5"
+        ],
+        [
+          "BAT_MON",
+          25.89,
+          2,
+          "top/inner2/bottom",
+          "0.3"
+        ],
+        [
+          "BOOST_FAULT_N",
+          40.97,
+          2,
+          "top/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "BOOST_ILIM",
+          2.17,
+          0,
+          "top",
+          "0.3"
+        ],
+        [
+          "BOOST_IN",
+          12.39,
+          2,
+          "top/inner3",
+          "0.5"
+        ],
+        [
+          "BOOST_OUT",
+          4.99,
+          0,
+          "top",
+          "0.5"
+        ],
+        [
+          "BQ_ILIM",
+          2.52,
+          0,
+          "bottom",
+          "0.25"
+        ],
+        [
+          "BUTTON",
+          24.88,
+          3,
+          "top/inner1/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "CE",
+          36.9,
+          4,
+          "top/inner2/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "CHG_N",
+          33.8,
+          3,
+          "inner3/inner4/bottom",
+          "0.25"
+        ],
+        [
+          "CLK",
+          24.55,
+          3,
+          "top/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "COLD_REF",
+          16.27,
+          2,
+          "top/inner4/bottom",
+          "0.25"
+        ],
+        [
+          "FB",
+          3.02,
+          0,
+          "top",
+          "0.25"
+        ],
+        [
+          "FG",
+          34.68,
+          4,
+          "top/inner1/inner2/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "GND",
+          0,
+          32,
+          "",
+          ""
+        ],
+        [
+          "HOT_REF",
+          23.42,
+          2,
+          "top/inner2/bottom",
+          "0.25"
+        ],
+        [
+          "ISET",
+          3.37,
+          0,
+          "bottom",
+          "0.25"
+        ],
+        [
+          "ITERM",
+          1.46,
+          0,
+          "bottom",
+          "0.25"
+        ],
+        [
+          "MCU_RUN_ALLOW",
+          14.53,
+          2,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "NRST",
+          14.54,
+          2,
+          "top/inner3",
+          "0.25"
+        ],
+        [
+          "Q2_B",
+          7.06,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "Q3_B",
+          12.5,
+          2,
+          "inner1/bottom",
+          "0.25"
+        ],
+        [
+          "RAW_VBUS",
+          4.53,
+          0,
+          "top/bottom",
+          "0.5"
+        ],
+        [
+          "RUN_2V8",
+          51.3,
+          9,
+          "top/inner1/inner3/inner4/bottom",
+          "0.3"
+        ],
+        [
+          "RUN_CLEAR_N",
+          11.97,
+          3,
+          "top/inner3/inner4/bottom",
+          "0.25"
+        ],
+        [
+          "RUN_Q",
+          20.84,
+          4,
+          "top/inner1/inner2/inner4",
+          "0.25"
+        ],
+        [
+          "SENSE_EN",
+          23.91,
+          5,
+          "top/inner1/inner2/inner4/bottom",
+          "0.25"
+        ],
+        [
+          "SW",
+          1.39,
+          0,
+          "top",
+          "0.5"
+        ],
+        [
+          "SWCLK",
+          11.39,
+          2,
+          "top/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "SWDIO",
+          9.69,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "SYS",
+          62.92,
+          4,
+          "top/inner2/inner4/bottom",
+          "0.5"
+        ],
+        [
+          "TEMP_2V8",
+          44.69,
+          5,
+          "top/inner1/inner3/inner4/bottom",
+          "0.3"
+        ],
+        [
+          "TEMP_OK",
+          22.69,
+          3,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "TEMP_RESET_N",
+          10.81,
+          2,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "TEMP_SENSE",
+          29.29,
+          3,
+          "top/inner3/bottom",
+          "0.25"
+        ],
+        [
+          "TMR",
+          15.92,
+          2,
+          "inner1/bottom",
+          "0.25"
+        ],
+        [
+          "TS",
+          9.79,
+          2,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "TS_NORMAL",
+          3.31,
+          1,
+          "top/bottom",
+          "0.25"
+        ],
+        [
+          "USB_ABSENT",
+          35.66,
+          3,
+          "top/inner1/bottom",
+          "0.25"
+        ],
+        [
+          "USB_FLT_N",
+          8.7,
+          2,
+          "top/inner1",
+          "0.2"
+        ],
+        [
+          "USB_ILIM",
+          8.23,
+          0,
+          "bottom",
+          "0.2"
+        ],
+        [
+          "USB_ILIM_MID",
+          2.13,
+          1,
+          "top/bottom",
+          "0.3"
+        ],
+        [
+          "USB_LIMITED",
+          37.94,
+          6,
+          "top/inner1/inner2/inner3/bottom",
+          "0.2808/0.5"
+        ],
+        [
+          "UV_OK",
+          7.38,
+          0,
+          "top",
+          "0.25"
+        ]
+      ]
+    }
+  },
+  "fragmented_pours": [
+    {
+      "zoneName": "makit_gnd_pour_top",
+      "netName": "GND",
+      "layer": "F.Cu",
+      "zoneUuid": "63b4d261-4dba-4e5b-9ef8-6cadab62918f",
+      "regionCount": 13,
+      "regions": [
+        {
+          "areaMm2": 79.345,
+          "bboxMm": {
+            "x": -7.567,
+            "y": -7.6995,
+            "width": 17.1469,
+            "height": 11.1707
+          },
+          "centroidMm": {
+            "x": 0.9968,
+            "y": -2.4999
+          },
+          "representativePointMm": {
+            "x": 0.9968,
+            "y": -2.4999
+          },
+          "regionIndex": 1,
+          "isLargestRegion": true
+        },
+        {
+          "areaMm2": 67.1158,
+          "bboxMm": {
+            "x": 0.3886,
+            "y": -6.2216,
+            "width": 17.3109,
+            "height": 13.9211
+          },
+          "centroidMm": {
+            "x": 12.438,
+            "y": 2.915
+          },
+          "representativePointMm": {
+            "x": 12.438,
+            "y": 2.915
+          },
+          "regionIndex": 2,
+          "isLargestRegion": false
+        },
+        {
+          "areaMm2": 26.4047,
+          "bboxMm": {
+            "x": -11.1995,
+            "y": 1.1557,
+            "width": 9.6191,
+            "height": 6.5438
+          },
+          "centroidMm": {
+            "x": -7.1657,
+            "y": 5.2568
+          },
+          "representativePointMm": {
+            "x": -7.1657,
+            "y": 5.2568
+          },
+          "regionIndex": 3,
+          "isLargestRegion": false
+        },
+        {
+          "areaMm2": 16.4812,
+          "bboxMm": {
+            "x": -17.6995,
+            "y": -7.6995,
+            "width": 3.6735,
+            "height": 8.199
+          },
+          "centroidMm": {
+            "x": -16.546,
+            "y": -3.9723
+          },
+          "representativePointMm": {
+            "x": -16.546,
+            "y": -3.9723
+          },
+          "regionIndex": 4,
+          "isLargestRegion": false
+        },
+        {
+          "areaMm2": 15.8221,
+          "bboxMm": {
+            "x": -13.6919,
+            "y": -7.6995,
+            "width": 9.2311,
+            "height": 3.1306
+          },
+          "centroidMm": {
+            "x": -9.4179,
+            "y": -6.6695
+          },
+          "representativePointMm": {
+            "x": -9.4179,
+            "y": -6.6695
+          },
+          "regionIndex": 5,
+          "isLargestRegion": false
+        },
+        {
+          "areaMm2": 12.5221,
+          "bboxMm": {
+            "x": 9.5261,
+            "y": -7.6995,
+            "width": 8.1734,
+            "height": 3.4499
+          },
+          "centroidMm": {
+            "x": 13.8341,
+            "y": -6.6646
+          },
+          "representativePointMm": {
+            "x": 13.8929,
+            "y": -7.5558
+          },
+          "regionIndex": 6,
+          "isLargestRegion": false
+        },
+        {
+          "areaMm2": 6.7647,
+          "bboxMm": {
+            "x": -12.1919,
+            "y": -3.6945,
+            "width": 4.6785,
+            "height": 4.644
+          },
+          "centroidMm": {
+            "x": -10.0967,
+            "y": -1.0345
+          },
+          "representativePointMm": {
+            "x": -10.5734,
+            "y": -1.566
+          },
+          "regionIndex": 7,
+          "isLargestRegion": false
+        },
+        {
+          "areaMm2": 4.0956,
+          "bboxMm": {
+            "x": 9.497,
+            "y": -4.02,
+            "width": 2.442,
+            "height": 3.0565
+          },
+          "centroidMm": {
+            "x": 10.8641,
+            "y": -2.5316
+          },
+          "representativePointMm": {
+            "x": 10.8641,
+            "y": -2.5316
+          },
+          "regionIndex": 8,
+          "isLargestRegion": false
+        },
+        {
+          "areaMm2": 3.3792,
+          "bboxMm": {
+            "x": 6.7255,
+            "y": -5.4932,
+            "width": 3.3438,
+            "height": 3.286
+          },
+          "centroidMm": {
+            "x": 8.3802,
+            "y": -3.6754
+          },
+          "representativePointMm": {
+            "x": 8.3802,
+            "y": -3.6754
+          },
+          "regionIndex": 9,
+          "isLargestRegion": false
+        },
+        {
+          "areaMm2": 2.0141,
+          "bboxMm": {
+            "x": -3.8446,
+            "y": 2.6023,
+            "width": 1.7053,
+            "height": 1.5705
+          },
+          "centroidMm": {
+            "x": -3.0193,
+            "y": 3.368
+          },
+          "representativePointMm": {
+            "x": -3.0193,
+            "y": 3.368
+          },
+          "regionIndex": 10,
+          "isLargestRegion": false
+        },
+        {
+          "areaMm2": 1.827,
+          "bboxMm": {
+            "x": 8.7856,
+            "y": -0.4409,
+            "width": 2.0889,
+            "height": 1.6421
+          },
+          "centroidMm": {
+            "x": 10.048,
+            "y": 0.1723
+          },
+          "representativePointMm": {
+            "x": 9.9095,
+            "y": -0.0988
+          },
+          "regionIndex": 11,
+          "isLargestRegion": false
+        },
+        {
+          "areaMm2": 0.8657,
+          "bboxMm": {
+            "x": -12.7537,
+            "y": -4.5947,
+            "width": 1.3282,
+            "height": 1.2366
+          },
+          "centroidMm": {
+            "x": -12.0707,
+            "y": -3.8882
+          },
+          "representativePointMm": {
+            "x": -12.0707,
+            "y": -3.8882
+          },
+          "regionIndex": 12,
+          "isLargestRegion": false
+        },
+        {
+          "areaMm2": 0.7258,
+          "bboxMm": {
+            "x": -0.8316,
+            "y": 4.1685,
+            "width": 0.7211,
+            "height": 1.4694
+          },
+          "centroidMm": {
+            "x": -0.4759,
+            "y": 4.85
+          },
+          "representativePointMm": {
+            "x": -0.4759,
+            "y": 4.85
+          },
+          "regionIndex": 13,
+          "isLargestRegion": false
+        }
+      ]
+    },
+    {
+      "zoneName": "makit_area_U14_RAW_INPUT_TO_C13",
+      "netName": "RAW_VBUS",
+      "layer": "B.Cu",
+      "zoneUuid": "28c83e13-dc25-4f34-9b7c-0700e2c49c0d",
+      "regionCount": 2,
+      "regions": [
+        {
+          "areaMm2": 1.6217,
+          "bboxMm": {
+            "x": -15.35,
+            "y": -2.95,
+            "width": 1,
+            "height": 1.87
+          },
+          "centroidMm": {
+            "x": -14.8639,
+            "y": -2.0293
+          },
+          "representativePointMm": {
+            "x": -14.8639,
+            "y": -2.0293
+          },
+          "regionIndex": 1,
+          "isLargestRegion": true
+        },
+        {
+          "areaMm2": 0.7304,
+          "bboxMm": {
+            "x": -14.1894,
+            "y": -1.75,
+            "width": 1.2394,
+            "height": 0.67
+          },
+          "centroidMm": {
+            "x": -13.5074,
+            "y": -1.4012
+          },
+          "representativePointMm": {
+            "x": -13.5074,
+            "y": -1.4012
+          },
+          "regionIndex": 2,
+          "isLargestRegion": false
+        }
+      ]
+    }
+  ],
+  "source_hashes": {
+    "design/pup_control/source/main.tsx": "487094a27ad0d653a97b6a397ee97c921404062a485093c94a32a7bbdc2e919a",
+    "design/pup_control/source/pcb.config.json": "e07ccdda2e5db1722a0dfb5acdb5796038c2a0839d8cba5065663b81d51d42f1",
+    "design/pup_control/source/circuit-data.json": "a2eaad5d6cecfc3d7ec20688c63f5de840704f90d0bdde111603eb3dac402ffa",
+    "design/pup_control/source/layout.ts": "90518c446c135706de30c4a5aaa1121c97956340bdcb0af165ddd16a2c04ce06",
+    "design/pup_control/source/electrical-pins.json": "c2d74c939e7cd7d16a5eb6eefc0fb254cb19b974fb01d31eb10c19e5686baa75"
+  },
+  "validation_note": "Check remains blocked. Closed branches mean no explicit open finding for their physical pads together with source-fixed reviewed copper; reaches alone is not accepted as proof. Part-pin checker conflicts remain8; no datasheet-correct bidirectional pins, power source semantics or protection topology were falsified to silence them. No release, STEP or fabrication generated.",
+  "visual_review": {
+    "status": "performed",
+    "checked_run": "9004fa75-3740-476f-ab09-9896abc5763d",
+    "views": [
+      "full routed top",
+      "full routed bottom",
+      "focused F.Cu U11/C9/C32",
+      "full In2.Cu",
+      "full In4.Cu"
+    ],
+    "note": "Reviewed retained supply copper and unchanged component arrangement; this visual check does not clear remaining C32/BAT/ground/RAW_VBUS/ERC gates."
+  }
+}

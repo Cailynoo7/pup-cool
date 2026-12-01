@@ -1,0 +1,71 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:18:56.181Z",
+  "lcsc_code": "C141682",
+  "manufacturer": "YAGEO(国巨)",
+  "manufacturer_part_number": "RC0603FR-078K66L",
+  "description": "厚膜电阻 8.66kΩ ±1% 100mW",
+  "category": "贴片电阻",
+  "package": "0603",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Power(Watts)": "100mW",
+    "Resistance": "8.66kΩ",
+    "Voltage Rating": "75V",
+    "Type": "Thick Film Resistor",
+    "Temperature Coefficient": "±100ppm/°C",
+    "Tolerance": "±1%",
+    "Operating Temperature": "-55°C~+155°C"
+  },
+  "lcsc_stock": 101,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0127,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0097,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0081,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0073,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0022,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0017,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0014,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0013,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0011,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/153013.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C141682",
+  "datasheet_file": null
+}

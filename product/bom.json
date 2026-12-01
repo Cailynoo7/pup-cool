@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "status": "identities_and_architecture_ready_for_pcb_not_performance_verified",
-  "bom_ready": true,
+  "status": "original_battery_identity_preserved_lot_envelope_qualification_pending",
+  "bom_ready": false,
   "internal_power_control_convergence": {
     "path": "product/internal-power-control-convergence.json",
-    "status": "architecture_converged_implementation_review_draft",
+    "status": "superseded_by_fullspeed_circuit_review",
     "source": "default",
     "board_strategy": "single_custom_integrated_board_in_existing_space_no_development_board",
     "priorities": [
@@ -14,9 +14,10 @@
       "G4_mcu_interfaces"
     ],
     "extreme_proof": "paused_not_closed",
-    "note": "Existing item identities and quantities retained; temperature rows and CE functional draft are not approved for direct PCB implementation. No newly researched barrier parts added."
+    "note": "Existing item identities and quantities retained; temperature rows and CE functional draft are not approved for direct PCB implementation. No newly researched barrier parts added.",
+    "current_review": "design/pup_control/single-speed-circuit-review-2026-11-08.json"
   },
-  "requirements_digest": "a901a252a2635aea3c060d3ae5c0d9ab492bf86d66cb563d8efceb9932aa89a4",
+  "requirements_digest": "f7e57a1b8a1bf7f58d46e89f90549b69dc159fb42b0d01276ca215e14e94056e",
   "items": [
     {
       "id": "fan",
@@ -37,7 +38,7 @@
       },
       "required_user_evidence": [],
       "supply_risk": "订购时核对型号后缀与规格修订；官方STEP不含完整导线路径，50±3 mm导线及弯曲余量在CAD中单独预留。库存和价格是采购提醒，不阻挡机械设计。",
-      "selection_reason": "用户已授权助手选择完整离心风机；该型号具有官方机械图、官方STEP和厂家支持的20–50 kHz PWM输入，可在更小头部空间内实现三档控制。",
+      "selection_reason": "保留既有Delta BSB0205HP-00EFG及原机械接口；用户选择全速单档。该型号原厂规格PDF物理第9页确认100%占空比或PWM线断开均为最大转速；新方案可将PWM蓝线独立绝缘不接，不再需要外部调速输出。",
       "cad_relevance": {
         "nominal_body_mm": {
           "w": 20,
@@ -59,11 +60,11 @@
           ],
           "pitch_tolerance_mm": 0.1
         },
-        "location": "新大圆头内，安装位置待重排",
+        "location": "恢复版头腔，保留官方STEP现有姿态",
         "broad_face_keepout": "两侧大面开口均保留至少3 mm自由进气空间，不以托架封堵",
         "outlet": "图纸底部窄边出口；以官方STEP实际轮廓制作密封转接，不从名义方盒推断开口尺寸",
         "wire_exit": "标签面左上角四线出线；预留50±3 mm、32 AWG线束及维修余量",
-        "assembly_interface_status": "revalidation_required_for_uploaded_reference",
+        "assembly_interface_status": "existing_committed_candidate_pose_unchanged",
         "cad_model": {
           "format": "step",
           "path": "product/references/BSB0205HP-00EFG.STP",
@@ -84,28 +85,42 @@
       "candidate_interface_review": "product/sunon17-interface-review.json",
       "mpn": "BSB0205HP-00EFG",
       "source_url": "https://www.delta-fan.com/products/bsb0205hp-00efg.html",
-      "datasheet_url": "https://www.delta-fan.com/Download/Spec/BSB0205HP-00EFG.pdf"
+      "datasheet_url": "https://www.delta-fan.com/Download/Spec/BSB0205HP-00EFG.pdf",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01",
+        "status": "china_channel_search_snapshot",
+        "channel": "DigiKey得捷中国",
+        "supplier_part_number": "603-BSB0205HP-00EFG-ND",
+        "product_url": "https://www.digikey.cn/en/products/detail/delta-electronics/BSB0205HP-00EFG/11201159",
+        "search_snapshot_stock": 147,
+        "search_snapshot_unit_price_cny": 165.03,
+        "stock_is_live_confirmed": false,
+        "origin_of_dispatch": "海外仓/进口渠道，不能标为中国境内现货",
+        "lifecycle_note": "分销页面标为Not For New Designs；保持原型号，不自行换近似风机",
+        "fetch_note": "商品页直读403；使用搜索引擎所收录的得捷中国商品页。库存未锁定，下单时确认可送达地址和交期。"
+      },
+      "procurement_action": "原型号1件，可从得捷中国渠道核价；约165元/件搜索快照，未含运费"
     },
     {
       "id": "battery",
       "role": "energy_storage",
       "name": "Adafruit 3898 / PKCELL LIPO 801735 3.7 V 400 mAh受保护锂聚合物电池包",
-      "description": "供应商成品单节锂聚合物电池包，约36×17×7.8 mm，带保护电路、约25 mm预装引线和2针JST-PH插头；保持后盖整体更换，禁止自行点焊或直接焊接裸电芯。",
+      "description": "原Adafruit3898受保护400mAh成品包，预装PH插头；商品页7.8×17×36mm为约尺寸，原厂图纸最大8.2×17.5×37mm。当前冻结仓体不改，须先核同配置批次完整尺寸和极性，禁止按简称买裸芯。",
       "designators": [],
       "quantity": 1,
       "supplier": "Adafruit Industries",
       "manufacturer": "PKCELL",
       "part_number": "3898",
-      "procurement_status": "external_procurement_required",
-      "stock": "in_stock_checked_2026-09-14",
+      "procurement_status": "hold_original_pack_lot_fit_and_mainland_delivery_unconfirmed",
+      "stock": "official_us_vendor_in_stock_purchase_on_hold_fit_and_delivery",
       "source": "research",
       "assembly": {
         "method": "manual",
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "保留Adafruit3898受保护400mAh软包；最大充电400mA是电池限值，本设计设置约100mA且输入限流。核对JST极性，禁止挤压和裸电芯焊接。",
-      "selection_reason": "成品受保护软包满足冻结7.8×17×36 mm产品级机械包络；Build487已完成正式实体安装、静态间隙和0/8/16/24/32 mm维护抽出验证。",
+      "supply_risk": "原2016图纸最大8.2×17.5×37mm超过冻结CAD参考7.8×17×36mm，不能保证所有原SKU批次适配。国内原厂仅询样线索；官网有货不证明大陆交付。保持原包600mA连续/400mA最大充电额定，本板约100mA；启动和温升仍须实测。",
+      "selection_reason": "用户固定原外壳和原电池身份；保留7.8×17×36mm参考模型，但原图最大尺寸更大，因此原SKU身份保留、采购及量产适配暂停；不以型号或参考路径检查冒充真实批次通过。",
       "cad_relevance": {
         "envelope_mm": {
           "x_thickness": 7.8,
@@ -113,8 +128,8 @@
           "z_length": 36.0
         },
         "location": "torso",
-        "orientation": "Build486电池中心(-5,16.5,-8) mm和X轴-5°姿态；薄面沿左右方向，长边沿躯干轴线",
-        "assembly_interface_status": "Build486实体已安装；静态装配零干涉，沿24.857°导轨局部+Y的0/8/16/24/32 mm抽出路径已验证",
+        "orientation": "恢复版小狗局部中心(-5.5,16.5,-8.3)mm，X轴-5°；设计包络7.8×17×36mm",
+        "assembly_interface_status": "恢复固定尾巴版分段维护路径；真实原装PH/25mm引线/外贴TH1及USB子板仍需试装",
         "interface_draft": "product/assembly-interface-draft.json",
         "assembly_variant": {
           "value": "protected_pouch_pack_with_preinstalled_leads_and_disconnectable_jst_ph_plug",
@@ -124,7 +139,7 @@
           "value": "柔性托带或圆角托槽支承软包大面，避开封口边和保护板，从背面整体取出",
           "source": "default"
         },
-        "envelope_basis": "supplier_product_page_and_manufacturer_datasheet",
+        "envelope_basis": "冻结CAD参考包络，来源为Adafruit商品页约尺寸；原2016图纸最大8.2×17.5×37mm，尚未证明批次最大尺寸能适配，不改仓体。",
         "lead_corridor_mm": {
           "minimum_section": [
             4,
@@ -139,25 +154,47 @@
         ],
         "mating_connector": "2-pin JST-PH plug; mates with BOM battery_connector C295747 after polarity verification",
         "fit_evidence": {
-          "cad_build": 487,
-          "main_pcb_clearance_mm": 2.95,
+          "cad_revision": "ac6f335bd7ae6082c25cdb941d14bc9c7c616e70e79e66da0807a6e93080a9ec",
+          "geometry_baseline": "d4861654904193bb6d8a303812e6243183fa1eb7de06df5aa74ddb1941ffd194",
+          "main_pcb_clearance_mm": 0.2549,
           "rear_cover_clearance_mm": 0.3,
-          "rigid_shell_shape_hash": "bdd4be6d1cacf0992d4e308ab5291ba0bf1cb5aeff72e38be3384e871c81edd7"
+          "rigid_shell_clearance_mm": 0.3,
+          "path": "沿电池自身-5°导向退出11mm，局部-X移3.4mm，再沿同导向退出32mm；0.02mm网格/0.25mm采样无接触或交叠，不包括真实线束动态形变",
+          "evidence": "design/pup_cup_recovery/original-outline-restore-2026-12-01/review.json",
+          "qualification": "仅7.8×17×36mm参考模型的几何证据；未覆盖原厂最大包络、真实PH/TH1或批次。当前批次适配未放行。"
         },
         "electrical_limits": {
           "nominal_voltage_v": 3.7,
           "capacity_mah": 400,
           "maximum_charge_current_a": 0.4,
-          "maximum_continuous_discharge_a": 0.6
-        }
+          "maximum_continuous_discharge_a": 0.6,
+          "charge_temperature_c": [
+            0,
+            45
+          ],
+          "discharge_temperature_c": [
+            -20,
+            60
+          ],
+          "source_pdf": "product/references/electrical-selection/pkcell-3898-20161129.pdf",
+          "physical_page": 2
+        },
+        "manufacturer_max_envelope_mm": {
+          "x_thickness": 8.2,
+          "y_width": 17.5,
+          "z_length": 37.0,
+          "source_url": "https://cdn-shop.adafruit.com/product-files/3898/3898_specsheet_LP801735_400mAh_3.7V_20161129.pdf",
+          "physical_page": 8
+        },
+        "lot_fit_qualified": false
       },
       "part_identity": "788ca712a798a849",
       "user_response": {
-        "value": "先在Build186外形内寻找更小且符合空间的成品电池包，找到合适型号则不扩壳",
+        "value": "恢复原Adafruit3898/PKCELL801735电池版本；撤销C5154897扩容",
         "source": "user"
       },
-      "sourcing_report": "product/battery-pack-selection-2026-09-14.json",
-      "selection_status": "selected_and_product_assembly_verified_in_build487",
+      "sourcing_report": "product/adafruit3898-delivery-review-2026-12-01.json",
+      "selection_status": "original_400mAh_pack_restored_by_user",
       "mpn": "LIPO 801735",
       "supplier_part_number": "3898",
       "product_url": "https://www.adafruit.com/product/3898",
@@ -165,7 +202,8 @@
       "datasheet_url": "https://cdn-shop.adafruit.com/product-files/3898/3898_specsheet_LP801735_400mAh_3.7V_20161129.pdf",
       "alternatives": [
         "Adafruit 4237 350 mAh短线JST-PH软包，约32.5×25×5 mm；更薄但容量和允许充电电流更低",
-        "SparkFun PRT-13851 400 mAh JST-PH软包；仅作第二采购来源，订购前复核尺寸与极性"
+        "SparkFun PRT-13851 400 mAh JST-PH软包；仅作第二采购来源，订购前复核尺寸与极性",
+        "FLY.802040.600 / C22395133：仅供内部空间、线束与温度/启动适配评估，不是已确认替换件"
       ],
       "protection_current_evidence": {
         "source": "research",
@@ -175,13 +213,160 @@
         "page": 7,
         "qualifications": "no explicit voltage/temperature grid; installedpack applicability not externally measured",
         "external_terminal_series_meter_includes_this": false
+      },
+      "domestic_procurement": {
+        "checked_at": "2026-12-01",
+        "status": "original_pack_sample_inquiry_only_fit_and_delivery_hold",
+        "channel": "PKCELL深圳原厂询样，非已确认现货",
+        "exact_part": "Adafruit3898 / PKCELL LIPO801735 protected pack",
+        "catalog_result": "LCSC exact search has no matching row; function search found cylindrical cells only, rejected as non-fitting",
+        "shopping_words": "带保护板成品锂聚合物电池包 3.7V 400mAh JST-PH2.0 2P 最大7.8×17×36mm PKCELL 801735",
+        "where_to_find": "https://www.batterypkcell.com/contact-us/",
+        "do_not_assume": "801735编码不是含保护板、封口、胶带、引线的最大包络保证；不以通用801735替代原型号",
+        "required_for_alternative": [
+          "成品含保护板与封口的最大外形不超过7.8×17×36mm",
+          "1S 3.7V/4.2V受保护包，400mAh；现有0.6A连续放电及启动能力需保留",
+          "预装引线与JST-PH2.0两针插头，确认正负极",
+          "充电与温度使用条件必须适配现有电路"
+        ],
+        "review_required_before_substitution": true,
+        "replacement_review": "product/adafruit3898-delivery-review-2026-12-01.json",
+        "selection_owner": "design_agent_user_delegated",
+        "direct_replacement_qualified": false,
+        "preferred_candidate": null,
+        "official_vendor_review": {
+          "date": "2026-12-01",
+          "url": "https://www.adafruit.com/product/3898",
+          "stock": "In stock",
+          "unit_price_usd": 6.95,
+          "domestic_stock_confirmed": false,
+          "shipping_to_China_confirmed": false,
+          "evidence": "product/original-battery-restoration-sourcing-2026-12-01.json",
+          "shipping_policy": "https://www.adafruit.com/shipping",
+          "destination_list": "https://www.adafruit.com/shipping_locations",
+          "mail_forwarders_allowed": false,
+          "mainland_listed_in_published_destinations": false
+        },
+        "channels": [
+          {
+            "channel": "PKCELL深圳原厂",
+            "priority": 1,
+            "url": "https://www.batterypkcell.com/contact-us/",
+            "phone": "+8613902465537",
+            "evidence_type": "official_contact_page_read_200",
+            "status": "sample_inquiry_only_exact_original_configuration_and_delivery_unconfirmed",
+            "domestic_stock_confirmed": false,
+            "mainland_delivery_confirmed": false,
+            "unit_sample_moq_confirmed": false,
+            "price": null,
+            "note": "原厂支持询价及样品；样品是否可提供取决于型号、库存及要求。未联系原厂，无1–2件报价或原2016版库存证明。不能以询样入口当零售现货。"
+          },
+          {
+            "channel": "PKCELL制造商Made-in-China店",
+            "url": "https://pkcellpower.en.made-in-china.com/product/vzwUodTyLEhc/China-Pkcell-Lithium-Battery-Lipo-801735-400mAh-3-7V-Li-Polymer-Battery-Packwith-PCM.html",
+            "evidence_type": "manufacturer_store_read_200",
+            "status": "bulk_customizable_listing_not_exact_original_pack",
+            "listed_price_usd": 1.0,
+            "listed_moq": 1000,
+            "single_unit_price_confirmed": false,
+            "domestic_stock_confirmed": false,
+            "note": "页面标题801735，但属性出现103450/401230，尺寸可定制、PCM可有可无、线端可定制；仅为原厂销售线索，不可直接作为3898同配置证明。样品价格、数量和大陆交付须单独询问。"
+          },
+          {
+            "channel": "Adafruit官网",
+            "url": "https://www.adafruit.com/product/3898",
+            "evidence_type": "official_product_read_200",
+            "status": "us_vendor_stock_mainland_shipping_unconfirmed",
+            "observed_stock": "In stock",
+            "observed_unit_price_usd": 6.95,
+            "domestic_stock_confirmed": false,
+            "mainland_delivery_confirmed": false,
+            "shipping_policy": "https://www.adafruit.com/shipping",
+            "destination_list": "https://www.adafruit.com/shipping_locations",
+            "note": "从美国纽约发货；公开目的地列表未列中国大陆，香港/台湾条目不是大陆交付证明。政策不向转运仓/酒店发货；不推荐普通转运路线。电池运输选项按目的地和内容限制，未进入结账或下单。"
+          },
+          {
+            "channel": "DigiKey",
+            "supplier_part_number": "1528-2731-ND",
+            "url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/3898/9685336",
+            "china_url": "https://www.digikey.cn/zh/products/detail/adafruit-industries-llc/3898/9685336",
+            "evidence_type": "primary_supplier_search_snapshot_direct_fetch_403",
+            "status": "overseas_catalog_ground_only_mainland_delivery_unconfirmed",
+            "search_snapshot_stock": 2268,
+            "search_snapshot_age": "search engine reports crawled approximately 2 months ago; not live stock",
+            "search_snapshot_unit_price_usd": 6.95,
+            "catalog_max_mm_thickness_width_length": [
+              8.2,
+              17.5,
+              37.0
+            ],
+            "ground_shipping_only": true,
+            "domestic_stock_confirmed": false,
+            "mainland_delivery_confirmed": false,
+            "direct_fetch_status": 403,
+            "note": "中国站存在目录URL不证明电池可跨境交付；海外地面运输限制及最大尺寸都未闭合，不作为可下单国内现货。"
+          },
+          {
+            "channel": "Mouser",
+            "supplier_part_number": "485-3898",
+            "url": "https://www.mouser.com/en/ProductDetail/485-3898",
+            "china_url": "https://www.mouser.cn/ProductDetail/Adafruit/3898",
+            "evidence_type": "primary_supplier_search_snapshot_china_direct_fetch_403",
+            "status": "catalog_only_mainland_supply_unconfirmed",
+            "direct_fetch_status": 403,
+            "domestic_stock_confirmed": false,
+            "mainland_delivery_confirmed": false,
+            "note": "全球目录可查；香港站摘要显示所在地区不出售（仅香港上下文）。中国站读取403，无大陆库存/可交货确认。"
+          }
+        ],
+        "delivery_review": "product/adafruit3898-delivery-review-2026-12-01.json",
+        "release_checks": [
+          "原厂确认与Adafruit3898原受保护400mAh成品包相同配置/可追溯批次，非普通裸芯或AC303128新变种",
+          "完整成品含PCM、封边、胶带及侧贴引线的最大厚宽长，有量具照片/批次最大值；保守筛选≤7.8×17×36mm，禁止挤压软包",
+          "预装原PHR-2P和25±5mm引线；提供插头锁扣观察方向、每穴正负极标注与电压实测，复核现有J2，不以颜色/反向二字猜测",
+          "保留原600mA连续放电及400mA最大充电额定；确认保护阈值/延时和启动峰值能力，不把保护触发电流当连续能力",
+          "书面确认1–2件样品报价、起订量、实际库存或生产交期、中国大陆电池运输承运方式及运费；不把海外库存当国内可交付",
+          "样品无应力试装PH/TH1和完整拆装路径通过；启动电流/最低电池电压和闭壳温升通过原台架验收后才作整机性能结论"
+        ],
+        "newer_AC303128_approved": false
+      },
+      "procurement_action": "暂停下单：原3898/PKCELL801735包1件不换大包。优先PKCELL深圳原厂询1–2件原配置筛选样品；需完整尺寸≤7.8×17×36mm、PH极性/25±5mm线及大陆交付书面确认。原图MAX8.2×17.5×37mm不能视为已适配；Adafruit有货US$6.95为美国库存。C515增补件不买，J2/TH1保留。",
+      "replacement_request": {
+        "value": "本轮恢复原电池型号，不采用C5154897扩容替代",
+        "source": "user"
+      },
+      "replacement_screening": {
+        "review": "product/battery-domestic-adaptation-review-2026-12-01.json",
+        "status": "C5154897_expansion_and_purchase_withdrawn_by_user",
+        "active_candidate": null,
+        "primary_identity_replaced": false,
+        "current_original_battery": "Adafruit3898 / PKCELL LIPO801735 protected 400mAh",
+        "note": "历史替代筛查保留，不再作为本版采购或打印依据。"
+      },
+      "unit_price_usd": 6.95,
+      "restoration_request": {
+        "value": "恢复原电池版本及扩容前外壳，保留浅褐色、固定尾巴、主板、铜线和接口",
+        "source": "user"
+      },
+      "previous_replacement_screening": {
+        "review": "product/battery-domestic-adaptation-review-2026-12-01.json",
+        "direct_replacement_qualified": false,
+        "candidate_for_feasibility_only": "C5154897 FLY.602540.450 (vendor title / PDF 600mAh)",
+        "primary_identity_replaced": false,
+        "status": "full_enclosure_build_failed_current_CAD_preserved",
+        "pending": [
+          "重新建立左后侧与颈部过渡后完成整壳构建",
+          "插合PH端子、引线及外贴TH1空间",
+          "新盖体和器件维护全路径",
+          "实测启动峰值、3.0V截止裕量及闭壳温升"
+        ]
       }
     },
     {
       "id": "control_board",
       "role": "control_and_power",
-      "name": "定制控制板包络",
-      "description": "定制36×16×1.6mm主控制板；保留SW1和J2机械接口及板边缺口，原J1 USB-C改由独立正交USB小板承载，两线连接RAW_VBUS/GND。",
+      "name": "全速单档定制主控PCBA（非现货模块）",
+      "description": "36×16mm、1.6mm带缺口主控板；全速单档电路移除Q1/R11/R12，固定接口保留，蓝色PWM线绝缘不接。",
       "designators": [],
       "quantity": 1,
       "supplier": "Custom PCB / PCBA",
@@ -195,8 +380,8 @@
         "population": "mounted"
       },
       "required_user_evidence": [],
-      "supply_risk": "尚未设计PCB；保持36×16mm及板边缺口/接口，充电硬件停风；新器件未做布局适配验证。",
-      "selection_reason": "主板承担充电、升压和控制；独立USB板解决冻结模型中USB与主板安装面相差90度的问题。",
+      "supply_risk": "最新主板仅有装配草稿参考；引脚模型与路由结果矛盾尚待正式发布收尾，不能把几何零错误当作已放行制造包。",
+      "selection_reason": "定制PCB适配既有36×16mm空间、单键和电池接口；独立USB小板保留原USB安装面。取消档位切换后重做内部电路，不改变机械接口。",
       "cad_relevance": {
         "envelope_mm": {
           "w": 36,
@@ -239,7 +424,17 @@
       "selection_authority": {
         "value": "继续定制板，由助手安排板形与安装接口",
         "source": "user"
-      }
+      },
+      "domestic_procurement": {
+        "checked_at": "2026-12-01",
+        "status": "custom_manufacture_after_release",
+        "channel": "嘉立创/JLCPCB等国内PCB/PCBA工厂",
+        "product_url": "https://www.jlc.com/",
+        "off_the_shelf": false,
+        "order_now": false,
+        "reason": "需要正式制造包；装配参考STEP不能用于下单生产。"
+      },
+      "procurement_action": "暂不下单：正式发布后订制1块；对应板上器件交由同一PCBA订单备料，避免重复采购"
     },
     {
       "id": "usb_c_receptacle",
@@ -259,12 +454,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C165948",
       "package": "SMD, 16P horizontal USB-C",
-      "stock": "in-stock (244677 observed 2026-09-13)",
+      "stock": 70934,
       "unit_price_cny": 1.051,
       "source": "research",
       "product_url": "https://item.szlcsc.com/177331.html",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20220525/466408E853115E789EDB0DDC29077C05.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230219/3E861F43795E38979FD2C74B28EE327C.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20260525_Korean-Hroparts-Elec-TYPE-C-31-M-12_C165948_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -292,11 +487,88 @@
       "board_design_id": "pup_usb",
       "board_assignments": {
         "J1": "pup_usb"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:17:23.989Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 70934
+        },
+        "product_url": "https://item.szlcsc.com/177331.html",
+        "minimum_order_quantity": 5,
+        "price_breaks": [
+          {
+            "quantity": 5,
+            "unitPrice": 1.1424,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.9017,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.7842,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.6361,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.6073,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.5901,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5,
+            "unitPrice": 0.1888,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.149,
+            "currency": "USD"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.1296,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.1051,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.1004,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0975,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "user_switch",
-      "role": "speed_power_input",
+      "role": "power_input",
       "name": "Panasonic EVQP7A01P低矮侧向轻触开关",
       "description": "背部单键的真侧按SMD开关；SPST，厂家外形3.5×3.55×1.35 mm，2.2 N，0.2 mm行程。开关保持安装在控制板+X面和X=2.65，外部按钮改为X=0中央布置，由矩形防转滑块与+X T形横臂在0.15 mm预行程后驱动。",
       "designators": [
@@ -312,12 +584,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C79167",
       "package": "SMD,3.6x3.5mm side-actuated",
-      "stock": "in-stock (9438 observed 2026-09-16)",
+      "stock": "out_of_stock",
       "unit_price_cny": 1.2,
       "source": "research",
       "product_url": "https://item.szlcsc.com/80304.html",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20160718/1468827518725.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221231/39047D216C91325E43B2E266B0BD6EEE.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20221231_PANASONIC-EVQP7A01P_C79167_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -367,7 +639,92 @@
       "part_identity": "b1ea5994de5d67c6",
       "board_assignments": {
         "SW1": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:16:57.623Z",
+        "channel": "立创商城",
+        "status": "catalog_out_of_stock",
+        "stock": {
+          "status": "out-of-stock"
+        },
+        "product_url": "https://item.szlcsc.com/80304.html",
+        "minimum_order_quantity": 5,
+        "price_breaks": [
+          {
+            "quantity": 5,
+            "unitPrice": 1.1031,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.8826,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.7881,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.6702,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2500,
+            "unitPrice": 0.4952,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.4637,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5,
+            "unitPrice": 0.1823,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.1458,
+            "currency": "USD"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.1302,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.1108,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2500,
+            "unitPrice": 0.0818,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0766,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。",
+        "other_channel": {
+          "id": "user_switch",
+          "mpn": "EVQP7A01P",
+          "channel": "ICGOO",
+          "status": "inquiry_required",
+          "url": "https://www.icgoo.net/product/EVQ-P7A01P.html",
+          "evidence_type": "supplier_search_snippet",
+          "note": "页面列同物料的带连字符写法及EVQP7A01P别名，数量/价格隐藏，未确认现货。"
+        }
+      },
+      "procurement_action": "立创缺货；ICGOO同型号可询价但现货未确认。RS165-1037直读是TE FSMRACD，已排除"
     },
     {
       "id": "battery_connector",
@@ -387,12 +744,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C295747",
       "package": "SMD,P=2mm,horizontal",
-      "stock": "in-stock (24091 observed 2026-09-13)",
+      "stock": 2010,
       "unit_price_cny": 1.475,
       "source": "research",
       "product_url": "https://item.szlcsc.com/280164.html",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20210203/C295747_344B2E64535E381E727D98C302AB61C7.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230107/8A0885812D76BCEAB8497C162911C91F.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230108_JST-S2B-PH-SM4-TB-LF-SN_C295747_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -415,7 +772,84 @@
       "part_identity": "65f092283354a0f3",
       "board_assignments": {
         "J2": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:17:28.804Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 2010
+        },
+        "product_url": "https://item.szlcsc.com/280164.html",
+        "minimum_order_quantity": 5,
+        "price_breaks": [
+          {
+            "quantity": 5,
+            "unitPrice": 1.2431,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.9906,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.8674,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.7575,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.7273,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.7091,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5,
+            "unitPrice": 0.2055,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.1637,
+            "currency": "USD"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.1434,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.1252,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.1202,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.1172,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "grip_pads",
@@ -451,12 +885,14 @@
         "maximum_intrusion_mm": 12,
         "prior_build494_validation": "superseded"
       },
-      "part_identity": "d2ae4150d0ea44ad"
+      "part_identity": "d2ae4150d0ea44ad",
+      "procurement_action": "本候选未建模，不打印、不购买旧三件夹杯垫；原夹持适配需求仍保留待后续解决",
+      "procurement_scope": "deferred_unmodeled_design"
     },
     {
       "id": "button_cap",
       "role": "user_control",
-      "name": "背部按键帽",
+      "name": "背部按键帽/防转滑块一体件",
       "description": "Ø8 mm外露中央按键帽，中心X=0、Z=-4.5 mm；壳体机械净空0.4 mm，与3.6×3.0 mm矩形防转滑块一体。",
       "designators": [],
       "quantity": 1,
@@ -472,7 +908,7 @@
       },
       "required_user_evidence": [],
       "supply_risk": "无",
-      "selection_reason": "单键支持长按电源和短按三档，保持造型简洁",
+      "selection_reason": "保留既有单键外观和按钮机构；仅用于开关全速单档，不再承担三档切换。",
       "cad_relevance": {
         "cap_diameter_mm": 8,
         "clearance_mm": 0.4,
@@ -489,7 +925,16 @@
         "t_drive_to_switch_x_mm": 2.65,
         "cad_build": 453
       },
-      "part_identity": "01f736a7b16134aa"
+      "part_identity": "01f736a7b16134aa",
+      "procurement_scope": "printed_parts",
+      "procurement_action": "按打印清单制作1件，不购买独立成品按钮帽",
+      "print_binding": {
+        "design_id": "pup_cup_recovery",
+        "object_id": "back_button",
+        "material": "PETG",
+        "revision": "086a7017d61e6310256d24370906b95961b3d74654dd8925115a75cbc0f46a5e",
+        "color_note": "浅奶桃肤色，显示参考#F6E3D5，实体按耗材色卡"
+      }
     },
     {
       "id": "charger",
@@ -509,12 +954,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C54313",
       "package": "QFN-16-EP(3x3)",
-      "stock": "in-stock (106 observed 2026-09-22)",
+      "stock": 538,
       "unit_price_cny": 13.06,
       "source": "research",
       "product_url": "https://item.szlcsc.com/55331.html",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/bq24074.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221230/1928ADBB5C08FB4143F0C4E318441FC6.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Texas-Instruments-BQ24074RGTR_C54313_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -523,7 +968,7 @@
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
       "selection_reason": "单节4.2V线性充电，带电源路径。OUT 4.3–4.5V；USB100模式；TS不能仅靠串并联电阻缩窄为10–40°C。",
-      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "supply_risk": "本轮已复核引脚与封装映射；布局连接和最终CPL未通过；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
       "part_identity": "e1924376cb7a7777",
       "evidence": {
         "datasheet_path": "product/references/electrical-selection/c54313-datasheet.pdf",
@@ -539,7 +984,79 @@
       },
       "board_assignments": {
         "U1": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:17:25.907Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 538
+        },
+        "product_url": "https://item.szlcsc.com/55331.html",
+        "minimum_order_quantity": 1,
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 13.86,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 12.08,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 10.96,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 9.82,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 8.45,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 2.2942,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 1.9995,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 1.8142,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 1.6255,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 1.3987,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 1.3623,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "fan_boost",
@@ -559,12 +1076,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C919459",
       "package": "SOT-563",
-      "stock": "in-stock (4262 observed 2026-09-22)",
+      "stock": 1419,
       "unit_price_cny": 1.635,
       "source": "research",
       "product_url": "https://item.szlcsc.com/997354.html",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps61023.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230104/28C1095BB10153C1D0088D80FCEA9596.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230130_Texas-Instruments-TPS61023DRLR_C919459_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -573,7 +1090,7 @@
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
       "selection_reason": "真负载断开同步升压；L1=XEL4030-102MEC，输入U11 TPS2553-1+56k；有效容量和实际启动仍待验证。",
-      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "supply_risk": "本轮已复核引脚与封装映射；布局连接和最终CPL未通过；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
       "part_identity": "955a597f727e6ba7",
       "evidence": {
         "datasheet_path": "product/references/electrical-selection/c919459-datasheet.pdf",
@@ -582,13 +1099,90 @@
       },
       "board_assignments": {
         "U2": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:17:31.792Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 1419
+        },
+        "product_url": "https://item.szlcsc.com/997354.html",
+        "minimum_order_quantity": 5,
+        "price_breaks": [
+          {
+            "quantity": 5,
+            "unitPrice": 1.4243,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 1.1128,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.9608,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.8251,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2500,
+            "unitPrice": 0.7126,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 4000,
+            "unitPrice": 0.6902,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5,
+            "unitPrice": 0.2356,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.1841,
+            "currency": "USD"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.159,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.1365,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2500,
+            "unitPrice": 0.1179,
+            "currency": "USD"
+          },
+          {
+            "quantity": 4000,
+            "unitPrice": 0.1142,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "mcu",
-      "role": "按键/PWM/FG/电压监控",
+      "role": "长按电源、FG、电压和状态监控",
       "name": "STM32C011F4U6TR",
-      "description": "16KB Flash、6KB RAM、48MHz、2–3.6V；不能沿用供应商标题32KB。",
+      "description": "保留STM32C011F4U6TR；取消PA6外部PWM输出，PA6未连接并设为模拟无上下拉。按键、FG输入、电压采样、运行请求及SWD接口不变。",
       "designators": [
         "U3"
       ],
@@ -602,12 +1196,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C5456188",
       "package": "UFQFPN-20(3x3)",
-      "stock": "in-stock1315 observed2026-09-23",
+      "stock": "out_of_stock",
       "unit_price_cny": 12.01,
       "source": "research",
       "product_url": "https://item.szlcsc.com/6367603.html",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20230425/FFA12A3982E0FD50DEDA77F51E7E542E.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230928/28DF7B4023CC11AB2BB051983CB85A0F.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230928_STMicroelectronics-STM32C011F4U6TR_C5456188_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -615,8 +1209,8 @@
       },
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
-      "selection_reason": "Density adjustment requested2026-09-23: same STM32C011F4 core16KB/6KB and GPIO functions; UFQFPN20 3x3 package instead of TSSOP20. DS13866rev3 p28,p88-89 visually reviewed. Renumber pins by signal, do not copyTSSOPnumbers. Extended exactsameMCUfunction; no Basic exact variant.",
-      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "selection_reason": "保留既有3×3mm UFQFPN20精确型号和已核对管脚；长按单键、FG丢失停机、电池采样及故障后新按键重启仍需控制。取消调速无需新换IC，避免引入按键控制/转速看门狗替代链。",
+      "supply_risk": "本轮已复核引脚与封装映射；布局连接和最终CPL未通过；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
       "part_identity": "c475fef690738f86",
       "evidence": {
         "datasheet": "references/suppliers/c5456188/c5456188-datasheet.pdf",
@@ -631,7 +1225,96 @@
         "U3": "pup_control"
       },
       "footprint": "jlcpcb:C5456188",
-      "source_url": "https://item.szlcsc.com/6367603.html"
+      "source_url": "https://item.szlcsc.com/6367603.html",
+      "single_speed_review": {
+        "status": "architecture_resolved_exact_quantity_updated",
+        "removed_refs": [],
+        "decision": "MCU retained; external PWM stage removed; no supplier substitution"
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:16:55.011Z",
+        "channel": "立创商城",
+        "status": "catalog_out_of_stock",
+        "stock": {
+          "status": "out-of-stock"
+        },
+        "product_url": "https://item.szlcsc.com/6367603.html",
+        "minimum_order_quantity": 1,
+        "price_breaks": [
+          {
+            "quantity": 10,
+            "unitPrice": 11.7391,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 10.5395,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 9.2297,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 8.3277,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 7.888,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 1.9497,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 1.6331,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 1.4335,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 1.2305,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 1.1396,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 1.099,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。",
+        "other_channel": {
+          "id": "mcu",
+          "mpn": "STM32C011F4U6TR",
+          "channel": "深圳市达森电子",
+          "status": "seller_page_reports_stock",
+          "reported_stock": 9906,
+          "minimum_order_quantity": 10,
+          "unit_price_cny_at_10": 10.9399,
+          "dispatch_claim": "48小时，深圳或香港仓库",
+          "url": "https://www.dasenic.cn/product/stmicroelectronics-stm32c011f4u6tr-8102181",
+          "evidence_type": "direct_read_200",
+          "note": "同一MPN，未替换C5456188主料绑定；渠道溯源/下单可交货未确认，不写成立创现货或已采购。"
+        }
+      },
+      "procurement_action": "立创缺货；达森国内页面报同型号9906颗、10颗起订、10+约10.94元/颗；先核实交期/溯源，不替换主料绑定"
     },
     {
       "id": "logic_ldo",
@@ -652,12 +1335,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C5220176",
       "package": "SOT-23-5",
-      "stock": "in-stock (1044 observed 2026-09-22)",
+      "stock": 513,
       "unit_price_cny": 5.27,
       "source": "research",
       "product_url": "https://item.szlcsc.com/5916023.html",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps7a02.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230103/A80BC963191EB778965B2F59498C9F11.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230228_Texas-Instruments-TPS7A0228PDBVR_C5220176_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -666,7 +1349,7 @@
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
       "selection_reason": "2.8V固定输出，200mA级低静态电流LDO。保持常开逻辑供电，不能由风机5V支路供电。",
-      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "supply_risk": "本轮已复核引脚与封装映射；布局连接和最终CPL未通过；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
       "part_identity": "2d8f239138e5cf5f",
       "evidence": {
         "datasheet_path": "product/references/electrical-selection/c5220176-datasheet.pdf",
@@ -676,7 +1359,79 @@
       "board_assignments": {
         "U4": "pup_control",
         "U12": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:17:34.749Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 513
+        },
+        "product_url": "https://item.szlcsc.com/5916023.html",
+        "minimum_order_quantity": 1,
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 4.56,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 3.64,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 3.19,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 2.73,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 2.46,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.7536,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.6016,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.5272,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.4512,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.4066,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.3834,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "battery_supervisor",
@@ -696,12 +1451,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C485802",
       "package": "SOT-23-3",
-      "stock": "in-stock (3475 observed 2026-09-22)",
+      "stock": 1024,
       "unit_price_cny": 2.67,
       "source": "research",
       "product_url": "https://item.szlcsc.com/494296.html",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps3839.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230107/2F63687869328DD32D82E494A1237BBF.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230119_Texas-Instruments-TPS3839G33DBZR_C485802_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -710,7 +1465,7 @@
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
       "selection_reason": "G33阈值3.08V，推挽低有效复位；检测受保护电池端，不检测USB供电SYS；不得与其他推挽输出线与。",
-      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "supply_risk": "本轮已复核引脚与封装映射；布局连接和最终CPL未通过；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
       "part_identity": "b71dbd506b033b22",
       "evidence": {
         "datasheet_path": "product/references/electrical-selection/c485802-datasheet.pdf",
@@ -720,7 +1475,84 @@
       "power_domain": "BAT_MON switched by U8; not active when off",
       "board_assignments": {
         "U5": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:17:37.714Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 1024
+        },
+        "product_url": "https://item.szlcsc.com/494296.html",
+        "minimum_order_quantity": 1,
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 3.64,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 2.92,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 2.61,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 2.22,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 2.05,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 1.95,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.6025,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.4834,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.4321,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.3675,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.3394,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.3228,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "safety_and",
@@ -741,12 +1573,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C529281",
       "package": "SC-70-6",
-      "stock": "in-stock (5051 observed 2026-09-22)",
+      "stock": 1896,
       "unit_price_cny": 0.792,
       "source": "research",
       "product_url": "https://item.szlcsc.com/549714.html",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/sn74lvc1g11.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230104/68820AD0E2282C91B1A0F3ED984B59B4.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230104_Texas-Instruments-SN74LVC1G11DCKR_C529281_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -755,7 +1587,7 @@
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
       "selection_reason": "2.8V供电三输入与门；输入为UV_OK、USB_ABSENT和MCU_RUN_ALLOW；静态最大电流影响20uA关机目标。",
-      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "supply_risk": "本轮已复核引脚与封装映射；布局连接和最终CPL未通过；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
       "part_identity": "2299c4f61453967a",
       "evidence": {
         "datasheet_path": "product/references/electrical-selection/c529281-datasheet.pdf",
@@ -766,7 +1598,84 @@
       "board_assignments": {
         "U6": "pup_control",
         "U16": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:17:40.670Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 1896
+        },
+        "product_url": "https://item.szlcsc.com/549714.html",
+        "minimum_order_quantity": 5,
+        "price_breaks": [
+          {
+            "quantity": 5,
+            "unitPrice": 1.1666,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.9332,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.8165,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.7289,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.5846,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 6000,
+            "unitPrice": 0.5496,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5,
+            "unitPrice": 0.193,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.1544,
+            "currency": "USD"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.1351,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.1206,
+            "currency": "USD"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0968,
+            "currency": "USD"
+          },
+          {
+            "quantity": 6000,
+            "unitPrice": 0.091,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "run_latch",
@@ -786,12 +1695,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C840104",
       "package": "TI DCT SM8, 8 pins (supplier label MSOP-8; do not use generic MSOP footprint)",
-      "stock": "in-stock (259 observed 2026-09-22)",
+      "stock": "out_of_stock",
       "unit_price_cny": 5.11,
       "source": "research",
       "product_url": "https://item.szlcsc.com/896080.html",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/sn74lvc1g74.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230104/961A818532F15E18A7E0F37D4463B091.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230222_Texas-Instruments-SN74LVC1G74DCTR_C840104_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -800,7 +1709,7 @@
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
       "selection_reason": "D触发器带异步清零；许可撤销清零，恢复许可本身不得重新置位。",
-      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "supply_risk": "本轮已复核引脚与封装映射；布局连接和最终CPL未通过；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
       "part_identity": "44e9efe41ecfe9cc",
       "evidence": {
         "datasheet_path": "product/references/electrical-selection/c840104-datasheet.pdf",
@@ -810,7 +1719,68 @@
       "power_domain": "RUN_2V8 switched by U9; NOT always-on",
       "board_assignments": {
         "U7": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:17:43.677Z",
+        "channel": "立创商城",
+        "status": "catalog_out_of_stock",
+        "stock": {
+          "status": "out-of-stock"
+        },
+        "product_url": "https://item.szlcsc.com/896080.html",
+        "minimum_order_quantity": 1,
+        "price_breaks": [
+          {
+            "quantity": 3000,
+            "unitPrice": 2.1024,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.8392,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.6717,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.5896,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.5058,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.4566,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.4319,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。",
+        "other_channel": {
+          "id": "run_latch",
+          "mpn": "SN74LVC1G74DCTR",
+          "channel": "贸泽中国",
+          "status": "china_catalog_stock_unconfirmed",
+          "supplier_part_number": "595-SN74LVC1G74DCTR",
+          "url": "https://www.mouser.cn/zh/ProductDetail/Texas-Instruments/SN74LVC1G74DCTR?qs=DS7Z8uEdLNwRYlUtd5z9Zw%3D%3D",
+          "evidence_type": "direct_read_200",
+          "note": "中国站型号/料号核对一致，直读无实时库存。全球/其他地区搜索快照相互矛盾，不采纳为中国可立即发货证据。"
+        }
+      },
+      "procurement_action": "立创缺货；贸泽中国同型号目录已核对，实时可交货库存待询，勿依据不同地区库存快照直接下单"
     },
     {
       "id": "cc_esd",
@@ -830,12 +1800,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C1855726",
       "package": "SC-70-3",
-      "stock": "in-stock (42 observed 2026-09-22)",
+      "stock": "out_of_stock",
       "unit_price_cny": 1.288,
       "source": "research",
       "product_url": "https://item.szlcsc.com/1946539.html",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tpd2e2u06.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230105/3E9DC2B0AF8BA84059B8707094B75171.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230228_Texas-Instruments-TPD2E2U06DCKR_C1855726_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -844,7 +1814,7 @@
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
       "selection_reason": "双通道5.5V静电保护，分别连接CC1/CC2；不能承担持续过压切断。",
-      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "supply_risk": "本轮已复核引脚与封装映射；布局连接和最终CPL未通过；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
       "part_identity": "070357bd4ce79985",
       "evidence": {
         "datasheet_path": "product/references/electrical-selection/c1855726-datasheet.pdf",
@@ -854,7 +1824,74 @@
       "board_design_id": "pup_usb",
       "board_assignments": {
         "D1": "pup_usb"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:17:46.595Z",
+        "channel": "立创商城",
+        "status": "catalog_out_of_stock",
+        "stock": {
+          "status": "out-of-stock"
+        },
+        "product_url": "https://item.szlcsc.com/1946539.html",
+        "minimum_order_quantity": 1,
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 0.7642,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.7507,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.7416,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.7326,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.1262,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.124,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.1225,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.121,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。",
+        "other_channel": {
+          "id": "cc_esd",
+          "mpn": "TPD2E2U06DCKR",
+          "channel": "贸泽中国",
+          "status": "china_search_snapshot_stock_unconfirmed",
+          "supplier_part_number": "595-TPD2E2U06DCKR",
+          "url": "https://www.mouser.cn/zh/ProductDetail/Texas-Instruments/TPD2E2U06DCKR?qs=xZ%2FP%252Ba9zWqa9UMTS1HgCWA%3D%3D",
+          "search_snapshot_stock": 3216,
+          "evidence_type": "supplier_search_snippet_direct_fetch_timeout",
+          "note": "只作为同型号中国进口渠道线索；不是中国境内库存，也不是实时确认。不能换为带-TP后缀的其他厂家近似料。"
+        }
+      },
+      "procurement_action": "立创缺货；贸泽中国搜索快照显示同型号库存，直读超时，订单前确认；不以其他厂-TP后缀替换"
     },
     {
       "id": "vbus_esd",
@@ -874,12 +1911,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C48260",
       "package": "X1-SON-2(0.6x1)",
-      "stock": "in-stock (99289 observed 2026-09-22)",
+      "stock": 14735,
       "unit_price_cny": 0.256,
       "source": "research",
       "product_url": "https://item.szlcsc.com/49267.html",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tpd1e10b06.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221230/B0C64C42416EDD4FF9440156101C4C3D.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Texas-Instruments-TPD1E10B06DPYR_C48260_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -888,7 +1925,7 @@
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
       "selection_reason": "单通道5.5V静电保护；不能把6V击穿电压当作持续过压稳压或系统级ESD保证。",
-      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "supply_risk": "本轮已复核引脚与封装映射；布局连接和最终CPL未通过；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
       "part_identity": "bdd03c9b91f06365",
       "evidence": {
         "datasheet_path": "product/references/electrical-selection/c48260-datasheet.pdf",
@@ -898,19 +1935,95 @@
       "board_design_id": "pup_usb",
       "board_assignments": {
         "D2": "pup_usb"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:17:49.638Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 14735
+        },
+        "product_url": "https://item.szlcsc.com/49267.html",
+        "minimum_order_quantity": 20,
+        "price_breaks": [
+          {
+            "quantity": 20,
+            "unitPrice": 0.32,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 200,
+            "unitPrice": 0.2463,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 600,
+            "unitPrice": 0.2054,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.1808,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.1596,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 20000,
+            "unitPrice": 0.1481,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 20,
+            "unitPrice": 0.053,
+            "currency": "USD"
+          },
+          {
+            "quantity": 200,
+            "unitPrice": 0.0408,
+            "currency": "USD"
+          },
+          {
+            "quantity": 600,
+            "unitPrice": 0.034,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.03,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0265,
+            "currency": "USD"
+          },
+          {
+            "quantity": 20000,
+            "unitPrice": 0.0246,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "signal_npn",
-      "role": "PWM开集电极及USB检测",
+      "role": "USB检测与充电许可NPN",
       "name": "MMBT3904(RANGE:100-300)",
-      "description": "PWM open collector, raw USB detect, and CE pull-down temperature permit.",
+      "description": "Q2用于原始VBUS存在检测，Q3用于CE下拉；外部风机PWM晶体管Q1已删除。",
       "designators": [
-        "Q1",
         "Q2",
         "Q3"
       ],
-      "quantity": 3,
+      "quantity": 2,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "CJ",
       "part_number": "C20526",
@@ -920,12 +2033,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C20526",
       "package": "SOT-23",
-      "stock": "in-stock (253437 observed 2026-09-22)",
+      "stock": 67807,
       "unit_price_cny": 0.0707,
       "source": "research",
       "product_url": "https://item.szlcsc.com/21237.html",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20220704/70F575FB75061E03F919270A6BB8BA7F.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/8E0D38CB11BA2112DE16C3C997A7A661.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20221229_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--MMBT3904-RANGE-100-300_C20526_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -933,8 +2046,8 @@
       },
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
-      "selection_reason": "CJ确切料号。Q1用于风机PWM开集电极转换，Q2用于原始VBUS存在检测；不是电机功率开关。",
-      "supply_risk": "Basic候选；仍需PCB封装与旋转核验。",
+      "selection_reason": "保留CJ精确料号用于Q2/Q3既有逻辑；不承担电机功率开关，全速蓝线单独绝缘不接。",
+      "supply_risk": "Basic候选；本轮已复核引脚与封装映射；实体装配与最终CPL仍待验证。",
       "part_identity": "d6af9619cfadd7c8",
       "evidence": {
         "datasheet_path": "product/references/electrical-selection/c20526-datasheet.pdf",
@@ -945,7 +2058,91 @@
         "Q1": "pup_control",
         "Q2": "pup_control",
         "Q3": "pup_control"
-      }
+      },
+      "single_speed_review": {
+        "status": "architecture_resolved_exact_quantity_updated",
+        "removed_refs": [
+          "Q1"
+        ],
+        "decision": "MCU retained; external PWM stage removed; no supplier substitution"
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:17:52.654Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 67807
+        },
+        "product_url": "https://item.szlcsc.com/21237.html",
+        "minimum_order_quantity": 50,
+        "price_breaks": [
+          {
+            "quantity": 50,
+            "unitPrice": 0.0629,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.0482,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0417,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 6000,
+            "unitPrice": 0.0368,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 24000,
+            "unitPrice": 0.0349,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 51000,
+            "unitPrice": 0.0336,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.0104,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.008,
+            "currency": "USD"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0069,
+            "currency": "USD"
+          },
+          {
+            "quantity": 6000,
+            "unitPrice": 0.0061,
+            "currency": "USD"
+          },
+          {
+            "quantity": 24000,
+            "unitPrice": 0.0058,
+            "currency": "USD"
+          },
+          {
+            "quantity": 51000,
+            "unitPrice": 0.0056,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "battery_ntc",
@@ -965,12 +2162,12 @@
       "procurement_status": "selected",
       "supplier_part_number": "C141588",
       "package": "Radial P=2.54mm",
-      "stock": "in-stock (1916 observed 2026-09-22)",
+      "stock": 2965,
       "unit_price_cny": 3.82,
       "source": "research",
       "product_url": "https://item.szlcsc.com/152919.html",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20171123/C141588_15114109445491137575.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20251204/E2B194F1667263AC1487D3007ED24062.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20251205_VISHAY-NTCLE100E3103JB0_C141588_front.jpg",
       "assembly": {
         "method": "manual",
         "population": "mounted",
@@ -979,7 +2176,7 @@
       "required_user_evidence": [],
       "selection_status": "selected_for_electrical_draft_not_release",
       "selection_reason": "10kΩ±5%，B25/85=3977K±0.75%。引脚Ø0.6±0.06mm不是本体直径；本体宽最大3.8、H2最大6、厚最大3mm。涂层无额定绝缘，不能直接接触电池导电部位，不灌封。",
-      "supply_risk": "未验证PCB封装、布局和CPL；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
+      "supply_risk": "本轮已复核引脚与封装映射；布局连接和最终CPL未通过；Extended采用功能/封装匹配候选，未声称已穷尽Basic替代。",
       "part_identity": "ed2ed8ba8c150dd2",
       "evidence": {
         "datasheet_path": "product/references/electrical-selection/c141588-datasheet.pdf",
@@ -997,7 +2194,84 @@
       },
       "board_assignments": {
         "TH1": "pup_control"
-      }
+      },
+      "procurement_scope": "external_wired_component",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:17:55.716Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 2965
+        },
+        "product_url": "https://item.szlcsc.com/152919.html",
+        "minimum_order_quantity": 1,
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 3.66,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 2.91,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 2.58,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 2.18,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 1.84,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 1.73,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.6046,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.4807,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.4262,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.3601,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.304,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.2858,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "电池外贴NTC，整机1件；由装配方供料时勿重复自购"
     },
     {
       "id": "switched_logic_power",
@@ -1017,11 +2291,11 @@
       "package": "SC-70-6",
       "jlc_smt_library": "extended",
       "procurement_status": "selected",
-      "stock": "in-stock (78216 observed 2026-09-22)",
+      "stock": 10290,
       "unit_price_cny": 0.769,
       "source": "research",
       "product_url": "https://item.szlcsc.com/2241843.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230105/F9154ADAD0D6D0DD95A694C497321935.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230228_Texas-Instruments-TPS22919DCKR_C2149796_front.jpg",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps22919.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1042,7 +2316,84 @@
       "board_assignments": {
         "U8": "pup_control",
         "U9": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:17:58.717Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 10290
+        },
+        "product_url": "https://item.szlcsc.com/2241843.html",
+        "minimum_order_quantity": 5,
+        "price_breaks": [
+          {
+            "quantity": 5,
+            "unitPrice": 0.7747,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.6124,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.5312,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.4548,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.4061,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 6000,
+            "unitPrice": 0.3818,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5,
+            "unitPrice": 0.1282,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.1014,
+            "currency": "USD"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.0879,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.0753,
+            "currency": "USD"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0672,
+            "currency": "USD"
+          },
+          {
+            "quantity": 6000,
+            "unitPrice": 0.0632,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "temperature_window",
@@ -1061,11 +2412,11 @@
       "package": "VSSOP-8",
       "jlc_smt_library": "extended",
       "procurement_status": "selected",
-      "stock": "in-stock (350 observed 2026-09-22)",
+      "stock": 392,
       "unit_price_cny": 6.94,
       "source": "research",
       "product_url": "https://item.szlcsc.com/2881340.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/285C6982EB01E3A82791AF29F4088641.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230228_Texas-Instruments-TLV7042DGKR_C2760466_front.jpg",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tlv7042.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1086,7 +2437,74 @@
       "implementation_note": "TEMP_OK drives TS switch only; CE startup sink driven separately by G25 reset.",
       "board_assignments": {
         "U10": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:01.592Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 392
+        },
+        "product_url": "https://item.szlcsc.com/2881340.html",
+        "minimum_order_quantity": 1,
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 10.88,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 9.3,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 8.31,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 7.29,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 1.7976,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 1.5366,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 1.373,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 1.2045,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 1.1285,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 1.0955,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "boost_input_limiter",
@@ -1105,11 +2523,11 @@
       "package": "SOT-23-6",
       "jlc_smt_library": "extended",
       "procurement_status": "selected",
-      "stock": "in-stock (15800 observed 2026-09-22)",
+      "stock": 5484,
       "unit_price_cny": 1.795,
       "source": "research",
       "product_url": "https://item.szlcsc.com/112967.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230101/904273DAA633972296D7F250B49C0834.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230102_Texas-Instruments-TPS2553DBVR-1_C111738_front.jpg",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps2553-1.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1129,7 +2547,84 @@
       "part_identity": "f4b324dc7893e78d",
       "board_assignments": {
         "U11": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:04.598Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 5484
+        },
+        "product_url": "https://item.szlcsc.com/112967.html",
+        "minimum_order_quantity": 1,
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 2.52,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 2.02,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 1.8,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 1.53,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 1.4,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 1.13,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.4154,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.333,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.2967,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.2522,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.2308,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.1863,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "r_8k87",
@@ -1148,11 +2643,11 @@
       "package": "0603",
       "jlc_smt_library": "extended",
       "procurement_status": "selected",
-      "stock": "in-stock (68002 observed 2026-09-22)",
+      "stock": 844,
       "unit_price_cny": 0.0329,
       "source": "research",
       "product_url": "https://item.szlcsc.com/148991.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250904/6493820E1639E9B171F3F46EFC5021FF.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20250904_YAGEO-RC0603FR-078K87L_C137675_front.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1170,7 +2665,74 @@
       "part_identity": "163d00e8cb6c6e15",
       "board_assignments": {
         "R4": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:07.528Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 844
+        },
+        "product_url": "https://item.szlcsc.com/148991.html",
+        "minimum_order_quantity": 100,
+        "price_breaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0174,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0133,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0111,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0099,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0086,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0029,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0022,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0019,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0017,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0015,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "r_68k1",
@@ -1189,11 +2751,11 @@
       "package": "0603",
       "jlc_smt_library": "extended",
       "procurement_status": "selected",
-      "stock": "in-stock (82 observed 2026-09-22)",
+      "stock": 368,
       "unit_price_cny": 0.0252,
       "source": "research",
       "product_url": "https://item.szlcsc.com/196720.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250809/163550C3E306AE9EDB62BB94818205F1.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20250809_YAGEO-RC0603FR-0768K1L_C185315_front.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1211,14 +2773,76 @@
       "part_identity": "1dadba99166cc8de",
       "board_assignments": {
         "R5": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:10.502Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 368
+        },
+        "product_url": "https://item.szlcsc.com/196720.html",
+        "minimum_order_quantity": 100,
+        "price_breaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0113,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0089,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0077,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0071,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0019,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0015,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0013,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0012,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0011,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "r_10k",
       "role": "r_10k",
       "name": "0402WGF1002TCE",
       "designators": [
-        "R11",
+        "R8",
         "R13",
         "R17",
         "R18",
@@ -1243,11 +2867,11 @@
       "package": "0402",
       "jlc_smt_library": "basic",
       "procurement_status": "selected",
-      "stock": "in-stock (24532846 observed 2026-09-23)",
+      "stock": 57672,
       "unit_price_cny": 0.0205,
       "source": "research",
       "product_url": "https://item.szlcsc.com/26487.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221229/F655EE93B7344E02729BBCC311F0C0BD.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20221229_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744_front.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1256,7 +2880,7 @@
       },
       "selection_status": "selected_for_electrical_draft_not_release",
       "required_user_evidence": [],
-      "selection_reason": "User requested density resolution on2026-09-23; same nominal value/tolerance in0402. Exact supplier lookup. Resistors at5.5V dissipate<=3.025mW vs62.5mW rating;16V X7R bypass capacitors used on<=5.5V rails. No topology change; board validation required.",
+      "selection_reason": "User requested density resolution on2026-09-23; same nominal value/tolerance in0402. Exact supplier lookup. Resistors at5.5V dissipate<=3.025mW vs62.5mW rating;16V X7R bypass capacitors used on<=5.5V rails. No topology change; board validation required. 全速单档移除R11，保留其余13颗原用途，并以同位置R8替换100k下拉，共14颗；RUN_Q已知泄漏预算的低电平裕量改善，U2 EN未规定泄漏及部分上电瞬态仍需验证。",
       "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
       "evidence": {
         "supplier_observed_date": "2026-09-23",
@@ -1278,10 +2902,94 @@
         "R27": "pup_control",
         "R28": "pup_control",
         "R31": "pup_control",
-        "R38": "pup_control"
+        "R38": "pup_control",
+        "R8": "pup_control"
       },
       "description": "10kΩ ±1%,62.5mW,50V,±100ppm/°C",
-      "footprint": "jlcpcb:C25744"
+      "footprint": "jlcpcb:C25744",
+      "single_speed_review": {
+        "status": "architecture_resolved_exact_quantity_updated",
+        "removed_refs": [
+          "R11"
+        ],
+        "decision": "MCU retained; external PWM stage removed; no supplier substitution"
+      },
+      "runq_role_review": {
+        "date": "2026-11-26",
+        "source": "research",
+        "supplier_record": "references/suppliers/c25744/part.json",
+        "datasheet_path": "references/suppliers/c25744/c25744-datasheet.pdf",
+        "sha256": "11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef",
+        "pages": [
+          4,
+          5,
+          6
+        ],
+        "ref": "R8",
+        "reason": "Same0402position/pinout and existingBOMpart;10xlower pulldown impedance without topologychange; validate actualpads/copper aftercheck."
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:13.767Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 57672
+        },
+        "product_url": "https://item.szlcsc.com/26487.html",
+        "minimum_order_quantity": 100,
+        "price_breaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0055,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.004,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0033,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0029,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0026,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.001,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0007,
+            "currency": "USD"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0006,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0005,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "r_15k",
@@ -1301,11 +3009,11 @@
       "package": "0603",
       "jlc_smt_library": "extended",
       "procurement_status": "selected",
-      "stock": "in-stock (473035 observed 2026-09-22)",
+      "stock": 3010,
       "unit_price_cny": 0.0266,
       "source": "research",
       "product_url": "https://item.szlcsc.com/115905.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250828/04DD18B1FB86B0825AE39B2EE1E1E1EB.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20250828_YAGEO-RC0603FR-0715KL_C114661_front.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1324,7 +3032,74 @@
       "board_assignments": {
         "R22": "pup_control",
         "R23": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:16.658Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 3010
+        },
+        "product_url": "https://item.szlcsc.com/115905.html",
+        "minimum_order_quantity": 100,
+        "price_breaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0136,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0107,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0091,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0083,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0073,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0023,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0018,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0016,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0014,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0013,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "r_5k1",
@@ -1345,11 +3120,11 @@
       "package": "0603",
       "jlc_smt_library": "basic",
       "procurement_status": "selected",
-      "stock": "in-stock (26700371 observed 2026-09-22)",
+      "stock": 112622,
       "unit_price_cny": 0.0108,
       "source": "research",
       "product_url": "https://item.szlcsc.com/23913.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/9C39306753CE9CDBEABF99F9866081BF.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20221229_UNI-ROYAL-Uniroyal-Elec-0603WAF5101T5E_C23186_front.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1369,7 +3144,74 @@
         "R1": "pup_usb",
         "R2": "pup_usb",
         "R43": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:19.635Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 112622
+        },
+        "product_url": "https://item.szlcsc.com/23913.html",
+        "minimum_order_quantity": 100,
+        "price_breaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0088,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0065,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0053,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0045,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0039,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0015,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0011,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0009,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0008,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0007,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "r_100k",
@@ -1377,10 +3219,8 @@
       "name": "0402WGF1003TCE",
       "designators": [
         "R7",
-        "R8",
         "R9",
         "R10",
-        "R12",
         "R14",
         "R15",
         "R16",
@@ -1393,7 +3233,7 @@
         "R41",
         "R42"
       ],
-      "quantity": 16,
+      "quantity": 14,
       "supplier": "LCSC / 嘉立创",
       "manufacturer": "UNI-ROYAL(厚声)",
       "part_number": "C25741",
@@ -1403,11 +3243,11 @@
       "package": "0402",
       "jlc_smt_library": "basic",
       "procurement_status": "selected",
-      "stock": "in-stock (9271369 observed 2026-09-23)",
+      "stock": 19644,
       "unit_price_cny": 0.0138,
       "source": "research",
       "product_url": "https://item.szlcsc.com/26484.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221229/9E82C4F20C30848FCE01127E4F7910BB.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20221229_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741_front.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1416,7 +3256,7 @@
       },
       "selection_status": "selected_for_electrical_draft_not_release",
       "required_user_evidence": [],
-      "selection_reason": "User requested density resolution on2026-09-23; same nominal value/tolerance in0402. Exact supplier lookup. Resistors at5.5V dissipate<=3.025mW vs62.5mW rating;16V X7R bypass capacitors used on<=5.5V rails. No topology change; board validation required.",
+      "selection_reason": "User requested density resolution on2026-09-23; same nominal value/tolerance in0402. Exact supplier lookup. Resistors at5.5V dissipate<=3.025mW vs62.5mW rating;16V X7R bypass capacitors used on<=5.5V rails. No topology change; board validation required. Q1删除后其基极下拉R12同时移除，保留其余14颗原用途；R8已改用现有10k物料以改善RUN_Q关断裕量。",
       "supply_risk": "Not procurement-ready. No footprint/CPL validation; MLCC DC bias and interface leakage not closed.",
       "evidence": {
         "supplier_observed_date": "2026-09-23",
@@ -1426,7 +3266,6 @@
       "part_identity": "3666297f76994e72",
       "board_assignments": {
         "R7": "pup_control",
-        "R8": "pup_control",
         "R9": "pup_control",
         "R10": "pup_control",
         "R12": "pup_control",
@@ -1443,7 +3282,74 @@
         "R42": "pup_control"
       },
       "description": "100kΩ ±1%,62.5mW,50V,±100ppm/°C",
-      "footprint": "jlcpcb:C25741"
+      "footprint": "jlcpcb:C25741",
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:22.588Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 19644
+        },
+        "product_url": "https://item.szlcsc.com/26484.html",
+        "minimum_order_quantity": 100,
+        "price_breaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0077,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0059,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.005,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0045,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.004,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0013,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.001,
+            "currency": "USD"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0009,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0008,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0007,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "r_1m",
@@ -1479,7 +3385,8 @@
         "source": "electronics.search/detail exact returned identity"
       },
       "part_identity": "0dd03ff28f504f17",
-      "description": "历史1M按钮上拉不装；本版使用100k R16。"
+      "description": "历史1M按钮上拉不装；本版使用100k R16。",
+      "procurement_action": "本版用量为0，不采购"
     },
     {
       "id": "r_732k",
@@ -1498,11 +3405,11 @@
       "package": "0603",
       "jlc_smt_library": "extended",
       "procurement_status": "selected",
-      "stock": "in-stock (7 observed 2026-09-22)",
+      "stock": "out_of_stock",
       "unit_price_cny": 0.0173,
       "source": "research",
       "product_url": "https://item.szlcsc.com/243504.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20251016/2CD4300894779CEE017C624F460378EA.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20251016_YAGEO-RC0603FR-07732KL_C246003_front.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1520,7 +3427,82 @@
       "part_identity": "9190f6e75604e711",
       "board_assignments": {
         "R6": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:25.971Z",
+        "channel": "立创商城",
+        "status": "catalog_out_of_stock",
+        "stock": {
+          "status": "out-of-stock"
+        },
+        "product_url": "https://item.szlcsc.com/243504.html",
+        "minimum_order_quantity": 100,
+        "price_breaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0296,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0261,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0242,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0231,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.022,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0049,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0043,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.004,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0038,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0037,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。",
+        "other_channel": {
+          "id": "r_732k",
+          "mpn": "RC0603FR-07732KL",
+          "channel": "Arrow中文",
+          "status": "catalog_only_stock_unconfirmed",
+          "url": "https://www.arrow.com/zh/products/rc0603fr-07732kl/yageo.html",
+          "evidence_type": "supplier_search_snippet",
+          "note": "同型号目录可查，但没有已核实中国可交货库存。保留C246003，未换阻值或封装。"
+        }
+      },
+      "procurement_action": "立创缺货；Arrow中文有同型号目录但库存未确认，保留732kΩ/0603/1%原料，待询交期或另审替代"
     },
     {
       "id": "r_56k",
@@ -1539,11 +3521,11 @@
       "package": "0603",
       "jlc_smt_library": "basic",
       "procurement_status": "selected",
-      "stock": "in-stock (1033862 observed 2026-09-22)",
+      "stock": 1624,
       "unit_price_cny": 0.0153,
       "source": "research",
       "product_url": "https://item.szlcsc.com/23933.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250807/B7730D8178930AE85F304E11814D43A2.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20250807_UNI-ROYAL-0603WAF5602T5E_C23206_front.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1561,7 +3543,74 @@
       "part_identity": "958d2c18f9287e89",
       "board_assignments": {
         "R32": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:28.965Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 1624
+        },
+        "product_url": "https://item.szlcsc.com/23933.html",
+        "minimum_order_quantity": 100,
+        "price_breaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0093,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0072,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0061,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0048,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0041,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0016,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0012,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0011,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0008,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0007,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "c_100nf",
@@ -1597,11 +3646,11 @@
       "package": "0402",
       "jlc_smt_library": "basic",
       "procurement_status": "selected",
-      "stock": "in-stock (25893783 observed 2026-09-23)",
+      "stock": 118404,
       "unit_price_cny": 0.0274,
       "source": "research",
       "product_url": "https://item.szlcsc.com/1877.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230108/B4A1CE86CD148C62E2653F1874E32404.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20221227_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525_front.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20160218/1457707763339.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1639,7 +3688,74 @@
         "C28": "pup_control"
       },
       "description": "100nF ±10%,16V,X7R",
-      "footprint": "jlcpcb:C1525"
+      "footprint": "jlcpcb:C1525",
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:31.909Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 118404
+        },
+        "product_url": "https://item.szlcsc.com/1877.html",
+        "minimum_order_quantity": 100,
+        "price_breaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0125,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0095,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.008,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0072,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0065,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0021,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0016,
+            "currency": "USD"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0014,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0012,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0011,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "c_1uf",
@@ -1665,11 +3781,11 @@
       "package": "0603",
       "jlc_smt_library": "basic",
       "procurement_status": "selected",
-      "stock": "in-stock (7082557 observed 2026-09-22)",
+      "stock": 49273,
       "unit_price_cny": 0.093,
       "source": "research",
       "product_url": "https://item.szlcsc.com/16531.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/5F5303D0D45633FD8A94BF04275D83DA.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20190222_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849_front.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20160218/1457707763339.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1710,7 +3826,84 @@
         "C33": "pup_control",
         "C34": "pup_control",
         "C35": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:35.062Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 49273
+        },
+        "product_url": "https://item.szlcsc.com/16531.html",
+        "minimum_order_quantity": 50,
+        "price_breaks": [
+          {
+            "quantity": 50,
+            "unitPrice": 0.0827,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.0645,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1500,
+            "unitPrice": 0.0564,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 4000,
+            "unitPrice": 0.0503,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 24000,
+            "unitPrice": 0.0479,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 48000,
+            "unitPrice": 0.0462,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.0137,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.0107,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1500,
+            "unitPrice": 0.0094,
+            "currency": "USD"
+          },
+          {
+            "quantity": 4000,
+            "unitPrice": 0.0084,
+            "currency": "USD"
+          },
+          {
+            "quantity": 24000,
+            "unitPrice": 0.008,
+            "currency": "USD"
+          },
+          {
+            "quantity": 48000,
+            "unitPrice": 0.0077,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "c_10uf",
@@ -1735,11 +3928,11 @@
       "package": "0805",
       "jlc_smt_library": "basic",
       "procurement_status": "selected",
-      "stock": "in-stock (5886962 observed 2026-09-22)",
+      "stock": 90051,
       "unit_price_cny": 0.485,
       "source": "research",
       "product_url": "https://item.szlcsc.com/16532.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/D3325A0FDAD994CB215E3779F563E840.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20180914_Samsung-Electro-Mechanics-CL21A106KAYNNNE_C15850_front_10.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20160218/1457707763339.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1779,7 +3972,84 @@
         "C22": "pup_control",
         "C31": "pup_control",
         "C32": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:38.004Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 90051
+        },
+        "product_url": "https://item.szlcsc.com/16532.html",
+        "minimum_order_quantity": 20,
+        "price_breaks": [
+          {
+            "quantity": 20,
+            "unitPrice": 0.1842,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 200,
+            "unitPrice": 0.1373,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 600,
+            "unitPrice": 0.1165,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.1009,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0946,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 20000,
+            "unitPrice": 0.0905,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 20,
+            "unitPrice": 0.0306,
+            "currency": "USD"
+          },
+          {
+            "quantity": 200,
+            "unitPrice": 0.0228,
+            "currency": "USD"
+          },
+          {
+            "quantity": 600,
+            "unitPrice": 0.0193,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.0168,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0157,
+            "currency": "USD"
+          },
+          {
+            "quantity": 20000,
+            "unitPrice": 0.015,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "c_22uf",
@@ -1799,11 +4069,11 @@
       "package": "0805",
       "jlc_smt_library": "basic",
       "procurement_status": "selected",
-      "stock": "in-stock (4449364 observed 2026-09-22)",
+      "stock": 102,
       "unit_price_cny": 1.364,
       "source": "research",
       "product_url": "https://item.szlcsc.com/46786.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221229/B7CAB22E8A49DFDC5AFBD8BCC75A42EF.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783_front.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20160218/1457707763339.pdf",
       "assembly": {
         "method": "jlc_smt",
@@ -1838,7 +4108,84 @@
       "board_assignments": {
         "C23": "pup_control",
         "C24": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:40.987Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 102
+        },
+        "product_url": "https://item.szlcsc.com/46786.html",
+        "minimum_order_quantity": 20,
+        "price_breaks": [
+          {
+            "quantity": 20,
+            "unitPrice": 0.543,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 200,
+            "unitPrice": 0.4335,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 600,
+            "unitPrice": 0.3772,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.3309,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.3147,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 20000,
+            "unitPrice": 0.3037,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 20,
+            "unitPrice": 0.0899,
+            "currency": "USD"
+          },
+          {
+            "quantity": 200,
+            "unitPrice": 0.0718,
+            "currency": "USD"
+          },
+          {
+            "quantity": 600,
+            "unitPrice": 0.0625,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.0548,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0521,
+            "currency": "USD"
+          },
+          {
+            "quantity": 20000,
+            "unitPrice": 0.0503,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "temperature_supervisor",
@@ -1858,12 +4205,12 @@
       "jlc_smt_library": "extended",
       "procurement_status": "selected",
       "package": "SOT-23-3",
-      "stock": "814 observed 2026-09-22",
+      "stock": 848,
       "unit_price_cny": 2.35,
       "source": "default",
       "product_url": "https://item.szlcsc.com/737277.html",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps3839.pdf",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20241218/66498206AD5FA1C25D43470E949468AE.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20241218_Texas-Instruments-TPS3839G25DBZR_C702201_front.jpg",
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -1897,7 +4244,79 @@
       "implementation_note": "Ratiometric TLV7042 window checked down to2.267V; not the TPS3700 absolute-reference candidate. Startup delay remains ordinary qualification,not arbitrary-collapse proof.",
       "board_assignments": {
         "U13": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:43.949Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 848
+        },
+        "product_url": "https://item.szlcsc.com/737277.html",
+        "minimum_order_quantity": 1,
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 3,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 2.43,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 2.15,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 1.9,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 1.83,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.4957,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.4016,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.3553,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.314,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.3024,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.2942,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "usb_current_limiter",
@@ -1918,7 +4337,7 @@
       "jlc_smt_library": "extended",
       "procurement_status": "selected",
       "source": "default",
-      "stock": "advisory; exact identity observed2026-09-23",
+      "stock": 2312,
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -1933,12 +4352,89 @@
         "supplier_observed_date": "2026-09-23"
       },
       "product_url": "https://item.szlcsc.com/3793059.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230319/A32B8360C2C696387D340B0172B87381.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230319_Texas-Instruments-TPS22950YBHR_C3230039_front.jpg",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps22950.pdf",
       "part_identity": "9993f0f8b2dbc14b",
       "board_assignments": {
         "U14": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:46.868Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 2312
+        },
+        "product_url": "https://item.szlcsc.com/3793059.html",
+        "minimum_order_quantity": 1,
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 5.13,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 4.21,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 3.75,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 3.29,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 3.02,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 2.88,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.8455,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.6939,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.6181,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.5423,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.4978,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.4747,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "ts_switch",
@@ -1959,7 +4455,7 @@
       "jlc_smt_library": "extended",
       "procurement_status": "selected",
       "source": "default",
-      "stock": "advisory; exact identity observed2026-09-23",
+      "stock": 25205,
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -1974,12 +4470,89 @@
         "supplier_observed_date": "2026-09-23"
       },
       "product_url": "https://item.szlcsc.com/3071427.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230105/8FF6D69ECDEDBC875A3D5928010C3518.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230125_Texas-Instruments-TMUX1511PWR_C2866750_front.jpg",
       "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tmux1511.pdf",
       "part_identity": "b2207447d305fd96",
       "board_assignments": {
         "U15": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:50.290Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 25205
+        },
+        "product_url": "https://item.szlcsc.com/3071427.html",
+        "minimum_order_quantity": 1,
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 3.23,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 2.82,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 2.52,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 2.28,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 2.2,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 2.15,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.5347,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.4668,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.4172,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.3774,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.3642,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.3559,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "boost_inductor",
@@ -2000,7 +4573,7 @@
       "jlc_smt_library": "extended",
       "procurement_status": "selected",
       "source": "default",
-      "stock": "advisory; exact identity observed2026-09-23",
+      "stock": 2180,
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -2016,11 +4589,88 @@
       },
       "part_identity": "0ec99bfc9f4a341f",
       "product_url": "https://item.szlcsc.com/6327762.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20231220/3806FCC3C492F73582CBCC57BA18626C.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20231220_Coilcraft-XEL4030-102MEC_C5441341_front.jpg",
       "datasheet_url": "https://www.coilcraft.com/getmedia/8245f050-f190-4295-8c41-7c03d662ee3d/xel4030.pdf",
       "board_assignments": {
         "L1": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:53.252Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 2180
+        },
+        "product_url": "https://item.szlcsc.com/6327762.html",
+        "minimum_order_quantity": 1,
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 17.77,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 15.72,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 14.44,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 13.13,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 12.54,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 12.28,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 2.9356,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 2.597,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 2.3855,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 2.1691,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 2.0716,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 2.0287,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "r_8k66",
@@ -2043,7 +4693,7 @@
       "jlc_smt_library": "extended",
       "procurement_status": "selected",
       "source": "default",
-      "stock": "advisory; exact identity observed2026-09-23",
+      "stock": 101,
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -2058,14 +4708,76 @@
         "supplier_observed_date": "2026-09-23"
       },
       "product_url": "https://item.szlcsc.com/153013.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20251009/BE2E1F4F71327D5E85891D013EC3C88D.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20251009_YAGEO-RC0603FR-078K66L_C141682_front.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
       "part_identity": "055027e783c9279e",
       "board_assignments": {
         "R3": "pup_control",
         "R35": "pup_control",
         "R36": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:56.181Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 101
+        },
+        "product_url": "https://item.szlcsc.com/153013.html",
+        "minimum_order_quantity": 100,
+        "price_breaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0127,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0097,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0081,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0073,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0022,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0017,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0014,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0013,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0011,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "r_33k",
@@ -2086,7 +4798,7 @@
       "jlc_smt_library": "extended",
       "procurement_status": "selected",
       "source": "default",
-      "stock": "advisory; exact identity observed2026-09-23",
+      "stock": 13072,
       "assembly": {
         "method": "jlc_smt",
         "population": "mounted",
@@ -2101,17 +4813,84 @@
         "supplier_observed_date": "2026-09-23"
       },
       "product_url": "https://item.szlcsc.com/137639.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230102/9C2288E948BB6AC264C4B3F50A101D0A.jpg",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230102_YAGEO-RC0603FR-0733KL_C126359_front.jpg",
       "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250610/89E4D743C004A82A45145C7A2CC3A578.pdf",
       "part_identity": "bf7c0279dcffc737",
       "board_assignments": {
         "R34": "pup_control"
-      }
+      },
+      "procurement_scope": "pcb_components_single_unit_usage",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01T07:18:59.167Z",
+        "channel": "立创商城",
+        "status": "catalog_in_stock",
+        "stock": {
+          "status": "in-stock",
+          "quantityAvailable": 13072
+        },
+        "product_url": "https://item.szlcsc.com/137639.html",
+        "minimum_order_quantity": 100,
+        "price_breaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0161,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0124,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0104,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0095,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0084,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0027,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0021,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0018,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0016,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0014,
+            "currency": "USD"
+          }
+        ],
+        "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+        "note": "库存为查询时快照；报价、起订量和步进以下单页为准。网页现货不等于JLC贴片已备料；交给PCBA厂采购时勿重复自购。"
+      },
+      "procurement_action": "备料前确认库存；主板正式发布后由PCBA厂采购"
     },
     {
       "id": "usb_daughterboard",
       "role": "usb_carrier",
-      "name": "定制USB-C输入小板",
+      "name": "定制USB-C输入小板PCBA（非现货模块）",
       "description": "承载J1,D1,D2,R1,R2；保持J1外壳位置，板形在PCB阶段按原厂焊盘与内部空间确定；不是采购模块。",
       "designators": [],
       "quantity": 1,
@@ -2129,7 +4908,17 @@
       "supply_risk": "板形/装配/支撑未验证，不是可下单文件。",
       "selection_reason": "用户选择独立小板保留接口，避免强行把卧贴USB焊到正交主板。",
       "board_design_id": "pup_usb",
-      "part_identity": "c5836175dcf0c52d"
+      "part_identity": "c5836175dcf0c52d",
+      "domestic_procurement": {
+        "checked_at": "2026-12-01",
+        "status": "custom_manufacture_after_release",
+        "channel": "嘉立创/JLCPCB等国内PCB/PCBA工厂",
+        "product_url": "https://www.jlc.com/",
+        "off_the_shelf": false,
+        "order_now": false,
+        "reason": "需要正式制造包；装配参考STEP不能用于下单生产。"
+      },
+      "procurement_action": "暂不下单：正式发布后订制1块；对应板上器件交由同一PCBA订单备料，避免重复采购"
     },
     {
       "id": "usb_internal_wire_pair",
@@ -2164,7 +4953,301 @@
         "wire_count": 2,
         "termination": "soldered plated through-hole wire lands,1.0mm finished drill,2.0mm pad,2.54mm pitch; separate strain relief",
         "routing": "keep pair together,not through air inlet or button slider;no external connector/module"
+      },
+      "domestic_procurement": {
+        "checked_at": "2026-12-01",
+        "status": "standard_specification_domestic_listing",
+        "channel": "国内电子线材商/京东",
+        "shopping_words": "UL1007 28AWG 多股镀锡铜 红黑电子线 80℃",
+        "source_url": "https://www.jd.com/jiage/985531ef94ecc9f82b26.html",
+        "note": "每台仅需红黑各30mm的初始余量；建议采购红黑各1m共用，不重复买成品双线；长度/绝缘外径/应力释放待真实走线确认。"
+      },
+      "procurement_action": "从备料导线剪取红黑各约30mm，按实际走线裁短；不增加插接器"
+    },
+    {
+      "id": "print_main_shell",
+      "role": "printed_part",
+      "name": "主壳（含尾巴、固定USB内侧鞍座）",
+      "designators": [],
+      "quantity": 1,
+      "supplier": "自制FDM/国内3D打印服务",
+      "manufacturer": "Custom design",
+      "part_number": "pup_cup_recovery:rigid_shell",
+      "procurement_status": "external_procurement_required",
+      "stock": "make_to_order",
+      "source": "default",
+      "assembly": {
+        "method": "not_smt",
+        "population": "not_mounted"
+      },
+      "procurement_scope": "printed_parts",
+      "procurement_action": "按打印清单制作；有材料或委托代打时不重复购买材料",
+      "print_binding": {
+        "design_id": "pup_cup_recovery",
+        "object_id": "rigid_shell",
+        "material": "PETG",
+        "revision": "086a7017d61e6310256d24370906b95961b3d74654dd8925115a75cbc0f46a5e",
+        "color_note": "浅奶桃肤色，显示参考#F6E3D5，实体按耗材色卡"
       }
+    },
+    {
+      "id": "print_head_rear_cover",
+      "role": "printed_part",
+      "name": "风机后盖",
+      "designators": [],
+      "quantity": 1,
+      "supplier": "自制FDM/国内3D打印服务",
+      "manufacturer": "Custom design",
+      "part_number": "pup_cup_recovery:rear_cover",
+      "procurement_status": "external_procurement_required",
+      "stock": "make_to_order",
+      "source": "default",
+      "assembly": {
+        "method": "not_smt",
+        "population": "not_mounted"
+      },
+      "procurement_scope": "printed_parts",
+      "procurement_action": "按打印清单制作；有材料或委托代打时不重复购买材料",
+      "print_binding": {
+        "design_id": "pup_cup_recovery",
+        "object_id": "rear_cover",
+        "material": "PETG",
+        "revision": "086a7017d61e6310256d24370906b95961b3d74654dd8925115a75cbc0f46a5e",
+        "color_note": "浅奶桃肤色，显示参考#F6E3D5，实体按耗材色卡"
+      }
+    },
+    {
+      "id": "print_lower_back_cover",
+      "role": "printed_part",
+      "name": "U形尾根避让下背盖",
+      "designators": [],
+      "quantity": 1,
+      "supplier": "自制FDM/国内3D打印服务",
+      "manufacturer": "Custom design",
+      "part_number": "pup_cup_recovery:lower_back_cover",
+      "procurement_status": "external_procurement_required",
+      "stock": "make_to_order",
+      "source": "default",
+      "assembly": {
+        "method": "not_smt",
+        "population": "not_mounted"
+      },
+      "procurement_scope": "printed_parts",
+      "procurement_action": "按打印清单制作；有材料或委托代打时不重复购买材料",
+      "print_binding": {
+        "design_id": "pup_cup_recovery",
+        "object_id": "lower_back_cover",
+        "material": "PETG",
+        "revision": "086a7017d61e6310256d24370906b95961b3d74654dd8925115a75cbc0f46a5e",
+        "color_note": "浅奶桃肤色，显示参考#F6E3D5，实体按耗材色卡"
+      }
+    },
+    {
+      "id": "print_fan_carrier",
+      "role": "printed_part",
+      "name": "风机L形刚性托架",
+      "designators": [],
+      "quantity": 1,
+      "supplier": "自制FDM/国内3D打印服务",
+      "manufacturer": "Custom design",
+      "part_number": "pup_cup_recovery:fan_carrier",
+      "procurement_status": "external_procurement_required",
+      "stock": "make_to_order",
+      "source": "default",
+      "assembly": {
+        "method": "not_smt",
+        "population": "not_mounted"
+      },
+      "procurement_scope": "printed_parts",
+      "procurement_action": "按打印清单制作；有材料或委托代打时不重复购买材料",
+      "print_binding": {
+        "design_id": "pup_cup_recovery",
+        "object_id": "fan_carrier",
+        "material": "PETG",
+        "revision": "086a7017d61e6310256d24370906b95961b3d74654dd8925115a75cbc0f46a5e",
+        "color_note": "浅奶桃肤色，显示参考#F6E3D5，实体按耗材色卡"
+      }
+    },
+    {
+      "id": "print_fan_liner",
+      "role": "printed_part",
+      "name": "风机L形柔性衬垫",
+      "designators": [],
+      "quantity": 1,
+      "supplier": "自制FDM/国内3D打印服务",
+      "manufacturer": "Custom design",
+      "part_number": "pup_cup_recovery:fan_isolators",
+      "procurement_status": "external_procurement_required",
+      "stock": "make_to_order",
+      "source": "default",
+      "assembly": {
+        "method": "not_smt",
+        "population": "not_mounted"
+      },
+      "procurement_scope": "printed_parts",
+      "procurement_action": "按打印清单制作；有材料或委托代打时不重复购买材料",
+      "print_binding": {
+        "design_id": "pup_cup_recovery",
+        "object_id": "fan_isolators",
+        "material": "TPU 95A",
+        "revision": "086a7017d61e6310256d24370906b95961b3d74654dd8925115a75cbc0f46a5e"
+      }
+    },
+    {
+      "id": "print_fan_axial_pad",
+      "role": "printed_part",
+      "name": "风机轴向柔性垫",
+      "designators": [],
+      "quantity": 2,
+      "supplier": "自制FDM/国内3D打印服务",
+      "manufacturer": "Custom design",
+      "part_number": "pup_cup_recovery:fan_axial_stops",
+      "procurement_status": "external_procurement_required",
+      "stock": "make_to_order",
+      "source": "default",
+      "assembly": {
+        "method": "not_smt",
+        "population": "not_mounted"
+      },
+      "procurement_scope": "printed_parts",
+      "procurement_action": "按打印清单制作；有材料或委托代打时不重复购买材料",
+      "print_binding": {
+        "design_id": "pup_cup_recovery",
+        "object_id": "fan_axial_stops",
+        "material": "TPU 95A",
+        "revision": "086a7017d61e6310256d24370906b95961b3d74654dd8925115a75cbc0f46a5e"
+      }
+    },
+    {
+      "id": "print_button_guide",
+      "role": "printed_part",
+      "name": "按键导向盒",
+      "designators": [],
+      "quantity": 1,
+      "supplier": "自制FDM/国内3D打印服务",
+      "manufacturer": "Custom design",
+      "part_number": "pup_cup_recovery:button_guide",
+      "procurement_status": "external_procurement_required",
+      "stock": "make_to_order",
+      "source": "default",
+      "assembly": {
+        "method": "not_smt",
+        "population": "not_mounted"
+      },
+      "procurement_scope": "printed_parts",
+      "procurement_action": "按打印清单制作；有材料或委托代打时不重复购买材料",
+      "print_binding": {
+        "design_id": "pup_cup_recovery",
+        "object_id": "button_guide",
+        "material": "PETG",
+        "revision": "086a7017d61e6310256d24370906b95961b3d74654dd8925115a75cbc0f46a5e",
+        "color_note": "浅奶桃肤色，显示参考#F6E3D5，实体按耗材色卡"
+      }
+    },
+    {
+      "id": "print_button_retainer",
+      "role": "printed_part",
+      "name": "按键T形传动夹",
+      "designators": [],
+      "quantity": 1,
+      "supplier": "自制FDM/国内3D打印服务",
+      "manufacturer": "Custom design",
+      "part_number": "pup_cup_recovery:button_retainer",
+      "procurement_status": "external_procurement_required",
+      "stock": "make_to_order",
+      "source": "default",
+      "assembly": {
+        "method": "not_smt",
+        "population": "not_mounted"
+      },
+      "procurement_scope": "printed_parts",
+      "procurement_action": "按打印清单制作；有材料或委托代打时不重复购买材料",
+      "print_binding": {
+        "design_id": "pup_cup_recovery",
+        "object_id": "button_retainer",
+        "material": "PETG",
+        "revision": "086a7017d61e6310256d24370906b95961b3d74654dd8925115a75cbc0f46a5e",
+        "color_note": "浅奶桃肤色，显示参考#F6E3D5，实体按耗材色卡"
+      }
+    },
+    {
+      "id": "print_filament_petg",
+      "role": "shared_print_material",
+      "name": "eSUN PETG 1.75mm 1kg/卷",
+      "quantity": 1,
+      "unit": "卷",
+      "supplier": "eSUN易生国内零售/个人购买渠道",
+      "part_number": "PETG 1.75mm 1kg",
+      "stock": "domestic_order_page_not_reserved",
+      "source": "default",
+      "procurement_status": "external_procurement_required",
+      "product_url": "https://www.esunchina.net/petg-product/",
+      "procurement_scope": "shared_material_not_per_product",
+      "procurement_action": "缺材料才买1卷eSUN PETG 1.75mm/1kg，按色卡选浅奶桃肤色；#F6E3D5只是显示参考，未核实具体浅肤色色号现货。已有同类材料或委托代打则不重复买整卷。",
+      "designators": []
+    },
+    {
+      "id": "print_filament_tpu",
+      "role": "shared_print_material",
+      "name": "eSUN TPU-95A 1.75mm 1kg/卷",
+      "quantity": 1,
+      "unit": "卷",
+      "supplier": "eSUN易生国内零售/个人购买渠道",
+      "part_number": "TPU-95A 1.75mm 1kg",
+      "stock": "domestic_order_page_not_reserved",
+      "source": "default",
+      "procurement_status": "external_procurement_required",
+      "product_url": "https://www.esunchina.net/etpu-95a-product/",
+      "procurement_scope": "optional_shared_material_not_per_product",
+      "procurement_action": "仅3个小软垫；优先用已有TPU或按需代打，自己打印且缺料时才买整卷",
+      "designators": []
+    },
+    {
+      "id": "usb_charge_cable",
+      "role": "external_charging_accessory",
+      "name": "绿联UGREEN US287-60116 USB-A转USB-C黑色1米线",
+      "quantity": 1,
+      "unit": "根",
+      "supplier": "绿联国内零售/京东",
+      "part_number": "US287-60116",
+      "stock": "domestic_listing_not_reserved",
+      "source": "default",
+      "procurement_status": "external_procurement_required",
+      "source_url": "https://www.jd.com/jiage/670b858626bc515c7e5.html?electedExtAttrSet=2345%2C&extAttrValue=expand_name%2C%40120133%3A%3A2345&sort_type=sort_default",
+      "procurement_scope": "optional_external_accessory",
+      "procurement_action": "已有USB-A转C线可复用；用5V USB电源，适配器不随本项目制造",
+      "designators": []
+    },
+    {
+      "id": "wire_stock",
+      "role": "shared_wire_stock",
+      "name": "UL1007 28AWG多股镀锡铜电子线，红黑各1米",
+      "quantity": 1,
+      "unit": "组",
+      "supplier": "国内电子线材商/京东",
+      "part_number": "UL1007 28AWG red+black",
+      "stock": "domestic_listing_not_reserved",
+      "source": "default",
+      "procurement_status": "external_procurement_required",
+      "source_url": "https://www.jd.com/jiage/985531ef94ecc9f82b26.html",
+      "procurement_scope": "shared_consumables",
+      "procurement_action": "仅保留USB跨板短线及外贴TH1引线备料；原电池自带25mm引线和PH插头，不剪线另压接。不购买已撤C515方案专用4×70mm增补线束；实际布线外径/长度仍待试装。",
+      "designators": []
+    },
+    {
+      "id": "insulation_consumables",
+      "role": "shared_insulation",
+      "name": "小口径热缩管及聚酰亚胺绝缘胶带",
+      "quantity": 1,
+      "unit": "小包",
+      "supplier": "国内电子辅料商",
+      "part_number": "heatshrink 1mm/2mm + polyimide tape 5mm",
+      "stock": "exact_listing_not_verified",
+      "source": "default",
+      "procurement_status": "external_procurement_required",
+      "procurement_scope": "shared_consumables",
+      "procurement_action": "保留蓝色PWM线独立绝缘、外贴TH1固定及线接头绝缘所需小包；原电池不拆包、不焊裸电芯，具体布置试装核定。",
+      "designators": []
     }
   ],
   "unresolved_items": [
@@ -2210,7 +5293,7 @@
       "id": "fan_interface_validation",
       "owner": "electrical_design",
       "design_critical": false,
-      "description": "Q1 PWM上升/下降沿<500ns及实际风机启动峰值未验证；电感已选，不再列作缺料。",
+      "description": "全速蓝线独立绝缘不接，外部PWM边沿要求不再适用；仍需最低电池电压下的启动峰值、5V建立、FG启动/堵转及断电停机测试。",
       "status": "acceptance_pending_not_bom_identity_blocker",
       "target_stage": "prototype_acceptance",
       "blocks_pcb_authoring": false
@@ -2224,14 +5307,27 @@
       "evidence": "product/usb-off-current-evidence.json",
       "target_stage": "prototype_acceptance",
       "blocks_pcb_authoring": false
+    },
+    {
+      "id": "original_battery_lot_envelope",
+      "bom_item": "battery",
+      "owner": "hardware_sourcing",
+      "design_critical": true,
+      "target_stage": "procurement_and_mechanical_fit_qualification",
+      "description": "原图最大8.2×17.5×37mm大于冻结参考7.8×17×36mm；需原配置批次最大尺寸/PH极性证据并试装，不换更大包或扩大原壳。",
+      "blocks_battery_order": true,
+      "blocks_pcb_authoring": false,
+      "blocks_whole_product_ready_to_order": true,
+      "evidence": "product/adafruit3898-delivery-review-2026-12-01.json"
     }
   ],
   "supply_risks": [
     "Delta风机官方STEP不含完整导线；CAD须为标签面左上角出线和维修余量建线束走廊。",
     "USB-C与JST PH板端座为JLC Extended器件；若为降低装配费而替换，必须重新核对封装和壳体接口。",
-    "本版USB存在即硬件停风；不启用边充边用。电气选型未改变既有机械验证状态。"
+    "本版USB存在即硬件停风；不启用边充边用。电气选型未改变既有机械验证状态。",
+    "原2016图纸最大8.2×17.5×37mm超过冻结CAD参考7.8×17×36mm，不能保证所有原SKU批次适配。国内原厂仅询样线索；官网有货不证明大陆交付。保持原包600mA连续/400mA最大充电额定，本板约100mA；启动和温升仍须实测。"
   ],
-  "cad_revision_note": "Build453在外观和挂杯姿态不变的前提下，将背部按钮帽、9×9 mm窗口、11.8×11.8 mm沉台和11.4×11.4 mm卡匣全部移到X=0。PCB和EVQP7A01P保持X=2.65；3.6×3.0 mm矩形防转滑块在4.0×3.4 mm导向孔内运动，并通过可拆T形横臂驱动开关。释放和0.35 mm压下状态均无实体干涉；维护顺序为先拆下背盖/按钮总成，再沿局部+Y抽板，0/8/16/24/32 mm均无干涉。器件身份和数量不变。",
+  "cad_revision_note": "已恢复扩容前固定尾巴及原400mAh电池版，当前修订086a7017d61e6310256d24370906b95961b3d74654dd8925115a75cbc0f46a5e；浅肤色。C5154897扩容/增补线束采购已撤销。",
   "user_choices_resolved": true,
   "make_buy_decision": {
     "value": "完整风机与受保护带线电池包保留为采购候选；参考图外观、圆嘴风道、背部格栅和腹前夹片为自定义结构，控制板仍需设计。",
@@ -2252,8 +5348,8 @@
     "unverified": "新造型下的风道、壳体壁厚、夹持接触和装配空间尚未验证。"
   },
   "electrical_selection": "product/component-selection.json",
-  "electrical_status": "numbered_connections_written_ordinary_evidence_pending",
-  "electrical_review": "product/electrical-selection-review.md",
+  "electrical_status": "fullspeed_runq_shutdown_margin_improved_not_qualified",
+  "electrical_review": "design/pup_control/runq-shutdown-improvement-2026-11-26.md",
   "peripheral_report": "product/electrical-peripheral-design.md",
   "protection_followup": "product/electrical-protection-followup.json",
   "architecture_research": {
@@ -2266,7 +5362,7 @@
   "regular_circuit": {
     "networks": "product/electrical-peripheral-networks.json",
     "report": "product/electrical-peripheral-design.md",
-    "validation": "product/electrical-peripheral-validation.json",
+    "validation": "design/pup_control/single-speed-circuit-review-2026-11-08.json",
     "paused_fault_proofs": [
       "independent battery charge barrier and12V driver",
       "additional shift-register/oscillator requalification",
@@ -2369,18 +5465,409 @@
       }
     }
   ],
-  "readiness_scope": "component choices and two-board architecture;not fabrication,fit,or100mA/20uA performance acceptance",
+  "readiness_scope": "其他物料身份/数量保留；新证据显示原电池制造最大包络超过CAD参考包络，故BOM重新标未就绪，等待同原配置批次尺寸及接口资格确认。不因无报价本身阻断，不否定已接通主板铜线。",
   "mainboard_routing_candidate": {
     "layers": {
-      "value": 4,
+      "value": 6,
       "source": "default"
     },
-    "status": "unreleased_engineering_candidate",
+    "status": "regression_recovery_not_qualified",
     "outline_mm": [
       36,
       16
     ],
     "thickness_mm": 1.6,
-    "note": "Four-layer trial improves routing but check still fails; USB daughterboard stackup unchanged."
-  }
+    "note": "全速单档；C14/R42/U10及L1内部布局调整，升压输入/输出和SYS改为局部供电脚扩铜，其余宽焊盘由真实布线连接。10个密集低压网络采用0.15mm间距，全局制造下限、电源线宽及电流计算不变。板框、板厚、15固定接口、外观和BOM器件身份/数量保持。不是生产放行。",
+    "retention_review": {
+      "source": "research",
+      "date": "2026-11-07",
+      "evidence": "Existing recovery shell pcb_rail_set at revision26cc44d; read-only envelope/rail intersection",
+      "note": "All111 current compiled rotated courtyard/body envelopes extruded0.4mm off board faces have zero intersection with the exact restored-shell end guides. All15 fixed interfaces are preserved. Complete actual-height populated/harness fit remains pending."
+    },
+    "via_trial": {
+      "source": "default",
+      "diameter_mm": 0.35,
+      "drill_mm": 0.2,
+      "annulus_mm": 0.075,
+      "status": "engineering_trial_not_released",
+      "reference": "https://jlcpcb.com/capabilities/Capab",
+      "note": "Preferred0.20mm multilayer drill and0.15mm diameter difference; small0.35mm via diameter adds cost. Existing local GND returns also use0.5/0.3 and0.6/0.3mm. Electrical/thermal capacity and final cost require review."
+    },
+    "latest_routing_check": {
+      "accepted": false,
+      "run_id": "960f6e4d-4913-45a7-9b62-b4013e31b554",
+      "review": "design/pup_control/runq-shutdown-improvement-2026-11-26.json",
+      "missing_connections": 0,
+      "fragmented_copper_zones": 0,
+      "other_DRC_errors": 0,
+      "part_pin_ERC_conflicts": 8,
+      "intermediate_router_unrouted_items": 17,
+      "note": "R8same-position10k replacement;all976copperitems,pinattributes,groundimprovements andinterfaces retained.0finalopens/0geometricDRCerrors;8existingpinmodelconflicts and17intermediatereportitems remain.Conditionalleakage margin improved; fullpartialpoweroff/ENleakage not qualified."
+    },
+    "latest_preview": {
+      "physical_components": 108,
+      "nets": 48,
+      "status": "placement_preview_passed",
+      "routing_validated": false
+    },
+    "pin_footprint_review": {
+      "run_id": "ae3a713e-58c6-4396-bd2f-7cb6ce024a9a",
+      "missing_connections": 35,
+      "fragmented_copper_zones": 2,
+      "raw_unconnected": 37,
+      "other_drc_errors": 0,
+      "ERC_errors": 2,
+      "ERC_warnings": 1032,
+      "accepted": false,
+      "applies_to_current_source": false,
+      "review": "design/pup_control/pin-footprint-review-2026-11-08.json"
+    },
+    "current_connectivity_review": "design/pup_control/ground-power-convergence-2026-11-26.json",
+    "current_pin_electrical_review": "design/pup_control/pin-electrical-review-2026-11-26.json",
+    "current_power_return_review": "design/pup_control/fullspeed-power-return-review-2026-11-26.json",
+    "current_ground_improvement_review": "design/pup_control/boost-ground-improvement-2026-11-26.json",
+    "current_charger_ground_review": "design/pup_control/charge-ground-improvement-2026-11-26.json",
+    "current_protection_startup_review": "design/pup_control/protection-startup-review-2026-11-26.json",
+    "current_runq_shutdown_review": "design/pup_control/runq-shutdown-improvement-2026-11-26.json"
+  },
+  "single_speed_requirement": {
+    "fan_active_duty_percent": {
+      "value": 100,
+      "source": "user"
+    },
+    "mechanical_interfaces_unchanged": true,
+    "row_review": [
+      {
+        "bom_id": "fan",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "battery",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "control_board",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "usb_c_receptacle",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "user_switch",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "battery_connector",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "grip_pads",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "button_cap",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "charger",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "fan_boost",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "mcu",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "logic_ldo",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "battery_supervisor",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "safety_and",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "run_latch",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "cc_esd",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "vbus_esd",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "signal_npn",
+        "identity_unchanged": true,
+        "quantity_unchanged": false,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "battery_ntc",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "switched_logic_power",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "temperature_window",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "boost_input_limiter",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "r_8k87",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "r_68k1",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "r_10k",
+        "identity_unchanged": true,
+        "quantity_unchanged": false,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "r_15k",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "r_5k1",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "r_100k",
+        "identity_unchanged": true,
+        "quantity_unchanged": false,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "r_1m",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "r_732k",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "r_56k",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "c_100nf",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "c_1uf",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "c_10uf",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "c_22uf",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "temperature_supervisor",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "usb_current_limiter",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "ts_switch",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "boost_inductor",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "r_8k66",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "r_33k",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "usb_daughterboard",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      },
+      {
+        "bom_id": "usb_internal_wire_pair",
+        "identity_unchanged": true,
+        "quantity_unchanged": true,
+        "disposition": "fullspeed_architecture_applied"
+      }
+    ],
+    "research_evidence": {
+      "pdf": "product/references/BSB0205HP-00EFG.pdf",
+      "physical_pages": [
+        9,
+        10
+      ],
+      "sha256": "b51b577f2a560273e6960766298b36b22d74ea3786793b08ac57b0d0ac11f4a0",
+      "finding": "Internal pullup makes disconnected PWM lead command max speed; stop by switching fan power. Do not tie PWM directly to5V."
+    },
+    "next_stage_owner": "electrical_design",
+    "next_stage": "mainboard layout and routing after schematic electrical-attribute/footprint review",
+    "implementation_decision": {
+      "removed_refs": [
+        "Q1",
+        "R11",
+        "R12"
+      ],
+      "retained_MCU": "STM32C011F4U6TR",
+      "retained_protection_refs": [
+        "U1",
+        "U2",
+        "U5",
+        "U6",
+        "U7",
+        "U8",
+        "U9",
+        "U10",
+        "U11",
+        "U12",
+        "U13",
+        "U14",
+        "U15",
+        "U16",
+        "Q2",
+        "Q3"
+      ],
+      "spare_fixed_pad": "W_FAN_4 physical position/land retained, no trace; blue fan PWM wire not soldered to it",
+      "remaining_interface_refs": [
+        "W_FAN_1 BOOST_OUT",
+        "W_FAN_2 GND",
+        "W_FAN_3 FG"
+      ],
+      "main_board_component_target": 108,
+      "main_board_net_target": 48,
+      "new_part_substitutions": []
+    }
+  },
+  "domestic_procurement_review": {
+    "date": "2026-12-01",
+    "design_identity_bom_ready_unchanged": false,
+    "all_required_parts_domestic_stock_confirmed": false,
+    "electronics_exact_checked": 35,
+    "lcsc_in_stock_types": 30,
+    "lcsc_out_of_stock_types": [
+      "user_switch",
+      "mcu",
+      "run_latch",
+      "cc_esd",
+      "r_732k"
+    ],
+    "fan_china_channel": "得捷中国目录/搜索库存快照，可能海外发货，未锁定",
+    "battery_domestic_channel_verified": false,
+    "custom_boards_order_now": false,
+    "note": "物料身份和硬件保持；发现原厂最大尺寸超过原CAD约尺寸，BOM因电池机械资格未闭合改为false，不是因无价格/库存网页。其他库存为前次快照，未锁货。",
+    "evidence": "product/domestic-sourcing-evidence-2026-12-01.json",
+    "battery_original_restored": true,
+    "battery_official_vendor_stock": "In stock at US$6.95; domestic delivery unconfirmed",
+    "battery_identity_unchanged": true,
+    "battery_fit_qualified": false,
+    "battery_followup": "PKCELL深圳原厂询原配置尺寸筛选样品；尚非已确认可交付",
+    "battery_delivery_review": "product/adafruit3898-delivery-review-2026-12-01.json"
+  },
+  "printing_list": "product/printing-list.json",
+  "purchase_list": "product/purchase-list.md"
 }

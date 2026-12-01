@@ -1,0 +1,18 @@
+{
+  "status": "placement_preview_passed_routing_failed",
+  "placed": 111,
+  "total": 111,
+  "unplaced": [],
+  "preview_run": "1942b829-0393-4473-b7bc-9cc0e34e35f7",
+  "check_run": "e41b9f33-3d02-4623-bd1d-2a88af1d4eb7",
+  "layout_sha256": "3347cd93a5dc0942107d507c25918b18222a1a849af37a52c1164623a684eba5",
+  "unconnected_items": 103,
+  "copper_edge_errors": 4,
+  "functional_layout_complete": false,
+  "notes": [
+    "Only R5/R43 placements changed this query; all other109 placements preserved.",
+    "Swapped equal-footprint slots to bring BQ_ILIM to U1.12 side; aligned R43.1 to U1.12 pin row.",
+    "TMR and BQ_ILIM both remain disconnected after two local trials; no third equivalent retry.",
+    "No manual copper, rule, circuit, outline, Build72, BOM or fixed interface changes."
+  ]
+}

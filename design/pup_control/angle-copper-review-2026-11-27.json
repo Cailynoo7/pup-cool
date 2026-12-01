@@ -1,0 +1,555 @@
+{
+  "date": "2026-11-27",
+  "scope": "requested35_declared_angles_repaired_and_connectivity_rebuilt; overall_gate_still_blocked",
+  "run_id": "e507f7fb-3a23-419f-962a-3d7afa017756",
+  "pipeline_status": "blocked",
+  "original_35_declared_angle_errors_remaining": 0,
+  "final_filled_board_unconnected": 0,
+  "final_KiCad_DRC_errors": 0,
+  "final_KiCad_DRC_warnings": 30,
+  "current_routed_counts": {
+    "tracks": 1303,
+    "vias": 155,
+    "zones": 66,
+    "footprints": 108
+  },
+  "original_declared_traces": 214,
+  "original_trace_definitions_exactly_unchanged": 156,
+  "original_trace_names_retained": true,
+  "current_declared_traces": 714,
+  "current_declared_vias": 154,
+  "original_declared_vias_byte_equivalent": true,
+  "other_existing_files_hash_unchanged": 519,
+  "rules_nets_placement_pins_interfaces_CAD_firmware_unchanged": true,
+  "remaining_post_route_angles": {
+    "count": 13,
+    "maxForbiddenAngleDeg": 100,
+    "findings": [
+      {
+        "angleDeg": 90,
+        "degree": 2,
+        "kind": "via_junction",
+        "layer": "bottom",
+        "net": "BASE_PERMIT",
+        "xMm": 1.463,
+        "yMm": 0.934
+      },
+      {
+        "angleDeg": 90,
+        "degree": 2,
+        "kind": "via_junction",
+        "layer": "inner2",
+        "net": "BASE_PERMIT",
+        "xMm": 1.463,
+        "yMm": 0.934
+      },
+      {
+        "angleDeg": 90,
+        "degree": 3,
+        "kind": "t_junction",
+        "layer": "top",
+        "net": "RUN_2V8",
+        "xMm": 3.7,
+        "yMm": -5.7
+      },
+      {
+        "angleDeg": 90,
+        "degree": 3,
+        "kind": "t_junction",
+        "layer": "top",
+        "net": "RUN_2V8",
+        "xMm": 3.7,
+        "yMm": -5.73
+      },
+      {
+        "angleDeg": 90,
+        "degree": 2,
+        "kind": "via_junction",
+        "layer": "inner1",
+        "net": "RUN_2V8",
+        "xMm": 3.797,
+        "yMm": -0.332
+      },
+      {
+        "angleDeg": 90,
+        "degree": 2,
+        "kind": "via_junction",
+        "layer": "bottom",
+        "net": "RUN_CLEAR_N",
+        "xMm": 0.323,
+        "yMm": 2.602
+      },
+      {
+        "angleDeg": 21.8,
+        "degree": 3,
+        "kind": "via_junction",
+        "layer": "inner1",
+        "net": "SENSE_EN",
+        "xMm": 12.613,
+        "yMm": -6.709
+      },
+      {
+        "angleDeg": 23.2,
+        "degree": 3,
+        "kind": "via_junction",
+        "layer": "inner1",
+        "net": "SENSE_EN",
+        "xMm": 12.617,
+        "yMm": -6.699
+      },
+      {
+        "angleDeg": 6.5,
+        "degree": 3,
+        "kind": "via_junction",
+        "layer": "bottom",
+        "net": "SYS",
+        "xMm": -7.1,
+        "yMm": -6.35
+      },
+      {
+        "angleDeg": 27.2,
+        "degree": 2,
+        "kind": "bend",
+        "layer": "bottom",
+        "net": "SYS",
+        "xMm": -7.007,
+        "yMm": -6.257
+      },
+      {
+        "angleDeg": 90,
+        "degree": 2,
+        "kind": "bend",
+        "layer": "bottom",
+        "net": "TEMP_SENSE",
+        "xMm": -0.403,
+        "yMm": -2.8
+      },
+      {
+        "angleDeg": 45,
+        "degree": 4,
+        "kind": "multi_junction",
+        "layer": "inner1",
+        "net": "USB_FLT_N",
+        "xMm": -13.996,
+        "yMm": -0.766
+      },
+      {
+        "angleDeg": 45,
+        "degree": 3,
+        "kind": "t_junction",
+        "layer": "inner1",
+        "net": "USB_FLT_N",
+        "xMm": -10.815,
+        "yMm": 0.346
+      }
+    ],
+    "afterUpstreamFailure": "freerouting"
+  },
+  "remaining_gate_errors": [
+    {
+      "stage": "freerouting",
+      "code": "freerouting_unrouted_items",
+      "severity": "error",
+      "tier": "gate",
+      "file": ".work/pcb/pup_control/routing/2026-11-27T11-30-52-073Z/pup_control.ses",
+      "nextAction": "Inspect placement and constraints, then rerun routing after editable tscircuit source changes.",
+      "details": {
+        "passCount": 9,
+        "finalScore": 960.16,
+        "finalUnroutedCount": 61,
+        "peakHeapMb": 331.85
+      },
+      "source": {
+        "path": ".work/pcb/pup_control/routing/2026-11-27T11-30-52-073Z/pup_control.ses"
+      },
+      "message": "Freerouting summary: started unrouted=unknown, final unrouted=61, 9 pass(es), score 960.16",
+      "fix": "Inspect placement and constraints, then rerun routing after editable tscircuit source changes."
+    },
+    {
+      "stage": "freerouting",
+      "code": "freerouting_unrouted_nets",
+      "severity": "error",
+      "tier": "gate",
+      "file": ".work/pcb/pup_control/routing/2026-11-27T11-30-52-073Z/pup_control.ses",
+      "nextAction": "BAT: BAT: 1 of 7 pads stranded (J2-1). Copper of other nets within 1 mm of the stranded pad, on any layer: USB_ABSENT (0.07 mm), MCU_RUN_ALLOW (0.57 mm), UV_OK (0.78 mm). Parts within 2 mm: U6 (0.63 mm), R23 (1.41 mm), R16 (1.68 mm). The pad is boxed in: a track out needs a free channel and a layer change about 1 mm free for a via. Open room around it in source/layout.ts by moving these parts and the parts those nets connect, or move the stranded part to where its net already runs. Rerouting the nets listed does not help. When only a pad or two stay open on a board that is otherwise placed well, pcb.trace finds a path to lay by hand, or names exactly what is in the way.",
+      "details": {
+        "unroutedNets": [
+          {
+            "net": "BAT",
+            "pinCount": 7,
+            "pinRefs": [
+              "C19-1",
+              "U1-2",
+              "U1-3",
+              "C31-1",
+              "U8-1",
+              "J2-1",
+              "C6-1"
+            ],
+            "classification": "fine_pitch",
+            "routing": "partial",
+            "endpoints": [
+              {
+                "ref": "J2",
+                "pin": "1",
+                "xMm": 111.000002,
+                "yMm": 99.86506
+              }
+            ],
+            "blockers": [
+              {
+                "ref": "U6",
+                "xMm": 110.55,
+                "yMm": 98.4,
+                "distanceMm": 0.63
+              },
+              {
+                "ref": "R23",
+                "xMm": 109.5,
+                "yMm": 101.1,
+                "distanceMm": 1.41
+              },
+              {
+                "ref": "R16",
+                "xMm": 112.4,
+                "yMm": 98.5,
+                "distanceMm": 1.68
+              }
+            ],
+            "keepoutAttributions": [],
+            "nextAction": "BAT: 1 of 7 pads stranded (J2-1). Copper of other nets within 1 mm of the stranded pad, on any layer: USB_ABSENT (0.07 mm), MCU_RUN_ALLOW (0.57 mm), UV_OK (0.78 mm). Parts within 2 mm: U6 (0.63 mm), R23 (1.41 mm), R16 (1.68 mm). The pad is boxed in: a track out needs a free channel and a layer change about 1 mm free for a via. Open room around it in source/layout.ts by moving these parts and the parts those nets connect, or move the stranded part to where its net already runs. Rerouting the nets listed does not help. When only a pad or two stay open on a board that is otherwise placed well, pcb.trace finds a path to lay by hand, or names exactly what is in the way."
+          }
+        ]
+      },
+      "source": {
+        "path": ".work/pcb/pup_control/routing/2026-11-27T11-30-52-073Z/pup_control.ses"
+      },
+      "message": "Incomplete nets (0 unrouted, 1 partial): BAT (partial, fine_pitch).",
+      "fix": "BAT: BAT: 1 of 7 pads stranded (J2-1). Copper of other nets within 1 mm of the stranded pad, on any layer: USB_ABSENT (0.07 mm), MCU_RUN_ALLOW (0.57 mm), UV_OK (0.78 mm). Parts within 2 mm: U6 (0.63 mm), R23 (1.41 mm), R16 (1.68 mm). The pad is boxed in: a track out needs a free channel and a layer change about 1 mm free for a via. Open room around it in source/layout.ts by moving these parts and the parts those nets connect, or move the stranded part to where its net already runs. Rerouting the nets listed does not help. When only a pad or two stay open on a board that is otherwise placed well, pcb.trace finds a path to lay by hand, or names exactly what is in the way."
+    },
+    {
+      "stage": "kicad-drc",
+      "code": "pcb_sharp_trace_angles",
+      "severity": "error",
+      "tier": "gate",
+      "file": "source/pcb.config.json",
+      "netName": "BASE_PERMIT",
+      "nextAction": "Right-angle (90°) and acute (<= 100°) trace corners, T-junctions, and same-layer pad/via junctions are forbidden. Reroute the listed net(s) with 45° transitions via pcb.route or pcb.trace, or open spacing in source/layout.ts so automatic 45° mitering fits, then rerun pcb.run(profile=\"check\").",
+      "details": {
+        "count": 13,
+        "maxForbiddenAngleDeg": 100,
+        "findings": [
+          {
+            "angleDeg": 90,
+            "degree": 2,
+            "kind": "via_junction",
+            "layer": "bottom",
+            "net": "BASE_PERMIT",
+            "xMm": 1.463,
+            "yMm": 0.934
+          },
+          {
+            "angleDeg": 90,
+            "degree": 2,
+            "kind": "via_junction",
+            "layer": "inner2",
+            "net": "BASE_PERMIT",
+            "xMm": 1.463,
+            "yMm": 0.934
+          },
+          {
+            "angleDeg": 90,
+            "degree": 3,
+            "kind": "t_junction",
+            "layer": "top",
+            "net": "RUN_2V8",
+            "xMm": 3.7,
+            "yMm": -5.7
+          },
+          {
+            "angleDeg": 90,
+            "degree": 3,
+            "kind": "t_junction",
+            "layer": "top",
+            "net": "RUN_2V8",
+            "xMm": 3.7,
+            "yMm": -5.73
+          },
+          {
+            "angleDeg": 90,
+            "degree": 2,
+            "kind": "via_junction",
+            "layer": "inner1",
+            "net": "RUN_2V8",
+            "xMm": 3.797,
+            "yMm": -0.332
+          },
+          {
+            "angleDeg": 90,
+            "degree": 2,
+            "kind": "via_junction",
+            "layer": "bottom",
+            "net": "RUN_CLEAR_N",
+            "xMm": 0.323,
+            "yMm": 2.602
+          },
+          {
+            "angleDeg": 21.8,
+            "degree": 3,
+            "kind": "via_junction",
+            "layer": "inner1",
+            "net": "SENSE_EN",
+            "xMm": 12.613,
+            "yMm": -6.709
+          },
+          {
+            "angleDeg": 23.2,
+            "degree": 3,
+            "kind": "via_junction",
+            "layer": "inner1",
+            "net": "SENSE_EN",
+            "xMm": 12.617,
+            "yMm": -6.699
+          },
+          {
+            "angleDeg": 6.5,
+            "degree": 3,
+            "kind": "via_junction",
+            "layer": "bottom",
+            "net": "SYS",
+            "xMm": -7.1,
+            "yMm": -6.35
+          },
+          {
+            "angleDeg": 27.2,
+            "degree": 2,
+            "kind": "bend",
+            "layer": "bottom",
+            "net": "SYS",
+            "xMm": -7.007,
+            "yMm": -6.257
+          },
+          {
+            "angleDeg": 90,
+            "degree": 2,
+            "kind": "bend",
+            "layer": "bottom",
+            "net": "TEMP_SENSE",
+            "xMm": -0.403,
+            "yMm": -2.8
+          },
+          {
+            "angleDeg": 45,
+            "degree": 4,
+            "kind": "multi_junction",
+            "layer": "inner1",
+            "net": "USB_FLT_N",
+            "xMm": -13.996,
+            "yMm": -0.766
+          },
+          {
+            "angleDeg": 45,
+            "degree": 3,
+            "kind": "t_junction",
+            "layer": "inner1",
+            "net": "USB_FLT_N",
+            "xMm": -10.815,
+            "yMm": 0.346
+          }
+        ],
+        "afterUpstreamFailure": "freerouting"
+      },
+      "source": {
+        "path": "source/pcb.config.json",
+        "net": "BASE_PERMIT"
+      },
+      "message": "Found 13 right-angle or acute trace corner(s)/junction(s) (<= 100°): BASE_PERMIT on bottom (via_junction, 90° at (1.463, 0.934) mm); BASE_PERMIT on inner2 (via_junction, 90° at (1.463, 0.934) mm); RUN_2V8 on top (t_junction, 90° at (3.7, -5.7) mm); RUN_2V8 on top (t_junction, 90° at (3.7, -5.73) mm); RUN_2V8 on inner1 (via_junction, 90° at (3.797, -0.332) mm); RUN_CLEAR_N on bottom (via_junction, 90° at (0.323, 2.602) mm); and 7 more.",
+      "fix": "Right-angle (90°) and acute (<= 100°) trace corners, T-junctions, and same-layer pad/via junctions are forbidden. Reroute the listed net(s) with 45° transitions via pcb.route or pcb.trace, or open spacing in source/layout.ts so automatic 45° mitering fits, then rerun pcb.run(profile=\"check\")."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U1",
+      "nextAction": "In source/main.tsx take one of U1-2 (BAT_1) and J2-1 (BAT) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U1-2 (BAT_1)",
+          "J2-1 (BAT)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U1"
+      },
+      "message": "U1-2 (BAT_1) and J2-1 (BAT) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U1-2 (BAT_1) and J2-1 (BAT) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U1",
+      "nextAction": "In source/main.tsx take one of U1-3 (BAT_2) and J2-1 (BAT) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U1-3 (BAT_2)",
+          "J2-1 (BAT)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U1"
+      },
+      "message": "U1-3 (BAT_2) and J2-1 (BAT) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U1-3 (BAT_2) and J2-1 (BAT) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U15",
+      "nextAction": "In source/main.tsx take one of U15-5 (S2) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U15-5 (S2)",
+          "J2-2 (GND)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U15"
+      },
+      "message": "U15-5 (S2) and J2-2 (GND) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U15-5 (S2) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U15",
+      "nextAction": "In source/main.tsx take one of U15-6 (D2) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U15-6 (D2)",
+          "J2-2 (GND)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U15"
+      },
+      "message": "U15-6 (D2) and J2-2 (GND) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U15-6 (D2) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U15",
+      "nextAction": "In source/main.tsx take one of U15-12 (S4) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U15-12 (S4)",
+          "J2-2 (GND)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U15"
+      },
+      "message": "U15-12 (S4) and J2-2 (GND) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U15-12 (S4) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U15",
+      "nextAction": "In source/main.tsx take one of U15-11 (D4) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U15-11 (D4)",
+          "J2-2 (GND)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U15"
+      },
+      "message": "U15-11 (D4) and J2-2 (GND) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U15-11 (D4) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U15",
+      "nextAction": "In source/main.tsx take one of U15-9 (S3) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U15-9 (S3)",
+          "J2-2 (GND)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U15"
+      },
+      "message": "U15-9 (S3) and J2-2 (GND) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U15-9 (S3) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U15",
+      "nextAction": "In source/main.tsx take one of U15-8 (D3) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U15-8 (D3)",
+          "J2-2 (GND)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U15"
+      },
+      "message": "U15-8 (D3) and J2-2 (GND) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U15-8 (D3) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+    }
+  ],
+  "board_file_sha256": "cd1b4a6760f186c06713e39813c39af7d9b78edf9f78731b1e30db687011dabc",
+  "DRC_sha256": "d950a30377f91baaba0a33c2bf78607b93917d4208738ac67f0b99bf3fdd3f37",
+  "config_sha256": "ad0a8abef46b4057b3a2564397b3d4f23f057daa18b674d6ddc6be400653d484",
+  "cache_loss_explanation": "First rebuild invalidated all46 cached nets with board_rules_changed despite global source rules unchanged. Therefore exact old routed segments and70 old vias were promoted to explicit source records, then their old sharp junctions repaired; no cache/internal files edited.",
+  "visual_review": [
+    "top C34/R9/U11 region",
+    "bottom U1/C21 region",
+    "In1.Cu full board"
+  ],
+  "not_performed": [
+    "pin_attribute_change",
+    "layout_or_outline_change",
+    "rule_relaxation",
+    "STEP_export",
+    "manufacturing_release",
+    "Git_commit"
+  ]
+}

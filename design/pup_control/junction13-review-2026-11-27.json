@@ -1,0 +1,381 @@
+{
+  "date": "2026-11-27",
+  "scope": "local13_junction_repair_only_no_release",
+  "run_id": "6fe8e989-ea47-4aef-adb2-4f8631ffbfcf",
+  "pipeline_status": "blocked",
+  "final_angle_gate_findings": 0,
+  "final_filled_board_unconnected": 0,
+  "final_geometry_DRC_errors": 0,
+  "final_DRC_warning_count": 29,
+  "remaining_gate_error_codes": {
+    "freerouting_unrouted_items": 1,
+    "freerouting_unrouted_nets": 1,
+    "kicad_erc_pin_to_pin": 8
+  },
+  "remaining_gate_diagnostics": [
+    {
+      "stage": "freerouting",
+      "code": "freerouting_unrouted_items",
+      "severity": "error",
+      "tier": "gate",
+      "file": ".work/pcb/pup_control/routing/2026-11-27T11-58-13-313Z/pup_control.ses",
+      "nextAction": "Inspect placement and constraints, then rerun routing after editable tscircuit source changes.",
+      "details": {
+        "startedUnroutedCount": 68,
+        "durationSeconds": 34.43,
+        "finalScore": 959.31,
+        "passCount": 4,
+        "finalUnroutedCount": 61,
+        "peakHeapMb": 334.57
+      },
+      "source": {
+        "path": ".work/pcb/pup_control/routing/2026-11-27T11-58-13-313Z/pup_control.ses"
+      },
+      "message": "Freerouting summary: started unrouted=68, final unrouted=61, 34.43s, 4 pass(es), score 959.31",
+      "fix": "Inspect placement and constraints, then rerun routing after editable tscircuit source changes."
+    },
+    {
+      "stage": "freerouting",
+      "code": "freerouting_unrouted_nets",
+      "severity": "error",
+      "tier": "gate",
+      "file": ".work/pcb/pup_control/routing/2026-11-27T11-58-13-313Z/pup_control.ses",
+      "nextAction": "BAT: BAT: 1 of 7 pads stranded (J2-1). Copper of other nets within 1 mm of the stranded pad, on any layer: USB_ABSENT (0.07 mm), MCU_RUN_ALLOW (0.57 mm), UV_OK (0.78 mm). Parts within 2 mm: U6 (0.63 mm), R23 (1.41 mm), R16 (1.68 mm). The pad is boxed in: a track out needs a free channel and a layer change about 1 mm free for a via. Open room around it in source/layout.ts by moving these parts and the parts those nets connect, or move the stranded part to where its net already runs. Rerouting the nets listed does not help. When only a pad or two stay open on a board that is otherwise placed well, pcb.trace finds a path to lay by hand, or names exactly what is in the way.",
+      "details": {
+        "unroutedNets": [
+          {
+            "net": "BAT",
+            "pinCount": 7,
+            "pinRefs": [
+              "C19-1",
+              "U1-2",
+              "U1-3",
+              "C31-1",
+              "U8-1",
+              "J2-1",
+              "C6-1"
+            ],
+            "classification": "fine_pitch",
+            "routing": "partial",
+            "endpoints": [
+              {
+                "ref": "J2",
+                "pin": "1",
+                "xMm": 111.000002,
+                "yMm": 99.86506
+              }
+            ],
+            "blockers": [
+              {
+                "ref": "U6",
+                "xMm": 110.55,
+                "yMm": 98.4,
+                "distanceMm": 0.63
+              },
+              {
+                "ref": "R23",
+                "xMm": 109.5,
+                "yMm": 101.1,
+                "distanceMm": 1.41
+              },
+              {
+                "ref": "R16",
+                "xMm": 112.4,
+                "yMm": 98.5,
+                "distanceMm": 1.68
+              }
+            ],
+            "keepoutAttributions": [],
+            "nextAction": "BAT: 1 of 7 pads stranded (J2-1). Copper of other nets within 1 mm of the stranded pad, on any layer: USB_ABSENT (0.07 mm), MCU_RUN_ALLOW (0.57 mm), UV_OK (0.78 mm). Parts within 2 mm: U6 (0.63 mm), R23 (1.41 mm), R16 (1.68 mm). The pad is boxed in: a track out needs a free channel and a layer change about 1 mm free for a via. Open room around it in source/layout.ts by moving these parts and the parts those nets connect, or move the stranded part to where its net already runs. Rerouting the nets listed does not help. When only a pad or two stay open on a board that is otherwise placed well, pcb.trace finds a path to lay by hand, or names exactly what is in the way."
+          }
+        ]
+      },
+      "source": {
+        "path": ".work/pcb/pup_control/routing/2026-11-27T11-58-13-313Z/pup_control.ses"
+      },
+      "message": "Incomplete nets (0 unrouted, 1 partial): BAT (partial, fine_pitch).",
+      "fix": "BAT: BAT: 1 of 7 pads stranded (J2-1). Copper of other nets within 1 mm of the stranded pad, on any layer: USB_ABSENT (0.07 mm), MCU_RUN_ALLOW (0.57 mm), UV_OK (0.78 mm). Parts within 2 mm: U6 (0.63 mm), R23 (1.41 mm), R16 (1.68 mm). The pad is boxed in: a track out needs a free channel and a layer change about 1 mm free for a via. Open room around it in source/layout.ts by moving these parts and the parts those nets connect, or move the stranded part to where its net already runs. Rerouting the nets listed does not help. When only a pad or two stay open on a board that is otherwise placed well, pcb.trace finds a path to lay by hand, or names exactly what is in the way."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U1",
+      "nextAction": "In source/main.tsx take one of U1-2 (BAT_1) and J2-1 (BAT) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U1-2 (BAT_1)",
+          "J2-1 (BAT)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U1"
+      },
+      "message": "U1-2 (BAT_1) and J2-1 (BAT) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U1-2 (BAT_1) and J2-1 (BAT) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U1",
+      "nextAction": "In source/main.tsx take one of U1-3 (BAT_2) and J2-1 (BAT) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U1-3 (BAT_2)",
+          "J2-1 (BAT)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U1"
+      },
+      "message": "U1-3 (BAT_2) and J2-1 (BAT) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U1-3 (BAT_2) and J2-1 (BAT) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U15",
+      "nextAction": "In source/main.tsx take one of U15-5 (S2) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U15-5 (S2)",
+          "J2-2 (GND)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U15"
+      },
+      "message": "U15-5 (S2) and J2-2 (GND) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U15-5 (S2) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U15",
+      "nextAction": "In source/main.tsx take one of U15-6 (D2) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U15-6 (D2)",
+          "J2-2 (GND)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U15"
+      },
+      "message": "U15-6 (D2) and J2-2 (GND) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U15-6 (D2) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U15",
+      "nextAction": "In source/main.tsx take one of U15-12 (S4) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U15-12 (S4)",
+          "J2-2 (GND)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U15"
+      },
+      "message": "U15-12 (S4) and J2-2 (GND) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U15-12 (S4) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U15",
+      "nextAction": "In source/main.tsx take one of U15-11 (D4) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U15-11 (D4)",
+          "J2-2 (GND)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U15"
+      },
+      "message": "U15-11 (D4) and J2-2 (GND) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U15-11 (D4) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U15",
+      "nextAction": "In source/main.tsx take one of U15-9 (S3) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U15-9 (S3)",
+          "J2-2 (GND)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U15"
+      },
+      "message": "U15-9 (S3) and J2-2 (GND) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U15-9 (S3) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+    },
+    {
+      "stage": "kicad-erc",
+      "code": "kicad_erc_pin_to_pin",
+      "severity": "error",
+      "tier": "gate",
+      "file": "reports/kicad-erc.json",
+      "componentRef": "U15",
+      "nextAction": "In source/main.tsx take one of U15-8 (D3) and J2-2 (GND) off that net; two outputs driving one net fight each other.",
+      "details": {
+        "pins": [
+          "U15-8 (D3)",
+          "J2-2 (GND)"
+        ]
+      },
+      "source": {
+        "path": "reports/kicad-erc.json",
+        "componentRef": "U15"
+      },
+      "message": "U15-8 (D3) and J2-2 (GND) are two outputs wired to the same net.",
+      "fix": "In source/main.tsx take one of U15-8 (D3) and J2-2 (GND) off that net; two outputs driving one net fight each other."
+    }
+  ],
+  "changed_existing_files": [
+    "design/pup_control/source/pcb.config.json"
+  ],
+  "other_existing_files_hashes_matched": 522,
+  "changed_trace_names": [
+    "SYS_U1_TO_C21_BOTTOM_LINK",
+    "RETAINED_ROUTED_20261127_64",
+    "RETAINED_ROUTED_20261127_68",
+    "RETAINED_ROUTED_20261127_87",
+    "RETAINED_ROUTED_20261127_89",
+    "RETAINED_ROUTED_20261127_90",
+    "RETAINED_ROUTED_20261127_91",
+    "RETAINED_ROUTED_20261127_116",
+    "RETAINED_ROUTED_20261127_123",
+    "RETAINED_ROUTED_20261127_298",
+    "RETAINED_ROUTED_20261127_300",
+    "RETAINED_ROUTED_20261127_408",
+    "RETAINED_ROUTED_20261127_412",
+    "RETAINED_ROUTED_20261127_414",
+    "RETAINED_ROUTED_20261127_454",
+    "RETAINED_ROUTED_20261127_463",
+    "RETAINED_ROUTED_20261127_642",
+    "RETAINED_ROUTED_20261127_643",
+    "RETAINED_ROUTED_20261127_644",
+    "RETAINED_ROUTED_20261127_645",
+    "RETAINED_ROUTED_20261127_696",
+    "RETAINED_ROUTED_20261127_698",
+    "RETAINED_ROUTED_20261127_710"
+  ],
+  "removed_redundant_trace_names": [
+    "RETAINED_ROUTED_20261127_546"
+  ],
+  "existing_trace_definitions_exactly_unchanged": 690,
+  "via_grid_alignment": [
+    {
+      "name": "RETAINED_ROUTED_VIA_20261127_47",
+      "net": "RUN_2V8",
+      "before": [
+        3.7975,
+        -0.3317
+      ],
+      "after": [
+        3.798,
+        -0.332
+      ],
+      "move_mm": 0.0005830951894846847
+    },
+    {
+      "name": "RETAINED_ROUTED_VIA_20261127_85",
+      "net": "RUN_CLEAR_N",
+      "before": [
+        0.3225,
+        2.6016
+      ],
+      "after": [
+        0.323,
+        2.602
+      ],
+      "move_mm": 0.0006403124237432577
+    },
+    {
+      "name": "RETAINED_ROUTED_VIA_20261127_105",
+      "net": "BASE_PERMIT",
+      "before": [
+        1.4635,
+        0.9341
+      ],
+      "after": [
+        1.464,
+        0.934
+      ],
+      "move_mm": 0.0005099019513592224
+    },
+    {
+      "name": "RETAINED_ROUTED_VIA_20261127_137",
+      "net": "SENSE_EN",
+      "before": [
+        12.6127,
+        -6.7092
+      ],
+      "after": [
+        12.613,
+        -6.709
+      ],
+      "move_mm": 0.0003605551275460513
+    }
+  ],
+  "original_net_layer_width_rules_and_outline_unchanged": true,
+  "pin_model_placement_BOM_CAD_interfaces_firmware_unchanged": true,
+  "targeted_reroute_previous_run": "568278e6-3e6a-45d2-b1ee-73f824015cdd",
+  "targeted_reroute_nets": [
+    "RUN_2V8",
+    "SYS",
+    "USB_FLT_N"
+  ],
+  "config_sha256": "cacc5f2c963dc6851e7adefbe21dd21cb0e8b430640ea5eb89a819f70b048e74",
+  "routed_board_sha256": "c443ccc245aacb9671abfd36c590dc6343babc937e3c4de0b46966f9f5da79f9",
+  "DRC_sha256": "7407cabd1b793407faa492238a447a39dea7b38d772f18b6ba9f619ad8d31bbb",
+  "visual_review": [
+    "bottom U1/C21",
+    "top U9/C17",
+    "In1.Cu U14/R42"
+  ],
+  "not_performed": [
+    "pin_attribute_change",
+    "rule_relaxation",
+    "component_move",
+    "interface_or_outline_change",
+    "STEP_export",
+    "release",
+    "hardware_test",
+    "Git_commit"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "draft_populated_PCB_fit_review_not_formal_release",
+  "date": "2026-11-30",
+  "design": "pup_cup_recovery",
+  "before_revision": "26cc44d270cf8b84646b3d817e1e5b9cab74b6870a800bc531c9872f98c96662",
+  "inspected_revision": "3ac102e877ad693b7208029ec02f3da2fac87ec2629d64ff0e99d695381f5f8b",
+  "draft_reference_object": "pcb_fullspeed_draft_review",
+  "draft_STEP_sha256": "ae24b2750160af94b20f981a1ce52baeacdfa583df5732f76c4a0349af3dff3f",
+  "geometry_preservation": {
+    "files_compared": 856,
+    "preexisting_files_changed": [
+      "design/pup_cup_recovery/source/design.json"
+    ],
+    "change_explanation": "Only CAD design metadata changes for the new draft reference import and placement. All original part cells, original assets, board source/copper, input STEP, firmware, BOM and assembly placement files unchanged.",
+    "source_board_sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17"
+  },
+  "result": "Not directly assemblable: final assembly intersects lower_back_cover and battery_pack.",
+  "static_interferences": [
+    {
+      "object": "lower_back_cover",
+      "overlap_mm3": 17.1567,
+      "sampled_depth_mm": 1.4604
+    },
+    {
+      "object": "battery_pack",
+      "overlap_mm3": 3.801,
+      "sampled_depth_mm": 0.2451
+    }
+  ],
+  "static_clearances_mm": {
+    "rigid_shell": 0.2,
+    "button_guide": 0.075,
+    "rail_one_side": 0.15,
+    "rail_other_side": 0.24,
+    "end_shelves": 0.2,
+    "front_stops": 0.6,
+    "SW1_to_back_button_exact": 0.1500451000002512
+  },
+  "precision": {
+    "mesh_tolerance_mm": 0.02,
+    "sampled_depth_spacing_mm_about": 0.2,
+    "path_step_mm": 0.5
+  },
+  "extraction_paths": {
+    "distance_mm": 24,
+    "PCB_first_battery_and_button_cartridge_removed": "no contact measured against shell/fan/supports; mesh sampling limits apply",
+    "battery_and_guide_installed": "battery overlap at start; guide first contact about2.181mm, overlap about2.2mm"
+  },
+  "limitations": [
+    "Cable and mating connector bodies absent",
+    "USB daughterboard remains a mechanical reference",
+    "No real tolerance/actuation/force test",
+    "No full exact Boolean collision result; long-running attempt cancelled",
+    "Old proxy board/switch overlaps are reference duplication, not a third physical fault",
+    "PCB draft and nominal top-side conventions require physical orientation confirmation"
+  ],
+  "formal_PCB_release": false,
+  "PCB_changes": false,
+  "firmware_changes": false,
+  "enclosure_geometry_repairs_performed": false,
+  "new_enclosure_STEP_export": false,
+  "Git_commit": false
+}

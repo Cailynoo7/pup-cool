@@ -2,24 +2,30 @@
 #define PUP_CONTROLLER_H
 #include <stdbool.h>
 #include <stdint.h>
-typedef enum { OFF, QUALIFY, WAIT_POWER, STARTUP, RUNNING, LOCKOUT } State;
-typedef enum { NONE, USER_STOP, USB_STOP, HW_STOP, UV_STOP, FG_STOP, POWER_TIMEOUT, BAD_TIME, SENSOR_INVALID } Reason;
+#include "timing.h"
+typedef enum { OFF, QUALIFY, ARMING, STARTUP, RUNNING, LOCKOUT } State;
+typedef enum {
+    NONE, USER_STOP, USB_STOP, HW_STOP, UV_STOP, FG_STOP,
+    ARM_TIMEOUT, BAD_TIME, SENSOR_INVALID, NOT_QUALIFIED,
+    BAD_START_EVIDENCE, SERVICE_GAP, IO_FAILURE
+} Reason;
 typedef struct {
-    bool button, usb, hw_fault, uv_ok, power_ready, battery_valid, fg_edge;
+    bool button, usb, hw_fault;
+    bool sense_ready, battery_valid, clocked, fg_edge;
     unsigned battery_mv;
+    uint64_t clocked_at_us, fg_at_us;
 } Inputs;
+typedef struct { bool sense_enable, run_allow; } Outputs;
 typedef struct {
-    bool sense_enable, run_allow, clock_event;
-    unsigned fan_duty; /* logical fan HIGH %, NOT inverted MCU pin duty */
-} Outputs;
-typedef struct {
-    State state; Reason reason; unsigned speed;
-    bool raw, stable, armed, consumed, low_active;
-    uint64_t last, raw_since, pressed, phase, low_since, fg_last;
+    State state; Reason reason;
+    bool raw, stable, armed, consumed, qualifying, low_active;
+    uint64_t last_us, raw_since_us, pressed_us, phase_us;
+    uint64_t qualified_since_us, low_since_us, fg_last_us;
     Outputs out;
 } Controller;
-/* wake_by_button=true ONLY for an explicitly identified shutdown-button wake.
- * Reset/brownout/watchdog must use false. now is extended monotonic milliseconds. */
-void controller_init(Controller *c, uint64_t now, bool wake_by_button);
-void controller_step(Controller *c, uint64_t now, Inputs i);
+/* Only a positively identified controlled-Shutdown button wake permits true.
+ * All other resets require stable release followed by a new long press. */
+void controller_init(Controller *, uint64_t now_us, bool wake_by_button);
+void controller_step(Controller *, uint64_t now_us, Inputs);
+void controller_abort(Controller *, Reason);
 #endif

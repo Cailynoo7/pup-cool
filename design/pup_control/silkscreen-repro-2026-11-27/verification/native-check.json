@@ -1,0 +1,18 @@
+{
+  "tool": "pcb.kicad_cli",
+  "args": [
+    "pcb",
+    "drc",
+    "--format",
+    "json",
+    "--output",
+    ".work/pcb/pup_control/reports/silkscreen-repro-native-drc.json",
+    "design/pup_control/silkscreen-repro-2026-11-27/baseline/native/pup_control.kicad_pcb"
+  ],
+  "exit_code": 0,
+  "stdout": "Found 22 violations\nFound 0 unconnected items\nSaved DRC Report to .work/pcb/pup_control/reports/silkscreen-repro-native-drc.json\n",
+  "KiCad_version": "10.0.5",
+  "scope": "Check copied native board only; original board/source untouched. No refill, compilation, routing or export. Existing severities retained.",
+  "board_sha256_before_after": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+  "limits": "This is an independent native-board DRC, not a new pcb.run check or release."
+}

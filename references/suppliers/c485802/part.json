@@ -1,0 +1,88 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:17:37.714Z",
+  "lcsc_code": "C485802",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS3839G33DBZR",
+  "description": "150-nA超低功耗电源电压监控器",
+  "category": "监控和复位芯片",
+  "package": "SOT-23-3",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "output type": "Push-pull",
+    "Reset Timeout": "200ms",
+    "Operating Temperature": "-40°C~+85°C@(TA)",
+    "Reset Active Level": "Active Low",
+    "standby current": "150nA",
+    "Voltage - Supply": "900mV~6.5V",
+    "ChipType": "Voltage monitor",
+    "Threshold Voltage": "3.08V",
+    "Number of Voltages Monitored": "1"
+  },
+  "lcsc_stock": 1024,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 3.64,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.92,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.61,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.22,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 2.05,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.95,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.6025,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.4834,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.4321,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.3675,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3394,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.3228,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/494296.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/3321f789585078cc8dd76a2053163339.pdf?productCode=C485802",
+  "datasheet_file": null
+}

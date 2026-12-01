@@ -1,0 +1,4 @@
+﻿status,supplier_code,manufacturer,exact_mpn,vendor_description,quantity_per_product,stock_snapshot,moq_snapshot,unit_price_cny,url,note,withdrawn_variant_quantity_per_product
+withdrawn_by_user_not_for_current_purchase,C5154897,FLYOUNG,FLY.602540.450,FLY602540 600mAh 3.7V protected pack,0,19,1,9.67,https://item.szlcsc.com/5783014.html,恢复原400mAh版后不采购；原包自带PH。以下型号/价目为历史候选快照。,1
+withdrawn_by_user_not_for_current_purchase,C157955,JST,PHR-2,PH 2-position housing,0,3138,50,0.0874,https://item.szlcsc.com/169303.html,恢复原400mAh版后不采购；原包自带PH。以下型号/价目为历史候选快照。,1
+withdrawn_by_user_not_for_current_purchase,C111515,JST,SPH-002T-P0.5S,PH crimp contact 24-30AWG,0,25343,100,0.0439,https://item.szlcsc.com/112742.html,恢复原400mAh版后不采购；原包自带PH。以下型号/价目为历史候选快照。,2

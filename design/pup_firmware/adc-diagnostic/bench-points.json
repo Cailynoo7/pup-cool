@@ -1,0 +1,507 @@
+{
+  "date": "2026-11-27",
+  "design": "pup_control",
+  "scope": "ADC static bench hookup; no PCB edits",
+  "preview_run_id": "a45db651-6506-4dd6-9506-cd0f82572bea",
+  "coordinate_system": "source board mm, X right Y up, top looking through bottom; mirror X when physically viewing bottom",
+  "queries": [
+    {
+      "success": true,
+      "design_id": "pup_control",
+      "mode": "refs",
+      "unit": "mm",
+      "source": {
+        "path": ".work/pcb/pup_control/build/circuit.json",
+        "element_count": 3143,
+        "freshness": "current",
+        "built_at": "2026-11-27T09:56:05.430Z"
+      },
+      "refs": [
+        {
+          "ref": "TP_GND",
+          "center_mm": {
+            "x": 10,
+            "y": 4.6
+          },
+          "rotation_deg": 0,
+          "side": "top",
+          "bbox_mm": {
+            "center": {
+              "x": 10,
+              "y": 4.6
+            },
+            "width": 1,
+            "height": 1,
+            "rotation_deg": 0
+          },
+          "pads": [
+            {
+              "id": "pcb_smtpad_6",
+              "pin": "1",
+              "net": "GND",
+              "center_mm": {
+                "x": 10,
+                "y": 4.6
+              },
+              "side": "top",
+              "shape": "rect",
+              "size_mm": {
+                "width": 1,
+                "height": 1
+              }
+            }
+          ],
+          "pad_count": 1,
+          "omitted_pad_count": 0
+        },
+        {
+          "ref": "TP_AON_2V8",
+          "center_mm": {
+            "x": 11.6,
+            "y": 4.6
+          },
+          "rotation_deg": 0,
+          "side": "top",
+          "bbox_mm": {
+            "center": {
+              "x": 11.6,
+              "y": 4.6
+            },
+            "width": 1,
+            "height": 1,
+            "rotation_deg": 0
+          },
+          "pads": [
+            {
+              "id": "pcb_smtpad_7",
+              "pin": "1",
+              "net": "AON_2V8",
+              "center_mm": {
+                "x": 11.6,
+                "y": 4.6
+              },
+              "side": "top",
+              "shape": "rect",
+              "size_mm": {
+                "width": 1,
+                "height": 1
+              }
+            }
+          ],
+          "pad_count": 1,
+          "omitted_pad_count": 0
+        },
+        {
+          "ref": "TP_SWDIO",
+          "center_mm": {
+            "x": 13.2,
+            "y": 4.6
+          },
+          "rotation_deg": 0,
+          "side": "top",
+          "bbox_mm": {
+            "center": {
+              "x": 13.2,
+              "y": 4.6
+            },
+            "width": 1,
+            "height": 1,
+            "rotation_deg": 0
+          },
+          "pads": [
+            {
+              "id": "pcb_smtpad_8",
+              "pin": "1",
+              "net": "SWDIO",
+              "center_mm": {
+                "x": 13.2,
+                "y": 4.6
+              },
+              "side": "top",
+              "shape": "rect",
+              "size_mm": {
+                "width": 1,
+                "height": 1
+              }
+            }
+          ],
+          "pad_count": 1,
+          "omitted_pad_count": 0
+        },
+        {
+          "ref": "TP_SWCLK",
+          "center_mm": {
+            "x": 14.8,
+            "y": 4.6
+          },
+          "rotation_deg": 0,
+          "side": "top",
+          "bbox_mm": {
+            "center": {
+              "x": 14.8,
+              "y": 4.6
+            },
+            "width": 1,
+            "height": 1,
+            "rotation_deg": 0
+          },
+          "pads": [
+            {
+              "id": "pcb_smtpad_9",
+              "pin": "1",
+              "net": "SWCLK",
+              "center_mm": {
+                "x": 14.8,
+                "y": 4.6
+              },
+              "side": "top",
+              "shape": "rect",
+              "size_mm": {
+                "width": 1,
+                "height": 1
+              }
+            }
+          ],
+          "pad_count": 1,
+          "omitted_pad_count": 0
+        },
+        {
+          "ref": "TP_NRST",
+          "center_mm": {
+            "x": 16.4,
+            "y": 4.6
+          },
+          "rotation_deg": 0,
+          "side": "top",
+          "bbox_mm": {
+            "center": {
+              "x": 16.4,
+              "y": 4.6
+            },
+            "width": 1,
+            "height": 1,
+            "rotation_deg": 0
+          },
+          "pads": [
+            {
+              "id": "pcb_smtpad_10",
+              "pin": "1",
+              "net": "NRST",
+              "center_mm": {
+                "x": 16.4,
+                "y": 4.6
+              },
+              "side": "top",
+              "shape": "rect",
+              "size_mm": {
+                "width": 1,
+                "height": 1
+              }
+            }
+          ],
+          "pad_count": 1,
+          "omitted_pad_count": 0
+        }
+      ],
+      "unknown_refs": [],
+      "match_count": 5,
+      "omitted_count": 0
+    },
+    {
+      "success": true,
+      "design_id": "pup_control",
+      "mode": "refs",
+      "unit": "mm",
+      "source": {
+        "path": ".work/pcb/pup_control/build/circuit.json",
+        "element_count": 3143,
+        "freshness": "current",
+        "built_at": "2026-11-27T09:56:05.430Z"
+      },
+      "refs": [
+        {
+          "ref": "J2",
+          "center_mm": {
+            "x": 12,
+            "y": 2.96
+          },
+          "rotation_deg": 180,
+          "side": "bottom",
+          "bbox_mm": {
+            "center": {
+              "x": 12,
+              "y": 2.96
+            },
+            "width": 8.200009,
+            "height": 9.450121,
+            "rotation_deg": 180
+          },
+          "courtyard_mm": {
+            "kind": "outline",
+            "bbox": {
+              "x_min": 7.649996,
+              "x_max": 16.350004,
+              "y_min": -2.01506,
+              "y_max": 7.93506
+            }
+          },
+          "pads": [
+            {
+              "id": "pcb_smtpad_278",
+              "pin": "1",
+              "net": "BAT",
+              "center_mm": {
+                "x": 11.000002,
+                "y": 0.134936
+              },
+              "side": "bottom",
+              "shape": "rect",
+              "size_mm": {
+                "width": 0.999998,
+                "height": 3.799992
+              }
+            },
+            {
+              "id": "pcb_smtpad_279",
+              "pin": "2",
+              "net": "GND",
+              "center_mm": {
+                "x": 12.999998,
+                "y": 0.134936
+              },
+              "side": "bottom",
+              "shape": "rect",
+              "size_mm": {
+                "width": 0.999998,
+                "height": 3.799992
+              }
+            },
+            {
+              "id": "pcb_smtpad_280",
+              "pin": "3",
+              "center_mm": {
+                "x": 15.350006,
+                "y": 5.985064
+              },
+              "side": "bottom",
+              "shape": "rect",
+              "size_mm": {
+                "width": 1.499997,
+                "height": 3.399993
+              }
+            },
+            {
+              "id": "pcb_smtpad_281",
+              "pin": "4",
+              "center_mm": {
+                "x": 8.649994,
+                "y": 5.985064
+              },
+              "side": "bottom",
+              "shape": "rect",
+              "size_mm": {
+                "width": 1.499997,
+                "height": 3.399993
+              }
+            }
+          ],
+          "pad_count": 4,
+          "omitted_pad_count": 0
+        },
+        {
+          "ref": "R18",
+          "center_mm": {
+            "x": 8.85,
+            "y": -6.4
+          },
+          "rotation_deg": 180,
+          "side": "bottom",
+          "bbox_mm": {
+            "center": {
+              "x": 8.85,
+              "y": -6.4
+            },
+            "width": 1.43129,
+            "height": 0.540004,
+            "rotation_deg": 180
+          },
+          "courtyard_mm": {
+            "kind": "outline",
+            "bbox": {
+              "x_min": 7.884355,
+              "x_max": 9.815645,
+              "y_min": -6.920002,
+              "y_max": -5.879998
+            }
+          },
+          "pads": [
+            {
+              "id": "pcb_smtpad_193",
+              "pin": "1",
+              "net": "BAT_MON",
+              "center_mm": {
+                "x": 8.417184,
+                "y": -6.4
+              },
+              "side": "bottom",
+              "shape": "rect",
+              "size_mm": {
+                "width": 0.565658,
+                "height": 0.540004
+              }
+            },
+            {
+              "id": "pcb_smtpad_192",
+              "pin": "2",
+              "net": "ADC_BAT",
+              "center_mm": {
+                "x": 9.282816,
+                "y": -6.4
+              },
+              "side": "bottom",
+              "shape": "rect",
+              "size_mm": {
+                "width": 0.565658,
+                "height": 0.540004
+              }
+            }
+          ],
+          "pad_count": 2,
+          "omitted_pad_count": 0
+        },
+        {
+          "ref": "R19",
+          "center_mm": {
+            "x": 10.8,
+            "y": -6.75
+          },
+          "rotation_deg": 90,
+          "side": "bottom",
+          "bbox_mm": {
+            "center": {
+              "x": 10.8,
+              "y": -6.75
+            },
+            "width": 0.540004,
+            "height": 1.43129,
+            "rotation_deg": 90
+          },
+          "courtyard_mm": {
+            "kind": "outline",
+            "bbox": {
+              "x_min": 10.279998,
+              "x_max": 11.320002,
+              "y_min": -7.715645,
+              "y_max": -5.784355
+            }
+          },
+          "pads": [
+            {
+              "id": "pcb_smtpad_191",
+              "pin": "1",
+              "net": "ADC_BAT",
+              "center_mm": {
+                "x": 10.8,
+                "y": -6.317184
+              },
+              "side": "bottom",
+              "shape": "rect",
+              "size_mm": {
+                "width": 0.540004,
+                "height": 0.565658
+              }
+            },
+            {
+              "id": "pcb_smtpad_190",
+              "pin": "2",
+              "net": "GND",
+              "center_mm": {
+                "x": 10.8,
+                "y": -7.182816
+              },
+              "side": "bottom",
+              "shape": "rect",
+              "size_mm": {
+                "width": 0.540004,
+                "height": 0.565658
+              }
+            }
+          ],
+          "pad_count": 2,
+          "omitted_pad_count": 0
+        },
+        {
+          "ref": "C19",
+          "center_mm": {
+            "x": -7.05,
+            "y": -0.7
+          },
+          "rotation_deg": 180,
+          "side": "bottom",
+          "bbox_mm": {
+            "center": {
+              "x": -7.05,
+              "y": -0.7
+            },
+            "width": 2.9,
+            "height": 1.45,
+            "rotation_deg": 180
+          },
+          "courtyard_mm": {
+            "kind": "rect",
+            "center": {
+              "x": -7.05,
+              "y": -0.7
+            },
+            "width": 3.4,
+            "height": 1.96,
+            "rotation_deg": 180
+          },
+          "pads": [
+            {
+              "id": "pcb_smtpad_35",
+              "pin": "1",
+              "net": "BAT",
+              "center_mm": {
+                "x": -8,
+                "y": -0.7
+              },
+              "side": "bottom",
+              "shape": "rect",
+              "size_mm": {
+                "width": 1,
+                "height": 1.45
+              }
+            },
+            {
+              "id": "pcb_smtpad_36",
+              "pin": "2",
+              "net": "GND",
+              "center_mm": {
+                "x": -6.1,
+                "y": -0.7
+              },
+              "side": "bottom",
+              "shape": "rect",
+              "size_mm": {
+                "width": 1,
+                "height": 1.45
+              }
+            }
+          ],
+          "pad_count": 2,
+          "omitted_pad_count": 0
+        }
+      ],
+      "unknown_refs": [],
+      "match_count": 4,
+      "omitted_count": 0
+    }
+  ],
+  "point_pictures": {
+    "top": ".work/cache/visual-observations/pcb/cb521093-af07-461d-9794-d8472cc6517a/top.png",
+    "bottom": ".work/cache/visual-observations/pcb/67dc04a2-23e9-4ccc-9661-306ff9da7834/bottom.png"
+  },
+  "diagnostic_hex_sha256": "fa60f9ca3ab083531f1ca8011c03a97cfe54c45cd46384680ba4f52f11f49a91",
+  "physical_tests_performed": false
+}

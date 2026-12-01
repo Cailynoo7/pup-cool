@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:16:57.623Z",
+  "lcsc_code": "C79167",
+  "manufacturer": "PANASONIC(松下)",
+  "manufacturer_part_number": "EVQP7A01P",
+  "description": "Tactile Switch SPST 2.2N 1.35mm PC Pin 3.5mm x 3.55mm Surface Mount, Right Angle",
+  "category": "轻触开关",
+  "package": "SMD,3.6x3.5mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Length": "3.5mm",
+    "Operating Force": "2.2N",
+    "Height": "1.35mm",
+    "Voltage Rating": "12V",
+    "Switching Life": "100,000 cycles",
+    "Operating Temperature": "-20°C~+70°C",
+    "Width": "3.55mm",
+    "Termination Style": "PC Pin",
+    "Actuator Style": "Rectangular Button",
+    "Mounting Type": "Surface Mount, Right Angle",
+    "Circuit": "SPST",
+    "Contact Current": "50mA"
+  },
+  "lcsc_stock": null,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.1031,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.8826,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.7881,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.6702,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.4952,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.4637,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1823,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1458,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.1302,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.1108,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.0818,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0766,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/80304.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/cd320ad03a58425f96262c3c41d4790e.pdf?productCode=C79167",
+  "datasheet_file": null
+}

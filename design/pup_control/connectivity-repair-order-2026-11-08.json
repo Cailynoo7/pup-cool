@@ -1,0 +1,5605 @@
+{
+  "date": "2026-11-08",
+  "scope": "Inventory and repair ordering only; no geometry, electrical, layout, rules or routed-board mutation",
+  "run_id": "7f08efb5-4d25-4198-ad59-905e07f1bc34",
+  "board_validation_status": "blocked",
+  "source_sha256": {
+    "main.tsx": "99e202202d05209fb95741c15836cb1f098cb3f5ad81948e9149e90f7aa6ac3a",
+    "layout.ts": "6b74a0d36d75fe62bb47645c4ca0c75a2442f84cd0b659fc84360fda0fc219e5",
+    "pcb.config.json": "48642495b0bb8d3603bcd32d4e501f110dba003f5773993483de6b9eda443977"
+  },
+  "evidence_sha256": {
+    ".work/pcb/pup_control/generated/current/state.json": "a78704de95dae3f856a76c95ca9a71333e916f4cd8c2d0afbfe8cf5ccd31e994",
+    ".work/pcb/pup_control/reports/kicad-drc.json": "acbcfc705a488146bed8edf93c023674582ed8a73433574194c5add3395c3e4e",
+    ".work/pcb/pup_control/reports/kicad-drc-diagnostics.json": "5a7cebe796b2e3d3b8a631a30f1e3f7c57e6fff3170462b12e8456d6456a5ce7",
+    ".work/pcb/pup_control/reports/freerouting-diagnostics.json": "ad736a58ca485e5ab4c517d9ec57a7b85066c9c238a94df56ba95bdfbc302fe3",
+    ".work/pcb/pup_control/reports/routed-copper-dump.json": "ea8919bd79009bb72af000cd1d67849fb2b23cdb3ef03db467176b50478dfe23",
+    ".work/pcb/pup_control/build/circuit.json": "e2fd87482071d1d4662836602fdf000e57053aa8c0cafcf0eef85bb39f10a05e",
+    ".work/pcb/pup_control/kicad/pup_control.kicad_pcb": "ff416a5693bff07bbc2ced8ebe8b37f92a5292236f02fea66d08beb2ffb9de18"
+  },
+  "counts": {
+    "normalized_missing_connections": 47,
+    "fragmented_zones": 2,
+    "raw_unconnected_findings": 49,
+    "GND_included_in_47": 1,
+    "distinct_missing_nets": 27,
+    "via_in_pad": 0,
+    "other_drc_errors": 0,
+    "nonblocking_warnings": 11
+  },
+  "coordinate_conventions": {
+    "board_source": "mm: origin at PCB centre; +Y matches source layout; F.Cu top, B.Cu bottom. Converted from raw KiCad x/y with x_board=x_raw−100, y_board=100−y_raw; pad net identities checked against compiled source ports; ordinary pad centres match within0.001mm; polygon-pad anchors verified inside their physical polygon, which can differ from logical port bbox centres.",
+    "zone_fragments": "Already board/source coordinates in normalized fragmentation details; no second transform.",
+    "ground_rescue": "Raw rescue view coordinates use negative absolute Y; mirrored bbox verified against exact routed filled polygon before reporting board coordinates.",
+    "bottom_view": "Rendered from behind, X visually mirrored; tables use board/source coordinates, never image pixels."
+  },
+  "connections": [
+    {
+      "id": "C01",
+      "raw_drc_index": 1,
+      "net": "AON_2V8",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Track [AON_2V8] on F.Cu, length 0.7217 mm",
+          "uuid": "e3795878-3ec2-40d7-a670-f968536a8860",
+          "raw_kicad_position_mm": {
+            "x": 113.75,
+            "y": 100.26
+          },
+          "kind": "track",
+          "net": "AON_2V8",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 13.75,
+            "y": -0.26
+          },
+          "track_id": "T01",
+          "label": "T01(F.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [AON_2V8] of U9 on B.Cu",
+          "uuid": "61ecd748-6f66-6388-7cdf-efc875a683f8",
+          "raw_kicad_position_mm": {
+            "x": 109.600014,
+            "y": 102.95004
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U9",
+          "pin": "1",
+          "net": "AON_2V8",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 9.600014,
+            "y": -2.95004
+          },
+          "label": "U9.1(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C02",
+      "raw_drc_index": 2,
+      "net": "GND",
+      "priority": 0,
+      "endpoints": [
+        {
+          "raw_description": "Zone 'makit_gnd_pour_bottom' [GND] on B.Cu, priority 0",
+          "uuid": "1aa51da9-7224-4545-a696-e9a6f4765299",
+          "raw_kicad_position_mm": {
+            "x": 77.641666,
+            "y": 86.341666
+          },
+          "kind": "zone",
+          "zone_name": "makit_gnd_pour_bottom",
+          "net": "GND",
+          "layer": "B.Cu",
+          "position_is_metadata_not_island": true,
+          "label": "makit_gnd_pour_bottom(B.Cu)"
+        },
+        {
+          "raw_description": "Zone 'makit_gnd_pour_inner1' [GND] on In1.Cu, priority 0",
+          "uuid": "6f8575a3-ac76-4795-ab6e-90207b798e48",
+          "raw_kicad_position_mm": {
+            "x": 77.641666,
+            "y": 86.341666
+          },
+          "kind": "zone",
+          "zone_name": "makit_gnd_pour_inner1",
+          "net": "GND",
+          "layer": "In1.Cu",
+          "position_is_metadata_not_island": true,
+          "label": "makit_gnd_pour_inner1(In1.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C03",
+      "raw_drc_index": 3,
+      "net": "USB_LIMITED",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [USB_LIMITED] of C30 on B.Cu",
+          "uuid": "3fa53260-124f-185f-6443-631e49c85223",
+          "raw_kicad_position_mm": {
+            "x": 88.45,
+            "y": 101.425
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C30",
+          "pin": "1",
+          "net": "USB_LIMITED",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -11.55,
+            "y": -1.425
+          },
+          "label": "C30.1(B.Cu)"
+        },
+        {
+          "raw_description": "Zone 'makit_area_U14_LIMITED_OUTPUT_FANOUT' [USB_LIMITED] on B.Cu, priority 1",
+          "uuid": "71770370-041c-4c10-8cb1-584b31cb5d6b",
+          "raw_kicad_position_mm": {
+            "x": 84.64833,
+            "y": 100.925
+          },
+          "kind": "zone",
+          "zone_name": "makit_area_U14_LIMITED_OUTPUT_FANOUT",
+          "net": "USB_LIMITED",
+          "layer": "B.Cu",
+          "position_is_metadata_not_island": true,
+          "label": "makit_area_U14_LIMITED_OUTPUT_FANOUT(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C04",
+      "raw_drc_index": 4,
+      "net": "USB_LIMITED",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [USB_LIMITED] of C30 on B.Cu",
+          "uuid": "3fa53260-124f-185f-6443-631e49c85223",
+          "raw_kicad_position_mm": {
+            "x": 88.45,
+            "y": 101.425
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C30",
+          "pin": "1",
+          "net": "USB_LIMITED",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -11.55,
+            "y": -1.425
+          },
+          "label": "C30.1(B.Cu)"
+        },
+        {
+          "raw_description": "Zone 'makit_area_U1_USB_INPUT_FANOUT' [USB_LIMITED] on B.Cu, priority 1",
+          "uuid": "aa4ea487-4dec-47da-9d8b-9660bebaf4d5",
+          "raw_kicad_position_mm": {
+            "x": 88.7,
+            "y": 107.4
+          },
+          "kind": "zone",
+          "zone_name": "makit_area_U1_USB_INPUT_FANOUT",
+          "net": "USB_LIMITED",
+          "layer": "B.Cu",
+          "position_is_metadata_not_island": true,
+          "label": "makit_area_U1_USB_INPUT_FANOUT(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C05",
+      "raw_drc_index": 5,
+      "net": "USB_LIMITED",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 3 [USB_LIMITED] of U12 on B.Cu",
+          "uuid": "418a12e0-1cbd-f141-7b05-f56226b2067d",
+          "raw_kicad_position_mm": {
+            "x": 98.100167,
+            "y": 106.800074
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U12",
+          "pin": "3",
+          "net": "USB_LIMITED",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -1.899833,
+            "y": -6.800074
+          },
+          "label": "U12.3(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [USB_LIMITED] of C33 on F.Cu",
+          "uuid": "6f029e74-5b97-abb4-482c-b8f434c1c634",
+          "raw_kicad_position_mm": {
+            "x": 99.025,
+            "y": 106.4
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C33",
+          "pin": "1",
+          "net": "USB_LIMITED",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -0.975,
+            "y": -6.4
+          },
+          "label": "C33.1(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C06",
+      "raw_drc_index": 6,
+      "net": "USB_LIMITED",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 3 [USB_LIMITED] of U12 on B.Cu",
+          "uuid": "418a12e0-1cbd-f141-7b05-f56226b2067d",
+          "raw_kicad_position_mm": {
+            "x": 98.100167,
+            "y": 106.800074
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U12",
+          "pin": "3",
+          "net": "USB_LIMITED",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -1.899833,
+            "y": -6.800074
+          },
+          "label": "U12.3(B.Cu)"
+        },
+        {
+          "raw_description": "Track [USB_LIMITED] on F.Cu, length 0.7117 mm",
+          "uuid": "380bdbf6-fa1b-468c-8079-6cdd8562d24b",
+          "raw_kicad_position_mm": {
+            "x": 92.2,
+            "y": 107.28
+          },
+          "kind": "track",
+          "net": "USB_LIMITED",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -7.8,
+            "y": -7.28
+          },
+          "track_id": "T02",
+          "label": "T02(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C07",
+      "raw_drc_index": 7,
+      "net": "USB_LIMITED",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [USB_LIMITED] of C33 on F.Cu",
+          "uuid": "6f029e74-5b97-abb4-482c-b8f434c1c634",
+          "raw_kicad_position_mm": {
+            "x": 99.025,
+            "y": 106.4
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C33",
+          "pin": "1",
+          "net": "USB_LIMITED",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -0.975,
+            "y": -6.4
+          },
+          "label": "C33.1(F.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [USB_LIMITED] of C35 on B.Cu",
+          "uuid": "290f7a40-7b03-c4ff-3307-f0421eec5a7d",
+          "raw_kicad_position_mm": {
+            "x": 100.5,
+            "y": 103.125
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C35",
+          "pin": "1",
+          "net": "USB_LIMITED",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 0.5,
+            "y": -3.125
+          },
+          "label": "C35.1(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C08",
+      "raw_drc_index": 8,
+      "net": "USB_LIMITED",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [USB_LIMITED] of R26 on F.Cu",
+          "uuid": "391c603a-25b1-6d7a-1246-7aba01247806",
+          "raw_kicad_position_mm": {
+            "x": 106.44,
+            "y": 101.95
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R26",
+          "pin": "1",
+          "net": "USB_LIMITED",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 6.44,
+            "y": -1.95
+          },
+          "label": "R26.1(F.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [USB_LIMITED] of C35 on B.Cu",
+          "uuid": "290f7a40-7b03-c4ff-3307-f0421eec5a7d",
+          "raw_kicad_position_mm": {
+            "x": 100.5,
+            "y": 103.125
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C35",
+          "pin": "1",
+          "net": "USB_LIMITED",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 0.5,
+            "y": -3.125
+          },
+          "label": "C35.1(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C09",
+      "raw_drc_index": 9,
+      "net": "TEMP_SENSE",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 2 [TEMP_SENSE] of U10 on B.Cu",
+          "uuid": "3570afe0-28d7-5441-78e0-a79e1a98a37d",
+          "raw_kicad_position_mm": {
+            "x": 97.625134,
+            "y": 96.56894
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U10",
+          "pin": "2",
+          "net": "TEMP_SENSE",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -2.374866,
+            "y": 3.43106
+          },
+          "label": "U10.2(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [TEMP_SENSE] of C12 on F.Cu",
+          "uuid": "1c27d2ba-4640-2f66-5757-ce7a0b1033a6",
+          "raw_kicad_position_mm": {
+            "x": 98.2,
+            "y": 96.37
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C12",
+          "pin": "1",
+          "net": "TEMP_SENSE",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -1.8,
+            "y": 3.63
+          },
+          "label": "C12.1(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C10",
+      "raw_drc_index": 10,
+      "net": "RUN_Q",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [RUN_Q] of R8 on F.Cu",
+          "uuid": "3c47a242-4fb2-9502-631d-87c276887a82",
+          "raw_kicad_position_mm": {
+            "x": 105.35,
+            "y": 102.01
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R8",
+          "pin": "1",
+          "net": "RUN_Q",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 5.35,
+            "y": -2.01
+          },
+          "label": "R8.1(F.Cu)"
+        },
+        {
+          "raw_description": "Pad 5 [RUN_Q] of U7 on F.Cu",
+          "uuid": "2943d870-36bd-64b0-4436-f0f051b07d30",
+          "raw_kicad_position_mm": {
+            "x": 102.074894,
+            "y": 105.37499
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U7",
+          "pin": "5",
+          "net": "RUN_Q",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 2.074894,
+            "y": -5.37499
+          },
+          "label": "U7.5(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C11",
+      "raw_drc_index": 11,
+      "net": "BOOST_OUT",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [BOOST_OUT] of W_FAN_1 on B.Cu",
+          "uuid": "36678260-59ea-2c1f-7d6c-d5de5f108063",
+          "raw_kicad_position_mm": {
+            "x": 91.0,
+            "y": 94.65
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "W_FAN_1",
+          "pin": "1",
+          "net": "BOOST_OUT",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -9.0,
+            "y": 5.35
+          },
+          "label": "W_FAN_1.1(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 6 [BOOST_OUT] of U2 on F.Cu",
+          "uuid": "63805a4e-5606-ce0e-488d-41ce3b13b58e",
+          "raw_kicad_position_mm": {
+            "x": 89.100014,
+            "y": 103.234999
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U2",
+          "pin": "6",
+          "net": "BOOST_OUT",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -10.899986,
+            "y": -3.234999
+          },
+          "label": "U2.6(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C12",
+      "raw_drc_index": 12,
+      "net": "SYS",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 11 [SYS] of U1 on B.Cu",
+          "uuid": "65b12800-5208-a401-3e60-20022ab79c03",
+          "raw_kicad_position_mm": {
+            "x": 92.699937,
+            "y": 105.549997
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U1",
+          "pin": "11",
+          "net": "SYS",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -7.300063,
+            "y": -5.549997
+          },
+          "label": "U1.11(B.Cu)"
+        },
+        {
+          "raw_description": "Track [SYS] on F.Cu, length 1.1191 mm",
+          "uuid": "52016c7c-e098-4568-9836-2f71bd4b63b5",
+          "raw_kicad_position_mm": {
+            "x": 91.7,
+            "y": 102.08
+          },
+          "kind": "track",
+          "net": "SYS",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -8.3,
+            "y": -2.08
+          },
+          "track_id": "T03",
+          "label": "T03(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C13",
+      "raw_drc_index": 13,
+      "net": "SYS",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [SYS] of U11 on F.Cu",
+          "uuid": "789fe540-2918-169f-352f-ed826c880e5d",
+          "raw_kicad_position_mm": {
+            "x": 92.95004,
+            "y": 101.949096
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U11",
+          "pin": "1",
+          "net": "SYS",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -7.04996,
+            "y": -1.949096
+          },
+          "label": "U11.1(F.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [SYS] of C32 on F.Cu",
+          "uuid": "7b8fbbca-7105-5176-5d9a-5eb64a2f6bf6",
+          "raw_kicad_position_mm": {
+            "x": 95.05,
+            "y": 96.7
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C32",
+          "pin": "1",
+          "net": "SYS",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -4.95,
+            "y": 3.3
+          },
+          "label": "C32.1(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C14",
+      "raw_drc_index": 14,
+      "net": "SYS",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [SYS] of C21 on B.Cu",
+          "uuid": "79445cc0-34c7-5881-1d2c-f23e6f213cfd",
+          "raw_kicad_position_mm": {
+            "x": 96.15,
+            "y": 105.2
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C21",
+          "pin": "1",
+          "net": "SYS",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -3.85,
+            "y": -5.2
+          },
+          "label": "C21.1(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [SYS] of C34 on F.Cu",
+          "uuid": "44f2f8fc-3188-063c-1e1d-137c0ab220bc",
+          "raw_kicad_position_mm": {
+            "x": 106.075,
+            "y": 103.2
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C34",
+          "pin": "1",
+          "net": "SYS",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 6.075,
+            "y": -3.2
+          },
+          "label": "C34.1(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C15",
+      "raw_drc_index": 15,
+      "net": "SYS",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [SYS] of C2 on B.Cu",
+          "uuid": "4f092fe0-0189-f601-4bf5-43de668b8243",
+          "raw_kicad_position_mm": {
+            "x": 106.5,
+            "y": 99.58
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C2",
+          "pin": "1",
+          "net": "SYS",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 6.5,
+            "y": 0.42
+          },
+          "label": "C2.1(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [SYS] of C34 on F.Cu",
+          "uuid": "44f2f8fc-3188-063c-1e1d-137c0ab220bc",
+          "raw_kicad_position_mm": {
+            "x": 106.075,
+            "y": 103.2
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C34",
+          "pin": "1",
+          "net": "SYS",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 6.075,
+            "y": -3.2
+          },
+          "label": "C34.1(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C16",
+      "raw_drc_index": 16,
+      "net": "SYS",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [SYS] of U4 on F.Cu",
+          "uuid": "0e656ca0-6169-585f-4b92-bbe207712fdd",
+          "raw_kicad_position_mm": {
+            "x": 106.550167,
+            "y": 99.550074
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U4",
+          "pin": "1",
+          "net": "SYS",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 6.550167,
+            "y": 0.449926
+          },
+          "label": "U4.1(F.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [SYS] of C2 on B.Cu",
+          "uuid": "4f092fe0-0189-f601-4bf5-43de668b8243",
+          "raw_kicad_position_mm": {
+            "x": 106.5,
+            "y": 99.58
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C2",
+          "pin": "1",
+          "net": "SYS",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 6.5,
+            "y": 0.42
+          },
+          "label": "C2.1(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C17",
+      "raw_drc_index": 18,
+      "net": "TEMP_OK",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Track [TEMP_OK] on B.Cu, length 2.7955 mm",
+          "uuid": "35a4bf90-f193-44e3-a9fe-101a773846f0",
+          "raw_kicad_position_mm": {
+            "x": 96.974899,
+            "y": 99.364399
+          },
+          "kind": "track",
+          "net": "TEMP_OK",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -3.025101,
+            "y": 0.635601
+          },
+          "track_id": "T04",
+          "label": "T04(B.Cu)"
+        },
+        {
+          "raw_description": "Track [TEMP_OK] on F.Cu, length 0.0849 mm",
+          "uuid": "002f685f-a4ea-419b-bc56-b65e23921a7e",
+          "raw_kicad_position_mm": {
+            "x": 96.9933,
+            "y": 93.95
+          },
+          "kind": "track",
+          "net": "TEMP_OK",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -3.0067,
+            "y": 6.05
+          },
+          "track_id": "T05",
+          "label": "T05(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C18",
+      "raw_drc_index": 19,
+      "net": "TEMP_OK",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Track [TEMP_OK] on B.Cu, length 0.8165 mm",
+          "uuid": "0e92e912-66f0-4d21-8dc0-641669a74b3c",
+          "raw_kicad_position_mm": {
+            "x": 97.6251,
+            "y": 100.8311
+          },
+          "kind": "track",
+          "net": "TEMP_OK",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -2.3749,
+            "y": -0.8311
+          },
+          "track_id": "T06",
+          "label": "T06(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [TEMP_OK] of U15 on F.Cu",
+          "uuid": "7558f0b6-67df-6476-5a65-d8364cec4bf6",
+          "raw_kicad_position_mm": {
+            "x": 96.450042,
+            "y": 104.500096
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U15",
+          "pin": "1",
+          "net": "TEMP_OK",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -3.549958,
+            "y": -4.500096
+          },
+          "label": "U15.1(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C19",
+      "raw_drc_index": 20,
+      "net": "SENSE_EN",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 3 [SENSE_EN] of U9 on B.Cu",
+          "uuid": "0aad1160-68f5-1581-38c2-e65e25851dc3",
+          "raw_kicad_position_mm": {
+            "x": 110.899986,
+            "y": 102.95004
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U9",
+          "pin": "3",
+          "net": "SENSE_EN",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 10.899986,
+            "y": -2.95004
+          },
+          "label": "U9.3(B.Cu)"
+        },
+        {
+          "raw_description": "Track [SENSE_EN] on F.Cu, length 0.8847 mm",
+          "uuid": "dae368a9-5d83-4b38-b003-f3dd517eb3d3",
+          "raw_kicad_position_mm": {
+            "x": 111.8033,
+            "y": 102.3633
+          },
+          "kind": "track",
+          "net": "SENSE_EN",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 11.8033,
+            "y": -2.3633
+          },
+          "track_id": "T07",
+          "label": "T07(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C20",
+      "raw_drc_index": 21,
+      "net": "SENSE_EN",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 3 [SENSE_EN] of U9 on B.Cu",
+          "uuid": "0aad1160-68f5-1581-38c2-e65e25851dc3",
+          "raw_kicad_position_mm": {
+            "x": 110.899986,
+            "y": 102.95004
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U9",
+          "pin": "3",
+          "net": "SENSE_EN",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 10.899986,
+            "y": -2.95004
+          },
+          "label": "U9.3(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 3 [SENSE_EN] of U8 on B.Cu",
+          "uuid": "067f7780-64c7-7ba1-3cf0-803e215783e3",
+          "raw_kicad_position_mm": {
+            "x": 102.250014,
+            "y": 102.99996
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U8",
+          "pin": "3",
+          "net": "SENSE_EN",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 2.250014,
+            "y": -2.99996
+          },
+          "label": "U8.3(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C21",
+      "raw_drc_index": 22,
+      "net": "RUN_2V8",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 5 [RUN_2V8] of U9 on B.Cu",
+          "uuid": "19708008-47f7-7bf8-56a0-88080ac773f8",
+          "raw_kicad_position_mm": {
+            "x": 110.25,
+            "y": 104.84996
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U9",
+          "pin": "5",
+          "net": "RUN_2V8",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 10.25,
+            "y": -4.84996
+          },
+          "label": "U9.5(B.Cu)"
+        },
+        {
+          "raw_description": "Track [RUN_2V8] on F.Cu, length 0.7517 mm",
+          "uuid": "45dcef97-91f5-4d35-9de4-88241c4fc2d5",
+          "raw_kicad_position_mm": {
+            "x": 110.6,
+            "y": 104.375
+          },
+          "kind": "track",
+          "net": "RUN_2V8",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 10.6,
+            "y": -4.375
+          },
+          "track_id": "T08",
+          "label": "T08(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C22",
+      "raw_drc_index": 23,
+      "net": "TEMP_2V8",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Track [TEMP_2V8] on B.Cu, length 0.6217 mm",
+          "uuid": "5f72b2b7-ac2e-46c6-a354-d25400b9c4dd",
+          "raw_kicad_position_mm": {
+            "x": 98.9,
+            "y": 103.41
+          },
+          "kind": "track",
+          "net": "TEMP_2V8",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -1.1,
+            "y": -3.41
+          },
+          "track_id": "T09",
+          "label": "T09(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 5 [TEMP_2V8] of U12 on B.Cu",
+          "uuid": "64cd63a0-482e-b0a1-0ad5-3b1e5dd926dd",
+          "raw_kicad_position_mm": {
+            "x": 100.000087,
+            "y": 104.599926
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U12",
+          "pin": "5",
+          "net": "TEMP_2V8",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 8.7e-05,
+            "y": -4.599926
+          },
+          "label": "U12.5(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C23",
+      "raw_drc_index": 24,
+      "net": "COLD_REF",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 3 [COLD_REF] of U10 on B.Cu",
+          "uuid": "22bb1740-7efc-e49f-20b4-e07e3d9323a3",
+          "raw_kicad_position_mm": {
+            "x": 98.27512,
+            "y": 96.56894
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U10",
+          "pin": "3",
+          "net": "COLD_REF",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -1.72488,
+            "y": 3.43106
+          },
+          "label": "U10.3(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 2 [COLD_REF] of R21 on F.Cu",
+          "uuid": "63435120-15c4-1741-37bb-229e7ac5a383",
+          "raw_kicad_position_mm": {
+            "x": 98.46,
+            "y": 95.2
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R21",
+          "pin": "2",
+          "net": "COLD_REF",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -1.54,
+            "y": 4.8
+          },
+          "label": "R21.2(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C24",
+      "raw_drc_index": 25,
+      "net": "COLD_REF",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 2 [COLD_REF] of R21 on F.Cu",
+          "uuid": "63435120-15c4-1741-37bb-229e7ac5a383",
+          "raw_kicad_position_mm": {
+            "x": 98.46,
+            "y": 95.2
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R21",
+          "pin": "2",
+          "net": "COLD_REF",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -1.54,
+            "y": 4.8
+          },
+          "label": "R21.2(F.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [COLD_REF] of R22 on F.Cu",
+          "uuid": "66609642-52f5-a382-3f8a-b0c22c1fbe02",
+          "raw_kicad_position_mm": {
+            "x": 94.8,
+            "y": 94.825
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R22",
+          "pin": "1",
+          "net": "COLD_REF",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -5.2,
+            "y": 5.175
+          },
+          "label": "R22.1(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C25",
+      "raw_drc_index": 26,
+      "net": "RUN_CLEAR_N",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 4 [RUN_CLEAR_N] of U16 on B.Cu",
+          "uuid": "7f8334ca-14ca-b4ea-55ed-caf63f59b52a",
+          "raw_kicad_position_mm": {
+            "x": 100.350014,
+            "y": 96.660022
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U16",
+          "pin": "4",
+          "net": "RUN_CLEAR_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 0.350014,
+            "y": 3.339978
+          },
+          "label": "U16.4(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 6 [RUN_CLEAR_N] of U7 on F.Cu",
+          "uuid": "71ee0ce0-2fc9-eeff-2e7e-15227339e6bd",
+          "raw_kicad_position_mm": {
+            "x": 102.72488,
+            "y": 105.37499
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U7",
+          "pin": "6",
+          "net": "RUN_CLEAR_N",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 2.72488,
+            "y": -5.37499
+          },
+          "label": "U7.6(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C26",
+      "raw_drc_index": 27,
+      "net": "UV_OK",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 2 [UV_OK] of U5 on F.Cu",
+          "uuid": "6d50b2e8-7aca-3f28-77bc-34986a42a858",
+          "raw_kicad_position_mm": {
+            "x": 109.099998,
+            "y": 104.70004
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U5",
+          "pin": "2",
+          "net": "UV_OK",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 9.099998,
+            "y": -4.70004
+          },
+          "label": "U5.2(F.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [UV_OK] of U6 on F.Cu",
+          "uuid": "42bf41d0-5038-ce10-5db2-5a506b2be690",
+          "raw_kicad_position_mm": {
+            "x": 109.900014,
+            "y": 99.239978
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U6",
+          "pin": "1",
+          "net": "UV_OK",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 9.900014,
+            "y": 0.760022
+          },
+          "label": "U6.1(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C27",
+      "raw_drc_index": 28,
+      "net": "USB_ABSENT",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Track [USB_ABSENT] on B.Cu, length 0.1333 mm",
+          "uuid": "cb89bec2-8834-4af4-ada6-0f5b867c329e",
+          "raw_kicad_position_mm": {
+            "x": 105.2933,
+            "y": 106.4
+          },
+          "kind": "track",
+          "net": "USB_ABSENT",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 5.2933,
+            "y": -6.4
+          },
+          "track_id": "T10",
+          "label": "T10(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 3 [USB_ABSENT] of Q2 on B.Cu",
+          "uuid": "711a6fc0-1f26-2501-32ce-25be7b3d8f83",
+          "raw_kicad_position_mm": {
+            "x": 91.499998,
+            "y": 97.75
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "Q2",
+          "pin": "3",
+          "net": "USB_ABSENT",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -8.500002,
+            "y": 2.25
+          },
+          "label": "Q2.3(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C28",
+      "raw_drc_index": 29,
+      "net": "NRST",
+      "priority": 5,
+      "endpoints": [
+        {
+          "raw_description": "Track [NRST] on F.Cu, length 0.5867 mm",
+          "uuid": "b827ea10-e162-4d8e-9810-4d1df994c1b6",
+          "raw_kicad_position_mm": {
+            "x": 114.5,
+            "y": 104.92
+          },
+          "kind": "track",
+          "net": "NRST",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 14.5,
+            "y": -4.92
+          },
+          "track_id": "T11",
+          "label": "T11(F.Cu)"
+        },
+        {
+          "raw_description": "Pad 4 [NRST] of U3 on B.Cu",
+          "uuid": "4d65bd00-059e-2ebf-58a2-1a7e5459f9c3",
+          "raw_kicad_position_mm": {
+            "x": 115.200086,
+            "y": 104.757746
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U3",
+          "pin": "4",
+          "net": "NRST",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 15.200086,
+            "y": -4.757746
+          },
+          "label": "U3.4(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C29",
+      "raw_drc_index": 30,
+      "net": "HOT_REF",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 2 [HOT_REF] of R23 on F.Cu",
+          "uuid": "1abc0ac0-3738-3fff-76d3-754224df2a83",
+          "raw_kicad_position_mm": {
+            "x": 108.675,
+            "y": 101.1
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R23",
+          "pin": "2",
+          "net": "HOT_REF",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 8.675,
+            "y": -1.1
+          },
+          "label": "R23.2(F.Cu)"
+        },
+        {
+          "raw_description": "Track [HOT_REF] on B.Cu, length 3.2605 mm",
+          "uuid": "95da73b2-79a3-43dc-9a0d-ce2f20abc0da",
+          "raw_kicad_position_mm": {
+            "x": 106.9,
+            "y": 94.71
+          },
+          "kind": "track",
+          "net": "HOT_REF",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 6.9,
+            "y": 5.29
+          },
+          "track_id": "T12",
+          "label": "T12(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C30",
+      "raw_drc_index": 31,
+      "net": "TEMP_RESET_N",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [TEMP_RESET_N] of R28 on B.Cu",
+          "uuid": "2aa8e700-22d6-52df-7055-8cbe422b3963",
+          "raw_kicad_position_mm": {
+            "x": 98.51,
+            "y": 93.25
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R28",
+          "pin": "1",
+          "net": "TEMP_RESET_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -1.49,
+            "y": 6.75
+          },
+          "label": "R28.1(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [TEMP_RESET_N] of R27 on F.Cu",
+          "uuid": "3a28ac80-283f-55a0-7558-a84012f0a620",
+          "raw_kicad_position_mm": {
+            "x": 98.66,
+            "y": 93.95
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R27",
+          "pin": "1",
+          "net": "TEMP_RESET_N",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -1.34,
+            "y": 6.05
+          },
+          "label": "R27.1(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C31",
+      "raw_drc_index": 32,
+      "net": "TEMP_RESET_N",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [TEMP_RESET_N] of R27 on F.Cu",
+          "uuid": "3a28ac80-283f-55a0-7558-a84012f0a620",
+          "raw_kicad_position_mm": {
+            "x": 98.66,
+            "y": 93.95
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R27",
+          "pin": "1",
+          "net": "TEMP_RESET_N",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -1.34,
+            "y": 6.05
+          },
+          "label": "R27.1(F.Cu)"
+        },
+        {
+          "raw_description": "Pad 2 [TEMP_RESET_N] of U13 on F.Cu",
+          "uuid": "1b11ab20-7959-af41-285e-4c9e35e9b783",
+          "raw_kicad_position_mm": {
+            "x": 102.01495,
+            "y": 100.09996
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U13",
+          "pin": "2",
+          "net": "TEMP_RESET_N",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 2.01495,
+            "y": -0.09996
+          },
+          "label": "U13.2(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C32",
+      "raw_drc_index": 33,
+      "net": "FG",
+      "priority": 5,
+      "endpoints": [
+        {
+          "raw_description": "Pad 2 [FG] of R17 on F.Cu",
+          "uuid": "25196fa0-2cda-db1f-7ecf-25de2f3c8f63",
+          "raw_kicad_position_mm": {
+            "x": 109.05,
+            "y": 102.39
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R17",
+          "pin": "2",
+          "net": "FG",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 9.05,
+            "y": -2.39
+          },
+          "label": "R17.2(F.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [FG] of W_FAN_3 on B.Cu",
+          "uuid": "1a738120-3df6-2adf-6178-d49e7b0481a3",
+          "raw_kicad_position_mm": {
+            "x": 95.6,
+            "y": 94.65
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "W_FAN_3",
+          "pin": "1",
+          "net": "FG",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -4.4,
+            "y": 5.35
+          },
+          "label": "W_FAN_3.1(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C33",
+      "raw_drc_index": 34,
+      "net": "FG",
+      "priority": 5,
+      "endpoints": [
+        {
+          "raw_description": "Pad 12 [FG] of U3 on B.Cu",
+          "uuid": "0931ca40-5516-39e1-4ca1-c1fe11a64223",
+          "raw_kicad_position_mm": {
+            "x": 112.299914,
+            "y": 104.757746
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U3",
+          "pin": "12",
+          "net": "FG",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 12.299914,
+            "y": -4.757746
+          },
+          "label": "U3.12(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 2 [FG] of R17 on F.Cu",
+          "uuid": "25196fa0-2cda-db1f-7ecf-25de2f3c8f63",
+          "raw_kicad_position_mm": {
+            "x": 109.05,
+            "y": 102.39
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R17",
+          "pin": "2",
+          "net": "FG",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": 9.05,
+            "y": -2.39
+          },
+          "label": "R17.2(F.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C34",
+      "raw_drc_index": 35,
+      "net": "BOOST_FAULT_N",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 4 [BOOST_FAULT_N] of U11 on F.Cu",
+          "uuid": "106dd5d0-1de7-6210-2b60-ee5038da7a90",
+          "raw_kicad_position_mm": {
+            "x": 94.84996,
+            "y": 99.650904
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U11",
+          "pin": "4",
+          "net": "BOOST_FAULT_N",
+          "layer": "F.Cu",
+          "board_position_mm": {
+            "x": -5.15004,
+            "y": 0.349096
+          },
+          "label": "U11.4(F.Cu)"
+        },
+        {
+          "raw_description": "Pad 3 [BOOST_FAULT_N] of U16 on B.Cu",
+          "uuid": "2f223c60-2f25-c7c1-7292-341e144a2ffd",
+          "raw_kicad_position_mm": {
+            "x": 100.350014,
+            "y": 98.339978
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U16",
+          "pin": "3",
+          "net": "BOOST_FAULT_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 0.350014,
+            "y": 1.660022
+          },
+          "label": "U16.3(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C35",
+      "raw_drc_index": 36,
+      "net": "BOOST_FAULT_N",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 3 [BOOST_FAULT_N] of U16 on B.Cu",
+          "uuid": "2f223c60-2f25-c7c1-7292-341e144a2ffd",
+          "raw_kicad_position_mm": {
+            "x": 100.350014,
+            "y": 98.339978
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U16",
+          "pin": "3",
+          "net": "BOOST_FAULT_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 0.350014,
+            "y": 1.660022
+          },
+          "label": "U16.3(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 2 [BOOST_FAULT_N] of R31 on B.Cu",
+          "uuid": "56cfcf36-0b98-32ea-6e00-350a2f97c8d6",
+          "raw_kicad_position_mm": {
+            "x": 101.56,
+            "y": 95.4
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R31",
+          "pin": "2",
+          "net": "BOOST_FAULT_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 1.56,
+            "y": 4.6
+          },
+          "label": "R31.2(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C36",
+      "raw_drc_index": 37,
+      "net": "BOOST_FAULT_N",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 13 [BOOST_FAULT_N] of U3 on B.Cu",
+          "uuid": "1d6d6380-09c4-df81-09e3-a47e1d8c287d",
+          "raw_kicad_position_mm": {
+            "x": 112.299914,
+            "y": 104.25762
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U3",
+          "pin": "13",
+          "net": "BOOST_FAULT_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 12.299914,
+            "y": -4.25762
+          },
+          "label": "U3.13(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 3 [BOOST_FAULT_N] of U16 on B.Cu",
+          "uuid": "2f223c60-2f25-c7c1-7292-341e144a2ffd",
+          "raw_kicad_position_mm": {
+            "x": 100.350014,
+            "y": 98.339978
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U16",
+          "pin": "3",
+          "net": "BOOST_FAULT_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 0.350014,
+            "y": 1.660022
+          },
+          "label": "U16.3(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C37",
+      "raw_drc_index": 38,
+      "net": "Q3_B",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [Q3_B] of R29 on B.Cu",
+          "uuid": "02db32e0-54cf-7d9f-593c-37a20747ece3",
+          "raw_kicad_position_mm": {
+            "x": 95.39,
+            "y": 93.25
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R29",
+          "pin": "1",
+          "net": "Q3_B",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -4.61,
+            "y": 6.75
+          },
+          "label": "R29.1(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [Q3_B] of Q3 on B.Cu",
+          "uuid": "2ddbb1a0-73dc-4a3f-1594-461e48b3be03",
+          "raw_kicad_position_mm": {
+            "x": 93.200002,
+            "y": 98.94996
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "Q3",
+          "pin": "1",
+          "net": "Q3_B",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -6.799998,
+            "y": 1.05004
+          },
+          "label": "Q3.1(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C38",
+      "raw_drc_index": 39,
+      "net": "Q3_B",
+      "priority": 3,
+      "endpoints": [
+        {
+          "raw_description": "Pad 2 [Q3_B] of R28 on B.Cu",
+          "uuid": "4a132e40-36a8-3b80-233d-48c00fd25600",
+          "raw_kicad_position_mm": {
+            "x": 97.49,
+            "y": 93.25
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R28",
+          "pin": "2",
+          "net": "Q3_B",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -2.51,
+            "y": 6.75
+          },
+          "label": "R28.2(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [Q3_B] of R29 on B.Cu",
+          "uuid": "02db32e0-54cf-7d9f-593c-37a20747ece3",
+          "raw_kicad_position_mm": {
+            "x": 95.39,
+            "y": 93.25
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R29",
+          "pin": "1",
+          "net": "Q3_B",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -4.61,
+            "y": 6.75
+          },
+          "label": "R29.1(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C39",
+      "raw_drc_index": 40,
+      "net": "RAW_VBUS",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [RAW_VBUS] of C29 on B.Cu",
+          "uuid": "677d5b60-468e-59e1-0b65-f0de5d5a3b9d",
+          "raw_kicad_position_mm": {
+            "x": 86.75,
+            "y": 101.475
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C29",
+          "pin": "1",
+          "net": "RAW_VBUS",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -13.25,
+            "y": -1.475
+          },
+          "label": "C29.1(B.Cu)"
+        },
+        {
+          "raw_description": "Track [RAW_VBUS] on B.Cu, length 0.6717 mm",
+          "uuid": "1eb7b9fb-0d09-4651-82d0-99a86d6c91c1",
+          "raw_kicad_position_mm": {
+            "x": 88.91,
+            "y": 100.23
+          },
+          "kind": "track",
+          "net": "RAW_VBUS",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -11.09,
+            "y": -0.23
+          },
+          "track_id": "T13",
+          "label": "T13(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C40",
+      "raw_drc_index": 41,
+      "net": "CHG_N",
+      "priority": 4,
+      "endpoints": [
+        {
+          "raw_description": "Pad 2 [CHG_N] of R41 on B.Cu",
+          "uuid": "0f378bb4-22a2-7e74-360d-7134497863f4",
+          "raw_kicad_position_mm": {
+            "x": 102.09,
+            "y": 100.05
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R41",
+          "pin": "2",
+          "net": "CHG_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 2.09,
+            "y": -0.05
+          },
+          "label": "R41.2(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 9 [CHG_N] of U1 on B.Cu",
+          "uuid": "0d01a14e-1a7b-2d8e-27f4-b9ce356e460e",
+          "raw_kicad_position_mm": {
+            "x": 93.699935,
+            "y": 105.549997
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U1",
+          "pin": "9",
+          "net": "CHG_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -6.300065,
+            "y": -5.549997
+          },
+          "label": "U1.9(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C41",
+      "raw_drc_index": 42,
+      "net": "CHG_N",
+      "priority": 4,
+      "endpoints": [
+        {
+          "raw_description": "Pad 15 [CHG_N] of U3 on B.Cu",
+          "uuid": "53a5113a-462b-84fa-38b1-f8ba2b386c7a",
+          "raw_kicad_position_mm": {
+            "x": 112.245131,
+            "y": 103.264617
+          },
+          "position_note": "Raw KiCad physical polygon-pad anchor lies inside the compiled pad; differs from logical pcb_port bbox centre.",
+          "logical_port_centre_distance_mm": 0.044241,
+          "kind": "pad",
+          "ref": "U3",
+          "pin": "15",
+          "net": "CHG_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 12.245131,
+            "y": -3.264617
+          },
+          "label": "U3.15(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 2 [CHG_N] of R41 on B.Cu",
+          "uuid": "0f378bb4-22a2-7e74-360d-7134497863f4",
+          "raw_kicad_position_mm": {
+            "x": 102.09,
+            "y": 100.05
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R41",
+          "pin": "2",
+          "net": "CHG_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 2.09,
+            "y": -0.05
+          },
+          "label": "R41.2(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C42",
+      "raw_drc_index": 43,
+      "net": "FAN_PWM",
+      "priority": 5,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [FAN_PWM] of W_FAN_4 on B.Cu",
+          "uuid": "73867f80-5003-d5c1-2c81-2c0208fe8243",
+          "raw_kicad_position_mm": {
+            "x": 97.9,
+            "y": 94.65
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "W_FAN_4",
+          "pin": "1",
+          "net": "FAN_PWM",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -2.1,
+            "y": 5.35
+          },
+          "label": "W_FAN_4.1(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 3 [FAN_PWM] of Q1 on B.Cu",
+          "uuid": "02550bc0-4f9f-3eff-5e6c-76420c782b83",
+          "raw_kicad_position_mm": {
+            "x": 105.9,
+            "y": 100.850002
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "Q1",
+          "pin": "3",
+          "net": "FAN_PWM",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 5.9,
+            "y": -0.850002
+          },
+          "label": "Q1.3(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C43",
+      "raw_drc_index": 44,
+      "net": "BAT",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [BAT] of C6 on B.Cu",
+          "uuid": "59df8e60-0c60-5481-411e-e55e7161e0c3",
+          "raw_kicad_position_mm": {
+            "x": 102.73,
+            "y": 104.05
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "C6",
+          "pin": "1",
+          "net": "BAT",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 2.73,
+            "y": -4.05
+          },
+          "label": "C6.1(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 3 [BAT] of U1 on B.Cu",
+          "uuid": "37a40454-526b-bc8c-2384-8294668b3e4c",
+          "raw_kicad_position_mm": {
+            "x": 93.199809,
+            "y": 102.550003
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U1",
+          "pin": "3",
+          "net": "BAT",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -6.800191,
+            "y": -2.550003
+          },
+          "label": "U1.3(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C44",
+      "raw_drc_index": 45,
+      "net": "BAT",
+      "priority": 2,
+      "endpoints": [
+        {
+          "raw_description": "Pad 1 [BAT] of J2 on B.Cu",
+          "uuid": "03120d30-108b-9970-1e05-25b02b7eb1f0",
+          "raw_kicad_position_mm": {
+            "x": 111.000002,
+            "y": 99.865064
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "J2",
+          "pin": "1",
+          "net": "BAT",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 11.000002,
+            "y": 0.134936
+          },
+          "label": "J2.1(B.Cu)"
+        },
+        {
+          "raw_description": "Zone 'makit_area_U8_BAT_INPUT_FANOUT' [BAT] on B.Cu, priority 1",
+          "uuid": "246d58c2-726a-4265-8c90-feeecfefa265",
+          "raw_kicad_position_mm": {
+            "x": 103.28362,
+            "y": 103.44741
+          },
+          "kind": "zone",
+          "zone_name": "makit_area_U8_BAT_INPUT_FANOUT",
+          "net": "BAT",
+          "layer": "B.Cu",
+          "position_is_metadata_not_island": true,
+          "label": "makit_area_U8_BAT_INPUT_FANOUT(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C45",
+      "raw_drc_index": 46,
+      "net": "PGOOD_N",
+      "priority": 4,
+      "endpoints": [
+        {
+          "raw_description": "Pad 7 [PGOOD_N] of U1 on B.Cu",
+          "uuid": "2bcf2dc0-75e8-ce1f-17a0-c9fe46a73a23",
+          "raw_kicad_position_mm": {
+            "x": 94.449997,
+            "y": 104.300063
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U1",
+          "pin": "7",
+          "net": "PGOOD_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -5.550003,
+            "y": -4.300063
+          },
+          "label": "U1.7(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 2 [PGOOD_N] of R40 on B.Cu",
+          "uuid": "6fd09b02-5c65-a842-48fa-b582358fc2c2",
+          "raw_kicad_position_mm": {
+            "x": 103.59,
+            "y": 106.3
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R40",
+          "pin": "2",
+          "net": "PGOOD_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 3.59,
+            "y": -6.3
+          },
+          "label": "R40.2(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C46",
+      "raw_drc_index": 47,
+      "net": "PGOOD_N",
+      "priority": 4,
+      "endpoints": [
+        {
+          "raw_description": "Pad 2 [PGOOD_N] of R40 on B.Cu",
+          "uuid": "6fd09b02-5c65-a842-48fa-b582358fc2c2",
+          "raw_kicad_position_mm": {
+            "x": 103.59,
+            "y": 106.3
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R40",
+          "pin": "2",
+          "net": "PGOOD_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 3.59,
+            "y": -6.3
+          },
+          "label": "R40.2(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 14 [PGOOD_N] of U3 on B.Cu",
+          "uuid": "64c76952-3080-16ce-3a38-69125b0f170e",
+          "raw_kicad_position_mm": {
+            "x": 112.299914,
+            "y": 103.757748
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U3",
+          "pin": "14",
+          "net": "PGOOD_N",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 12.299914,
+            "y": -3.757748
+          },
+          "label": "U3.14(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    },
+    {
+      "id": "C47",
+      "raw_drc_index": 49,
+      "net": "ITERM",
+      "priority": 1,
+      "endpoints": [
+        {
+          "raw_description": "Pad 15 [ITERM] of U1 on B.Cu",
+          "uuid": "0ac8143c-5ff0-6ba4-3557-147c35616b64",
+          "raw_kicad_position_mm": {
+            "x": 91.450003,
+            "y": 103.800191
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "U1",
+          "pin": "15",
+          "net": "ITERM",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": -8.549997,
+            "y": -3.800191
+          },
+          "label": "U1.15(B.Cu)"
+        },
+        {
+          "raw_description": "Pad 1 [ITERM] of R4 on B.Cu",
+          "uuid": "40635f20-6da8-5621-1bb4-0b6236403f5d",
+          "raw_kicad_position_mm": {
+            "x": 106.1,
+            "y": 97.475
+          },
+          "logical_port_centre_distance_mm": 0.0,
+          "kind": "pad",
+          "ref": "R4",
+          "pin": "1",
+          "net": "ITERM",
+          "layer": "B.Cu",
+          "board_position_mm": {
+            "x": 6.1,
+            "y": 2.525
+          },
+          "label": "R4.1(B.Cu)"
+        }
+      ],
+      "finding": "当前填铜后板上两段导体未相连；这对端点不是唯一可行走线路径。"
+    }
+  ],
+  "fragmentations": [
+    {
+      "id": "F01",
+      "priority": 1,
+      "raw_drc_index": 17,
+      "zone": {
+        "zoneName": "makit_area_U4_SYS_PARALLEL_INPUTS_C2",
+        "netName": "SYS",
+        "layer": "F.Cu",
+        "zoneUuid": "6932119d-fa06-45b7-bd02-31c2e6c14a47",
+        "regionCount": 2,
+        "regions": [
+          {
+            "areaMm2": 1.674,
+            "bboxMm": {
+              "x": 6.1,
+              "y": 0.05,
+              "width": 1.2007,
+              "height": 1.8
+            },
+            "centroidMm": {
+              "x": 6.577,
+              "y": 1.006
+            },
+            "representativePointMm": {
+              "x": 6.577,
+              "y": 1.006
+            },
+            "regionIndex": 1,
+            "isLargestRegion": true
+          },
+          {
+            "areaMm2": 1.075,
+            "bboxMm": {
+              "x": 8.05,
+              "y": 0.05,
+              "width": 0.85,
+              "height": 1.277
+            },
+            "centroidMm": {
+              "x": 8.4751,
+              "y": 0.6886
+            },
+            "representativePointMm": {
+              "x": 8.4751,
+              "y": 0.6886
+            },
+            "regionIndex": 2,
+            "isLargestRegion": false
+          }
+        ]
+      },
+      "intended_local_pad_endpoints": [
+        "U4.1",
+        "U4.3"
+      ],
+      "crossing_nets": [
+        "RUN_2V8"
+      ],
+      "caution": "C2.1 is on B.Cu; F.Cu U4 copper area alone cannot connect it through the substrate."
+    },
+    {
+      "id": "F02",
+      "priority": 1,
+      "raw_drc_index": 48,
+      "zone": {
+        "zoneName": "makit_area_U1_BQ_ILIM_TO_R43",
+        "netName": "BQ_ILIM",
+        "layer": "B.Cu",
+        "zoneUuid": "4f50ef04-dae3-486f-ac8c-2bab716c62ca",
+        "regionCount": 2,
+        "regions": [
+          {
+            "areaMm2": 0.8968,
+            "bboxMm": {
+              "x": -9.8,
+              "y": -7.3,
+              "width": 0.7495,
+              "height": 1.35
+            },
+            "centroidMm": {
+              "x": -9.4622,
+              "y": -6.6068
+            },
+            "representativePointMm": {
+              "x": -9.4622,
+              "y": -6.6068
+            },
+            "regionIndex": 1,
+            "isLargestRegion": true
+          },
+          {
+            "areaMm2": 0.4872,
+            "bboxMm": {
+              "x": -8.2495,
+              "y": -6.3,
+              "width": 0.6211,
+              "height": 1.18
+            },
+            "centroidMm": {
+              "x": -7.8623,
+              "y": -5.7879
+            },
+            "representativePointMm": {
+              "x": -7.8623,
+              "y": -5.7879
+            },
+            "regionIndex": 2,
+            "isLargestRegion": false
+          }
+        ]
+      },
+      "intended_local_pad_endpoints": [
+        "U1.12",
+        "R43.1"
+      ],
+      "crossing_nets": [
+        "USB_LIMITED"
+      ],
+      "caution": "Keep U1 BQ_ILIM and R43 identity/programming value unchanged; reroute USB_LIMITED crossing or open the local placement corridor, not narrower global clearances."
+    }
+  ],
+  "ground_location": {
+    "connection_id": "C02",
+    "reported_source": {
+      "regionIndex": 11,
+      "zoneName": "makit_gnd_pour_bottom",
+      "layer": "B.Cu",
+      "netName": "GND",
+      "regionMm": {
+        "x": 88.8005,
+        "y": -94.6901,
+        "width": 2.024,
+        "height": 2.3896
+      },
+      "centerMm": {
+        "x": 89.8125,
+        "y": -93.4953
+      },
+      "nearestRef": "R14",
+      "nearestRefDistanceMm": 1.1792
+    },
+    "verified_filled_polygon_dump_index": 23,
+    "kicad_bbox_mm": {
+      "min_x": 88.8005,
+      "min_y": 92.3005,
+      "max_x": 90.8245,
+      "max_y": 94.690064
+    },
+    "board_bbox_mm": {
+      "min_x": -11.1995,
+      "min_y": 5.309935999999993,
+      "max_x": -9.1755,
+      "max_y": 7.6995000000000005
+    },
+    "reported_centroid_in_board_mm": {
+      "x": -10.1875,
+      "y": 6.5047
+    },
+    "same_net_port_centres_inside_polygon": [
+      {
+        "ref": "R14",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -10.600000000000001,
+        "y_mm": 5.91,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_151",
+        "pcb_port_id": "pcb_port_36"
+      }
+    ],
+    "warning": "Zone anchor(77.641666,86.341666) is not island position. Bbox/centroid are diagnosis only, not a proposed via location. Port-centre containment is geometric context, not a newly rebuilt connectivity verdict."
+  },
+  "track_index": [
+    {
+      "id": "T01",
+      "uuid": "e3795878-3ec2-40d7-a670-f968536a8860",
+      "net": "AON_2V8",
+      "layer": "F.Cu",
+      "start_board_mm": {
+        "x": 13.75,
+        "y": -0.26
+      },
+      "end_board_mm": {
+        "x": 14.4717,
+        "y": -0.26
+      },
+      "width_mm": 0.5
+    },
+    {
+      "id": "T02",
+      "uuid": "380bdbf6-fa1b-468c-8079-6cdd8562d24b",
+      "net": "USB_LIMITED",
+      "layer": "F.Cu",
+      "start_board_mm": {
+        "x": -7.8,
+        "y": -7.28
+      },
+      "end_board_mm": {
+        "x": -8.5117,
+        "y": -7.28
+      },
+      "width_mm": 0.5
+    },
+    {
+      "id": "T03",
+      "uuid": "52016c7c-e098-4568-9836-2f71bd4b63b5",
+      "net": "SYS",
+      "layer": "F.Cu",
+      "start_board_mm": {
+        "x": -8.3,
+        "y": -2.08
+      },
+      "end_board_mm": {
+        "x": -7.1809,
+        "y": -2.08
+      },
+      "width_mm": 0.5
+    },
+    {
+      "id": "T04",
+      "uuid": "35a4bf90-f193-44e3-a9fe-101a773846f0",
+      "net": "TEMP_OK",
+      "layer": "B.Cu",
+      "start_board_mm": {
+        "x": -3.025101,
+        "y": 0.635601
+      },
+      "end_board_mm": {
+        "x": -3.025101,
+        "y": 3.4311
+      },
+      "width_mm": 0.25
+    },
+    {
+      "id": "T05",
+      "uuid": "002f685f-a4ea-419b-bc56-b65e23921a7e",
+      "net": "TEMP_OK",
+      "layer": "F.Cu",
+      "start_board_mm": {
+        "x": -3.0067,
+        "y": 6.05
+      },
+      "end_board_mm": {
+        "x": -3.0667,
+        "y": 5.99
+      },
+      "width_mm": 0.25
+    },
+    {
+      "id": "T06",
+      "uuid": "0e92e912-66f0-4d21-8dc0-641669a74b3c",
+      "net": "TEMP_OK",
+      "layer": "B.Cu",
+      "start_board_mm": {
+        "x": -2.3749,
+        "y": -0.8311
+      },
+      "end_board_mm": {
+        "x": -2.3749,
+        "y": -0.0146
+      },
+      "width_mm": 0.25
+    },
+    {
+      "id": "T07",
+      "uuid": "dae368a9-5d83-4b38-b003-f3dd517eb3d3",
+      "net": "SENSE_EN",
+      "layer": "F.Cu",
+      "start_board_mm": {
+        "x": 11.8033,
+        "y": -2.3633
+      },
+      "end_board_mm": {
+        "x": 11.8033,
+        "y": -1.4786
+      },
+      "width_mm": 0.25
+    },
+    {
+      "id": "T08",
+      "uuid": "45dcef97-91f5-4d35-9de4-88241c4fc2d5",
+      "net": "RUN_2V8",
+      "layer": "F.Cu",
+      "start_board_mm": {
+        "x": 10.6,
+        "y": -4.375
+      },
+      "end_board_mm": {
+        "x": 10.6,
+        "y": -3.6233
+      },
+      "width_mm": 0.3
+    },
+    {
+      "id": "T09",
+      "uuid": "5f72b2b7-ac2e-46c6-a354-d25400b9c4dd",
+      "net": "TEMP_2V8",
+      "layer": "B.Cu",
+      "start_board_mm": {
+        "x": -1.1,
+        "y": -3.41
+      },
+      "end_board_mm": {
+        "x": -1.7217,
+        "y": -3.41
+      },
+      "width_mm": 0.3
+    },
+    {
+      "id": "T10",
+      "uuid": "cb89bec2-8834-4af4-ada6-0f5b867c329e",
+      "net": "USB_ABSENT",
+      "layer": "B.Cu",
+      "start_board_mm": {
+        "x": 5.2933,
+        "y": -6.4
+      },
+      "end_board_mm": {
+        "x": 5.2933,
+        "y": -6.5333
+      },
+      "width_mm": 0.25
+    },
+    {
+      "id": "T11",
+      "uuid": "b827ea10-e162-4d8e-9810-4d1df994c1b6",
+      "net": "NRST",
+      "layer": "F.Cu",
+      "start_board_mm": {
+        "x": 14.5,
+        "y": -4.92
+      },
+      "end_board_mm": {
+        "x": 15.0867,
+        "y": -4.92
+      },
+      "width_mm": 0.25
+    },
+    {
+      "id": "T12",
+      "uuid": "95da73b2-79a3-43dc-9a0d-ce2f20abc0da",
+      "net": "HOT_REF",
+      "layer": "B.Cu",
+      "start_board_mm": {
+        "x": 6.9,
+        "y": 5.29
+      },
+      "end_board_mm": {
+        "x": 3.6395,
+        "y": 5.29
+      },
+      "width_mm": 0.25
+    },
+    {
+      "id": "T13",
+      "uuid": "1eb7b9fb-0d09-4651-82d0-99a86d6c91c1",
+      "net": "RAW_VBUS",
+      "layer": "B.Cu",
+      "start_board_mm": {
+        "x": -11.09,
+        "y": -0.23
+      },
+      "end_board_mm": {
+        "x": -10.4183,
+        "y": -0.23
+      },
+      "width_mm": 0.5
+    }
+  ],
+  "net_terminals_from_compiled_source": {
+    "AON_2V8": [
+      {
+        "ref": "TP_AON_2V8",
+        "pin": "1",
+        "net": "AON_2V8",
+        "x_mm": 11.6,
+        "y_mm": 4.6,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_291",
+        "pcb_port_id": "pcb_port_9"
+      },
+      {
+        "ref": "R16",
+        "pin": "1",
+        "net": "AON_2V8",
+        "x_mm": 13.75,
+        "y_mm": -0.26,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_154",
+        "pcb_port_id": "pcb_port_39"
+      },
+      {
+        "ref": "R38",
+        "pin": "1",
+        "net": "AON_2V8",
+        "x_mm": 14.69,
+        "y_mm": 5.7,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_198",
+        "pcb_port_id": "pcb_port_81"
+      },
+      {
+        "ref": "C1",
+        "pin": "1",
+        "net": "AON_2V8",
+        "x_mm": 15.18,
+        "y_mm": -3.8,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_210",
+        "pcb_port_id": "pcb_port_95"
+      },
+      {
+        "ref": "C7",
+        "pin": "1",
+        "net": "AON_2V8",
+        "x_mm": 8.48,
+        "y_mm": -4.1,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_222",
+        "pcb_port_id": "pcb_port_105"
+      },
+      {
+        "ref": "C15",
+        "pin": "1",
+        "net": "AON_2V8",
+        "x_mm": 7.3,
+        "y_mm": 4.2,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_238",
+        "pcb_port_id": "pcb_port_125"
+      },
+      {
+        "ref": "U4",
+        "pin": "5",
+        "net": "AON_2V8",
+        "x_mm": 6.549912999999947,
+        "y_mm": 2.6500740000000635,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_47",
+        "pcb_port_id": "pcb_port_169"
+      },
+      {
+        "ref": "U9",
+        "pin": "1",
+        "net": "AON_2V8",
+        "x_mm": 9.600014000000002,
+        "y_mm": -2.9500399999999956,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_76",
+        "pcb_port_id": "pcb_port_187"
+      },
+      {
+        "ref": "U3",
+        "pin": "2",
+        "net": "AON_2V8",
+        "x_mm": 15.20008599999997,
+        "y_mm": -3.7577480000000065,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_24",
+        "pcb_port_id": "pcb_port_232"
+      }
+    ],
+    "BAT": [
+      {
+        "ref": "C6",
+        "pin": "1",
+        "net": "BAT",
+        "x_mm": 2.73,
+        "y_mm": -4.05,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_220",
+        "pcb_port_id": "pcb_port_103"
+      },
+      {
+        "ref": "C19",
+        "pin": "1",
+        "net": "BAT",
+        "x_mm": -8,
+        "y_mm": -0.6999999999999998,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_246",
+        "pcb_port_id": "pcb_port_131"
+      },
+      {
+        "ref": "C31",
+        "pin": "1",
+        "net": "BAT",
+        "x_mm": 3.95,
+        "y_mm": -4.8,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_270",
+        "pcb_port_id": "pcb_port_155"
+      },
+      {
+        "ref": "U8",
+        "pin": "1",
+        "net": "BAT",
+        "x_mm": 3.5499859999999983,
+        "y_mm": -2.999960000000004,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_70",
+        "pcb_port_id": "pcb_port_181"
+      },
+      {
+        "ref": "U1",
+        "pin": "2",
+        "net": "BAT",
+        "x_mm": -7.300063000000011,
+        "y_mm": -2.5500029999999994,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_1",
+        "pcb_port_id": "pcb_port_209"
+      },
+      {
+        "ref": "U1",
+        "pin": "3",
+        "net": "BAT",
+        "x_mm": -6.800191000000001,
+        "y_mm": -2.5500029999999994,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_2",
+        "pcb_port_id": "pcb_port_210"
+      },
+      {
+        "ref": "J2",
+        "pin": "1",
+        "net": "BAT",
+        "x_mm": 11.000002000000109,
+        "y_mm": 0.1349358000001848,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_299",
+        "pcb_port_id": "pcb_port_271"
+      }
+    ],
+    "BOOST_FAULT_N": [
+      {
+        "ref": "R31",
+        "pin": "2",
+        "net": "BOOST_FAULT_N",
+        "x_mm": 1.56,
+        "y_mm": 4.6,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_185",
+        "pcb_port_id": "pcb_port_70"
+      },
+      {
+        "ref": "U16",
+        "pin": "3",
+        "net": "BOOST_FAULT_N",
+        "x_mm": 0.3500139999999874,
+        "y_mm": 1.6600220000000263,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_115",
+        "pcb_port_id": "pcb_port_201"
+      },
+      {
+        "ref": "U3",
+        "pin": "13",
+        "net": "BOOST_FAULT_N",
+        "x_mm": 12.29991400000003,
+        "y_mm": -4.257620000000003,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_35",
+        "pcb_port_id": "pcb_port_243"
+      },
+      {
+        "ref": "U11",
+        "pin": "4",
+        "net": "BOOST_FAULT_N",
+        "x_mm": -5.150040000000194,
+        "y_mm": 0.34909599999998586,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_93",
+        "pcb_port_id": "pcb_port_284"
+      }
+    ],
+    "BOOST_OUT": [
+      {
+        "ref": "W_FAN_1",
+        "pin": "1",
+        "net": "BOOST_OUT",
+        "x_mm": -9,
+        "y_mm": 5.35,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_284",
+        "pcb_port_id": "pcb_port_2"
+      },
+      {
+        "ref": "R6",
+        "pin": "1",
+        "net": "BOOST_OUT",
+        "x_mm": -8,
+        "y_mm": -5.175,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_134",
+        "pcb_port_id": "pcb_port_19"
+      },
+      {
+        "ref": "C23",
+        "pin": "1",
+        "net": "BOOST_OUT",
+        "x_mm": -5.7,
+        "y_mm": -4.55,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_254",
+        "pcb_port_id": "pcb_port_139"
+      },
+      {
+        "ref": "C24",
+        "pin": "1",
+        "net": "BOOST_OUT",
+        "x_mm": -10.35,
+        "y_mm": -4.6,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_256",
+        "pcb_port_id": "pcb_port_141"
+      },
+      {
+        "ref": "U2",
+        "pin": "6",
+        "net": "BOOST_OUT",
+        "x_mm": -10.899985800000005,
+        "y_mm": -3.2349990000000024,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_22",
+        "pcb_port_id": "pcb_port_198"
+      }
+    ],
+    "BQ_ILIM": [
+      {
+        "ref": "R43",
+        "pin": "1",
+        "net": "BQ_ILIM",
+        "x_mm": -9.475,
+        "y_mm": -7,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_208",
+        "pcb_port_id": "pcb_port_93"
+      },
+      {
+        "ref": "U1",
+        "pin": "12",
+        "net": "BQ_ILIM",
+        "x_mm": -7.800188999999999,
+        "y_mm": -5.549996999999993,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_11",
+        "pcb_port_id": "pcb_port_219"
+      }
+    ],
+    "CHG_N": [
+      {
+        "ref": "R41",
+        "pin": "2",
+        "net": "CHG_N",
+        "x_mm": 2.09,
+        "y_mm": -0.05,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_205",
+        "pcb_port_id": "pcb_port_90"
+      },
+      {
+        "ref": "U1",
+        "pin": "9",
+        "net": "CHG_N",
+        "x_mm": -6.300064999999999,
+        "y_mm": -5.549996999999993,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_8",
+        "pcb_port_id": "pcb_port_216"
+      },
+      {
+        "ref": "U3",
+        "pin": "15",
+        "net": "CHG_N",
+        "x_mm": 12.201438199999998,
+        "y_mm": -3.2576728000000017,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_37",
+        "pcb_port_id": "pcb_port_245"
+      }
+    ],
+    "COLD_REF": [
+      {
+        "ref": "R21",
+        "pin": "2",
+        "net": "COLD_REF",
+        "x_mm": -1.5399999999999998,
+        "y_mm": 4.8,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_165",
+        "pcb_port_id": "pcb_port_50"
+      },
+      {
+        "ref": "R22",
+        "pin": "1",
+        "net": "COLD_REF",
+        "x_mm": -5.2,
+        "y_mm": 5.175,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_166",
+        "pcb_port_id": "pcb_port_51"
+      },
+      {
+        "ref": "U10",
+        "pin": "3",
+        "net": "COLD_REF",
+        "x_mm": -1.724879999999916,
+        "y_mm": 3.431059999999934,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_84",
+        "pcb_port_id": "pcb_port_289"
+      }
+    ],
+    "FAN_PWM": [
+      {
+        "ref": "W_FAN_4",
+        "pin": "1",
+        "net": "FAN_PWM",
+        "x_mm": -2.1000000000000005,
+        "y_mm": 5.35,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_287",
+        "pcb_port_id": "pcb_port_5"
+      },
+      {
+        "ref": "Q1",
+        "pin": "3",
+        "net": "FAN_PWM",
+        "x_mm": 5.9,
+        "y_mm": -0.8500020000001087,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_121",
+        "pcb_port_id": "pcb_port_207"
+      }
+    ],
+    "FG": [
+      {
+        "ref": "W_FAN_3",
+        "pin": "1",
+        "net": "FG",
+        "x_mm": -4.4,
+        "y_mm": 5.35,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_286",
+        "pcb_port_id": "pcb_port_4"
+      },
+      {
+        "ref": "R17",
+        "pin": "2",
+        "net": "FG",
+        "x_mm": 9.05,
+        "y_mm": -2.3899999999999997,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_157",
+        "pcb_port_id": "pcb_port_42"
+      },
+      {
+        "ref": "U3",
+        "pin": "12",
+        "net": "FG",
+        "x_mm": 12.29991400000003,
+        "y_mm": -4.757746000000012,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_34",
+        "pcb_port_id": "pcb_port_242"
+      }
+    ],
+    "GND": [
+      {
+        "ref": "W_USB_G",
+        "pin": "1",
+        "net": "GND",
+        "x_mm": -12.96,
+        "y_mm": -4.8,
+        "layers": [
+          "top",
+          "bottom",
+          "inner1",
+          "inner2",
+          "inner3",
+          "inner4"
+        ],
+        "source_port_id": "source_port_283",
+        "pcb_port_id": "pcb_port_1"
+      },
+      {
+        "ref": "W_FAN_2",
+        "pin": "1",
+        "net": "GND",
+        "x_mm": -6.7,
+        "y_mm": 5.35,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_285",
+        "pcb_port_id": "pcb_port_3"
+      },
+      {
+        "ref": "W_NTC_2",
+        "pin": "1",
+        "net": "GND",
+        "x_mm": -7.5,
+        "y_mm": 5.3,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_289",
+        "pcb_port_id": "pcb_port_7"
+      },
+      {
+        "ref": "TP_GND",
+        "pin": "1",
+        "net": "GND",
+        "x_mm": 10,
+        "y_mm": 4.6,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_290",
+        "pcb_port_id": "pcb_port_8"
+      },
+      {
+        "ref": "R3",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -10.05,
+        "y_mm": -3.9749999999999996,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_129",
+        "pcb_port_id": "pcb_port_14"
+      },
+      {
+        "ref": "R4",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 6.1,
+        "y_mm": 4.175,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_131",
+        "pcb_port_id": "pcb_port_16"
+      },
+      {
+        "ref": "R5",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -6.925,
+        "y_mm": 7.1,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_133",
+        "pcb_port_id": "pcb_port_18"
+      },
+      {
+        "ref": "R7",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -5.79,
+        "y_mm": -3.275,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_137",
+        "pcb_port_id": "pcb_port_22"
+      },
+      {
+        "ref": "R8",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 5.35,
+        "y_mm": -0.99,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_139",
+        "pcb_port_id": "pcb_port_24"
+      },
+      {
+        "ref": "R9",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 12.9,
+        "y_mm": -4.640000000000001,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_141",
+        "pcb_port_id": "pcb_port_26"
+      },
+      {
+        "ref": "R10",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 10.709999999999999,
+        "y_mm": 3.6,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_143",
+        "pcb_port_id": "pcb_port_28"
+      },
+      {
+        "ref": "R12",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 5.7,
+        "y_mm": -5.76,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_147",
+        "pcb_port_id": "pcb_port_32"
+      },
+      {
+        "ref": "R14",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -10.600000000000001,
+        "y_mm": 5.91,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_151",
+        "pcb_port_id": "pcb_port_36"
+      },
+      {
+        "ref": "R19",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 10.8,
+        "y_mm": -7.26,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_161",
+        "pcb_port_id": "pcb_port_46"
+      },
+      {
+        "ref": "R22",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -5.2,
+        "y_mm": 6.825,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_167",
+        "pcb_port_id": "pcb_port_52"
+      },
+      {
+        "ref": "R24",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 6.8999999999999995,
+        "y_mm": 6.31,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_171",
+        "pcb_port_id": "pcb_port_56"
+      },
+      {
+        "ref": "R25",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -3.5599999999999996,
+        "y_mm": -3.15,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_173",
+        "pcb_port_id": "pcb_port_58"
+      },
+      {
+        "ref": "R29",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -3.59,
+        "y_mm": 6.75,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_181",
+        "pcb_port_id": "pcb_port_66"
+      },
+      {
+        "ref": "R30",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 12.4,
+        "y_mm": -1.9400000000000002,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_183",
+        "pcb_port_id": "pcb_port_68"
+      },
+      {
+        "ref": "R32",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -6.5,
+        "y_mm": 3.825,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_187",
+        "pcb_port_id": "pcb_port_72"
+      },
+      {
+        "ref": "R33",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -6.49,
+        "y_mm": 6.4,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_189",
+        "pcb_port_id": "pcb_port_74"
+      },
+      {
+        "ref": "R34",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -2.375,
+        "y_mm": -6.85,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_191",
+        "pcb_port_id": "pcb_port_76"
+      },
+      {
+        "ref": "R37",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -3.85,
+        "y_mm": 7.01,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_197",
+        "pcb_port_id": "pcb_port_80"
+      },
+      {
+        "ref": "R39",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 13.5,
+        "y_mm": 2.1399999999999997,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_201",
+        "pcb_port_id": "pcb_port_84"
+      },
+      {
+        "ref": "R36",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -15.625,
+        "y_mm": -7.2,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_195",
+        "pcb_port_id": "pcb_port_86"
+      },
+      {
+        "ref": "R43",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -7.825,
+        "y_mm": -7,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_209",
+        "pcb_port_id": "pcb_port_94"
+      },
+      {
+        "ref": "C1",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 14.219999999999999,
+        "y_mm": -3.8,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_211",
+        "pcb_port_id": "pcb_port_96"
+      },
+      {
+        "ref": "C3",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 8.13,
+        "y_mm": -5.3,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_215",
+        "pcb_port_id": "pcb_port_98"
+      },
+      {
+        "ref": "C4",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 9.27,
+        "y_mm": 5.6,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_217",
+        "pcb_port_id": "pcb_port_100"
+      },
+      {
+        "ref": "C2",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 6.5,
+        "y_mm": 1.38,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_213",
+        "pcb_port_id": "pcb_port_102"
+      },
+      {
+        "ref": "C6",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 1.77,
+        "y_mm": -4.05,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_221",
+        "pcb_port_id": "pcb_port_104"
+      },
+      {
+        "ref": "C7",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 7.52,
+        "y_mm": -4.1,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_223",
+        "pcb_port_id": "pcb_port_106"
+      },
+      {
+        "ref": "C5",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 4.279999999999999,
+        "y_mm": -6.75,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_219",
+        "pcb_port_id": "pcb_port_108"
+      },
+      {
+        "ref": "C8",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 1.13,
+        "y_mm": 0.04999999999999995,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_225",
+        "pcb_port_id": "pcb_port_110"
+      },
+      {
+        "ref": "C9",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -8.3,
+        "y_mm": -1.12,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_227",
+        "pcb_port_id": "pcb_port_112"
+      },
+      {
+        "ref": "C11",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 15.45,
+        "y_mm": -6.83,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_231",
+        "pcb_port_id": "pcb_port_114"
+      },
+      {
+        "ref": "C12",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -1.8,
+        "y_mm": 2.67,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_233",
+        "pcb_port_id": "pcb_port_116"
+      },
+      {
+        "ref": "C10",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -7.800000000000001,
+        "y_mm": -6.32,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_229",
+        "pcb_port_id": "pcb_port_118"
+      },
+      {
+        "ref": "C13",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -15.68,
+        "y_mm": -2.7,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_235",
+        "pcb_port_id": "pcb_port_120"
+      },
+      {
+        "ref": "C14",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -13.02,
+        "y_mm": 0.14999999999999994,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_237",
+        "pcb_port_id": "pcb_port_122"
+      },
+      {
+        "ref": "C16",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 1.9,
+        "y_mm": -7.2,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_241",
+        "pcb_port_id": "pcb_port_124"
+      },
+      {
+        "ref": "C15",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 7.3,
+        "y_mm": 6.1000000000000005,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_239",
+        "pcb_port_id": "pcb_port_126"
+      },
+      {
+        "ref": "C17",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 4.4,
+        "y_mm": 2.175,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_243",
+        "pcb_port_id": "pcb_port_128"
+      },
+      {
+        "ref": "C18",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 10.6,
+        "y_mm": -2.825,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_245",
+        "pcb_port_id": "pcb_port_130"
+      },
+      {
+        "ref": "C19",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -6.1,
+        "y_mm": -0.7000000000000001,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_247",
+        "pcb_port_id": "pcb_port_132"
+      },
+      {
+        "ref": "C20",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -12.575000000000001,
+        "y_mm": -7,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_249",
+        "pcb_port_id": "pcb_port_134"
+      },
+      {
+        "ref": "C21",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -3.85,
+        "y_mm": -7.1000000000000005,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_251",
+        "pcb_port_id": "pcb_port_136"
+      },
+      {
+        "ref": "C22",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -9.7,
+        "y_mm": 3.55,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_253",
+        "pcb_port_id": "pcb_port_138"
+      },
+      {
+        "ref": "C23",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -5.7,
+        "y_mm": -6.45,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_255",
+        "pcb_port_id": "pcb_port_140"
+      },
+      {
+        "ref": "C24",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -10.35,
+        "y_mm": -6.5,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_257",
+        "pcb_port_id": "pcb_port_142"
+      },
+      {
+        "ref": "C25",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 3,
+        "y_mm": 0.9200000000000002,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_259",
+        "pcb_port_id": "pcb_port_144"
+      },
+      {
+        "ref": "C26",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -4.3,
+        "y_mm": -1.13,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_261",
+        "pcb_port_id": "pcb_port_146"
+      },
+      {
+        "ref": "C27",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -0.2500000000000001,
+        "y_mm": 2.82,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_263",
+        "pcb_port_id": "pcb_port_148"
+      },
+      {
+        "ref": "C28",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 14.5,
+        "y_mm": -5.880000000000001,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_265",
+        "pcb_port_id": "pcb_port_150"
+      },
+      {
+        "ref": "C29",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -13.25,
+        "y_mm": -3.025,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_267",
+        "pcb_port_id": "pcb_port_152"
+      },
+      {
+        "ref": "C30",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -11.55,
+        "y_mm": -2.975,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_269",
+        "pcb_port_id": "pcb_port_154"
+      },
+      {
+        "ref": "C31",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 5.8500000000000005,
+        "y_mm": -4.8,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_271",
+        "pcb_port_id": "pcb_port_156"
+      },
+      {
+        "ref": "C32",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -3.05,
+        "y_mm": 3.3,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_273",
+        "pcb_port_id": "pcb_port_158"
+      },
+      {
+        "ref": "C33",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 0.575,
+        "y_mm": -6.4,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_275",
+        "pcb_port_id": "pcb_port_160"
+      },
+      {
+        "ref": "C34",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 7.625,
+        "y_mm": -3.2,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_277",
+        "pcb_port_id": "pcb_port_162"
+      },
+      {
+        "ref": "C35",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 0.5000000000000001,
+        "y_mm": -1.5750000000000002,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_279",
+        "pcb_port_id": "pcb_port_164"
+      },
+      {
+        "ref": "U4",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 7.49987299999998,
+        "y_mm": 0.44992599999993677,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_44",
+        "pcb_port_id": "pcb_port_166"
+      },
+      {
+        "ref": "U12",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -0.9498729999999797,
+        "y_mm": -6.8000740000000635,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_49",
+        "pcb_port_id": "pcb_port_171"
+      },
+      {
+        "ref": "U6",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 10.55,
+        "y_mm": 0.7600220000000264,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_57",
+        "pcb_port_id": "pcb_port_176"
+      },
+      {
+        "ref": "U8",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 2.9,
+        "y_mm": -2.999960000000004,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_71",
+        "pcb_port_id": "pcb_port_182"
+      },
+      {
+        "ref": "U9",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 10.25,
+        "y_mm": -2.9500399999999956,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_77",
+        "pcb_port_id": "pcb_port_188"
+      },
+      {
+        "ref": "U2",
+        "pin": "4",
+        "net": "GND",
+        "x_mm": -10.899985800000005,
+        "y_mm": -2.2350010000000116,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_20",
+        "pcb_port_id": "pcb_port_196"
+      },
+      {
+        "ref": "U16",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 1,
+        "y_mm": 1.6600220000000263,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_114",
+        "pcb_port_id": "pcb_port_200"
+      },
+      {
+        "ref": "Q1",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 4.950040000000081,
+        "y_mm": -2.8499979999998915,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_120",
+        "pcb_port_id": "pcb_port_206"
+      },
+      {
+        "ref": "U1",
+        "pin": "5",
+        "net": "GND",
+        "x_mm": -5.550002999999999,
+        "y_mm": -3.300064999999992,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_4",
+        "pcb_port_id": "pcb_port_212"
+      },
+      {
+        "ref": "U1",
+        "pin": "6",
+        "net": "GND",
+        "x_mm": -5.550002999999999,
+        "y_mm": -3.8001910000000008,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_5",
+        "pcb_port_id": "pcb_port_213"
+      },
+      {
+        "ref": "U1",
+        "pin": "8",
+        "net": "GND",
+        "x_mm": -5.550002999999999,
+        "y_mm": -4.800188999999992,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_7",
+        "pcb_port_id": "pcb_port_215"
+      },
+      {
+        "ref": "U1",
+        "pin": "17",
+        "net": "GND",
+        "x_mm": -7.050127000000006,
+        "y_mm": -4.0501143,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_16",
+        "pcb_port_id": "pcb_port_224"
+      },
+      {
+        "ref": "Q2",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -10.499997999999891,
+        "y_mm": 3.199959999999919,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_123",
+        "pcb_port_id": "pcb_port_226"
+      },
+      {
+        "ref": "Q3",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -6.799997999999891,
+        "y_mm": 2.949959999999919,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_126",
+        "pcb_port_id": "pcb_port_229"
+      },
+      {
+        "ref": "U3",
+        "pin": "3",
+        "net": "GND",
+        "x_mm": 15.20008599999997,
+        "y_mm": -4.257620000000003,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_25",
+        "pcb_port_id": "pcb_port_233"
+      },
+      {
+        "ref": "U5",
+        "pin": "1",
+        "net": "GND",
+        "x_mm": 9.099997999999891,
+        "y_mm": -6.5999599999999194,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_53",
+        "pcb_port_id": "pcb_port_251"
+      },
+      {
+        "ref": "U7",
+        "pin": "4",
+        "net": "GND",
+        "x_mm": 2.0748940000000173,
+        "y_mm": -1.7250100000000426,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_65",
+        "pcb_port_id": "pcb_port_257"
+      },
+      {
+        "ref": "U13",
+        "pin": "1",
+        "net": "GND",
+        "x_mm": 2.014950000000044,
+        "y_mm": 1.7999599999999192,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_96",
+        "pcb_port_id": "pcb_port_262"
+      },
+      {
+        "ref": "SW1",
+        "pin": "4",
+        "net": "GND",
+        "x_mm": 1.2000036000000591,
+        "y_mm": 5.024992199999974,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_296",
+        "pcb_port_id": "pcb_port_268"
+      },
+      {
+        "ref": "SW1",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 4.799996399999941,
+        "y_mm": 5.024992199999974,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_298",
+        "pcb_port_id": "pcb_port_270"
+      },
+      {
+        "ref": "J2",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": 12.999997999999891,
+        "y_mm": 0.1349358000001848,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_300",
+        "pcb_port_id": "pcb_port_272"
+      },
+      {
+        "ref": "U14",
+        "pin": "5",
+        "net": "GND",
+        "x_mm": -15.600050000000007,
+        "y_mm": -1.1998980000000046,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_307",
+        "pcb_port_id": "pcb_port_279"
+      },
+      {
+        "ref": "U11",
+        "pin": "2",
+        "net": "GND",
+        "x_mm": -6.1,
+        "y_mm": -1.9490959999998723,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_91",
+        "pcb_port_id": "pcb_port_282"
+      },
+      {
+        "ref": "U10",
+        "pin": "4",
+        "net": "GND",
+        "x_mm": -1.0748940000000171,
+        "y_mm": 3.431059999999934,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_85",
+        "pcb_port_id": "pcb_port_290"
+      },
+      {
+        "ref": "U15",
+        "pin": "4",
+        "net": "GND",
+        "x_mm": -1.5999999999999999,
+        "y_mm": -4.5000959999999965,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_102",
+        "pcb_port_id": "pcb_port_298"
+      },
+      {
+        "ref": "U15",
+        "pin": "5",
+        "net": "GND",
+        "x_mm": -0.9500140000000015,
+        "y_mm": -4.5000959999999965,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_103",
+        "pcb_port_id": "pcb_port_299"
+      },
+      {
+        "ref": "U15",
+        "pin": "6",
+        "net": "GND",
+        "x_mm": -0.30002800000000307,
+        "y_mm": -4.5000959999999965,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_104",
+        "pcb_port_id": "pcb_port_300"
+      },
+      {
+        "ref": "U15",
+        "pin": "7",
+        "net": "GND",
+        "x_mm": 0.34995799999999533,
+        "y_mm": -4.5000959999999965,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_105",
+        "pcb_port_id": "pcb_port_301"
+      },
+      {
+        "ref": "U15",
+        "pin": "8",
+        "net": "GND",
+        "x_mm": 0.34995799999999533,
+        "y_mm": 1.1000960000000106,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_106",
+        "pcb_port_id": "pcb_port_302"
+      },
+      {
+        "ref": "U15",
+        "pin": "9",
+        "net": "GND",
+        "x_mm": -0.30002800000000307,
+        "y_mm": 1.1000960000000106,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_107",
+        "pcb_port_id": "pcb_port_303"
+      },
+      {
+        "ref": "U15",
+        "pin": "10",
+        "net": "GND",
+        "x_mm": -0.9500140000000015,
+        "y_mm": 1.1000960000000106,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_108",
+        "pcb_port_id": "pcb_port_304"
+      },
+      {
+        "ref": "U15",
+        "pin": "11",
+        "net": "GND",
+        "x_mm": -1.5999999999999999,
+        "y_mm": 1.1000960000000106,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_109",
+        "pcb_port_id": "pcb_port_305"
+      },
+      {
+        "ref": "U15",
+        "pin": "12",
+        "net": "GND",
+        "x_mm": -2.249985999999998,
+        "y_mm": 1.1000960000000106,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_110",
+        "pcb_port_id": "pcb_port_306"
+      },
+      {
+        "ref": "U15",
+        "pin": "13",
+        "net": "GND",
+        "x_mm": -2.8999720000000107,
+        "y_mm": 1.1000960000000106,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_111",
+        "pcb_port_id": "pcb_port_307"
+      }
+    ],
+    "HOT_REF": [
+      {
+        "ref": "R23",
+        "pin": "2",
+        "net": "HOT_REF",
+        "x_mm": 8.675,
+        "y_mm": -1.1,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_169",
+        "pcb_port_id": "pcb_port_54"
+      },
+      {
+        "ref": "R24",
+        "pin": "1",
+        "net": "HOT_REF",
+        "x_mm": 6.8999999999999995,
+        "y_mm": 5.29,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_170",
+        "pcb_port_id": "pcb_port_55"
+      },
+      {
+        "ref": "U10",
+        "pin": "6",
+        "net": "HOT_REF",
+        "x_mm": -1.7248799999999165,
+        "y_mm": -0.831059999999934,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_87",
+        "pcb_port_id": "pcb_port_292"
+      }
+    ],
+    "ITERM": [
+      {
+        "ref": "R4",
+        "pin": "1",
+        "net": "ITERM",
+        "x_mm": 6.1,
+        "y_mm": 2.5250000000000004,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_130",
+        "pcb_port_id": "pcb_port_15"
+      },
+      {
+        "ref": "U1",
+        "pin": "15",
+        "net": "ITERM",
+        "x_mm": -8.549997000000001,
+        "y_mm": -3.8001910000000008,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_14",
+        "pcb_port_id": "pcb_port_222"
+      }
+    ],
+    "NRST": [
+      {
+        "ref": "TP_NRST",
+        "pin": "1",
+        "net": "NRST",
+        "x_mm": 16.4,
+        "y_mm": 4.6,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_294",
+        "pcb_port_id": "pcb_port_12"
+      },
+      {
+        "ref": "R38",
+        "pin": "2",
+        "net": "NRST",
+        "x_mm": 15.709999999999999,
+        "y_mm": 5.7,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_199",
+        "pcb_port_id": "pcb_port_82"
+      },
+      {
+        "ref": "C28",
+        "pin": "1",
+        "net": "NRST",
+        "x_mm": 14.5,
+        "y_mm": -4.92,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_264",
+        "pcb_port_id": "pcb_port_149"
+      },
+      {
+        "ref": "U3",
+        "pin": "4",
+        "net": "NRST",
+        "x_mm": 15.20008599999997,
+        "y_mm": -4.757746000000012,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_26",
+        "pcb_port_id": "pcb_port_234"
+      }
+    ],
+    "PGOOD_N": [
+      {
+        "ref": "R40",
+        "pin": "2",
+        "net": "PGOOD_N",
+        "x_mm": 3.59,
+        "y_mm": -6.3,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_203",
+        "pcb_port_id": "pcb_port_88"
+      },
+      {
+        "ref": "U1",
+        "pin": "7",
+        "net": "PGOOD_N",
+        "x_mm": -5.550002999999999,
+        "y_mm": -4.300062999999997,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_6",
+        "pcb_port_id": "pcb_port_214"
+      },
+      {
+        "ref": "U3",
+        "pin": "14",
+        "net": "PGOOD_N",
+        "x_mm": 12.29991400000003,
+        "y_mm": -3.7577480000000065,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_36",
+        "pcb_port_id": "pcb_port_244"
+      }
+    ],
+    "Q3_B": [
+      {
+        "ref": "R28",
+        "pin": "2",
+        "net": "Q3_B",
+        "x_mm": -2.51,
+        "y_mm": 6.75,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_179",
+        "pcb_port_id": "pcb_port_64"
+      },
+      {
+        "ref": "R29",
+        "pin": "1",
+        "net": "Q3_B",
+        "x_mm": -4.609999999999999,
+        "y_mm": 6.75,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_180",
+        "pcb_port_id": "pcb_port_65"
+      },
+      {
+        "ref": "Q3",
+        "pin": "1",
+        "net": "Q3_B",
+        "x_mm": -6.799997999999891,
+        "y_mm": 1.050040000000081,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_125",
+        "pcb_port_id": "pcb_port_228"
+      }
+    ],
+    "RAW_VBUS": [
+      {
+        "ref": "W_USB_P",
+        "pin": "1",
+        "net": "RAW_VBUS",
+        "x_mm": -15.5,
+        "y_mm": -4.8,
+        "layers": [
+          "top",
+          "bottom",
+          "inner1",
+          "inner2",
+          "inner3",
+          "inner4"
+        ],
+        "source_port_id": "source_port_282",
+        "pcb_port_id": "pcb_port_0"
+      },
+      {
+        "ref": "R13",
+        "pin": "1",
+        "net": "RAW_VBUS",
+        "x_mm": -10.209999999999999,
+        "y_mm": 6.245698675651501e-17,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_148",
+        "pcb_port_id": "pcb_port_33"
+      },
+      {
+        "ref": "R42",
+        "pin": "1",
+        "net": "RAW_VBUS",
+        "x_mm": -11.09,
+        "y_mm": -0.23,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_206",
+        "pcb_port_id": "pcb_port_91"
+      },
+      {
+        "ref": "C13",
+        "pin": "1",
+        "net": "RAW_VBUS",
+        "x_mm": -14.719999999999999,
+        "y_mm": -2.7,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_234",
+        "pcb_port_id": "pcb_port_119"
+      },
+      {
+        "ref": "C29",
+        "pin": "1",
+        "net": "RAW_VBUS",
+        "x_mm": -13.25,
+        "y_mm": -1.475,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_266",
+        "pcb_port_id": "pcb_port_151"
+      },
+      {
+        "ref": "U14",
+        "pin": "1",
+        "net": "RAW_VBUS",
+        "x_mm": -14.799950000000006,
+        "y_mm": -1.1998980000000046,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_303",
+        "pcb_port_id": "pcb_port_275"
+      },
+      {
+        "ref": "U14",
+        "pin": "3",
+        "net": "RAW_VBUS",
+        "x_mm": -15.2,
+        "y_mm": -1.1998980000000046,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_305",
+        "pcb_port_id": "pcb_port_277"
+      }
+    ],
+    "RUN_2V8": [
+      {
+        "ref": "R15",
+        "pin": "1",
+        "net": "RUN_2V8",
+        "x_mm": 6.859999999999999,
+        "y_mm": -6.4,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_152",
+        "pcb_port_id": "pcb_port_37"
+      },
+      {
+        "ref": "R17",
+        "pin": "1",
+        "net": "RUN_2V8",
+        "x_mm": 9.05,
+        "y_mm": -3.41,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_156",
+        "pcb_port_id": "pcb_port_41"
+      },
+      {
+        "ref": "R31",
+        "pin": "1",
+        "net": "RUN_2V8",
+        "x_mm": 0.54,
+        "y_mm": 4.6,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_184",
+        "pcb_port_id": "pcb_port_69"
+      },
+      {
+        "ref": "R40",
+        "pin": "1",
+        "net": "RUN_2V8",
+        "x_mm": 4.609999999999999,
+        "y_mm": -6.3,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_202",
+        "pcb_port_id": "pcb_port_87"
+      },
+      {
+        "ref": "R41",
+        "pin": "1",
+        "net": "RUN_2V8",
+        "x_mm": 3.1100000000000003,
+        "y_mm": -0.05,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_204",
+        "pcb_port_id": "pcb_port_89"
+      },
+      {
+        "ref": "C4",
+        "pin": "1",
+        "net": "RUN_2V8",
+        "x_mm": 10.23,
+        "y_mm": 5.6,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_216",
+        "pcb_port_id": "pcb_port_99"
+      },
+      {
+        "ref": "C5",
+        "pin": "1",
+        "net": "RUN_2V8",
+        "x_mm": 3.32,
+        "y_mm": -6.75,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_218",
+        "pcb_port_id": "pcb_port_107"
+      },
+      {
+        "ref": "C18",
+        "pin": "1",
+        "net": "RUN_2V8",
+        "x_mm": 10.6,
+        "y_mm": -4.375,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_244",
+        "pcb_port_id": "pcb_port_129"
+      },
+      {
+        "ref": "C27",
+        "pin": "1",
+        "net": "RUN_2V8",
+        "x_mm": -0.24999999999999992,
+        "y_mm": 3.78,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_262",
+        "pcb_port_id": "pcb_port_147"
+      },
+      {
+        "ref": "U6",
+        "pin": "5",
+        "net": "RUN_2V8",
+        "x_mm": 10.55,
+        "y_mm": 2.439977999999974,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_60",
+        "pcb_port_id": "pcb_port_179"
+      },
+      {
+        "ref": "U9",
+        "pin": "5",
+        "net": "RUN_2V8",
+        "x_mm": 10.25,
+        "y_mm": -4.849960000000005,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_80",
+        "pcb_port_id": "pcb_port_191"
+      },
+      {
+        "ref": "U9",
+        "pin": "6",
+        "net": "RUN_2V8",
+        "x_mm": 9.600014000000002,
+        "y_mm": -4.849960000000004,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_81",
+        "pcb_port_id": "pcb_port_192"
+      },
+      {
+        "ref": "U16",
+        "pin": "5",
+        "net": "RUN_2V8",
+        "x_mm": 1,
+        "y_mm": 3.3399779999999737,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_117",
+        "pcb_port_id": "pcb_port_203"
+      },
+      {
+        "ref": "U16",
+        "pin": "6",
+        "net": "RUN_2V8",
+        "x_mm": 1.6499860000001263,
+        "y_mm": 3.3399779999999737,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_118",
+        "pcb_port_id": "pcb_port_204"
+      },
+      {
+        "ref": "U7",
+        "pin": "2",
+        "net": "RUN_2V8",
+        "x_mm": 3.375119999999856,
+        "y_mm": -1.7250100000000428,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_63",
+        "pcb_port_id": "pcb_port_255"
+      },
+      {
+        "ref": "U7",
+        "pin": "7",
+        "net": "RUN_2V8",
+        "x_mm": 3.375119999999856,
+        "y_mm": -5.374989999999957,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_68",
+        "pcb_port_id": "pcb_port_260"
+      },
+      {
+        "ref": "U7",
+        "pin": "8",
+        "net": "RUN_2V8",
+        "x_mm": 4.025105999999982,
+        "y_mm": -5.374989999999957,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_69",
+        "pcb_port_id": "pcb_port_261"
+      }
+    ],
+    "RUN_CLEAR_N": [
+      {
+        "ref": "U16",
+        "pin": "4",
+        "net": "RUN_CLEAR_N",
+        "x_mm": 0.3500139999999874,
+        "y_mm": 3.3399779999999737,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_116",
+        "pcb_port_id": "pcb_port_202"
+      },
+      {
+        "ref": "U7",
+        "pin": "6",
+        "net": "RUN_CLEAR_N",
+        "x_mm": 2.7248799999999163,
+        "y_mm": -5.374989999999957,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_67",
+        "pcb_port_id": "pcb_port_259"
+      }
+    ],
+    "RUN_Q": [
+      {
+        "ref": "R8",
+        "pin": "1",
+        "net": "RUN_Q",
+        "x_mm": 5.35,
+        "y_mm": -2.01,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_138",
+        "pcb_port_id": "pcb_port_23"
+      },
+      {
+        "ref": "U2",
+        "pin": "2",
+        "net": "RUN_Q",
+        "x_mm": -9.40001420000001,
+        "y_mm": -2.735126999999992,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_18",
+        "pcb_port_id": "pcb_port_194"
+      },
+      {
+        "ref": "U7",
+        "pin": "5",
+        "net": "RUN_Q",
+        "x_mm": 2.0748940000000173,
+        "y_mm": -5.374989999999957,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_66",
+        "pcb_port_id": "pcb_port_258"
+      },
+      {
+        "ref": "U11",
+        "pin": "3",
+        "net": "RUN_Q",
+        "x_mm": -5.150040000000194,
+        "y_mm": -1.9490959999998723,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_92",
+        "pcb_port_id": "pcb_port_283"
+      }
+    ],
+    "SENSE_EN": [
+      {
+        "ref": "R30",
+        "pin": "1",
+        "net": "SENSE_EN",
+        "x_mm": 12.4,
+        "y_mm": -2.96,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_182",
+        "pcb_port_id": "pcb_port_67"
+      },
+      {
+        "ref": "U8",
+        "pin": "3",
+        "net": "SENSE_EN",
+        "x_mm": 2.2500140000000015,
+        "y_mm": -2.999960000000004,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_72",
+        "pcb_port_id": "pcb_port_183"
+      },
+      {
+        "ref": "U9",
+        "pin": "3",
+        "net": "SENSE_EN",
+        "x_mm": 10.899985999999998,
+        "y_mm": -2.9500399999999956,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_78",
+        "pcb_port_id": "pcb_port_189"
+      },
+      {
+        "ref": "U3",
+        "pin": "7",
+        "net": "SENSE_EN",
+        "x_mm": 14.249871999999982,
+        "y_mm": -5.692465999999996,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_29",
+        "pcb_port_id": "pcb_port_237"
+      }
+    ],
+    "SYS": [
+      {
+        "ref": "C2",
+        "pin": "1",
+        "net": "SYS",
+        "x_mm": 6.5,
+        "y_mm": 0.42000000000000004,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_212",
+        "pcb_port_id": "pcb_port_101"
+      },
+      {
+        "ref": "C9",
+        "pin": "1",
+        "net": "SYS",
+        "x_mm": -8.3,
+        "y_mm": -2.08,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_226",
+        "pcb_port_id": "pcb_port_111"
+      },
+      {
+        "ref": "C21",
+        "pin": "1",
+        "net": "SYS",
+        "x_mm": -3.85,
+        "y_mm": -5.2,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_250",
+        "pcb_port_id": "pcb_port_135"
+      },
+      {
+        "ref": "C32",
+        "pin": "1",
+        "net": "SYS",
+        "x_mm": -4.95,
+        "y_mm": 3.3,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_272",
+        "pcb_port_id": "pcb_port_157"
+      },
+      {
+        "ref": "C34",
+        "pin": "1",
+        "net": "SYS",
+        "x_mm": 6.074999999999999,
+        "y_mm": -3.2,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_276",
+        "pcb_port_id": "pcb_port_161"
+      },
+      {
+        "ref": "U4",
+        "pin": "1",
+        "net": "SYS",
+        "x_mm": 6.550166999999988,
+        "y_mm": 0.449925999999937,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_43",
+        "pcb_port_id": "pcb_port_165"
+      },
+      {
+        "ref": "U4",
+        "pin": "3",
+        "net": "SYS",
+        "x_mm": 8.449833000000012,
+        "y_mm": 0.44992599999993654,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_45",
+        "pcb_port_id": "pcb_port_167"
+      },
+      {
+        "ref": "U1",
+        "pin": "10",
+        "net": "SYS",
+        "x_mm": -6.800191000000001,
+        "y_mm": -5.549996999999993,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_9",
+        "pcb_port_id": "pcb_port_217"
+      },
+      {
+        "ref": "U1",
+        "pin": "11",
+        "net": "SYS",
+        "x_mm": -7.300063000000011,
+        "y_mm": -5.549996999999993,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_10",
+        "pcb_port_id": "pcb_port_218"
+      },
+      {
+        "ref": "U11",
+        "pin": "1",
+        "net": "SYS",
+        "x_mm": -7.049959999999919,
+        "y_mm": -1.9490959999998723,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_90",
+        "pcb_port_id": "pcb_port_281"
+      }
+    ],
+    "TEMP_2V8": [
+      {
+        "ref": "R20",
+        "pin": "1",
+        "net": "TEMP_2V8",
+        "x_mm": -1.1,
+        "y_mm": -3.41,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_162",
+        "pcb_port_id": "pcb_port_47"
+      },
+      {
+        "ref": "R21",
+        "pin": "1",
+        "net": "TEMP_2V8",
+        "x_mm": -2.5599999999999996,
+        "y_mm": 4.8,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_164",
+        "pcb_port_id": "pcb_port_49"
+      },
+      {
+        "ref": "R23",
+        "pin": "1",
+        "net": "TEMP_2V8",
+        "x_mm": 10.325,
+        "y_mm": -1.1,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_168",
+        "pcb_port_id": "pcb_port_53"
+      },
+      {
+        "ref": "C8",
+        "pin": "1",
+        "net": "TEMP_2V8",
+        "x_mm": 0.17000000000000004,
+        "y_mm": 0.05000000000000006,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_224",
+        "pcb_port_id": "pcb_port_109"
+      },
+      {
+        "ref": "C16",
+        "pin": "1",
+        "net": "TEMP_2V8",
+        "x_mm": 1.9,
+        "y_mm": -5.3,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_240",
+        "pcb_port_id": "pcb_port_123"
+      },
+      {
+        "ref": "C25",
+        "pin": "1",
+        "net": "TEMP_2V8",
+        "x_mm": 3,
+        "y_mm": 1.8800000000000001,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_258",
+        "pcb_port_id": "pcb_port_143"
+      },
+      {
+        "ref": "C26",
+        "pin": "1",
+        "net": "TEMP_2V8",
+        "x_mm": -4.3,
+        "y_mm": -0.17000000000000004,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_260",
+        "pcb_port_id": "pcb_port_145"
+      },
+      {
+        "ref": "U12",
+        "pin": "5",
+        "net": "TEMP_2V8",
+        "x_mm": 8.700000005334996e-05,
+        "y_mm": -4.599925999999937,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_52",
+        "pcb_port_id": "pcb_port_174"
+      },
+      {
+        "ref": "U13",
+        "pin": "3",
+        "net": "TEMP_2V8",
+        "x_mm": 4.085049999999955,
+        "y_mm": 0.8499999999999999,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_98",
+        "pcb_port_id": "pcb_port_264"
+      },
+      {
+        "ref": "U10",
+        "pin": "8",
+        "net": "TEMP_2V8",
+        "x_mm": -3.0251059999999823,
+        "y_mm": -0.831059999999934,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_89",
+        "pcb_port_id": "pcb_port_294"
+      },
+      {
+        "ref": "U15",
+        "pin": "14",
+        "net": "TEMP_2V8",
+        "x_mm": -3.549957999999995,
+        "y_mm": 1.1000960000000106,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_112",
+        "pcb_port_id": "pcb_port_308"
+      }
+    ],
+    "TEMP_OK": [
+      {
+        "ref": "R27",
+        "pin": "2",
+        "net": "TEMP_OK",
+        "x_mm": -2.3600000000000003,
+        "y_mm": 6.05,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_177",
+        "pcb_port_id": "pcb_port_62"
+      },
+      {
+        "ref": "R37",
+        "pin": "1",
+        "net": "TEMP_OK",
+        "x_mm": -3.85,
+        "y_mm": 5.99,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_196",
+        "pcb_port_id": "pcb_port_79"
+      },
+      {
+        "ref": "U10",
+        "pin": "1",
+        "net": "TEMP_OK",
+        "x_mm": -3.0251059999999823,
+        "y_mm": 3.431059999999934,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_82",
+        "pcb_port_id": "pcb_port_287"
+      },
+      {
+        "ref": "U10",
+        "pin": "7",
+        "net": "TEMP_OK",
+        "x_mm": -2.374866000000043,
+        "y_mm": -0.831059999999934,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_88",
+        "pcb_port_id": "pcb_port_293"
+      },
+      {
+        "ref": "U15",
+        "pin": "1",
+        "net": "TEMP_OK",
+        "x_mm": -3.549957999999995,
+        "y_mm": -4.5000959999999965,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_99",
+        "pcb_port_id": "pcb_port_295"
+      }
+    ],
+    "TEMP_RESET_N": [
+      {
+        "ref": "R27",
+        "pin": "1",
+        "net": "TEMP_RESET_N",
+        "x_mm": -1.34,
+        "y_mm": 6.05,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_176",
+        "pcb_port_id": "pcb_port_61"
+      },
+      {
+        "ref": "R28",
+        "pin": "1",
+        "net": "TEMP_RESET_N",
+        "x_mm": -1.49,
+        "y_mm": 6.75,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_178",
+        "pcb_port_id": "pcb_port_63"
+      },
+      {
+        "ref": "U13",
+        "pin": "2",
+        "net": "TEMP_RESET_N",
+        "x_mm": 2.014950000000044,
+        "y_mm": -0.099959999999919,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_97",
+        "pcb_port_id": "pcb_port_263"
+      }
+    ],
+    "TEMP_SENSE": [
+      {
+        "ref": "W_NTC_1",
+        "pin": "1",
+        "net": "TEMP_SENSE",
+        "x_mm": -9.7,
+        "y_mm": 5.3,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_288",
+        "pcb_port_id": "pcb_port_6"
+      },
+      {
+        "ref": "R20",
+        "pin": "2",
+        "net": "TEMP_SENSE",
+        "x_mm": -1.1,
+        "y_mm": -2.3899999999999997,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_163",
+        "pcb_port_id": "pcb_port_48"
+      },
+      {
+        "ref": "C12",
+        "pin": "1",
+        "net": "TEMP_SENSE",
+        "x_mm": -1.8,
+        "y_mm": 3.63,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_232",
+        "pcb_port_id": "pcb_port_115"
+      },
+      {
+        "ref": "U10",
+        "pin": "2",
+        "net": "TEMP_SENSE",
+        "x_mm": -2.374866000000042,
+        "y_mm": 3.431059999999934,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_83",
+        "pcb_port_id": "pcb_port_288"
+      },
+      {
+        "ref": "U10",
+        "pin": "5",
+        "net": "TEMP_SENSE",
+        "x_mm": -1.0748940000000176,
+        "y_mm": -0.831059999999934,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_86",
+        "pcb_port_id": "pcb_port_291"
+      }
+    ],
+    "USB_ABSENT": [
+      {
+        "ref": "R15",
+        "pin": "2",
+        "net": "USB_ABSENT",
+        "x_mm": 5.84,
+        "y_mm": -6.4,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_153",
+        "pcb_port_id": "pcb_port_38"
+      },
+      {
+        "ref": "U6",
+        "pin": "3",
+        "net": "USB_ABSENT",
+        "x_mm": 11.199986000000013,
+        "y_mm": 0.7600220000000264,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_58",
+        "pcb_port_id": "pcb_port_177"
+      },
+      {
+        "ref": "Q2",
+        "pin": "3",
+        "net": "USB_ABSENT",
+        "x_mm": -8.500002000000109,
+        "y_mm": 2.25,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_124",
+        "pcb_port_id": "pcb_port_227"
+      },
+      {
+        "ref": "U3",
+        "pin": "10",
+        "net": "USB_ABSENT",
+        "x_mm": 12.749417800000003,
+        "y_mm": -5.790941800000013,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_32",
+        "pcb_port_id": "pcb_port_240"
+      }
+    ],
+    "USB_LIMITED": [
+      {
+        "ref": "R26",
+        "pin": "1",
+        "net": "USB_LIMITED",
+        "x_mm": 6.44,
+        "y_mm": -1.95,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_174",
+        "pcb_port_id": "pcb_port_59"
+      },
+      {
+        "ref": "C10",
+        "pin": "1",
+        "net": "USB_LIMITED",
+        "x_mm": -7.800000000000001,
+        "y_mm": -7.280000000000001,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_228",
+        "pcb_port_id": "pcb_port_117"
+      },
+      {
+        "ref": "C14",
+        "pin": "1",
+        "net": "USB_LIMITED",
+        "x_mm": -13.98,
+        "y_mm": 0.15000000000000005,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_236",
+        "pcb_port_id": "pcb_port_121"
+      },
+      {
+        "ref": "C20",
+        "pin": "1",
+        "net": "USB_LIMITED",
+        "x_mm": -11.025,
+        "y_mm": -7,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_248",
+        "pcb_port_id": "pcb_port_133"
+      },
+      {
+        "ref": "C30",
+        "pin": "1",
+        "net": "USB_LIMITED",
+        "x_mm": -11.55,
+        "y_mm": -1.4250000000000003,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_268",
+        "pcb_port_id": "pcb_port_153"
+      },
+      {
+        "ref": "C33",
+        "pin": "1",
+        "net": "USB_LIMITED",
+        "x_mm": -0.9750000000000001,
+        "y_mm": -6.4,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_274",
+        "pcb_port_id": "pcb_port_159"
+      },
+      {
+        "ref": "C35",
+        "pin": "1",
+        "net": "USB_LIMITED",
+        "x_mm": 0.49999999999999983,
+        "y_mm": -3.125,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_278",
+        "pcb_port_id": "pcb_port_163"
+      },
+      {
+        "ref": "U12",
+        "pin": "1",
+        "net": "USB_LIMITED",
+        "x_mm": -0.00016699999998770476,
+        "y_mm": -6.8000740000000635,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_48",
+        "pcb_port_id": "pcb_port_170"
+      },
+      {
+        "ref": "U12",
+        "pin": "3",
+        "net": "USB_LIMITED",
+        "x_mm": -1.8998330000000125,
+        "y_mm": -6.8000740000000635,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_50",
+        "pcb_port_id": "pcb_port_172"
+      },
+      {
+        "ref": "U1",
+        "pin": "13",
+        "net": "USB_LIMITED",
+        "x_mm": -8.549997000000001,
+        "y_mm": -4.800188999999992,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_12",
+        "pcb_port_id": "pcb_port_220"
+      },
+      {
+        "ref": "U14",
+        "pin": "4",
+        "net": "USB_LIMITED",
+        "x_mm": -15.2,
+        "y_mm": -0.8001020000000096,
+        "layers": [
+          "bottom"
+        ],
+        "source_port_id": "source_port_306",
+        "pcb_port_id": "pcb_port_278"
+      }
+    ],
+    "UV_OK": [
+      {
+        "ref": "U6",
+        "pin": "1",
+        "net": "UV_OK",
+        "x_mm": 9.900013999999874,
+        "y_mm": 0.7600220000000264,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_56",
+        "pcb_port_id": "pcb_port_175"
+      },
+      {
+        "ref": "U5",
+        "pin": "2",
+        "net": "UV_OK",
+        "x_mm": 9.099997999999891,
+        "y_mm": -4.700040000000081,
+        "layers": [
+          "top"
+        ],
+        "source_port_id": "source_port_54",
+        "pcb_port_id": "pcb_port_252"
+      }
+    ]
+  },
+  "repair_phases": [
+    {
+      "priority": 0,
+      "title": "先修复 R14 附近底层 GND 孤立回流",
+      "nets": [
+        "GND"
+      ],
+      "action": "针对已定位填铜小区检查R14.2及近邻地焊盘至In1/In4主地的回流。先打开本层地颈；仅在证明上下层同网铜和焊盘/钻孔间距后加定点地过孔。",
+      "acceptance": "C02消失；本层岛与主地连通，无新增孤岛/焊盘内过孔。",
+      "connection_ids": [
+        "C02"
+      ],
+      "connection_count": 1,
+      "fragment_ids": []
+    },
+    {
+      "priority": 1,
+      "title": "修复两处局部铜区和充电编程支路",
+      "nets": [
+        "BQ_ILIM",
+        "ITERM",
+        "SYS"
+      ],
+      "action": "先处理U1.12—R43.1的USB_LIMITED跨越和U1.15—R4.1；再处理U4.1/3间RUN_2V8跨越，并保留U4.2地回流。C2.1在底层，要单独连通。",
+      "acceptance": "F01/F02及C47消失，U4并联输入、充电ILIM/ITERM完整；BAT局部铜区仍连续。",
+      "connection_ids": [
+        "C47"
+      ],
+      "connection_count": 1,
+      "fragment_ids": [
+        "F01",
+        "F02"
+      ]
+    },
+    {
+      "priority": 2,
+      "title": "沿电源树补主干及跨层支路",
+      "nets": [
+        "RAW_VBUS",
+        "USB_LIMITED",
+        "SYS",
+        "BAT",
+        "BOOST_OUT",
+        "AON_2V8",
+        "RUN_2V8",
+        "TEMP_2V8"
+      ],
+      "action": "顺序RAW_VBUS→USB_LIMITED→SYS/BAT→BOOST_OUT→AON_2V8→RUN_2V8/TEMP_2V8。优先局部输入输出焊盘/电容，再接主干；不要让控制线再次割断局部电源铜。U12/C35分裂属于本组USB_LIMITED的6项，不另加一条统计。",
+      "acceptance": "本组18项消失；全网连通而非只查局部填铜比例，原电源宽度/电流约束保持。",
+      "connection_ids": [
+        "C01",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C21",
+        "C22",
+        "C39",
+        "C43",
+        "C44"
+      ],
+      "connection_count": 18,
+      "fragment_ids": []
+    },
+    {
+      "priority": 3,
+      "title": "完成温度、欠压、复位和故障关断链",
+      "nets": [
+        "TEMP_SENSE",
+        "COLD_REF",
+        "HOT_REF",
+        "TEMP_OK",
+        "TEMP_RESET_N",
+        "Q3_B",
+        "RUN_Q",
+        "RUN_CLEAR_N",
+        "UV_OK",
+        "SENSE_EN",
+        "USB_ABSENT",
+        "BOOST_FAULT_N"
+      ],
+      "action": "先近端参考/传感与比较器支路，再接RUN/RESET/故障链；保留高阻参考支路与开关电源的隔离。原本已通CE/TS/SW/BOOST_IN必须复查。",
+      "acceptance": "本组19项消失；保护相关所有分支完整，不更改网络定义或增加0Ω跳线。",
+      "connection_ids": [
+        "C09",
+        "C10",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C29",
+        "C30",
+        "C31",
+        "C34",
+        "C35",
+        "C36",
+        "C37",
+        "C38"
+      ],
+      "connection_count": 19,
+      "fragment_ids": []
+    },
+    {
+      "priority": 4,
+      "title": "补齐充电及电源状态反馈",
+      "nets": [
+        "CHG_N",
+        "PGOOD_N"
+      ],
+      "action": "U1状态脚先接各自上拉，再接U3输入；避免穿过已修复的U1 SYS/BAT/BQ_ILIM铜颈。",
+      "acceptance": "本组4项消失。",
+      "connection_ids": [
+        "C40",
+        "C41",
+        "C45",
+        "C46"
+      ],
+      "connection_count": 4,
+      "fragment_ids": []
+    },
+    {
+      "priority": 5,
+      "title": "最后补齐风扇信号和调试复位",
+      "nets": [
+        "FAN_PWM",
+        "FG",
+        "NRST"
+      ],
+      "action": "固定W_FAN_3/4与测试点保持原位，从可移动的邻近器件打开通道；NRST连接到既有走线，不改变接口。",
+      "acceptance": "本组4项消失；最终全部未连接与铜区断裂均为0，再核对固定接口/板框/导轨。",
+      "connection_ids": [
+        "C28",
+        "C32",
+        "C33",
+        "C42"
+      ],
+      "connection_count": 4,
+      "fragment_ids": []
+    }
+  ],
+  "limitations": [
+    "Ordering is an engineering proposal; no repairs or fresh routing were performed in this inventory query.",
+    "Nearest-component router blockers are hypotheses and are not copied as proven obstacles.",
+    "A DRC endpoint pair connects disjoint copper components; an equivalent connection anywhere between those components may remove the finding.",
+    "Non-GND explicit source via trial was previously rejected. Signal route waypoints cannot currently be locked using the supported source controls; do not relabel signal nets as ground or edit generated output.",
+    "No latest STEP export, PCB release or fabrication package."
+  ],
+  "preserved": {
+    "exterior": true,
+    "board_mm": [
+      36,
+      16,
+      1.6
+    ],
+    "fixed_interfaces": 15,
+    "source_files_unchanged": true,
+    "STEP_export_performed": false,
+    "fabrication_release_generated": false
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-08",
+  "status": "circuit_and_bom_applied_preview_passed_not_routed",
+  "user_request": "我现在要简化需求，只要一档吹风，现在pcb板能重新设计吗",
+  "requirements": {
+    "fan_speed_modes": {
+      "value": 1,
+      "source": "user"
+    },
+    "controls": {
+      "value": "保留背部单键，仅开关机，不提供档位切换",
+      "source": "user"
+    },
+    "power_button_gesture": {
+      "value": "保留既有长按1.5秒开关机；短按不再切档",
+      "source": "default"
+    },
+    "fixed_airflow_target": {
+      "value": "全速100%，优先精简调速电路",
+      "source": "user"
+    },
+    "mechanical_boundary": {
+      "value": "保持小狗外观、36×16mm主板板框及1.6mm板厚、原按钮、USB-C和电池接口位置",
+      "source": "user"
+    },
+    "STEP_export": {
+      "value": "不导出最新STEP，沿用本会话约束",
+      "source": "user"
+    }
+  },
+  "existing_speed_evidence": {
+    "path": "product/electrical-peripheral-networks.json",
+    "statement": "Existing Q1 interface: inverted MCU high duty60/35/0% -> fan high duty40/65/100%. These are circuit targets, not measured airflow."
+  },
+  "baseline_preserved": {
+    "main_board_components": 111,
+    "layers": 6,
+    "missing_connections": 47,
+    "fragmented_copper_zones": 2,
+    "baseline_check_run": "7f08efb5-4d25-4198-ad59-905e07f1bc34",
+    "note": "既有源保留为旧电路基线；需求与BOM说明已更新，尚未重画PCB。"
+  },
+  "redesign_disposition": [
+    {
+      "function": "三档循环/档位记忆",
+      "disposition": "remove_from_new_design",
+      "reason": "单档要求不再需要档位切换；不引入新功能。"
+    },
+    {
+      "function": "MCU、PWM输出及FG反馈",
+      "disposition": "review_after_fixed_speed_choice",
+      "reason": "现有MCU还承担按钮、关断请求、电池采样和状态读取，不能仅凭单档承诺整颗移除。全速可能简化PWM支路；中/低档仍需固定PWM。"
+    },
+    {
+      "function": "USB-C充电、锂电保护、升压供电、温度与欠压关断",
+      "disposition": "retain_intended_behaviour_then_simplify_implementation_from_evidence",
+      "reason": "风速档位变化不等于取消既有保护要求；新方案应重新收敛实现，不能照搬当前分立电路或直接删保护。"
+    },
+    {
+      "function": "USB接入停风、拔线不自动恢复",
+      "disposition": "retain_existing_behaviour",
+      "reason": "当前硬件行为不因减少风速档位自动改变。"
+    },
+    {
+      "function": "47项旧未连接",
+      "disposition": "keep_as_old_board_review_only",
+      "reason": "重新设计应从功能收敛、物料选定、原理图、布局到布线验证；不将旧板47项当作新板设计目标，也不承诺新板自动通过。"
+    }
+  ],
+  "open_questions": [],
+  "handoff_after_answer": [
+    "Merge the selected one-speed behaviour into canonical PRD/requirements and update affected BOM reasons and requirements digest together.",
+    "Review and simplify architecture against existing battery/fan and protection evidence; choose concrete parts before source changes.",
+    "Redesign circuit and layout inside preserved outline, then fresh check; no STEP or fabrication export in this scope."
+  ],
+  "merged_requirements_digest": "f7e57a1b8a1bf7f58d46e89f90549b69dc159fb42b0d01276ca215e14e94056e",
+  "supplier_fullspeed_evidence": {
+    "pdf": "product/references/BSB0205HP-00EFG.pdf",
+    "physical_pages": [
+      9,
+      10
+    ],
+    "sha256": "b51b577f2a560273e6960766298b36b22d74ea3786793b08ac57b0d0ac11f4a0",
+    "finding": "Internal pullup makes disconnected PWM lead command max speed; stop by switching fan power. Do not tie PWM directly to5V."
+  },
+  "next_stage": "main_board_layout_and_routing",
+  "implementation_decision": {
+    "removed_refs": [
+      "Q1",
+      "R11",
+      "R12"
+    ],
+    "retained_MCU": "STM32C011F4U6TR",
+    "retained_protection_refs": [
+      "U1",
+      "U2",
+      "U5",
+      "U6",
+      "U7",
+      "U8",
+      "U9",
+      "U10",
+      "U11",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U16",
+      "Q2",
+      "Q3"
+    ],
+    "spare_fixed_pad": "W_FAN_4 physical position/land retained, no trace; blue fan PWM wire not soldered to it",
+    "remaining_interface_refs": [
+      "W_FAN_1 BOOST_OUT",
+      "W_FAN_2 GND",
+      "W_FAN_3 FG"
+    ],
+    "main_board_component_target": 108,
+    "main_board_net_target": 48,
+    "new_part_substitutions": []
+  },
+  "preview_run_id": "144a4416-f3bf-42ef-9e4a-046cf767a187"
+}

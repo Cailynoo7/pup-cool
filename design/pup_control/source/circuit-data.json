@@ -53,7 +53,7 @@
       "pin8": "MCU_RUN_ALLOW",
       "pin9": "CLK",
       "pin10": "USB_ABSENT",
-      "pin11": "MCU_PWM",
+      "pin11": "NC_PA6",
       "pin12": "FG",
       "pin13": "BOOST_FAULT_N",
       "pin14": "PGOOD_N",
@@ -237,16 +237,6 @@
     }
   },
   {
-    "ref": "Q1",
-    "bom": "signal_npn",
-    "kind": "chip",
-    "pins": {
-      "pin1": "Q1_B",
-      "pin2": "GND",
-      "pin3": "FAN_PWM"
-    }
-  },
-  {
     "ref": "Q2",
     "bom": "signal_npn",
     "kind": "chip",
@@ -323,9 +313,9 @@
   },
   {
     "ref": "R8",
-    "bom": "r_100k",
+    "bom": "r_10k",
     "kind": "resistor",
-    "value": "100k",
+    "value": "10k",
     "prop": "resistance",
     "pins": {
       "pin1": "RUN_Q",
@@ -351,28 +341,6 @@
     "prop": "resistance",
     "pins": {
       "pin1": "CLK",
-      "pin2": "GND"
-    }
-  },
-  {
-    "ref": "R11",
-    "bom": "r_10k",
-    "kind": "resistor",
-    "value": "10k",
-    "prop": "resistance",
-    "pins": {
-      "pin1": "MCU_PWM",
-      "pin2": "Q1_B"
-    }
-  },
-  {
-    "ref": "R12",
-    "bom": "r_100k",
-    "kind": "resistor",
-    "value": "100k",
-    "prop": "resistance",
-    "pins": {
-      "pin1": "Q1_B",
       "pin2": "GND"
     }
   },

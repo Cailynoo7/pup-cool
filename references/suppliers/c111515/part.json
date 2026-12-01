@@ -1,0 +1,86 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T08:04:43.508Z",
+  "lcsc_code": "C111515",
+  "manufacturer": "JST",
+  "manufacturer_part_number": "SPH-002T-P0.5S",
+  "description": "Connector Terminal PH Tin 24~30 AWG Crimp",
+  "category": "胶壳端子",
+  "package": "-",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Current Rating": "2A",
+    "Wire Gauge - mm2": "0.05~0.22",
+    "Wire Gauge - AWG": "24~30",
+    "Contact Plating": "Tin",
+    "Contact Material": "Phosphor Bronze",
+    "Reference Series": "PH",
+    "Insulation OD": "0.8mm~1.5mm"
+  },
+  "lcsc_stock": 25343,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0439,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0331,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0283,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 8000,
+      "unitPrice": 0.0234,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 48000,
+      "unitPrice": 0.022,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 96000,
+      "unitPrice": 0.021,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0073,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0055,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0047,
+      "currency": "USD"
+    },
+    {
+      "quantity": 8000,
+      "unitPrice": 0.0039,
+      "currency": "USD"
+    },
+    {
+      "quantity": 48000,
+      "unitPrice": 0.0037,
+      "currency": "USD"
+    },
+    {
+      "quantity": 96000,
+      "unitPrice": 0.0035,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/112742.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/91225f8a61c6f7b7821281d8757bf5b1.pdf?productCode=C111515",
+  "datasheet_file": "references/suppliers/c111515/c111515-datasheet.pdf"
+}

@@ -1,74 +1,75 @@
-# 硬件适配接口与模拟验收
+# 全速单档适配接口与时序合同
 
-状态：仅主机C99接口和模拟实现验证，不是STM32 HAL或可烧录版本。controller.c/h保持原样。所有物理阈值、寄存器、引脚及实际时序由未来HAL负责，未改PCB/BOM/Build72。
+2026-11-27；仅主机C99实现与模拟验证，已增加CMSIS/LL目标驱动及候选镜像，尚未实物验证。当前主板及R8/地回流保持原样。旧档位、占空比和调速动作已移除。
 
-## 接口边界
+## 调用及时间
 
-adapter.h/c包裹现有Controller。唯一输出接口是同步返回bool的Apply回调，记录Action及参数；成功表示命令已被执行/接受，而非电气效果已测得。输入为单调64位毫秒、Inputs快照、PowerEvidence。必须单线程串行调用；ISR只锁存事件并通过原子快照交接，禁止重入。外部禁止直接调用内部core或重复重放clock_event。
+必须init→step，单线程串行、不可重入；ISR只锁存事件/时间戳，交给HAL原子快照。不得从外部直接驱动内部Controller、修改相位或重放启动请求。
 
-安全前提：既有USB/UV/故障硬件互锁始终有效。同步回调必须有界完成，禁止阻塞等待电源建立；CLK_PULSE仅完成一个经硬件时序资格化的脉冲。调用之间的故障需要HAL锁存及硬件异步关断；本接口不证明微秒级响应。参数/指针必须有效且按init→step生命周期使用。
+所有输入时间均为扩展的单调uint64微秒；HAL负责硬件计数器回绕和跨低功耗时基。普通主循环目标≤5ms，活动阶段最大间隔20ms，倒退和超限安全停机且锁存适配错误。时间故障不允许自动重新解释为新时间轴。
 
-## power_ready 与供电关闭确认
+Apply签名为ApplyResult(context, Action, uint64_t *completed_us)，返回APPLY_OK/APPLY_USB_VETO/APPLY_FAULT_VETO/APPLY_ERROR。HAL在完成GPIO写入后重新读取单调计时器并写出completed_us；禁止用调用入口时间、预约截止时间或旧时间戳冒充完成时间。时间戳不得倒退，整个step/init回调序列总预算1ms；缺失、倒退、超预算或真实APPLY_ERROR都会锁定。非阻塞：回调不等待升压建立、叶轮停止或供电放完。
 
-- Inputs.power_ready被适配层忽略，禁止用软件使能或计时器冒充就绪。
-- PowerEvidence包含valid、ready、off、sampled_ms、epoch。ready/off不能同时为真；可同时为假表示正在过渡。
-- epoch在每次开始停机和每次成功发出启动脉冲后变化。证据必须与适配层当前epoch一致；采样必须发生于相应start_ms/stop_ms之后（含同毫秒），不得来自未来。
-- 最大证据年龄20ms为**本次接口默认值**，不是已验证的电源规格。HAL必须先观察epoch变化，再实际重新获取证据；禁止给旧读数重打时间戳或epoch。仅整数毫秒和epoch不能自行证明这一点，这是生产者必须满足的约定。
-- 本次没有指定电压阈值/稳定窗口，也没有认定现有板有专用power-good/off检测引脚。生产HAL必须给出依据：直接电源测量，或经数据手册与实物验证的间接资格方法；方法必须证明风扇供电建立/撤销。RUN_Q高、无FAULT、使能置位以及单纯固定延时均不自动构成证据。
-- 缺失/无效/过期证据：WAIT_POWER不进入STARTUP，核心1000ms超时后停机；STARTUP/RUNNING丢失有效ready时停止；停机无有效off时保持停机等待，不关SENSE、不宣告可深睡、不自动重新启动。
-- 模拟器直接注入证据仅为接口测试，不代表实际硬件存在测量能力。
+**CLK_HIGH回调还必须原子检查已锁存的USB/FAULT禁止事件，有事件则返回对应APPLY_USB_VETO/APPLY_FAULT_VETO并清零；若事件在写入后才观察到，立即撤销许可/CLK，不宣称零能量脉冲。** ISR锁存不能在检查与写入之间丢失。当前C代码给出该HAL合同及模拟拒绝测试；目标驱动已实现临界区及CLK写入前后检查，仍需实测并发与瞬态窗口。硬件异步互锁负责调用间的快速停机，主循环和看门狗不能代替它。
 
-**上板阻塞项：**ready/off证据来源、有效电压范围和稳定时间尚未实物资格化。必须解决后才能实现生产HAL，不能通过自动假定true或改BOM来绕过本交付。
+## 现有引脚映射
 
-## 输出时序
+下表依据现有主板源和引脚电气复核，未改引脚模式属性或板上连接。MCU为STM32C011F4U6TR。
 
-初始化即执行：RUN_LOW → CLK_LOW → PWM_SAFE。随后等待本次有效off，再执行SENSE_LOW → IO_HIGH_Z，下一次调用才处理按键。
+| 动作/输入 | MCU端点 | HAL含义 |
+|---|---|---|
+| RUN_LOW / RUN_HIGH | PA3，U3-8，MCU_RUN_ALLOW | 输出低/高；上电先写低锁存再切输出模式 |
+| CLK_LOW / CLK_HIGH | PA4，U3-9，CLK | 输出低/高；不能由定时器自由运行或生成额外边沿 |
+| SENSE_LOW / SENSE_HIGH | PA2，U3-7，SENSE_EN | 输出低/高，分别关闭/开启U8/U9 |
+| button | PA0，U3-5 | 原始按键按下=true，常开按键接地，外部AON上拉 |
+| battery_mv | PA1，U3-6，ADC_BAT | 由BAT_MON的10k/10k分压计算电池电压；ADC校准/VREFINT及误差由HAL负责 |
+| usb_present | PA5，U3-10，USB_ABSENT | 感测域有效时低=true；断电时低电平不构成USB事件 |
+| boost_fault | PA8，U3-13，BOOST_FAULT_N | 有效域内低=true；需要锁存短暂故障 |
+| FG | PA7，U3-12 | 资格化的捕获/边沿时间戳，不靠调速周期计时 |
+| 充电状态 | PA11/U3-14、PA12/U3-15 | PGOOD_N/CHG_N只代表充电器状态，不能当升压电压就绪 |
+| 未用脚 | 包括PA6/U3-11 | 不连接，模拟无上下拉；不创建调速输出 |
 
-启动资格时：IO_ACTIVE → CLK_LOW → PWM_SAFE → SENSE_HIGH。IO_ACTIVE必须恢复安全的低输出/无意外脉冲，不能恢复旧定时器或旧RUN_ALLOW值。
+IO_ACTIVE配置感测输入/ADC并保持控制输出安全低，不恢复旧外设或旧RUN_ALLOW；IO_HIGH_Z只把跨感测域输入设为模拟无上下拉，保留RUN_ALLOW、CLK、SENSE低电平。按键/唤醒及必要调试接口独立管理。目标已配置Shutdown及PWR下拉；真实GPIO行为、外部下拉和待机电流仍需实测验收。
 
-核心通过资格后：PWM_SAFE → RUN_HIGH → CLK_PULSE。只发一个脉冲；回调保证RUN_ALLOW建立时间和CLK高/低宽度，数值待HAL工程证据确定。之后本次epoch的有效ready才允许进入STARTUP。核心在ready后300ms保持100%逻辑风扇占空比，包含已有至少100ms不调制要求。
+## 输入证据
 
-运行：PWM_MODULATE参数=100−fan_duty，即低/中档MCU高占空比60/35%；高档使用PWM_SAFE使Q1关闭、风扇PWM浮高。PWM_SAFE表示停定时器并保持Q1关闭，不等于风扇断电。25kHz及波形边沿由未来HAL负责。
+BoardInputs只有button和合格的已锁存usb_trip/fault_trip事件。事件由HAL原子取出，一次交付；应在感测域有效时从真实引脚/硬件事件取得，不能将未上电输入的低电平视为故障。停止保持期间事件不丢弃，下一次处理即锁定，专属按钮唤醒也不能越过事件。
 
-停机：
-1. RUN_LOW（撤销运行资格）
-2. CLK_LOW（防止再次锁存）
-3. PWM_SAFE（撤除调制，Q1关闭）
-4. 等待有效off供电关闭确认
-5. SENSE_LOW
-6. IO_HIGH_Z（跨域信号模拟/无上下拉）
+SenseSample包含status_valid、USB/FAULT状态、battery_valid及mV、采样时间、epoch、FG事件及其原始时间戳。
 
-前三项即使某项失败也依次尝试；供电已断开前，不以PWM占空比换算替代断电。关闭核心输出fan_duty=0是关闭哨兵，不能转换成MCU100%。停止保持期间观察到的USB/硬件故障会在软件锁存并交给核心，避免初始化等待off时吞掉故障后持键误启动。
+- 每次成功SENSE_HIGH增加epoch，HAL观察到新周期后重新采样。只能使用当前epoch；旧数据不能重打标签。
+- sampled_us必须不早于SENSE_HIGH命令完成后5ms，不来自未来，年龄≤20ms。5ms为现有工程稳定初值，非实测电源就绪保证。
+- battery_valid意味着新鲜、经过校准并考虑测量误差的ADC结果；status_valid独立代表当前USB/FAULT引脚可读。不得给缓存读数重打时间戳。
+- 核心连续400ms观察到有效电池≥3500mV且状态有效，1.5s长按决策点才允许启动。中间一次无效、低压或状态未知就重启资格窗；决策点不满足则锁定并要求新操作。
+- UV_OK没有接到MCU；不能填一个假的UV输入。ADC资格窗为软件许可，U5异步硬件清零仍独立有效。采样间短暂欠压可能使CLK不能置位，此后FG超时会锁定，禁止重发CLK碰运气。
+- FG事件必须属于本次epoch，使用真实捕获时间；早于本次CLK、早于屏蔽期、来自未来或重复时间的事件不能延长监测窗。1s无FG后才来的边沿也不能掩盖超时。HAL仍需抑制伪边沿和处理ISR溢出/竞争；这里没有把一次FG等同于升压PG。
 
-适配层不调用深睡。未来电源管理还必须检查：停止完成、按键稳定释放、唤醒引脚/互锁已正确配置、无IO失败。SENSE_LOW/IO_HIGH_Z调用成功不是实测漏电验收。
+旧PowerEvidence/ready/off接口已删除。现板无BOOST_OUT检测，本适配层不推断输出电压已建立或已经归零。
 
-## 唤醒原因
+## 启动和停机的实际命令相位
 
-flags是位掩码；**仅恰好WAKE_SHUTDOWN_BUTTON**允许核心的wake_by_button=true，且仍需新的1500ms长按资格。POWER/BROWNOUT/WATCHDOG/SOFTWARE/UNKNOWN或混合标志、零值、未知位一律按普通复位处理，必须稳定释放再新按。
+1. 初始化立刻尝试RUN_LOW、CLK_LOW，两项即使前一项失败仍分别尝试。
+2. 两个低命令均成功并提供有效完成时间后，保持感测域至少1ms，再SENSE_LOW→IO_HIGH_Z。完成这一调用不处理启动；不等待不存在的电压off证据。
+3. 新开机资格操作：RUN_LOW→CLK_LOW→IO_ACTIVE→SENSE_HIGH；采用SENSE_HIGH完成时间起算采样稳定窗口，建立新epoch。
+4. 核心资格通过后发RUN_HIGH；以完成时间起算至少10µs建立等待，然后CLK_HIGH。
+5. CLK高完成后至少10µs再CLK_LOW；两个完成标记间超过10ms也锁定停机。低命令完成后至少保持10µs，再对核心报告clocked及本次高命令完成标记。该报告只证明命令序列，不证明U7 Q已被测得。
+6. 从高命令完成标记开始屏蔽启动FG3s，随后1s观察窗；有新的合格FG即继续运行。整个过程没有300ms降档步骤。
+7. 任意撤销许可、USB/FAULT或内部错误：RUN_LOW→CLK_LOW；两者成功后保持1ms，再SENSE_LOW→IO_HIGH_Z。正常关机不重发CLK。部分上电和实际清零波形尚未验证，1ms是正常有效域的工程命令保护等待。
 
-HAL负责在清标志前读取并保存复位原因，证明是从受控Shutdown由按钮唤醒；多个原因不明确时从严处理。禁止仅根据“开机时按钮为低”推断按钮唤醒。未知原因使用false，不恢复持久化运行状态。
+RUN_LOW或CLK_LOW失败时进入STOP_FAILED并保留感测域，不执行SENSE_LOW，避免在清零命令不确定时撤除保护域。SENSE_LOW/IO_HIGH_Z失败也锁定，不以自动重试隐藏错误。合格CLK禁止事件会尝试同一清零序列并保持可经松键/新长按恢复，不锁io_failed；只有真实错误锁住。其它动作失败会尝试同一紧急停机序列；即使清理完成，io_failed仍保持，不能运行或睡眠，需要排除故障后明确重新初始化。
 
-## 故障与适配器状态
+adapter_can_sleep只在当前调用已更新按键、QUIET、请求输出均关闭、无适配失败/待处理事件且按键稳定释放20ms时为真。它不执行深睡，不证明叶轮停止、电容放空或整机≤20µA。硬件互锁、有效唤醒、实际低功耗及看门狗配置仍由HAL负责。
 
-任何Apply失败会锁存io_failed，尝试安全停机；禁止后续自动启动，需外部明确重新初始化并排除故障。若RUN_LOW失败，软件不能保证供电关闭，只能依赖硬件互锁并报告失败。没有自动重试输出动作以掩盖失败。时间倒退同样锁存适配失败。初始化/停止等待不设自动退出超时；这是安全保持而非“设备可正常运行”。
+## 唤醒与验证范围
 
-## 模拟测试与复跑
+在抽象核心接口中，只有flags恰好等于WAKE_SHUTDOWN_BUTTON才允许当前新按下开始长按计时；复位、看门狗、欠压、软件复位、未知及混合标志先稳定释放再按。目标在清除标志前保存原始值，但Shutdown丢失可靠来源，始终传RESET_UNKNOWN；不能按开机时按钮为低推断Shutdown唤醒。
 
-```sh
-sh design/pup_firmware/tests/run_host_tests.sh
-sh design/pup_firmware/tests/run_adapter_tests.sh
-```
+14组控制核心、17组适配和4组关机策略主机测试及源码绑定记录见验证JSON。测试覆盖GPIO命令顺序和完成时间、资格/按键/CLK/FG边界、各脉冲阶段禁止事件、采样周期/年龄、每一种回调失败、事件锁存、持键和低功耗门控。主机模拟器不是STM32寄存器实现；新增目标驱动另经交叉编译，GPIO边沿、供电、R8部分掉电裕量、实际启动电流、温度禁充和ISR原子性均未实测。现有温度/充电保护继续独立工作，未增加软件CE控制。
 
-模拟回调记录调用顺序/参数，允许按Action注入失败。8组适配测试：
-1. 启动命令次序、CLK单次、ready后299/300ms边界、MCU占空比60%。
-2. 忽略Inputs.power_ready；拒绝缺失、错epoch、未来、过期、ready/off矛盾的证据；运行后过期停止。
-3. USB停机前三项精确顺序；未收到off不关SENSE；错epoch不放行；off后顺序和持键不重启。
-4. 普通复位、欠压复位、看门狗、软件复位、未知、混合flags不误启动；专属按钮唤醒允许长按。
-5. PWM回调失败后依次安全动作，恢复回调也不自动解锁。
-6. 启动阈值同时USB抑制CLK。
-7. 无ready达1000ms触发核心超时停机。
-8. 初始化停机等待期间短暂USB被锁存，解除后持续持键不启动。
+## Shutdown目标实现
 
-测试通过仅证明模拟调用和核心转移，不证明GPIO电平、CLK宽度、电源稳定、ISR并发、物理高阻、低功耗或任何实物安全指标。未实现ADC、TIM、EXTI、看门狗驱动或烧录产物。测试未穷举所有回调失败组合和所有异步竞态。
+目标通过power_policy在安全关机且松键后等待5秒，再按官方PWR顺序使能PA0/WKUP1下降沿；最后一次检查按键/WUF后不再清WUF，避免漏掉临界按键。关闭ADC、计时器和普通中断，GPIO转模拟并用PWR下拉维持三个控制信号，设置LPMS=Shutdown/SLEEPDEEP后WFI。若因晚到事件退出WFI，立即系统复位，不再运行停止的计时器。nRST_SHDW不允许则拒绝睡眠并报告，不写选项字节。
 
-依据：product/electrical-peripheral-networks.json /sequence/0–8，product/constraints.json /electrical/firmware，已有README.md。新增20ms证据有效期及分阶段off确认是接口默认设计，不改变已确认硬件需求。
+按键在关机后先唤醒、松开，再于5秒窗口内长按开机。Shutdown无法保留可靠唤醒来源（RM0490第98/101页），不依据按钮低电平或SBF推断专属唤醒，不使用备份寄存器/Flash cookie绕过冷上电安全约束。SBF与RCC/PWR原始标志仅诊断。核心的WAKE_SHUTDOWN_BUTTON抽象接口留作测试，本目标从不传该标志。
+
+Cortex-M0+ CMSIS注明核心Debug寄存器只能经DAP访问，目标不能读取DHCSR检测探针连接。正式版进入Shutdown会断调试；调试需独立PUP_DEBUG_AWAKE=1构建（诊断状态2），不能拿它验收关机电流。状态1=选项位阻止；3=ADC关闭异常；4=已提交睡眠请求，唤醒后该RAM值会丢失。硬件唤醒/待机电流/部分掉电波形尚未实测。

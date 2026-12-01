@@ -1,0 +1,1552 @@
+{
+  "date": "2026-11-07",
+  "scope": "Functional-block placement, power copper and return repair; preserve exterior, board outline, interfaces and identities; no STEP or fabrication export",
+  "component_count": 111,
+  "fixed_interface_count": 15,
+  "fixed_interface_changes": [],
+  "explicit_net_topology_unchanged": true,
+  "outline_unchanged": true,
+  "changed_component_count": 96,
+  "retention_screen": {
+    "method": "Conservative current compiled courtyard bounds (or component bounds when no courtyard), applied rotation included; intersection against exact restored-shell planar bands",
+    "bands": [
+      [
+        -18,
+        -7.5,
+        -16.5,
+        3.5
+      ],
+      [
+        16.5,
+        -7.5,
+        18,
+        3.5
+      ]
+    ],
+    "intersections": [],
+    "bounds_mm": {
+      "R3": [
+        -10.780000000000001,
+        -4.63,
+        -9.32,
+        -1.67
+      ],
+      "R4": [
+        5.369999999999999,
+        1.8699999999999999,
+        6.83,
+        4.83
+      ],
+      "R5": [
+        -9.23,
+        6.369999999999999,
+        -6.27,
+        7.83
+      ],
+      "R6": [
+        -8.73,
+        -5.83,
+        -7.27,
+        -2.8699999999999997
+      ],
+      "R7": [
+        -7.2299999999999995,
+        -3.745,
+        -5.37,
+        -2.8049999999999997
+      ],
+      "R8": [
+        4.88,
+        -2.43,
+        5.819999999999999,
+        -0.57
+      ],
+      "R10": [
+        9.27,
+        3.13,
+        11.129999999999999,
+        4.07
+      ],
+      "R9": [
+        12.43,
+        -6.08,
+        13.370000000000001,
+        -4.220000000000001
+      ],
+      "R13": [
+        -10.629999999999999,
+        -0.4700000000000001,
+        -8.77,
+        0.4700000000000001
+      ],
+      "R11": [
+        10.17,
+        -6.12,
+        12.03,
+        -5.180000000000001
+      ],
+      "R14": [
+        -11.070000000000002,
+        4.470000000000001,
+        -10.13,
+        6.33
+      ],
+      "R15": [
+        5.42,
+        -6.87,
+        7.279999999999999,
+        -5.930000000000001
+      ],
+      "R16": [
+        13.28,
+        -0.68,
+        14.22,
+        1.1800000000000002
+      ],
+      "R17": [
+        8.58,
+        -3.83,
+        9.520000000000001,
+        -1.9699999999999998
+      ],
+      "R12": [
+        5.23,
+        -6.18,
+        6.17,
+        -4.32
+      ],
+      "R18": [
+        7.92,
+        -6.72,
+        9.78,
+        -5.78
+      ],
+      "R20": [
+        -1.5700000000000003,
+        -3.83,
+        -0.6299999999999999,
+        -1.9699999999999998
+      ],
+      "R22": [
+        -5.93,
+        4.52,
+        -4.470000000000001,
+        7.48
+      ],
+      "R19": [
+        10.33,
+        -7.68,
+        11.270000000000001,
+        -5.82
+      ],
+      "R21": [
+        -2.98,
+        4.33,
+        -1.1199999999999997,
+        5.27
+      ],
+      "R24": [
+        6.43,
+        4.87,
+        7.369999999999999,
+        6.7299999999999995
+      ],
+      "R25": [
+        -3.98,
+        -3.62,
+        -2.1199999999999997,
+        -2.6799999999999997
+      ],
+      "R23": [
+        8.02,
+        -1.8300000000000003,
+        10.98,
+        -0.3699999999999999
+      ],
+      "R28": [
+        -2.93,
+        6.28,
+        -1.0699999999999998,
+        7.22
+      ],
+      "R26": [
+        6.0200000000000005,
+        -2.42,
+        7.88,
+        -1.48
+      ],
+      "R27": [
+        -2.7800000000000002,
+        5.58,
+        -0.9199999999999999,
+        6.52
+      ],
+      "R29": [
+        -5.029999999999999,
+        6.28,
+        -3.1699999999999995,
+        7.22
+      ],
+      "R30": [
+        11.93,
+        -3.3800000000000003,
+        12.870000000000001,
+        -1.52
+      ],
+      "R31": [
+        0.11999999999999994,
+        4.13,
+        1.98,
+        5.069999999999999
+      ],
+      "R32": [
+        -7.23,
+        1.52,
+        -5.77,
+        4.48
+      ],
+      "R33": [
+        -7.93,
+        5.930000000000001,
+        -6.07,
+        6.87
+      ],
+      "R34": [
+        -4.68,
+        -7.58,
+        -1.7200000000000002,
+        -6.119999999999999
+      ],
+      "R38": [
+        14.27,
+        5.23,
+        16.13,
+        6.17
+      ],
+      "R35": [
+        -16.43,
+        -7.73,
+        -13.469999999999999,
+        -6.27
+      ],
+      "R37": [
+        -4.32,
+        5.57,
+        -3.38,
+        7.43
+      ],
+      "R36": [
+        -16.28,
+        -7.93,
+        -13.32,
+        -6.470000000000001
+      ],
+      "R39": [
+        13.03,
+        1.7199999999999998,
+        13.97,
+        3.58
+      ],
+      "R43": [
+        -10.13,
+        -7.73,
+        -7.17,
+        -6.27
+      ],
+      "R40": [
+        3.1699999999999995,
+        -6.77,
+        5.029999999999999,
+        -5.83
+      ],
+      "R41": [
+        1.67,
+        -0.52,
+        3.5300000000000002,
+        0.42
+      ],
+      "C1": [
+        13.79,
+        -4.26,
+        15.61,
+        -3.34
+      ],
+      "C3": [
+        6.74,
+        -5.76,
+        8.56,
+        -4.84
+      ],
+      "R42": [
+        -12.53,
+        -0.7,
+        -10.67,
+        0.23999999999999996
+      ],
+      "C5": [
+        2.8899999999999997,
+        -7.21,
+        4.71,
+        -6.29
+      ],
+      "C6": [
+        1.3399999999999999,
+        -4.51,
+        3.16,
+        -3.59
+      ],
+      "C4": [
+        8.84,
+        5.14,
+        10.66,
+        6.06
+      ],
+      "C2": [
+        6.04,
+        -0.010000000000000094,
+        6.96,
+        1.81
+      ],
+      "C7": [
+        7.09,
+        -4.56,
+        8.91,
+        -3.6399999999999997
+      ],
+      "C8": [
+        -0.26000000000000006,
+        -0.41000000000000014,
+        1.56,
+        0.5100000000000001
+      ],
+      "C10": [
+        -8.260000000000002,
+        -7.710000000000001,
+        -7.340000000000001,
+        -5.890000000000001
+      ],
+      "C11": [
+        14.989999999999998,
+        -7.26,
+        15.91,
+        -5.4399999999999995
+      ],
+      "C12": [
+        -2.2600000000000002,
+        2.2399999999999998,
+        -1.3399999999999999,
+        4.06
+      ],
+      "C9": [
+        -8.760000000000002,
+        -2.5100000000000002,
+        -7.840000000000001,
+        -0.6900000000000001
+      ],
+      "C14": [
+        -14.41,
+        -0.31000000000000016,
+        -12.59,
+        0.6100000000000001
+      ],
+      "C13": [
+        -16.11,
+        -3.16,
+        -14.29,
+        -2.24
+      ],
+      "C15": [
+        6.32,
+        3.45,
+        8.28,
+        6.8500000000000005
+      ],
+      "C16": [
+        0.9199999999999999,
+        -7.95,
+        2.88,
+        -4.55
+      ],
+      "C17": [
+        3.6700000000000004,
+        -0.08000000000000021,
+        5.130000000000001,
+        2.88
+      ],
+      "C19": [
+        -8.75,
+        -1.6800000000000002,
+        -5.35,
+        0.28000000000000025
+      ],
+      "C18": [
+        9.87,
+        -5.08,
+        11.33,
+        -2.12
+      ],
+      "C20": [
+        -13.280000000000001,
+        -7.73,
+        -10.32,
+        -6.27
+      ],
+      "C21": [
+        -4.83,
+        -7.8500000000000005,
+        -2.87,
+        -4.45
+      ],
+      "C23": [
+        -6.68,
+        -7.2,
+        -4.720000000000001,
+        -3.8
+      ],
+      "C22": [
+        -10.68,
+        0.9,
+        -8.719999999999999,
+        4.3
+      ],
+      "C24": [
+        -11.33,
+        -7.25,
+        -9.37,
+        -3.8499999999999996
+      ],
+      "C26": [
+        -4.76,
+        -1.56,
+        -3.84,
+        0.26000000000000006
+      ],
+      "C25": [
+        2.54,
+        0.49000000000000005,
+        3.46,
+        2.31
+      ],
+      "C27": [
+        -0.7100000000000002,
+        2.3899999999999997,
+        0.2100000000000002,
+        4.21
+      ],
+      "C29": [
+        -13.98,
+        -3.73,
+        -12.52,
+        -0.77
+      ],
+      "C30": [
+        -12.280000000000001,
+        -3.68,
+        -10.82,
+        -0.7200000000000002
+      ],
+      "C31": [
+        3.2,
+        -5.779999999999999,
+        6.6000000000000005,
+        -3.82
+      ],
+      "C28": [
+        14.04,
+        -6.3100000000000005,
+        14.96,
+        -4.49
+      ],
+      "C32": [
+        -5.7,
+        2.32,
+        -2.3,
+        4.279999999999999
+      ],
+      "C33": [
+        -1.68,
+        -7.130000000000001,
+        1.28,
+        -5.67
+      ],
+      "C34": [
+        5.369999999999999,
+        -3.93,
+        8.33,
+        -2.47
+      ],
+      "C35": [
+        -0.23000000000000026,
+        -3.83,
+        1.2300000000000002,
+        -0.87
+      ],
+      "U2": [
+        -11.44998520000001,
+        -3.755077200000003,
+        -8.850014800000006,
+        -1.655080399999989
+      ],
+      "U3": [
+        11.549915000000027,
+        -6.4424649999999986,
+        15.950084999999973,
+        -2.0575350000000014
+      ],
+      "U1": [
+        -9.225002499999999,
+        -6.225002499999991,
+        -4.874997500000002,
+        -1.8749975000000019
+      ],
+      "U4": [
+        5.800015599999938,
+        -0.300073000000066,
+        9.200009799999862,
+        3.400073000000066
+      ],
+      "U12": [
+        -2.6500097999998617,
+        -7.550073000000066,
+        0.7499844000000624,
+        -3.8499269999999344
+      ],
+      "U8": [
+        1.650002000000009,
+        -3.5499594000000085,
+        4.14999800000002,
+        -0.5500405999999911
+      ],
+      "U6": [
+        9.300001999999996,
+        0.12001770000003953,
+        11.799997999999892,
+        3.0799822999999606
+      ],
+      "U9": [
+        9.00000199999998,
+        -5.399959400000009,
+        11.49999799999999,
+        -2.4000405999999908
+      ],
+      "U5": [
+        6.350003000000106,
+        -7.350009799999976,
+        9.849996999999894,
+        -3.9500155999999382
+      ],
+      "U7": [
+        1.300002999999992,
+        -6.224988799999937,
+        4.799996999999894,
+        -0.8750112000000625
+      ],
+      "U13": [
+        1.2299498000000308,
+        -0.8500098000000892,
+        4.870050199999969,
+        2.5499843999999485
+      ],
+      "U16": [
+        -0.24999799999989136,
+        1.0200177000000394,
+        2.249998000000005,
+        3.9799822999999606
+      ],
+      "L1": [
+        -16.199995999999896,
+        -3.799996000000011,
+        -11.70000399999999,
+        0.6999960000000105
+      ],
+      "SW1": [
+        0.25000500000010106,
+        2.5999647999998836,
+        5.749994999999899,
+        6.649945000000049
+      ],
+      "Q1": [
+        4.200015599999938,
+        -3.599996999999894,
+        7.600009799999976,
+        -0.1000030000001062
+      ],
+      "J2": [
+        7.649995500000045,
+        -2.0150603999998484,
+        16.35000449999984,
+        7.935060399999962
+      ],
+      "Q2": [
+        -11.249996999999894,
+        0.5499902000000247,
+        -7.750003000000106,
+        3.949984400000062
+      ],
+      "Q3": [
+        -7.549996999999894,
+        0.29999020000002474,
+        -4.050003000000106,
+        3.699984400000062
+      ],
+      "U10": [
+        -3.799997000000008,
+        -1.9120590999999194,
+        -0.3000030000001055,
+        4.512059099999919
+      ],
+      "U11": [
+        -7.799984399999948,
+        -2.7350994999998646,
+        -4.399990200000024,
+        1.1350994999999784
+      ],
+      "U14": [
+        -16.030034399999987,
+        -1.6300094000000058,
+        -14.369965600000011,
+        -0.3699906000000084
+      ],
+      "U15": [
+        -4.349994999999984,
+        -5.600094299999992,
+        1.1499949999999985,
+        2.200094300000006
+      ],
+      "W_USB_P": [
+        -16.5,
+        -5.8,
+        -14.5,
+        -3.8
+      ],
+      "W_USB_G": [
+        -13.96,
+        -5.8,
+        -11.96,
+        -3.8
+      ],
+      "W_FAN_1": [
+        -9.85,
+        4.6,
+        -8.15,
+        6.1
+      ],
+      "W_FAN_2": [
+        -7.55,
+        4.6,
+        -5.8500000000000005,
+        6.1
+      ],
+      "W_FAN_3": [
+        -5.25,
+        4.6,
+        -3.5500000000000007,
+        6.1
+      ],
+      "W_FAN_4": [
+        -2.9500000000000006,
+        4.6,
+        -1.2500000000000004,
+        6.1
+      ],
+      "W_NTC_1": [
+        -10.45,
+        4.7,
+        -8.95,
+        5.8999999999999995
+      ],
+      "W_NTC_2": [
+        -8.25,
+        4.7,
+        -6.75,
+        5.8999999999999995
+      ],
+      "TP_GND": [
+        9.5,
+        4.1,
+        10.5,
+        5.1
+      ],
+      "TP_AON_2V8": [
+        11.1,
+        4.1,
+        12.1,
+        5.1
+      ],
+      "TP_SWDIO": [
+        12.7,
+        4.1,
+        13.7,
+        5.1
+      ],
+      "TP_SWCLK": [
+        14.3,
+        4.1,
+        15.3,
+        5.1
+      ],
+      "TP_NRST": [
+        15.899999999999999,
+        4.1,
+        16.9,
+        5.1
+      ]
+    },
+    "limitation": "A planar end-guide screen is not a complete populated3D/cable clearance pass."
+  },
+  "source_sha256": {
+    "main.tsx": "99e202202d05209fb95741c15836cb1f098cb3f5ad81948e9149e90f7aa6ac3a",
+    "layout.ts": "6b74a0d36d75fe62bb47645c4ca0c75a2442f84cd0b659fc84360fda0fc219e5",
+    "pcb.config.json": "48642495b0bb8d3603bcd32d4e501f110dba003f5773993483de6b9eda443977"
+  },
+  "fixed_interface_comparison_tolerance_mm": 1e-06,
+  "number_serialization_note": "W_FAN_4 X serialized-2.1000000000000005 as-2.1 (difference<1e-14mm); this is not physical movement.",
+  "validation_runs": [
+    {
+      "run_id": "761e0963-5218-47f8-b75a-19ee4ccfd0d1",
+      "kind": "first complete block repack, all51 nets rerouted",
+      "normalized_missing_connections": 69,
+      "fragmented_pours": 3,
+      "via_in_pad": 0,
+      "other_drc_errors": 1,
+      "other_error": "W_USB_G starved F.Cu thermal",
+      "SW_continuous": true,
+      "remaining_power_cuts": {
+        "BOOST_OUT": [
+          "FB",
+          "RUN_Q"
+        ],
+        "BOOST_IN": [
+          "Q2_B",
+          "RAW_VBUS",
+          "SYS",
+          "USB_LIMITED"
+        ]
+      }
+    },
+    {
+      "run_id": "6e4175d4-514c-45c8-b846-c91da3fa2e9d",
+      "kind": "remove FB/RUN_Q crossings, move USB sense off input bus, local SYS bypass, measured USB thermal bridges",
+      "normalized_missing_connections": 85,
+      "fragmented_pours": 1,
+      "via_in_pad": 1,
+      "via_component": "Q2",
+      "other_drc_errors": 0,
+      "boost_input_whole_net_connected": true,
+      "SW_whole_net_connected": true,
+      "boost_output_local_stage_connected": "U2,C23,C24,R6 join one continuous area; W_FAN_1 trunk still missing",
+      "ground_detail": "In1/In4 each one filled region, bottom fragments electrically bridged; F.Cu still fragmented. GND U14/U3 and several zones remain unconnected.",
+      "note": "Power and ground improved but global connectivity regressed; no acceptance or release."
+    },
+    {
+      "run_id": "e0fb6e86-d58d-4b52-b488-136bb2a14244",
+      "kind": "0.35/0.20mm via fanout and0.20mm ground margins, Q2 off-paste return",
+      "normalized_missing_connections": 61,
+      "fragmented_pours": 2,
+      "via_in_pad": 0,
+      "other_drc_errors": 0,
+      "router_unrouted": 40,
+      "source_ground_vias": 23,
+      "power_copper": "SW and boost-output local area remain continuous; TS again cuts the input area into2 pieces. Output trunk to W_FAN_1 still missing.",
+      "remaining_ground": "Only zone-to-zone raw findings; tiny U14 and MCU ground pins now reach copper."
+    },
+    {
+      "run_id": "223a6f02-5fb7-4bf7-a4aa-42ff60721902",
+      "execution": "completed",
+      "validation": "failed",
+      "normalized_missing_connections": 55,
+      "fragmented_pours": 2,
+      "raw_unconnected_findings": 58,
+      "total_blocking_connectivity_findings": 57,
+      "via_in_smd_pad": 0,
+      "other_drc_errors": 0,
+      "blocking_warnings": 0,
+      "nonblocking_drc_warnings": 12,
+      "router_unrouted": 55,
+      "router_pass_count": 21,
+      "source_stitching_vias": 24,
+      "conclusion": "Four functional-placement/copper iterations improved the prior74 missing connections to55, but connectivity remains blocked. No fabrication acceptance or release.",
+      "power_nets_with_no_raw_missing_findings": [
+        "SW",
+        "BOOST_IN",
+        "BOOST_OUT"
+      ],
+      "remaining_fragmented_zones": [
+        {
+          "name": "makit_gnd_pour_bottom",
+          "net": "GND",
+          "filled_region_count": 9
+        },
+        {
+          "name": "makit_area_U1_BAT_PARALLEL_PINS",
+          "net": "BAT",
+          "filled_region_count": 2
+        }
+      ],
+      "remaining_ground_rescue_regions": [
+        {
+          "regionIndex": 5,
+          "zoneName": "makit_gnd_pour_top",
+          "layer": "F.Cu",
+          "netName": "GND",
+          "regionMm": {
+            "x": 91.1255,
+            "y": -101.6295,
+            "width": 1.4871,
+            "height": 0.774
+          },
+          "centerMm": {
+            "x": 91.8691,
+            "y": -101.2425
+          },
+          "nearestRef": "C9",
+          "nearestRefDistanceMm": 0.3955
+        },
+        {
+          "regionIndex": 5,
+          "zoneName": "makit_gnd_pour_bottom",
+          "layer": "B.Cu",
+          "netName": "GND",
+          "regionMm": {
+            "x": 86.6725,
+            "y": -100.3575,
+            "width": 0.7545,
+            "height": 0.857
+          },
+          "centerMm": {
+            "x": 87.0498,
+            "y": -99.929
+          },
+          "nearestRef": "C14",
+          "nearestRefDistanceMm": 0.5554
+        },
+        {
+          "regionIndex": 8,
+          "zoneName": "makit_gnd_pour_bottom",
+          "layer": "B.Cu",
+          "netName": "GND",
+          "regionMm": {
+            "x": 94.7988,
+            "y": -93.6995,
+            "width": 0.8907,
+            "height": 0.834
+          },
+          "centerMm": {
+            "x": 95.2442,
+            "y": -93.2825
+          },
+          "nearestRef": "R29",
+          "nearestRefDistanceMm": 0.4071
+        }
+      ],
+      "power_area_fill": {
+        "U2_SWITCH_FANOUT": {
+          "net": "SW",
+          "filledShare": 0.992,
+          "filledPieces": 1,
+          "coveredPads": [
+            {
+              "ref": "U2",
+              "pad": "5",
+              "xMm": 89.1,
+              "yMm": 102.7351
+            },
+            {
+              "ref": "L1",
+              "pad": "2",
+              "xMm": 86.05,
+              "yMm": 102.7349
+            }
+          ],
+          "uncoveredPads": [],
+          "crossingNets": []
+        },
+        "BOOST_INPUT_CAP_INDUCTOR_U11": {
+          "net": "BOOST_IN",
+          "filledShare": 0.984,
+          "filledPieces": 1,
+          "coveredPads": [
+            {
+              "ref": "U2",
+              "pad": "3",
+              "xMm": 90.6,
+              "yMm": 102.235
+            },
+            {
+              "ref": "C22",
+              "pad": "1",
+              "xMm": 90.3,
+              "yMm": 98.35
+            },
+            {
+              "ref": "L1",
+              "pad": "1",
+              "xMm": 86.05,
+              "yMm": 100.3651
+            },
+            {
+              "ref": "U11",
+              "pad": "6",
+              "xMm": 92.95,
+              "yMm": 99.6509
+            }
+          ],
+          "uncoveredPads": [],
+          "crossingNets": [
+            "TS"
+          ]
+        },
+        "U2_OUTPUT_FANOUT": {
+          "net": "BOOST_OUT",
+          "filledShare": 0.996,
+          "filledPieces": 1,
+          "coveredPads": [
+            {
+              "ref": "U2",
+              "pad": "6",
+              "xMm": 89.1,
+              "yMm": 103.235
+            },
+            {
+              "ref": "R6",
+              "pad": "1",
+              "xMm": 92,
+              "yMm": 105.175
+            },
+            {
+              "ref": "C23",
+              "pad": "1",
+              "xMm": 94.3,
+              "yMm": 104.55
+            },
+            {
+              "ref": "C24",
+              "pad": "1",
+              "xMm": 89.8,
+              "yMm": 104.6
+            }
+          ],
+          "uncoveredPads": [],
+          "crossingNets": []
+        },
+        "U1_BAT_PARALLEL_PINS": {
+          "net": "BAT",
+          "filledShare": 0.719,
+          "filledPieces": 2,
+          "coveredPads": [
+            {
+              "ref": "U1",
+              "pad": "2",
+              "xMm": 92.6999,
+              "yMm": 102.55
+            },
+            {
+              "ref": "U1",
+              "pad": "3",
+              "xMm": 93.1998,
+              "yMm": 102.55
+            },
+            {
+              "ref": "C19",
+              "pad": "1",
+              "xMm": 93.9,
+              "yMm": 100.7
+            }
+          ],
+          "uncoveredPads": [],
+          "crossingNets": [
+            "CE"
+          ]
+        }
+      }
+    }
+  ],
+  "guide_exact_eval": {
+    "cad_revision": "26cc44d270cf8b84646b3d817e1e5b9cab74b6870a800bc531c9872f98c96662",
+    "component_count": 111,
+    "intersections": [],
+    "diagnostic_envelope_height_mm": 0.4,
+    "method": "Current compiled rotated courtyard/body bounding boxes extruded off each board face; read-only exact solid intersection with dog_shell.pcb_rail_set. No overlap above1e-6mm3. Conservative end-guide screening only."
+  },
+  "third_trial": {
+    "autoroute_via_mm": [
+      0.35,
+      0.2
+    ],
+    "ground_clearance_mm": 0.2,
+    "ground_fill_margins_mm": 0.2,
+    "process_copper_floor_mm": 0.15,
+    "process_trace_floor_mm": 0.2,
+    "board_edge_mm": 0.3,
+    "reason": "Open0.5mm-pitch fanout and restore tiny U14/MCU GND necks; no lowered manufacturing floor or suppressed gates. Extra processing cost and small power-via current capability remain pre-release review items.",
+    "vendor_reference": "https://jlcpcb.com/capabilities/Capab",
+    "ground_returns": {
+      "explicit_count": 23,
+      "Q2_new_return_mm": [
+        -10.9,
+        4.15
+      ],
+      "USB_thermal_bridges_mm": [
+        [
+          -12.475,
+          -4.1
+        ],
+        [
+          -13.65,
+          -4.3
+        ]
+      ]
+    }
+  },
+  "fourth_repair": {
+    "kind": "Move TS pull-down beside U15 and clear its slot by relocating C10/R33; restore C30/R42 after the service-face slot proved too narrow",
+    "TS_resistor_position": {
+      "ref": "R34",
+      "side": "top",
+      "x_mm": -3.2,
+      "y_mm": -6.85,
+      "rotation_deg": 0
+    },
+    "new_ground_bridge": {
+      "x_mm": 8.4,
+      "y_mm": -2.65,
+      "via_mm": [
+        0.35,
+        0.2
+      ],
+      "evidence": "Prior B.Cu island20 and continuous In4 region29; current pad/track/drill clearance checked"
+    },
+    "remaining_return_candidates": "Two other measured islands had no legal off-pad via point at the current geometry; no via-in-pad exception added.",
+    "ground_bridge_report": [
+      {
+        "zone": 3,
+        "already_has_GND_return": true
+      },
+      {
+        "zone": 5,
+        "already_has_GND_return": true
+      },
+      {
+        "zone": 6,
+        "already_has_GND_return": true
+      },
+      {
+        "zone": 7,
+        "already_has_GND_return": true
+      },
+      {
+        "zone": 18,
+        "already_has_GND_return": true
+      },
+      {
+        "zone": 19,
+        "already_has_GND_return": true
+      },
+      {
+        "zone": 20,
+        "via": [
+          8.4,
+          -2.65
+        ],
+        "opposing_GND_region": 29
+      },
+      {
+        "zone": 21,
+        "already_has_GND_return": true
+      },
+      {
+        "zone": 22,
+        "already_has_GND_return": true
+      },
+      {
+        "zone": 23,
+        "already_has_GND_return": true
+      },
+      {
+        "zone": 24,
+        "candidate": "none meeting pad, track and drill clearances"
+      },
+      {
+        "zone": 25,
+        "already_has_GND_return": true
+      },
+      {
+        "zone": 26,
+        "candidate": "none meeting pad, track and drill clearances"
+      }
+    ]
+  },
+  "full_populated_fit_verified": false,
+  "STEP_export_performed": false,
+  "fabrication_release_generated": false,
+  "final_validation": {
+    "run_id": "7f08efb5-4d25-4198-ad59-905e07f1bc34",
+    "profile": "check",
+    "summary": "check blocked with 3 error(s).",
+    "source_sha256": {
+      "main.tsx": "99e202202d05209fb95741c15836cb1f098cb3f5ad81948e9149e90f7aa6ac3a",
+      "layout.ts": "6b74a0d36d75fe62bb47645c4ca0c75a2442f84cd0b659fc84360fda0fc219e5",
+      "pcb.config.json": "48642495b0bb8d3603bcd32d4e501f110dba003f5773993483de6b9eda443977"
+    },
+    "normalized_missing_connections": 47,
+    "fragmented_pours": 2,
+    "other_drc_errors": 0,
+    "raw_unconnected_findings": 49,
+    "via_in_pad": 0,
+    "fragmented_zones": [
+      {
+        "name": "makit_area_U4_SYS_PARALLEL_INPUTS_C2",
+        "net": "SYS",
+        "pieces": 2
+      },
+      {
+        "name": "makit_area_U1_BQ_ILIM_TO_R43",
+        "net": "BQ_ILIM",
+        "pieces": 2
+      }
+    ],
+    "raw_missing_by_net": {
+      "AON_2V8": 1,
+      "GND": 1,
+      "USB_LIMITED": 6,
+      "TEMP_SENSE": 1,
+      "RUN_Q": 1,
+      "BOOST_OUT": 1,
+      "SYS": 6,
+      "TEMP_OK": 2,
+      "SENSE_EN": 2,
+      "RUN_2V8": 1,
+      "TEMP_2V8": 1,
+      "COLD_REF": 2,
+      "RUN_CLEAR_N": 1,
+      "UV_OK": 1,
+      "USB_ABSENT": 1,
+      "NRST": 1,
+      "HOT_REF": 1,
+      "TEMP_RESET_N": 2,
+      "FG": 2,
+      "BOOST_FAULT_N": 3,
+      "Q3_B": 2,
+      "RAW_VBUS": 1,
+      "CHG_N": 2,
+      "FAN_PWM": 1,
+      "BAT": 2,
+      "PGOOD_N": 2,
+      "BQ_ILIM": 1,
+      "ITERM": 1
+    },
+    "routed_copper_reuse": {
+      "reusedNets": [],
+      "dropped": [
+        {
+          "net": "ADC_BAT",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BAT_MON",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BOOST_FAULT_N",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BOOST_ILIM",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BOOST_OUT",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "BUTTON",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "CE",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "CLK",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "FB",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "FG",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "GND",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "ISET",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "MCU_PWM",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "MCU_RUN_ALLOW",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "NRST",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "Q1_B",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "Q2_B",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "RAW_VBUS",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "RUN_2V8",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "SW",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "SWDIO",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "TEMP_2V8",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "TMR",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "TS",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "TS_NORMAL",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "USB_ABSENT",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "USB_FLT_N",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "USB_ILIM",
+          "reason": "forced_reroute"
+        },
+        {
+          "net": "USB_ILIM_MID",
+          "reason": "forced_reroute"
+        }
+      ]
+    },
+    "router_summary": {
+      "passCount": 36,
+      "finalScore": 930.06,
+      "finalUnroutedCount": 34,
+      "peakHeapMb": 576.47
+    }
+  },
+  "actual_routing_geometry": {
+    "vias": [
+      {
+        "diameter_mm": 0.35,
+        "drill_mm": 0.2,
+        "count": 61
+      },
+      {
+        "diameter_mm": 0.5,
+        "drill_mm": 0.3,
+        "count": 3
+      },
+      {
+        "diameter_mm": 0.6,
+        "drill_mm": 0.3,
+        "count": 20
+      }
+    ],
+    "power_track_width_mm": 0.5,
+    "width_scope": "Existing routed segments on AON_2V8/BAT/SYS/USB_LIMITED/RAW_VBUS/BOOST_OUT/SW only; incomplete networks and small-via current capacity are not accepted."
+  },
+  "visual_review": {
+    "run_id": "7f08efb5-4d25-4198-ad59-905e07f1bc34",
+    "views": [
+      "F.Cu/F.SilkS top",
+      "B.Cu/B.SilkS bottom",
+      "In1.Cu",
+      "In2.Cu",
+      "In3.Cu",
+      "In4.Cu",
+      "schematic"
+    ],
+    "images": [
+      ".work/cache/visual-observations/pcb/6796a6b3-3b68-44e6-bdab-3ba0b1460ced/top.png",
+      ".work/cache/visual-observations/pcb/50f4de7c-fcda-4751-b49e-d63e8223feed/bottom.png",
+      ".work/cache/visual-observations/pcb/a6f9e4fb-420a-476a-b98c-bde497e7eb80/top.png",
+      ".work/cache/visual-observations/pcb/e6e371d6-3295-4380-909e-ba326cc55e86/top.png",
+      ".work/cache/visual-observations/pcb/d1f8e594-6e81-4858-a252-e3ade8e1b34d/top.png",
+      ".work/cache/visual-observations/pcb/ed158dd3-9f96-4c74-a93a-964c7579d9e1/top.png",
+      ".work/pcb/pup_control/previews/schematic.png"
+    ],
+    "finding": "Dense outer pin escapes; broad In1/In4 ground with routing channels, sparse In2/In3 routing. U1 BAT neck is continuous; appearance is not connectivity acceptance. Schematic viewed for unchanged topology; no new electrical signoff."
+  },
+  "remaining_work": [
+    "Resolve24 router-reported incomplete networks and55 normalized missing connections, especially SYS, USB_LIMITED, BAT, AON_2V8 and temperature/control nets. Router and DRC report different accounting units.",
+    "Repack CE escape to avoid cutting U1 BAT area; repair bottom GND connectivity and C9/C14/R29 rescue-failure regions without via-in-pad.",
+    "Review100nF C10 distance from U12 and other moved decouplers/program resistors against device layout requirements.",
+    "Verify actual component heights, complete populated enclosure/harness fit, small power-via electrical/thermal capacity and final fabrication cost."
+  ],
+  "earlier_final_validation": {
+    "run_id": "223a6f02-5fb7-4bf7-a4aa-42ff60721902",
+    "execution": "completed",
+    "validation": "failed",
+    "normalized_missing_connections": 55,
+    "fragmented_pours": 2,
+    "raw_unconnected_findings": 58,
+    "total_blocking_connectivity_findings": 57,
+    "via_in_smd_pad": 0,
+    "other_drc_errors": 0,
+    "blocking_warnings": 0,
+    "nonblocking_drc_warnings": 12,
+    "router_unrouted": 55,
+    "router_pass_count": 21,
+    "source_stitching_vias": 24,
+    "conclusion": "Four functional-placement/copper iterations improved the prior74 missing connections to55, but connectivity remains blocked. No fabrication acceptance or release.",
+    "power_nets_with_no_raw_missing_findings": [
+      "SW",
+      "BOOST_IN",
+      "BOOST_OUT"
+    ],
+    "remaining_fragmented_zones": [
+      {
+        "name": "makit_gnd_pour_bottom",
+        "net": "GND",
+        "filled_region_count": 9
+      },
+      {
+        "name": "makit_area_U1_BAT_PARALLEL_PINS",
+        "net": "BAT",
+        "filled_region_count": 2
+      }
+    ],
+    "remaining_ground_rescue_regions": [
+      {
+        "regionIndex": 5,
+        "zoneName": "makit_gnd_pour_top",
+        "layer": "F.Cu",
+        "netName": "GND",
+        "regionMm": {
+          "x": 91.1255,
+          "y": -101.6295,
+          "width": 1.4871,
+          "height": 0.774
+        },
+        "centerMm": {
+          "x": 91.8691,
+          "y": -101.2425
+        },
+        "nearestRef": "C9",
+        "nearestRefDistanceMm": 0.3955
+      },
+      {
+        "regionIndex": 5,
+        "zoneName": "makit_gnd_pour_bottom",
+        "layer": "B.Cu",
+        "netName": "GND",
+        "regionMm": {
+          "x": 86.6725,
+          "y": -100.3575,
+          "width": 0.7545,
+          "height": 0.857
+        },
+        "centerMm": {
+          "x": 87.0498,
+          "y": -99.929
+        },
+        "nearestRef": "C14",
+        "nearestRefDistanceMm": 0.5554
+      },
+      {
+        "regionIndex": 8,
+        "zoneName": "makit_gnd_pour_bottom",
+        "layer": "B.Cu",
+        "netName": "GND",
+        "regionMm": {
+          "x": 94.7988,
+          "y": -93.6995,
+          "width": 0.8907,
+          "height": 0.834
+        },
+        "centerMm": {
+          "x": 95.2442,
+          "y": -93.2825
+        },
+        "nearestRef": "R29",
+        "nearestRefDistanceMm": 0.4071
+      }
+    ],
+    "power_area_fill": {
+      "U2_SWITCH_FANOUT": {
+        "net": "SW",
+        "filledShare": 0.992,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U2",
+            "pad": "5",
+            "xMm": 89.1,
+            "yMm": 102.7351
+          },
+          {
+            "ref": "L1",
+            "pad": "2",
+            "xMm": 86.05,
+            "yMm": 102.7349
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": []
+      },
+      "BOOST_INPUT_CAP_INDUCTOR_U11": {
+        "net": "BOOST_IN",
+        "filledShare": 0.984,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U2",
+            "pad": "3",
+            "xMm": 90.6,
+            "yMm": 102.235
+          },
+          {
+            "ref": "C22",
+            "pad": "1",
+            "xMm": 90.3,
+            "yMm": 98.35
+          },
+          {
+            "ref": "L1",
+            "pad": "1",
+            "xMm": 86.05,
+            "yMm": 100.3651
+          },
+          {
+            "ref": "U11",
+            "pad": "6",
+            "xMm": 92.95,
+            "yMm": 99.6509
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [
+          "TS"
+        ]
+      },
+      "U2_OUTPUT_FANOUT": {
+        "net": "BOOST_OUT",
+        "filledShare": 0.996,
+        "filledPieces": 1,
+        "coveredPads": [
+          {
+            "ref": "U2",
+            "pad": "6",
+            "xMm": 89.1,
+            "yMm": 103.235
+          },
+          {
+            "ref": "R6",
+            "pad": "1",
+            "xMm": 92,
+            "yMm": 105.175
+          },
+          {
+            "ref": "C23",
+            "pad": "1",
+            "xMm": 94.3,
+            "yMm": 104.55
+          },
+          {
+            "ref": "C24",
+            "pad": "1",
+            "xMm": 89.8,
+            "yMm": 104.6
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": []
+      },
+      "U1_BAT_PARALLEL_PINS": {
+        "net": "BAT",
+        "filledShare": 0.719,
+        "filledPieces": 2,
+        "coveredPads": [
+          {
+            "ref": "U1",
+            "pad": "2",
+            "xMm": 92.6999,
+            "yMm": 102.55
+          },
+          {
+            "ref": "U1",
+            "pad": "3",
+            "xMm": 93.1998,
+            "yMm": 102.55
+          },
+          {
+            "ref": "C19",
+            "pad": "1",
+            "xMm": 93.9,
+            "yMm": 100.7
+          }
+        ],
+        "uncoveredPads": [],
+        "crossingNets": [
+          "CE"
+        ]
+      }
+    }
+  },
+  "continuation_review": "ce-ground-repair-review-2026-11-07.json",
+  "final_board_measurement": {
+    "width_mm": 36,
+    "height_mm": 16,
+    "thickness_mm": 1.6,
+    "copper_layers": 6,
+    "footprints": 111,
+    "actual_vias": [
+      {
+        "diameter_mm": 0.35,
+        "drill_mm": 0.2,
+        "count": 74
+      },
+      {
+        "diameter_mm": 0.5,
+        "drill_mm": 0.3,
+        "count": 3
+      },
+      {
+        "diameter_mm": 0.6,
+        "drill_mm": 0.3,
+        "count": 18
+      }
+    ],
+    "method": "pcb.measure current routed board,2026-11-07"
+  },
+  "current_review": "ce-ground-repair-review-2026-11-07.json"
+}

@@ -1,0 +1,269 @@
+{
+  "date": "2026-11-27",
+  "scope": "attempted_source_only_silkscreen_repair; no safe retained source edit",
+  "original_silk_findings": [
+    {
+      "description": "Silkscreen clipped by board edge",
+      "items": [
+        {
+          "description": "Segment on Edge.Cuts",
+          "pos": {
+            "x": 106.25,
+            "y": 94.1
+          },
+          "uuid": "fb5b0fcc-f571-4dd8-ae7c-75e58d8f2772"
+        },
+        {
+          "description": "Segment of SW1 on F.Silkscreen",
+          "pos": {
+            "x": 101.244702,
+            "y": 94.149991
+          },
+          "uuid": "a3559b96-7003-4571-b775-14c95bdf07e0"
+        }
+      ],
+      "severity": "warning",
+      "type": "silk_edge_clearance"
+    },
+    {
+      "description": "Silkscreen clipped by board edge",
+      "items": [
+        {
+          "description": "Segment on Edge.Cuts",
+          "pos": {
+            "x": 106.25,
+            "y": 94.1
+          },
+          "uuid": "fb5b0fcc-f571-4dd8-ae7c-75e58d8f2772"
+        },
+        {
+          "description": "Segment of SW1 on F.Silkscreen",
+          "pos": {
+            "x": 102.1447,
+            "y": 93.500005
+          },
+          "uuid": "b13b218d-c861-42ac-9eb2-c309e443f406"
+        }
+      ],
+      "severity": "warning",
+      "type": "silk_edge_clearance"
+    },
+    {
+      "description": "Silkscreen clipped by board edge",
+      "items": [
+        {
+          "description": "Segment on Edge.Cuts",
+          "pos": {
+            "x": 106.25,
+            "y": 94.1
+          },
+          "uuid": "fb5b0fcc-f571-4dd8-ae7c-75e58d8f2772"
+        },
+        {
+          "description": "Segment of SW1 on F.Silkscreen",
+          "pos": {
+            "x": 102.1447,
+            "y": 94.149991
+          },
+          "uuid": "97245d9b-c7c3-4b1b-8904-2a49211050d7"
+        }
+      ],
+      "severity": "warning",
+      "type": "silk_edge_clearance"
+    },
+    {
+      "description": "Silkscreen clipped by board edge",
+      "items": [
+        {
+          "description": "Segment on Edge.Cuts",
+          "pos": {
+            "x": 106.25,
+            "y": 94.1
+          },
+          "uuid": "fb5b0fcc-f571-4dd8-ae7c-75e58d8f2772"
+        },
+        {
+          "description": "Segment of SW1 on F.Silkscreen",
+          "pos": {
+            "x": 103.844697,
+            "y": 94.149991
+          },
+          "uuid": "86a5755d-1fca-4c58-9d50-8330c3e4e10e"
+        }
+      ],
+      "severity": "warning",
+      "type": "silk_edge_clearance"
+    },
+    {
+      "description": "Silkscreen clipped by board edge",
+      "items": [
+        {
+          "description": "Segment on Edge.Cuts",
+          "pos": {
+            "x": 106.25,
+            "y": 94.1
+          },
+          "uuid": "fb5b0fcc-f571-4dd8-ae7c-75e58d8f2772"
+        },
+        {
+          "description": "Segment of SW1 on F.Silkscreen",
+          "pos": {
+            "x": 104.744695,
+            "y": 94.149991
+          },
+          "uuid": "23458139-c6a8-4e87-8cf5-df72ea117a49"
+        }
+      ],
+      "severity": "warning",
+      "type": "silk_edge_clearance"
+    },
+    {
+      "description": "Silkscreen clipped by board edge",
+      "items": [
+        {
+          "description": "Segment on Edge.Cuts",
+          "pos": {
+            "x": 106.25,
+            "y": 94.1
+          },
+          "uuid": "fb5b0fcc-f571-4dd8-ae7c-75e58d8f2772"
+        },
+        {
+          "description": "Segment of SW1 on F.Silkscreen",
+          "pos": {
+            "x": 104.744695,
+            "y": 94.169879
+          },
+          "uuid": "88141d90-7950-486a-a9b6-0ae2e4e25aa8"
+        }
+      ],
+      "severity": "warning",
+      "type": "silk_edge_clearance"
+    },
+    {
+      "description": "Silkscreen clipped by board edge",
+      "items": [
+        {
+          "description": "Segment on Edge.Cuts",
+          "pos": {
+            "x": 118.0,
+            "y": 92.0
+          },
+          "uuid": "d278db12-60c6-4833-84ab-c92ea2938273"
+        },
+        {
+          "description": "Segment of J2 on B.Silkscreen",
+          "pos": {
+            "x": 114.399995,
+            "y": 92.115003
+          },
+          "uuid": "cea6f9be-5877-494e-b7b1-bd92f9b21158"
+        }
+      ],
+      "severity": "warning",
+      "type": "silk_edge_clearance"
+    },
+    {
+      "description": "Silkscreen clearance",
+      "items": [
+        {
+          "description": "Segment of C28 on F.Silkscreen",
+          "pos": {
+            "x": 115.00249,
+            "y": 106.121385
+          },
+          "uuid": "b46a465b-07dc-435e-93ae-b69dc09126cc"
+        },
+        {
+          "description": "Segment of C11 on F.Silkscreen",
+          "pos": {
+            "x": 115.097535,
+            "y": 105.628615
+          },
+          "uuid": "cf12de27-e6ae-4b61-b958-37fcabd3aca3"
+        }
+      ],
+      "severity": "warning",
+      "type": "silk_overlap"
+    },
+    {
+      "description": "Silkscreen clearance",
+      "items": [
+        {
+          "description": "Segment of C3 on F.Silkscreen",
+          "pos": {
+            "x": 113.878615,
+            "y": 99.50249
+          },
+          "uuid": "42d7804c-ec32-4d6d-b24d-66e0ed0eb8b7"
+        },
+        {
+          "description": "Segment of U5 on F.Silkscreen",
+          "pos": {
+            "x": 115.056154,
+            "y": 99.625822
+          },
+          "uuid": "f6246d9c-cb14-4cf5-bbcc-0fab00178c6c"
+        }
+      ],
+      "severity": "warning",
+      "type": "silk_overlap"
+    }
+  ],
+  "public_API_evidence": {
+    "pcbStyle": "https://raw.githubusercontent.com/tscircuit/props/main/lib/common/pcbStyle.ts",
+    "PcbSx": "https://github.com/tscircuit/props/blob/main/lib/common/pcbSx.ts",
+    "result": "silkscreenTextVisibility controls text; documented PcbSx selectors enumerate text. A bounded generic-selector experiment did not change imported SW1 paths."
+  },
+  "rejected_experiment": {
+    "component": "SW1",
+    "input": "pcbSx generic selectors & silkscreenpath / & silkscreenline / & silkscreenrect, visibility hidden",
+    "observed": "preview accepted configuration, but all6 original pcb_silkscreen_path records remained at the same coordinates and stroke widths; no retained source changes",
+    "rolled_back": true
+  },
+  "original_supplier_asset_requests": [
+    {
+      "part": "C79167 EVQP7A01P",
+      "url": "https://easyeda.com/api/products/C79167/components?version=6.4.19.5",
+      "result": "HTTP403"
+    },
+    {
+      "part": "C295747 S2B-PH-SM4-TB(LF)(SN)",
+      "url": "https://easyeda.com/api/products/C295747/components?version=6.4.19.5",
+      "result": "HTTP403"
+    }
+  ],
+  "rejected_standard_library_substitutions": {
+    "SW1": {
+      "standard": "SW_SPST_EVQP7A",
+      "differences": "Standard has duplicated pins1/2, roundrect lands atY±0.72; current exact supplier pin numbering1/2/3/4 with rect lands atY±0.724992. Not a silk-only substitution."
+    },
+    "J2": {
+      "standard": "JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal",
+      "differences": "Standard signal pads1x3.5mm atY-2.85 and mount padsMP; current supplier signal pads~1x3.8mm atY-2.825064 and separate3/4 anchors. Not a silk-only substitution."
+    }
+  },
+  "held_inputs": "Original native top-side EasyEDA footprints or verified native KiCad footprints for C79167, C295747 and C1525, matching current copper exactly; or a supported source API to trim imported outline graphics. Do not use placed bottom geometry as a new source footprint.",
+  "existing_design_product_manufacturing_files_hash_unchanged": 591,
+  "all_existing_hashes_match": true,
+  "not_performed": [
+    "retained_silk_change",
+    "pad_or_pin_geometry_change",
+    "rule_severity_relaxation",
+    "generated_board_patch",
+    "STEP_export",
+    "release",
+    "Git_commit"
+  ],
+  "restore_check": {
+    "run_id": "3436df24-5eeb-46ee-aa26-e024e31d8bc8",
+    "angle_gate_errors": 0,
+    "final_unconnected": 0,
+    "geometry_DRC_errors": 0,
+    "silk_findings_remaining": 9,
+    "warning_count": 22,
+    "pipeline_status": "blocked",
+    "board_sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+    "DRC_sha256": "4cb2e2c8f3d5ffc652248ae0d2b44bf029699d455ed8a714dc95ca53a873954c"
+  }
+}

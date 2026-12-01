@@ -1,0 +1,5865 @@
+{
+  "date": "2026-11-08",
+  "physical_board_measurements": {
+    "board": {
+      "copperLayerCount": 6,
+      "finishedThicknessMm": 1.6,
+      "footprintCount": 108,
+      "heightMm": 16,
+      "outlineMeasurement": "edge-cuts-centerline",
+      "renderBounds": {
+        "heightMm": 16.1,
+        "widthMm": 36.1
+      },
+      "widthMm": 36
+    },
+    "drills": [
+      {
+        "count": 116,
+        "diameterMm": 0.2,
+        "plated": true
+      },
+      {
+        "count": 19,
+        "diameterMm": 0.3,
+        "plated": true
+      },
+      {
+        "count": 2,
+        "diameterMm": 1,
+        "plated": true
+      }
+    ],
+    "routing": {
+      "trackWidths": [
+        {
+          "net": "ADC_BAT",
+          "segments": 16,
+          "widthMm": 0.25
+        },
+        {
+          "net": "AON_2V8",
+          "segments": 40,
+          "widthMm": 0.25
+        },
+        {
+          "net": "BASE_PERMIT",
+          "segments": 8,
+          "widthMm": 0.25
+        },
+        {
+          "net": "BAT",
+          "segments": 20,
+          "widthMm": 0.5
+        },
+        {
+          "net": "BAT_MON",
+          "segments": 27,
+          "widthMm": 0.3
+        },
+        {
+          "net": "BOOST_FAULT_N",
+          "segments": 28,
+          "widthMm": 0.25
+        },
+        {
+          "net": "BOOST_ILIM",
+          "segments": 4,
+          "widthMm": 0.3
+        },
+        {
+          "net": "BOOST_IN",
+          "segments": 16,
+          "widthMm": 0.5
+        },
+        {
+          "net": "BOOST_OUT",
+          "segments": 7,
+          "widthMm": 0.5
+        },
+        {
+          "net": "BQ_ILIM",
+          "segments": 3,
+          "widthMm": 0.25
+        },
+        {
+          "net": "BUTTON",
+          "segments": 17,
+          "widthMm": 0.25
+        },
+        {
+          "net": "CE",
+          "segments": 23,
+          "widthMm": 0.25
+        },
+        {
+          "net": "CHG_N",
+          "segments": 22,
+          "widthMm": 0.25
+        },
+        {
+          "net": "CLK",
+          "segments": 20,
+          "widthMm": 0.25
+        },
+        {
+          "net": "COLD_REF",
+          "segments": 9,
+          "widthMm": 0.25
+        },
+        {
+          "net": "FB",
+          "segments": 7,
+          "widthMm": 0.25
+        },
+        {
+          "net": "FG",
+          "segments": 18,
+          "widthMm": 0.25
+        },
+        {
+          "net": "HOT_REF",
+          "segments": 19,
+          "widthMm": 0.25
+        },
+        {
+          "net": "ISET",
+          "segments": 3,
+          "widthMm": 0.25
+        },
+        {
+          "net": "MCU_RUN_ALLOW",
+          "segments": 16,
+          "widthMm": 0.25
+        },
+        {
+          "net": "NRST",
+          "segments": 19,
+          "widthMm": 0.25
+        },
+        {
+          "net": "Q2_B",
+          "segments": 12,
+          "widthMm": 0.25
+        },
+        {
+          "net": "RAW_VBUS",
+          "segments": 13,
+          "widthMm": 0.5
+        },
+        {
+          "net": "RUN_2V8",
+          "segments": 63,
+          "widthMm": 0.3
+        },
+        {
+          "net": "RUN_CLEAR_N",
+          "segments": 9,
+          "widthMm": 0.25
+        },
+        {
+          "net": "RUN_Q",
+          "segments": 18,
+          "widthMm": 0.25
+        },
+        {
+          "net": "SENSE_EN",
+          "segments": 11,
+          "widthMm": 0.25
+        },
+        {
+          "net": "SW",
+          "segments": 2,
+          "widthMm": 0.5
+        },
+        {
+          "net": "SWCLK",
+          "segments": 12,
+          "widthMm": 0.25
+        },
+        {
+          "net": "SWDIO",
+          "segments": 10,
+          "widthMm": 0.25
+        },
+        {
+          "net": "SYS",
+          "segments": 12,
+          "widthMm": 0.5
+        },
+        {
+          "net": "TEMP_2V8",
+          "segments": 56,
+          "widthMm": 0.3
+        },
+        {
+          "net": "TEMP_OK",
+          "segments": 27,
+          "widthMm": 0.25
+        },
+        {
+          "net": "TEMP_RESET_N",
+          "segments": 12,
+          "widthMm": 0.25
+        },
+        {
+          "net": "TEMP_SENSE",
+          "segments": 16,
+          "widthMm": 0.25
+        },
+        {
+          "net": "TMR",
+          "segments": 14,
+          "widthMm": 0.25
+        },
+        {
+          "net": "TS",
+          "segments": 17,
+          "widthMm": 0.25
+        },
+        {
+          "net": "TS_NORMAL",
+          "segments": 3,
+          "widthMm": 0.25
+        },
+        {
+          "net": "USB_ABSENT",
+          "segments": 24,
+          "widthMm": 0.25
+        },
+        {
+          "net": "USB_FLT_N",
+          "segments": 7,
+          "widthMm": 0.2
+        },
+        {
+          "net": "USB_ILIM",
+          "segments": 7,
+          "widthMm": 0.2
+        },
+        {
+          "net": "USB_ILIM_MID",
+          "segments": 5,
+          "widthMm": 0.3
+        },
+        {
+          "net": "USB_LIMITED",
+          "segments": 2,
+          "widthMm": 0.2808
+        },
+        {
+          "net": "USB_LIMITED",
+          "segments": 40,
+          "widthMm": 0.5
+        },
+        {
+          "net": "UV_OK",
+          "segments": 14,
+          "widthMm": 0.25
+        }
+      ],
+      "vias": [
+        {
+          "count": 116,
+          "diameterMm": 0.35,
+          "drillMm": 0.2
+        },
+        {
+          "count": 3,
+          "diameterMm": 0.5,
+          "drillMm": 0.3
+        },
+        {
+          "count": 16,
+          "diameterMm": 0.6,
+          "drillMm": 0.3
+        }
+      ]
+    }
+  },
+  "visual_review": {
+    "all_six_copper_layers_and_outer_composites_inspected": true,
+    "schematic_inspected": true,
+    "observations": [
+      {
+        "view": [
+          "top",
+          null
+        ],
+        "path": ".work/cache/visual-observations/pcb/43afb561-9339-4068-84b9-cc020f498475/top.png"
+      },
+      {
+        "view": [
+          "bottom",
+          null
+        ],
+        "path": ".work/cache/visual-observations/pcb/ee0af7bd-59f6-49b8-b536-81be049c331d/bottom.png"
+      },
+      {
+        "view": [
+          "top",
+          [
+            "In1.Cu",
+            "Edge.Cuts"
+          ]
+        ],
+        "path": ".work/cache/visual-observations/pcb/937ce994-723f-485b-9d0d-f5631874f0a9/top.png"
+      },
+      {
+        "view": [
+          "top",
+          [
+            "In2.Cu",
+            "Edge.Cuts"
+          ]
+        ],
+        "path": ".work/cache/visual-observations/pcb/885799bc-1844-4ba8-b715-9a27771bca83/top.png"
+      },
+      {
+        "view": [
+          "top",
+          [
+            "In3.Cu",
+            "Edge.Cuts"
+          ]
+        ],
+        "path": ".work/cache/visual-observations/pcb/972e9a65-b83c-461d-899c-590d495b7e3b/top.png"
+      },
+      {
+        "view": [
+          "top",
+          [
+            "In4.Cu",
+            "Edge.Cuts"
+          ]
+        ],
+        "path": ".work/cache/visual-observations/pcb/66639dd1-32cd-44e4-9a32-4d1f6e0c68c1/top.png"
+      }
+    ],
+    "assessment": "In1/In4 retain broad ground with routed channels; inner2/3 routes are sparse. Outer power fanouts are continuous but end-to-end routes and outer ground returns still incomplete. No visual review overrides failed connectivity/ ERC."
+  },
+  "scope": "Continue full-speed single-mode connectivity repair; preserve appearance,board outline and fixed interfaces; noSTEP/release",
+  "requirements_digest": "f7e57a1b8a1bf7f58d46e89f90549b69dc159fb42b0d01276ca215e14e94056e",
+  "status": "blocked",
+  "final_check": {
+    "run_id": "e2ad973a-0fe0-4e3e-9360-40c5332cd669",
+    "status": "blocked",
+    "missing_connections": 20,
+    "fragmented_copper_zones": 1,
+    "raw_unconnected": 22,
+    "other_DRC_errors": 0,
+    "blocking_codes": [
+      "freerouting_unrouted_items",
+      "freerouting_unrouted_nets",
+      "kicad_drc_blocking_violations"
+    ],
+    "details": {
+      "exitCode": 5,
+      "failure_class": "pour_connectivity",
+      "errorCount": 0,
+      "blockingWarningCount": 0,
+      "blockingWarningTypes": [],
+      "rawUnconnectedCount": 22,
+      "unconnectedCount": 21,
+      "pourFragmentationCount": 1,
+      "blockingFindingGroups": [
+        {
+          "type": "unconnected_items",
+          "count": 20,
+          "severities": [
+            "error"
+          ],
+          "samples": [
+            {
+              "description": "Missing connection between items",
+              "items": [
+                {
+                  "description": "Zone 'makit_gnd_pour_top' [GND] on F.Cu, priority 0",
+                  "pos": {
+                    "x": 77.891666,
+                    "y": 86.841666
+                  },
+                  "netName": "GND"
+                },
+                {
+                  "description": "Zone 'makit_gnd_pour_bottom' [GND] on B.Cu, priority 0",
+                  "pos": {
+                    "x": 77.891666,
+                    "y": 86.841666
+                  },
+                  "netName": "GND"
+                }
+              ]
+            },
+            {
+              "description": "Missing connection between items",
+              "items": [
+                {
+                  "description": "Pad 6 [BOOST_OUT] of U2 on F.Cu",
+                  "pos": {
+                    "x": 89.100014,
+                    "y": 103.234999
+                  },
+                  "netName": "BOOST_OUT",
+                  "componentRef": "U2"
+                },
+                {
+                  "description": "Pad 1 [BOOST_OUT] of W_FAN_1 on B.Cu",
+                  "pos": {
+                    "x": 91,
+                    "y": 94.65
+                  },
+                  "netName": "BOOST_OUT",
+                  "componentRef": "W_FAN_1"
+                }
+              ]
+            }
+          ],
+          "omittedSampleCount": 18
+        },
+        {
+          "type": "zone_pour_fragmentation",
+          "count": 1,
+          "severities": [
+            "error"
+          ],
+          "samples": [
+            {
+              "description": "Copper pour zone 'makit_gnd_pour_top' [GND] on F.Cu is split into 13 disconnected filled regions; non-largest filled regions: region 2: 26.8636 mm², bbox (-11.1995, 1.1208, 8.8189, 6.5787) mm, representative point (-7.3052, 5.1056); region 3: 25.8 mm², bbox (-4.2495, -0.2506, 10.9421, 5.3477) mm, representative point (0.4418, 1.9056); region 4: 16.4812 mm², bbox (-17.6995, -7.6995, 3.6735, 8.199) mm, representative point (-16.546, -3.9723); region 5: 11.912 mm², bbox (-12.0646, -7.6995, 7.5622, 7.1762) mm, representative point (-8.3171, -4.4097); region 6: 11.5704 mm², bbox (2.5042, 3.3506, 7.4387, 4.3489) mm, representative point (6.6324, 5.6975); region 7: 10.2475 mm², bbox (-9.246, -5.6307, 5.8145, 6.8186) mm, representative point (-5.8984, -1.9496); region 8: 8.8061 mm², bbox (-13.6919, -7.6995, 4.9151, 2.6932) mm, representative point (-11.3438, -6.6083); region 9: 3.7933 mm², bbox (-14.5617, -4.5937, 1.3964, 5.0932) mm, representative point (-13.8716, -1.9948); region 10: 2.9982 mm², bbox (6.3239, -1.7976, 1.9154, 3.9693) mm, representative point (7.4799, 0.0048); region 11: 2.7522 mm², bbox (0.2734, 4.3005, 2.9348, 1.299) mm, representative point (1.5236, 5.0243); region 12: 2.3783 mm², bbox (9.1241, 3.9901, 1.7835, 2.4441) mm, representative point (9.7873, 4.9763); region 13: 0.4975 mm², bbox (-12.1919, -0.2471, 0.8516, 0.7466) mm, representative point (-11.7307, 0.1641)",
+              "items": [
+                {
+                  "description": "region 2: 26.8636 mm², bbox (-11.1995, 1.1208, 8.8189, 6.5787) mm, representative point (-7.3052, 5.1056)",
+                  "pos": {
+                    "x": -7.3052,
+                    "y": 5.1056
+                  }
+                },
+                {
+                  "description": "region 3: 25.8 mm², bbox (-4.2495, -0.2506, 10.9421, 5.3477) mm, representative point (0.4418, 1.9056)",
+                  "pos": {
+                    "x": 0.4418,
+                    "y": 1.9056
+                  }
+                },
+                {
+                  "description": "region 4: 16.4812 mm², bbox (-17.6995, -7.6995, 3.6735, 8.199) mm, representative point (-16.546, -3.9723)",
+                  "pos": {
+                    "x": -16.546,
+                    "y": -3.9723
+                  }
+                },
+                {
+                  "description": "region 5: 11.912 mm², bbox (-12.0646, -7.6995, 7.5622, 7.1762) mm, representative point (-8.3171, -4.4097)",
+                  "pos": {
+                    "x": -8.3171,
+                    "y": -4.4097
+                  }
+                }
+              ],
+              "omittedItemCount": 8,
+              "pourFragmentation": {
+                "zoneName": "makit_gnd_pour_top",
+                "netName": "GND",
+                "layer": "F.Cu",
+                "zoneUuid": "5aae5fa5-df90-4d83-a478-5230ca56ce4e",
+                "regionCount": 13,
+                "regions": [
+                  {
+                    "areaMm2": 124.5043,
+                    "bboxMm": {
+                      "x": -3.5894,
+                      "y": -7.6995,
+                      "width": 21.2889,
+                      "height": 15.399
+                    },
+                    "centroidMm": {
+                      "x": 9.6241,
+                      "y": -1.9327
+                    },
+                    "representativePointMm": {
+                      "x": 9.6241,
+                      "y": -1.9327
+                    },
+                    "regionIndex": 1,
+                    "isLargestRegion": true
+                  },
+                  {
+                    "areaMm2": 26.8636,
+                    "bboxMm": {
+                      "x": -11.1995,
+                      "y": 1.1208,
+                      "width": 8.8189,
+                      "height": 6.5787
+                    },
+                    "centroidMm": {
+                      "x": -7.3052,
+                      "y": 5.1056
+                    },
+                    "representativePointMm": {
+                      "x": -7.3052,
+                      "y": 5.1056
+                    },
+                    "regionIndex": 2,
+                    "isLargestRegion": false
+                  },
+                  {
+                    "areaMm2": 25.8,
+                    "bboxMm": {
+                      "x": -4.2495,
+                      "y": -0.2506,
+                      "width": 10.9421,
+                      "height": 5.3477
+                    },
+                    "centroidMm": {
+                      "x": 0.4418,
+                      "y": 1.9056
+                    },
+                    "representativePointMm": {
+                      "x": 0.4418,
+                      "y": 1.9056
+                    },
+                    "regionIndex": 3,
+                    "isLargestRegion": false
+                  },
+                  {
+                    "areaMm2": 16.4812,
+                    "bboxMm": {
+                      "x": -17.6995,
+                      "y": -7.6995,
+                      "width": 3.6735,
+                      "height": 8.199
+                    },
+                    "centroidMm": {
+                      "x": -16.546,
+                      "y": -3.9723
+                    },
+                    "representativePointMm": {
+                      "x": -16.546,
+                      "y": -3.9723
+                    },
+                    "regionIndex": 4,
+                    "isLargestRegion": false
+                  },
+                  {
+                    "areaMm2": 11.912,
+                    "bboxMm": {
+                      "x": -12.0646,
+                      "y": -7.6995,
+                      "width": 7.5622,
+                      "height": 7.1762
+                    },
+                    "centroidMm": {
+                      "x": -8.3171,
+                      "y": -4.4097
+                    },
+                    "representativePointMm": {
+                      "x": -8.3171,
+                      "y": -4.4097
+                    },
+                    "regionIndex": 5,
+                    "isLargestRegion": false
+                  },
+                  {
+                    "areaMm2": 11.5704,
+                    "bboxMm": {
+                      "x": 2.5042,
+                      "y": 3.3506,
+                      "width": 7.4387,
+                      "height": 4.3489
+                    },
+                    "centroidMm": {
+                      "x": 6.6324,
+                      "y": 5.6975
+                    },
+                    "representativePointMm": {
+                      "x": 6.6324,
+                      "y": 5.6975
+                    },
+                    "regionIndex": 6,
+                    "isLargestRegion": false
+                  },
+                  {
+                    "areaMm2": 10.2475,
+                    "bboxMm": {
+                      "x": -9.246,
+                      "y": -5.6307,
+                      "width": 5.8145,
+                      "height": 6.8186
+                    },
+                    "centroidMm": {
+                      "x": -5.8984,
+                      "y": -1.9496
+                    },
+                    "representativePointMm": {
+                      "x": -5.8984,
+                      "y": -1.9496
+                    },
+                    "regionIndex": 7,
+                    "isLargestRegion": false
+                  },
+                  {
+                    "areaMm2": 8.8061,
+                    "bboxMm": {
+                      "x": -13.6919,
+                      "y": -7.6995,
+                      "width": 4.9151,
+                      "height": 2.6932
+                    },
+                    "centroidMm": {
+                      "x": -11.3438,
+                      "y": -6.6083
+                    },
+                    "representativePointMm": {
+                      "x": -11.3438,
+                      "y": -6.6083
+                    },
+                    "regionIndex": 8,
+                    "isLargestRegion": false
+                  },
+                  {
+                    "areaMm2": 3.7933,
+                    "bboxMm": {
+                      "x": -14.5617,
+                      "y": -4.5937,
+                      "width": 1.3964,
+                      "height": 5.0932
+                    },
+                    "centroidMm": {
+                      "x": -13.8716,
+                      "y": -1.9948
+                    },
+                    "representativePointMm": {
+                      "x": -13.8716,
+                      "y": -1.9948
+                    },
+                    "regionIndex": 9,
+                    "isLargestRegion": false
+                  },
+                  {
+                    "areaMm2": 2.9982,
+                    "bboxMm": {
+                      "x": 6.3239,
+                      "y": -1.7976,
+                      "width": 1.9154,
+                      "height": 3.9693
+                    },
+                    "centroidMm": {
+                      "x": 7.4799,
+                      "y": 0.0048
+                    },
+                    "representativePointMm": {
+                      "x": 7.4799,
+                      "y": 0.0048
+                    },
+                    "regionIndex": 10,
+                    "isLargestRegion": false
+                  },
+                  {
+                    "areaMm2": 2.7522,
+                    "bboxMm": {
+                      "x": 0.2734,
+                      "y": 4.3005,
+                      "width": 2.9348,
+                      "height": 1.299
+                    },
+                    "centroidMm": {
+                      "x": 1.5236,
+                      "y": 5.0243
+                    },
+                    "representativePointMm": {
+                      "x": 1.5236,
+                      "y": 5.0243
+                    },
+                    "regionIndex": 11,
+                    "isLargestRegion": false
+                  },
+                  {
+                    "areaMm2": 2.3783,
+                    "bboxMm": {
+                      "x": 9.1241,
+                      "y": 3.9901,
+                      "width": 1.7835,
+                      "height": 2.4441
+                    },
+                    "centroidMm": {
+                      "x": 9.7873,
+                      "y": 4.9763
+                    },
+                    "representativePointMm": {
+                      "x": 9.7873,
+                      "y": 4.9763
+                    },
+                    "regionIndex": 12,
+                    "isLargestRegion": false
+                  },
+                  {
+                    "areaMm2": 0.4975,
+                    "bboxMm": {
+                      "x": -12.1919,
+                      "y": -0.2471,
+                      "width": 0.8516,
+                      "height": 0.7466
+                    },
+                    "centroidMm": {
+                      "x": -11.7307,
+                      "y": 0.1641
+                    },
+                    "representativePointMm": {
+                      "x": -11.7307,
+                      "y": 0.1641
+                    },
+                    "regionIndex": 13,
+                    "isLargestRegion": false
+                  }
+                ]
+              }
+            }
+          ],
+          "omittedSampleCount": 0
+        }
+      ],
+      "omittedBlockingFindingCount": 18,
+      "omittedBlockingGroupCount": 0,
+      "groundPourRescueRegions": [
+        {
+          "regionIndex": 11,
+          "zoneName": "makit_gnd_pour_top",
+          "layer": "F.Cu",
+          "netName": "GND",
+          "regionMm": {
+            "x": 109.1241,
+            "y": -96.0099,
+            "width": 1.7835,
+            "height": 2.4441
+          },
+          "centerMm": {
+            "x": 110.0159,
+            "y": -94.7879
+          },
+          "nearestRef": "C4",
+          "nearestRefDistanceMm": 0.5556
+        },
+        {
+          "regionIndex": 12,
+          "zoneName": "makit_gnd_pour_top",
+          "layer": "F.Cu",
+          "netName": "GND",
+          "regionMm": {
+            "x": 100.2734,
+            "y": -95.6995,
+            "width": 2.9348,
+            "height": 1.299
+          },
+          "centerMm": {
+            "x": 101.7408,
+            "y": -95.05
+          },
+          "nearestRef": "R31",
+          "nearestRefDistanceMm": 0.7744
+        },
+        {
+          "regionIndex": 4,
+          "zoneName": "makit_gnd_pour_bottom",
+          "layer": "B.Cu",
+          "netName": "GND",
+          "regionMm": {
+            "x": 104.5155,
+            "y": -105.8588,
+            "width": 2.3075,
+            "height": 2.8336
+          },
+          "centerMm": {
+            "x": 105.6693,
+            "y": -104.442
+          },
+          "nearestRef": "R8",
+          "nearestRefDistanceMm": 0.5996
+        }
+      ],
+      "regionMm": {
+        "x": 109.1241,
+        "y": -96.0099,
+        "width": 1.7835,
+        "height": 2.4441
+      },
+      "centerMm": {
+        "x": 110.0159,
+        "y": -94.7879
+      },
+      "viewHint": {
+        "source": "routed",
+        "side": "top",
+        "layers": [
+          "F.Cu",
+          "Edge.Cuts"
+        ],
+        "focus": {
+          "region_mm": {
+            "x": 109.1241,
+            "y": -96.0099,
+            "width": 1.7835,
+            "height": 2.4441
+          }
+        }
+      },
+      "afterUpstreamFailure": "freerouting"
+    }
+  },
+  "run_history": [
+    {
+      "run_id": "ae3a713e-58c6-4396-bd2f-7cb6ce024a9a",
+      "status": "blocked",
+      "missing_connections": 35,
+      "fragmented_copper_zones": 2,
+      "raw_unconnected": 37,
+      "other_DRC_errors": 0,
+      "blocking_codes": [
+        "freerouting_unrouted_items",
+        "freerouting_unrouted_nets",
+        "kicad_drc_blocking_violations"
+      ],
+      "details": {
+        "exitCode": 5,
+        "failure_class": "pour_connectivity",
+        "errorCount": 0,
+        "blockingWarningCount": 0,
+        "blockingWarningTypes": [],
+        "rawUnconnectedCount": 37,
+        "unconnectedCount": 37,
+        "pourFragmentationCount": 2,
+        "blockingFindingGroups": [
+          {
+            "type": "unconnected_items",
+            "count": 35,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 1 [TEMP_2V8] of R20 on B.Cu",
+                    "pos": {
+                      "x": 99.082816,
+                      "y": 102.8
+                    },
+                    "netName": "TEMP_2V8",
+                    "componentRef": "R20"
+                  },
+                  {
+                    "description": "Pad 5 [TEMP_2V8] of U12 on B.Cu",
+                    "pos": {
+                      "x": 100.000087,
+                      "y": 104.599926
+                    },
+                    "netName": "TEMP_2V8",
+                    "componentRef": "U12"
+                  }
+                ]
+              },
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 3 [COLD_REF] of U10 on B.Cu",
+                    "pos": {
+                      "x": 98.27512,
+                      "y": 96.56894
+                    },
+                    "netName": "COLD_REF",
+                    "componentRef": "U10"
+                  },
+                  {
+                    "description": "Pad 2 [COLD_REF] of R21 on F.Cu",
+                    "pos": {
+                      "x": 98.382816,
+                      "y": 95.15
+                    },
+                    "netName": "COLD_REF",
+                    "componentRef": "R21"
+                  }
+                ]
+              }
+            ],
+            "omittedSampleCount": 33
+          },
+          {
+            "type": "zone_pour_fragmentation",
+            "count": 2,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Copper pour zone 'makit_area_BOOST_INPUT_CAP_INDUCTOR_U11' [BOOST_IN] on F.Cu is split into 2 disconnected filled regions; non-largest filled regions: region 2: 0.7067 mm², bbox (-10.45, -2.42, 1.37, 0.816) mm, representative point (-9.6364, -1.984)",
+                "items": [
+                  {
+                    "description": "region 2: 0.7067 mm², bbox (-10.45, -2.42, 1.37, 0.816) mm, representative point (-9.6364, -1.984)",
+                    "pos": {
+                      "x": -9.6364,
+                      "y": -1.984
+                    }
+                  }
+                ],
+                "pourFragmentation": {
+                  "zoneName": "makit_area_BOOST_INPUT_CAP_INDUCTOR_U11",
+                  "netName": "BOOST_IN",
+                  "layer": "F.Cu",
+                  "zoneUuid": "fd782c51-c996-4beb-9cf2-1fd641673737",
+                  "regionCount": 2,
+                  "regions": [
+                    {
+                      "areaMm2": 5.1124,
+                      "bboxMm": {
+                        "x": -15.55,
+                        "y": -1.65,
+                        "width": 6.2,
+                        "height": 3.6
+                      },
+                      "centroidMm": {
+                        "x": -11.6377,
+                        "y": -0.0683
+                      },
+                      "representativePointMm": {
+                        "x": -12.5152,
+                        "y": -0.6
+                      },
+                      "regionIndex": 1,
+                      "isLargestRegion": true
+                    },
+                    {
+                      "areaMm2": 0.7067,
+                      "bboxMm": {
+                        "x": -10.45,
+                        "y": -2.42,
+                        "width": 1.37,
+                        "height": 0.816
+                      },
+                      "centroidMm": {
+                        "x": -9.6364,
+                        "y": -1.984
+                      },
+                      "representativePointMm": {
+                        "x": -9.6364,
+                        "y": -1.984
+                      },
+                      "regionIndex": 2,
+                      "isLargestRegion": false
+                    }
+                  ]
+                }
+              },
+              {
+                "description": "Copper pour zone 'makit_gnd_pour_bottom' [GND] on B.Cu is split into 10 disconnected filled regions; non-largest filled regions: region 2: 43.8206 mm², bbox (-9.1162, -7.6995, 15.9956, 8.3489) mm, representative point (-1.1184, -3.525); region 3: 8.6787 mm², bbox (-14.1982, -4.5947, 5.0207, 3.6457) mm, representative point (-11.7844, -3.1114); region 4: 7.2668 mm², bbox (4.0083, -7.6995, 10.3592, 1.2926) mm, representative point (8.6311, -7.2866); region 5: 5.4256 mm², bbox (-13.7193, -7.6995, 4.3877, 2.7223) mm, representative point (-11.9828, -6.2543); region 6: 3.8479 mm², bbox (-11.1995, 5.3531, 2.1139, 2.3464) mm, representative point (-10.2979, 6.7003); region 7: 2.7753 mm², bbox (-16.4534, -3.9083, 1.3926, 2.9971) mm, representative point (-15.9504, -2.4481); region 8: 2.5599 mm², bbox (12.9883, -5.0041, 3.493, 1.5074) mm, representative point (14.3395, -4.3722); region 9: 2.4413 mm², bbox (-11.1995, 1.8152, 1.2626, 2.7662) mm, representative point (-10.6845, 3.2352); region 10: 0.47 mm², bbox (-14.1981, -0.348, 0.6673, 0.8475) mm, representative point (-13.859, 0.0953)",
+                "items": [
+                  {
+                    "description": "region 2: 43.8206 mm², bbox (-9.1162, -7.6995, 15.9956, 8.3489) mm, representative point (-1.1184, -3.525)",
+                    "pos": {
+                      "x": -1.1184,
+                      "y": -3.525
+                    }
+                  },
+                  {
+                    "description": "region 3: 8.6787 mm², bbox (-14.1982, -4.5947, 5.0207, 3.6457) mm, representative point (-11.7844, -3.1114)",
+                    "pos": {
+                      "x": -11.7844,
+                      "y": -3.1114
+                    }
+                  },
+                  {
+                    "description": "region 4: 7.2668 mm², bbox (4.0083, -7.6995, 10.3592, 1.2926) mm, representative point (8.6311, -7.2866)",
+                    "pos": {
+                      "x": 8.6311,
+                      "y": -7.2866
+                    }
+                  },
+                  {
+                    "description": "region 5: 5.4256 mm², bbox (-13.7193, -7.6995, 4.3877, 2.7223) mm, representative point (-11.9828, -6.2543)",
+                    "pos": {
+                      "x": -11.9828,
+                      "y": -6.2543
+                    }
+                  }
+                ],
+                "omittedItemCount": 5,
+                "pourFragmentation": {
+                  "zoneName": "makit_gnd_pour_bottom",
+                  "netName": "GND",
+                  "layer": "B.Cu",
+                  "zoneUuid": "36ad117b-538b-4d7b-b50c-2151061235e1",
+                  "regionCount": 10,
+                  "regions": [
+                    {
+                      "areaMm2": 146.7754,
+                      "bboxMm": {
+                        "x": -11.3992,
+                        "y": -7.6995,
+                        "width": 29.0987,
+                        "height": 15.399
+                      },
+                      "centroidMm": {
+                        "x": 6.7376,
+                        "y": 1.9863
+                      },
+                      "representativePointMm": {
+                        "x": 6.7376,
+                        "y": 1.9863
+                      },
+                      "regionIndex": 1,
+                      "isLargestRegion": true
+                    },
+                    {
+                      "areaMm2": 43.8206,
+                      "bboxMm": {
+                        "x": -9.1162,
+                        "y": -7.6995,
+                        "width": 15.9956,
+                        "height": 8.3489
+                      },
+                      "centroidMm": {
+                        "x": -1.8595,
+                        "y": -4.4489
+                      },
+                      "representativePointMm": {
+                        "x": -1.1184,
+                        "y": -3.525
+                      },
+                      "regionIndex": 2,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 8.6787,
+                      "bboxMm": {
+                        "x": -14.1982,
+                        "y": -4.5947,
+                        "width": 5.0207,
+                        "height": 3.6457
+                      },
+                      "centroidMm": {
+                        "x": -11.7844,
+                        "y": -3.1114
+                      },
+                      "representativePointMm": {
+                        "x": -11.7844,
+                        "y": -3.1114
+                      },
+                      "regionIndex": 3,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 7.2668,
+                      "bboxMm": {
+                        "x": 4.0083,
+                        "y": -7.6995,
+                        "width": 10.3592,
+                        "height": 1.2926
+                      },
+                      "centroidMm": {
+                        "x": 8.6311,
+                        "y": -7.2866
+                      },
+                      "representativePointMm": {
+                        "x": 8.6311,
+                        "y": -7.2866
+                      },
+                      "regionIndex": 4,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 5.4256,
+                      "bboxMm": {
+                        "x": -13.7193,
+                        "y": -7.6995,
+                        "width": 4.3877,
+                        "height": 2.7223
+                      },
+                      "centroidMm": {
+                        "x": -11.9828,
+                        "y": -6.2543
+                      },
+                      "representativePointMm": {
+                        "x": -11.9828,
+                        "y": -6.2543
+                      },
+                      "regionIndex": 5,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 3.8479,
+                      "bboxMm": {
+                        "x": -11.1995,
+                        "y": 5.3531,
+                        "width": 2.1139,
+                        "height": 2.3464
+                      },
+                      "centroidMm": {
+                        "x": -10.2979,
+                        "y": 6.7003
+                      },
+                      "representativePointMm": {
+                        "x": -10.2979,
+                        "y": 6.7003
+                      },
+                      "regionIndex": 6,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.7753,
+                      "bboxMm": {
+                        "x": -16.4534,
+                        "y": -3.9083,
+                        "width": 1.3926,
+                        "height": 2.9971
+                      },
+                      "centroidMm": {
+                        "x": -15.9504,
+                        "y": -2.4481
+                      },
+                      "representativePointMm": {
+                        "x": -15.9504,
+                        "y": -2.4481
+                      },
+                      "regionIndex": 7,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.5599,
+                      "bboxMm": {
+                        "x": 12.9883,
+                        "y": -5.0041,
+                        "width": 3.493,
+                        "height": 1.5074
+                      },
+                      "centroidMm": {
+                        "x": 14.3395,
+                        "y": -4.3722
+                      },
+                      "representativePointMm": {
+                        "x": 14.3395,
+                        "y": -4.3722
+                      },
+                      "regionIndex": 8,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.4413,
+                      "bboxMm": {
+                        "x": -11.1995,
+                        "y": 1.8152,
+                        "width": 1.2626,
+                        "height": 2.7662
+                      },
+                      "centroidMm": {
+                        "x": -10.6845,
+                        "y": 3.2352
+                      },
+                      "representativePointMm": {
+                        "x": -10.6845,
+                        "y": 3.2352
+                      },
+                      "regionIndex": 9,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 0.47,
+                      "bboxMm": {
+                        "x": -14.1981,
+                        "y": -0.348,
+                        "width": 0.6673,
+                        "height": 0.8475
+                      },
+                      "centroidMm": {
+                        "x": -13.859,
+                        "y": 0.0953
+                      },
+                      "representativePointMm": {
+                        "x": -13.859,
+                        "y": 0.0953
+                      },
+                      "regionIndex": 10,
+                      "isLargestRegion": false
+                    }
+                  ]
+                }
+              }
+            ],
+            "omittedSampleCount": 0
+          }
+        ],
+        "omittedBlockingFindingCount": 33,
+        "omittedBlockingGroupCount": 0,
+        "groundPourRescueRegions": [
+          {
+            "regionIndex": 7,
+            "zoneName": "makit_gnd_pour_bottom",
+            "layer": "B.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 85.8019,
+              "y": -100.348,
+              "width": 0.6673,
+              "height": 0.8475
+            },
+            "centerMm": {
+              "x": 86.1356,
+              "y": -99.9243
+            },
+            "nearestRef": "C14",
+            "nearestRefDistanceMm": 0.3381
+          }
+        ],
+        "regionMm": {
+          "x": 85.8019,
+          "y": -100.348,
+          "width": 0.6673,
+          "height": 0.8475
+        },
+        "centerMm": {
+          "x": 86.1356,
+          "y": -99.9243
+        },
+        "viewHint": {
+          "source": "routed",
+          "side": "bottom",
+          "layers": [
+            "B.Cu",
+            "Edge.Cuts"
+          ],
+          "focus": {
+            "region_mm": {
+              "x": 85.8019,
+              "y": -100.348,
+              "width": 0.6673,
+              "height": 0.8475
+            }
+          }
+        },
+        "afterUpstreamFailure": "freerouting"
+      }
+    },
+    {
+      "run_id": "1e2b6f47-0a1b-4f86-8205-d69f66a5760c",
+      "status": "blocked",
+      "missing_connections": 35,
+      "fragmented_copper_zones": 1,
+      "raw_unconnected": 36,
+      "other_DRC_errors": 0,
+      "blocking_codes": [
+        "freerouting_unrouted_items",
+        "freerouting_unrouted_nets",
+        "kicad_drc_blocking_violations"
+      ],
+      "details": {
+        "exitCode": 5,
+        "failure_class": "pour_connectivity",
+        "errorCount": 0,
+        "blockingWarningCount": 0,
+        "blockingWarningTypes": [],
+        "rawUnconnectedCount": 36,
+        "unconnectedCount": 36,
+        "pourFragmentationCount": 1,
+        "blockingFindingGroups": [
+          {
+            "type": "unconnected_items",
+            "count": 35,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 3 [COLD_REF] of U10 on B.Cu",
+                    "pos": {
+                      "x": 98.27512,
+                      "y": 96.56894
+                    },
+                    "netName": "COLD_REF",
+                    "componentRef": "U10"
+                  },
+                  {
+                    "description": "Pad 2 [COLD_REF] of R21 on F.Cu",
+                    "pos": {
+                      "x": 98.382816,
+                      "y": 95.15
+                    },
+                    "netName": "COLD_REF",
+                    "componentRef": "R21"
+                  }
+                ]
+              },
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 2 [COLD_REF] of R21 on F.Cu",
+                    "pos": {
+                      "x": 98.382816,
+                      "y": 95.15
+                    },
+                    "netName": "COLD_REF",
+                    "componentRef": "R21"
+                  },
+                  {
+                    "description": "Pad 1 [COLD_REF] of R22 on F.Cu",
+                    "pos": {
+                      "x": 94.8,
+                      "y": 94.825
+                    },
+                    "netName": "COLD_REF",
+                    "componentRef": "R22"
+                  }
+                ]
+              }
+            ],
+            "omittedSampleCount": 33
+          },
+          {
+            "type": "zone_pour_fragmentation",
+            "count": 1,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Copper pour zone 'makit_area_U1_SYS_PARALLEL_PINS' [SYS] on B.Cu is split into 2 disconnected filled regions; non-largest filled regions: region 2: 0.9059 mm², bbox (-4.45, -5.8745, 1.25, 0.9745) mm, representative point (-3.8989, -5.2878)",
+                "items": [
+                  {
+                    "description": "region 2: 0.9059 mm², bbox (-4.45, -5.8745, 1.25, 0.9745) mm, representative point (-3.8989, -5.2878)",
+                    "pos": {
+                      "x": -3.8989,
+                      "y": -5.2878
+                    }
+                  }
+                ],
+                "pourFragmentation": {
+                  "zoneName": "makit_area_U1_SYS_PARALLEL_PINS",
+                  "netName": "SYS",
+                  "layer": "B.Cu",
+                  "zoneUuid": "c57b146c-38dc-4b61-8a82-07673dc8a91f",
+                  "regionCount": 2,
+                  "regions": [
+                    {
+                      "areaMm2": 1.718,
+                      "bboxMm": {
+                        "x": -7.48,
+                        "y": -6.55,
+                        "width": 2.2805,
+                        "height": 1.375
+                      },
+                      "centroidMm": {
+                        "x": -6.6734,
+                        "y": -6.0082
+                      },
+                      "representativePointMm": {
+                        "x": -6.6734,
+                        "y": -6.0082
+                      },
+                      "regionIndex": 1,
+                      "isLargestRegion": true
+                    },
+                    {
+                      "areaMm2": 0.9059,
+                      "bboxMm": {
+                        "x": -4.45,
+                        "y": -5.8745,
+                        "width": 1.25,
+                        "height": 0.9745
+                      },
+                      "centroidMm": {
+                        "x": -3.8989,
+                        "y": -5.2878
+                      },
+                      "representativePointMm": {
+                        "x": -3.8989,
+                        "y": -5.2878
+                      },
+                      "regionIndex": 2,
+                      "isLargestRegion": false
+                    }
+                  ]
+                }
+              }
+            ],
+            "omittedSampleCount": 0
+          }
+        ],
+        "omittedBlockingFindingCount": 33,
+        "omittedBlockingGroupCount": 0,
+        "groundPourRescueRegions": [
+          {
+            "regionIndex": 7,
+            "zoneName": "makit_gnd_pour_bottom",
+            "layer": "B.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 88.8005,
+              "y": -94.6469,
+              "width": 2.1139,
+              "height": 2.3464
+            },
+            "centerMm": {
+              "x": 89.8575,
+              "y": -93.4737
+            },
+            "nearestRef": "R4",
+            "nearestRefDistanceMm": 0.4385
+          }
+        ],
+        "regionMm": {
+          "x": 88.8005,
+          "y": -94.6469,
+          "width": 2.1139,
+          "height": 2.3464
+        },
+        "centerMm": {
+          "x": 89.8575,
+          "y": -93.4737
+        },
+        "viewHint": {
+          "source": "routed",
+          "side": "bottom",
+          "layers": [
+            "B.Cu",
+            "Edge.Cuts"
+          ],
+          "focus": {
+            "region_mm": {
+              "x": 88.8005,
+              "y": -94.6469,
+              "width": 2.1139,
+              "height": 2.3464
+            }
+          }
+        },
+        "afterUpstreamFailure": "freerouting"
+      }
+    },
+    {
+      "run_id": "5c6f6fbf-d47a-4433-8dac-ce379c1dc07b",
+      "status": "blocked",
+      "missing_connections": 39,
+      "fragmented_copper_zones": 1,
+      "raw_unconnected": 42,
+      "other_DRC_errors": 0,
+      "blocking_codes": [
+        "freerouting_unrouted_items",
+        "freerouting_unrouted_nets",
+        "kicad_drc_blocking_violations"
+      ],
+      "details": {
+        "exitCode": 5,
+        "failure_class": "pour_connectivity",
+        "errorCount": 0,
+        "blockingWarningCount": 0,
+        "blockingWarningTypes": [],
+        "rawUnconnectedCount": 42,
+        "unconnectedCount": 40,
+        "pourFragmentationCount": 1,
+        "blockingFindingGroups": [
+          {
+            "type": "unconnected_items",
+            "count": 39,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 1 [TEMP_2V8] of R20 on B.Cu",
+                    "pos": {
+                      "x": 99.082816,
+                      "y": 102.8
+                    },
+                    "netName": "TEMP_2V8",
+                    "componentRef": "R20"
+                  },
+                  {
+                    "description": "Pad 5 [TEMP_2V8] of U12 on B.Cu",
+                    "pos": {
+                      "x": 100.000087,
+                      "y": 104.599926
+                    },
+                    "netName": "TEMP_2V8",
+                    "componentRef": "U12"
+                  }
+                ]
+              },
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 3 [COLD_REF] of U10 on B.Cu",
+                    "pos": {
+                      "x": 98.27512,
+                      "y": 96.86894
+                    },
+                    "netName": "COLD_REF",
+                    "componentRef": "U10"
+                  },
+                  {
+                    "description": "Pad 2 [COLD_REF] of R21 on F.Cu",
+                    "pos": {
+                      "x": 98.382816,
+                      "y": 95.15
+                    },
+                    "netName": "COLD_REF",
+                    "componentRef": "R21"
+                  }
+                ]
+              }
+            ],
+            "omittedSampleCount": 37
+          },
+          {
+            "type": "zone_pour_fragmentation",
+            "count": 1,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Copper pour zone 'makit_area_U2_OUTPUT_FANOUT' [BOOST_OUT] on F.Cu is split into 2 disconnected filled regions; non-largest filled regions: region 2: 2.3563 mm², bbox (-11.25, -5.4, 1.7511, 2.32) mm, representative point (-10.4466, -4.3655)",
+                "items": [
+                  {
+                    "description": "region 2: 2.3563 mm², bbox (-11.25, -5.4, 1.7511, 2.32) mm, representative point (-10.4466, -4.3655)",
+                    "pos": {
+                      "x": -10.4466,
+                      "y": -4.3655
+                    }
+                  }
+                ],
+                "pourFragmentation": {
+                  "zoneName": "makit_area_U2_OUTPUT_FANOUT",
+                  "netName": "BOOST_OUT",
+                  "layer": "F.Cu",
+                  "zoneUuid": "c617fbca-4c63-4d21-8ad0-a1cc6e2350ee",
+                  "regionCount": 2,
+                  "regions": [
+                    {
+                      "areaMm2": 4.0873,
+                      "bboxMm": {
+                        "x": -9.0053,
+                        "y": -5.4,
+                        "width": 3.7053,
+                        "height": 1.15
+                      },
+                      "centroidMm": {
+                        "x": -7.084,
+                        "y": -4.8355
+                      },
+                      "representativePointMm": {
+                        "x": -7.084,
+                        "y": -4.8355
+                      },
+                      "regionIndex": 1,
+                      "isLargestRegion": true
+                    },
+                    {
+                      "areaMm2": 2.3563,
+                      "bboxMm": {
+                        "x": -11.25,
+                        "y": -5.4,
+                        "width": 1.7511,
+                        "height": 2.32
+                      },
+                      "centroidMm": {
+                        "x": -10.4466,
+                        "y": -4.3655
+                      },
+                      "representativePointMm": {
+                        "x": -10.4466,
+                        "y": -4.3655
+                      },
+                      "regionIndex": 2,
+                      "isLargestRegion": false
+                    }
+                  ]
+                }
+              }
+            ],
+            "omittedSampleCount": 0
+          }
+        ],
+        "omittedBlockingFindingCount": 37,
+        "omittedBlockingGroupCount": 0,
+        "groundPourRescueRegions": [
+          {
+            "regionIndex": 2,
+            "zoneName": "makit_gnd_pour_top",
+            "layer": "F.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 99.4288,
+              "y": -97.3213,
+              "width": 0.9152,
+              "height": 0.7638
+            },
+            "centerMm": {
+              "x": 99.8864,
+              "y": -96.9394
+            },
+            "nearestRef": "C27",
+            "nearestRefDistanceMm": 0.3365
+          },
+          {
+            "regionIndex": 6,
+            "zoneName": "makit_gnd_pour_bottom",
+            "layer": "B.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 87.1725,
+              "y": -100.3432,
+              "width": 0.7665,
+              "height": 0.8427
+            },
+            "centerMm": {
+              "x": 87.5558,
+              "y": -99.9218
+            },
+            "nearestRef": "C14",
+            "nearestRefDistanceMm": 0.4718
+          },
+          {
+            "regionIndex": 7,
+            "zoneName": "makit_gnd_pour_bottom",
+            "layer": "B.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 100.7018,
+              "y": -98.6845,
+              "width": 0.6037,
+              "height": 0.9719
+            },
+            "centerMm": {
+              "x": 101.0037,
+              "y": -98.1985
+            },
+            "nearestRef": "U16",
+            "nearestRefDistanceMm": 0.6986
+          }
+        ],
+        "regionMm": {
+          "x": 99.4288,
+          "y": -97.3213,
+          "width": 0.9152,
+          "height": 0.7638
+        },
+        "centerMm": {
+          "x": 99.8864,
+          "y": -96.9394
+        },
+        "viewHint": {
+          "source": "routed",
+          "side": "top",
+          "layers": [
+            "F.Cu",
+            "Edge.Cuts"
+          ],
+          "focus": {
+            "region_mm": {
+              "x": 99.4288,
+              "y": -97.3213,
+              "width": 0.9152,
+              "height": 0.7638
+            }
+          }
+        },
+        "afterUpstreamFailure": "freerouting"
+      }
+    },
+    {
+      "run_id": "e09e0f71-c4ab-41d7-bf6a-6af1ea3d2e66",
+      "status": "blocked",
+      "missing_connections": 28,
+      "fragmented_copper_zones": 1,
+      "raw_unconnected": 32,
+      "other_DRC_errors": 0,
+      "blocking_codes": [
+        "freerouting_unrouted_items",
+        "freerouting_unrouted_nets",
+        "kicad_drc_blocking_violations"
+      ],
+      "details": {
+        "exitCode": 5,
+        "failure_class": "pour_connectivity",
+        "errorCount": 0,
+        "blockingWarningCount": 0,
+        "blockingWarningTypes": [],
+        "rawUnconnectedCount": 32,
+        "unconnectedCount": 29,
+        "pourFragmentationCount": 1,
+        "blockingFindingGroups": [
+          {
+            "type": "unconnected_items",
+            "count": 28,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 2 [RUN_Q] of U2 on F.Cu",
+                    "pos": {
+                      "x": 90.599986,
+                      "y": 102.735127
+                    },
+                    "netName": "RUN_Q",
+                    "componentRef": "U2"
+                  },
+                  {
+                    "description": "Pad 3 [RUN_Q] of U11 on F.Cu",
+                    "pos": {
+                      "x": 94.84996,
+                      "y": 101.949096
+                    },
+                    "netName": "RUN_Q",
+                    "componentRef": "U11"
+                  }
+                ]
+              },
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Zone 'makit_gnd_pour_top' [GND] on F.Cu, priority 0",
+                    "pos": {
+                      "x": 77.891666,
+                      "y": 86.841666
+                    },
+                    "netName": "GND"
+                  },
+                  {
+                    "description": "Zone 'makit_gnd_pour_bottom' [GND] on B.Cu, priority 0",
+                    "pos": {
+                      "x": 77.891666,
+                      "y": 86.841666
+                    },
+                    "netName": "GND"
+                  }
+                ]
+              }
+            ],
+            "omittedSampleCount": 26
+          },
+          {
+            "type": "zone_pour_fragmentation",
+            "count": 1,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Copper pour zone 'makit_area_U12_TEMP_OUTPUT_TO_C16' [TEMP_2V8] on B.Cu is split into 2 disconnected filled regions; non-largest filled regions: region 2: 0.9548 mm², bbox (-0.35, -5.15, 1.4187, 1.1) mm, representative point (0.1408, -4.6426)",
+                "items": [
+                  {
+                    "description": "region 2: 0.9548 mm², bbox (-0.35, -5.15, 1.4187, 1.1) mm, representative point (0.1408, -4.6426)",
+                    "pos": {
+                      "x": 0.1408,
+                      "y": -4.6426
+                    }
+                  }
+                ],
+                "pourFragmentation": {
+                  "zoneName": "makit_area_U12_TEMP_OUTPUT_TO_C16",
+                  "netName": "TEMP_2V8",
+                  "layer": "B.Cu",
+                  "zoneUuid": "36639efa-065a-4c39-a816-1945d901a197",
+                  "regionCount": 2,
+                  "regions": [
+                    {
+                      "areaMm2": 1.3239,
+                      "bboxMm": {
+                        "x": 1.2,
+                        "y": -5.65,
+                        "width": 1.4,
+                        "height": 1
+                      },
+                      "centroidMm": {
+                        "x": 1.9247,
+                        "y": -5.1699
+                      },
+                      "representativePointMm": {
+                        "x": 1.9247,
+                        "y": -5.1699
+                      },
+                      "regionIndex": 1,
+                      "isLargestRegion": true
+                    },
+                    {
+                      "areaMm2": 0.9548,
+                      "bboxMm": {
+                        "x": -0.35,
+                        "y": -5.15,
+                        "width": 1.4187,
+                        "height": 1.1
+                      },
+                      "centroidMm": {
+                        "x": 0.1408,
+                        "y": -4.6426
+                      },
+                      "representativePointMm": {
+                        "x": 0.1408,
+                        "y": -4.6426
+                      },
+                      "regionIndex": 2,
+                      "isLargestRegion": false
+                    }
+                  ]
+                }
+              }
+            ],
+            "omittedSampleCount": 0
+          }
+        ],
+        "omittedBlockingFindingCount": 26,
+        "omittedBlockingGroupCount": 0,
+        "groundPourRescueRegions": [
+          {
+            "regionIndex": 3,
+            "zoneName": "makit_gnd_pour_top",
+            "layer": "F.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 90.5533,
+              "y": -101.2561,
+              "width": 2.0942,
+              "height": 1.8074
+            },
+            "centerMm": {
+              "x": 91.6004,
+              "y": -100.3524
+            },
+            "nearestRef": "C9",
+            "nearestRefDistanceMm": 0.2476
+          },
+          {
+            "regionIndex": 7,
+            "zoneName": "makit_gnd_pour_bottom",
+            "layer": "B.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 87.5304,
+              "y": -100.3948,
+              "width": 1.5562,
+              "height": 1.1832
+            },
+            "centerMm": {
+              "x": 88.3085,
+              "y": -99.8032
+            },
+            "nearestRef": "C14",
+            "nearestRefDistanceMm": 0.8085
+          },
+          {
+            "regionIndex": 8,
+            "zoneName": "makit_gnd_pour_bottom",
+            "layer": "B.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 100.6029,
+              "y": -98.8307,
+              "width": 0.7054,
+              "height": 1.2289
+            },
+            "centerMm": {
+              "x": 100.9556,
+              "y": -98.2162
+            },
+            "nearestRef": "U16",
+            "nearestRefDistanceMm": 0.7176
+          },
+          {
+            "regionIndex": 10,
+            "zoneName": "makit_gnd_pour_bottom",
+            "layer": "B.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 106.5505,
+              "y": -95.3946,
+              "width": 1.149,
+              "height": 3.0941
+            },
+            "centerMm": {
+              "x": 107.125,
+              "y": -93.8475
+            },
+            "nearestRef": "R24",
+            "nearestRefDistanceMm": 0.4181
+          }
+        ],
+        "regionMm": {
+          "x": 90.5533,
+          "y": -101.2561,
+          "width": 2.0942,
+          "height": 1.8074
+        },
+        "centerMm": {
+          "x": 91.6004,
+          "y": -100.3524
+        },
+        "viewHint": {
+          "source": "routed",
+          "side": "top",
+          "layers": [
+            "F.Cu",
+            "Edge.Cuts"
+          ],
+          "focus": {
+            "region_mm": {
+              "x": 90.5533,
+              "y": -101.2561,
+              "width": 2.0942,
+              "height": 1.8074
+            }
+          }
+        },
+        "afterUpstreamFailure": "freerouting"
+      }
+    },
+    {
+      "run_id": "1311f938-1f9d-4c75-9fc9-f7681c4d8f67",
+      "status": "blocked",
+      "missing_connections": 22,
+      "fragmented_copper_zones": 1,
+      "raw_unconnected": 26,
+      "other_DRC_errors": 0,
+      "blocking_codes": [
+        "freerouting_unrouted_items",
+        "freerouting_unrouted_nets",
+        "kicad_drc_blocking_violations"
+      ],
+      "details": {
+        "exitCode": 5,
+        "failure_class": "pour_connectivity",
+        "errorCount": 0,
+        "blockingWarningCount": 0,
+        "blockingWarningTypes": [],
+        "rawUnconnectedCount": 26,
+        "unconnectedCount": 23,
+        "pourFragmentationCount": 1,
+        "blockingFindingGroups": [
+          {
+            "type": "unconnected_items",
+            "count": 22,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 14 [TEMP_2V8] of U15 on F.Cu",
+                    "pos": {
+                      "x": 96.450042,
+                      "y": 98.899904
+                    },
+                    "netName": "TEMP_2V8",
+                    "componentRef": "U15"
+                  },
+                  {
+                    "description": "Track [TEMP_2V8] on B.Cu, length 0.5717 mm",
+                    "pos": {
+                      "x": 95.6,
+                      "y": 100.2799
+                    },
+                    "netName": "TEMP_2V8"
+                  }
+                ]
+              },
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 14 [TEMP_2V8] of U15 on F.Cu",
+                    "pos": {
+                      "x": 96.450042,
+                      "y": 98.899904
+                    },
+                    "netName": "TEMP_2V8",
+                    "componentRef": "U15"
+                  },
+                  {
+                    "description": "Pad 1 [TEMP_2V8] of R21 on F.Cu",
+                    "pos": {
+                      "x": 97.517184,
+                      "y": 95.15
+                    },
+                    "netName": "TEMP_2V8",
+                    "componentRef": "R21"
+                  }
+                ]
+              }
+            ],
+            "omittedSampleCount": 20
+          },
+          {
+            "type": "zone_pour_fragmentation",
+            "count": 1,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Copper pour zone 'makit_area_U1_BAT_PARALLEL_PINS' [BAT] on B.Cu is split into 2 disconnected filled regions; non-largest filled regions: region 2: 0.735 mm², bbox (-7.48, -3, 0.85, 0.8831) mm, representative point (-7.0522, -2.5614)",
+                "items": [
+                  {
+                    "description": "region 2: 0.735 mm², bbox (-7.48, -3, 0.85, 0.8831) mm, representative point (-7.0522, -2.5614)",
+                    "pos": {
+                      "x": -7.0522,
+                      "y": -2.5614
+                    }
+                  }
+                ],
+                "pourFragmentation": {
+                  "zoneName": "makit_area_U1_BAT_PARALLEL_PINS",
+                  "netName": "BAT",
+                  "layer": "B.Cu",
+                  "zoneUuid": "7de185c2-1c42-4dff-8b5f-4ae136e0acc6",
+                  "regionCount": 2,
+                  "regions": [
+                    {
+                      "areaMm2": 0.7588,
+                      "bboxMm": {
+                        "x": -8.25,
+                        "y": -1.6389,
+                        "width": 0.8733,
+                        "height": 1.2389
+                      },
+                      "centroidMm": {
+                        "x": -7.8443,
+                        "y": -0.9603
+                      },
+                      "representativePointMm": {
+                        "x": -7.8443,
+                        "y": -0.9603
+                      },
+                      "regionIndex": 1,
+                      "isLargestRegion": true
+                    },
+                    {
+                      "areaMm2": 0.735,
+                      "bboxMm": {
+                        "x": -7.48,
+                        "y": -3,
+                        "width": 0.85,
+                        "height": 0.8831
+                      },
+                      "centroidMm": {
+                        "x": -7.0522,
+                        "y": -2.5614
+                      },
+                      "representativePointMm": {
+                        "x": -7.0522,
+                        "y": -2.5614
+                      },
+                      "regionIndex": 2,
+                      "isLargestRegion": false
+                    }
+                  ]
+                }
+              }
+            ],
+            "omittedSampleCount": 0
+          }
+        ],
+        "omittedBlockingFindingCount": 20,
+        "omittedBlockingGroupCount": 0,
+        "groundPourRescueRegions": [
+          {
+            "regionIndex": 4,
+            "zoneName": "makit_gnd_pour_top",
+            "layer": "F.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 87.9505,
+              "y": -104.6373,
+              "width": 5.4958,
+              "height": 5.5868
+            },
+            "centerMm": {
+              "x": 90.6984,
+              "y": -101.8439
+            },
+            "nearestRef": "U2",
+            "nearestRefDistanceMm": 1.2304
+          },
+          {
+            "regionIndex": 9,
+            "zoneName": "makit_gnd_pour_top",
+            "layer": "F.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 96.0758,
+              "y": -97.4269,
+              "width": 2.4454,
+              "height": 1.4047
+            },
+            "centerMm": {
+              "x": 97.2985,
+              "y": -96.7246
+            },
+            "nearestRef": "C12",
+            "nearestRefDistanceMm": 1.0043
+          },
+          {
+            "regionIndex": 11,
+            "zoneName": "makit_gnd_pour_top",
+            "layer": "F.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 100.2734,
+              "y": -95.8088,
+              "width": 3.0639,
+              "height": 1.4083
+            },
+            "centerMm": {
+              "x": 101.8053,
+              "y": -95.1047
+            },
+            "nearestRef": "R31",
+            "nearestRefDistanceMm": 0.811
+          },
+          {
+            "regionIndex": 4,
+            "zoneName": "makit_gnd_pour_bottom",
+            "layer": "B.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 109.289,
+              "y": -107.6995,
+              "width": 5.9079,
+              "height": 1.6318
+            },
+            "centerMm": {
+              "x": 112.243,
+              "y": -106.8836
+            },
+            "nearestRef": "R19",
+            "nearestRefDistanceMm": 1.4491
+          }
+        ],
+        "regionMm": {
+          "x": 87.9505,
+          "y": -104.6373,
+          "width": 5.4958,
+          "height": 5.5868
+        },
+        "centerMm": {
+          "x": 90.6984,
+          "y": -101.8439
+        },
+        "viewHint": {
+          "source": "routed",
+          "side": "top",
+          "layers": [
+            "F.Cu",
+            "Edge.Cuts"
+          ],
+          "focus": {
+            "region_mm": {
+              "x": 87.9505,
+              "y": -104.6373,
+              "width": 5.4958,
+              "height": 5.5868
+            }
+          }
+        },
+        "afterUpstreamFailure": "freerouting"
+      }
+    },
+    {
+      "run_id": "e7c6b440-87be-4239-8e88-bfd25b52aa38",
+      "status": "blocked",
+      "missing_connections": 23,
+      "fragmented_copper_zones": 2,
+      "raw_unconnected": 25,
+      "other_DRC_errors": 0,
+      "blocking_codes": [
+        "freerouting_unrouted_items",
+        "freerouting_unrouted_nets",
+        "kicad_drc_blocking_violations"
+      ],
+      "details": {
+        "exitCode": 5,
+        "failure_class": "pour_connectivity",
+        "errorCount": 0,
+        "blockingWarningCount": 0,
+        "blockingWarningTypes": [],
+        "rawUnconnectedCount": 25,
+        "unconnectedCount": 25,
+        "pourFragmentationCount": 2,
+        "blockingFindingGroups": [
+          {
+            "type": "unconnected_items",
+            "count": 23,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 6 [BOOST_OUT] of U2 on F.Cu",
+                    "pos": {
+                      "x": 89.100014,
+                      "y": 103.234999
+                    },
+                    "netName": "BOOST_OUT",
+                    "componentRef": "U2"
+                  },
+                  {
+                    "description": "Pad 1 [BOOST_OUT] of W_FAN_1 on B.Cu",
+                    "pos": {
+                      "x": 91,
+                      "y": 94.65
+                    },
+                    "netName": "BOOST_OUT",
+                    "componentRef": "W_FAN_1"
+                  }
+                ]
+              },
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Track [BOOST_OUT] on F.Cu, length 0.8767 mm",
+                    "pos": {
+                      "x": 92,
+                      "y": 105.175
+                    },
+                    "netName": "BOOST_OUT"
+                  },
+                  {
+                    "description": "Pad 1 [BOOST_OUT] of C23 on F.Cu",
+                    "pos": {
+                      "x": 94.3,
+                      "y": 104.55
+                    },
+                    "netName": "BOOST_OUT",
+                    "componentRef": "C23"
+                  }
+                ]
+              }
+            ],
+            "omittedSampleCount": 21
+          },
+          {
+            "type": "zone_pour_fragmentation",
+            "count": 2,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Copper pour zone 'makit_gnd_pour_bottom' [GND] on B.Cu is split into 18 disconnected filled regions; non-largest filled regions: region 2: 38.0314 mm², bbox (-4.9331, -7.6995, 13.7209, 10.679) mm, representative point (1.9274, -2.36); region 3: 15.3722 mm², bbox (-14.2357, -7.6995, 5.1228, 6.7265) mm, representative point (-11.6744, -4.3362); region 4: 14.7536 mm², bbox (-10.1781, -2.2245, 7.5884, 5.9827) mm, representative point (-7.097, 0.5176); region 5: 14.0656 mm², bbox (6.5505, -5.4217, 5.2388, 13.1212) mm, representative point (9.0436, 1.0687); region 6: 14.0542 mm², bbox (-8.8928, -7.6995, 5.9906, 5.983) mm, representative point (-5.8674, -4.8117); region 7: 12.705 mm², bbox (0.8324, 0.8534, 6.0632, 4.7494) mm, representative point (4.7284, 3.7915); region 8: 6.1191 mm², bbox (-7.9745, 4.4092, 2.6141, 3.2903) mm, representative point (-6.6199, 5.9303); region 9: 4.3774 mm², bbox (-1.8441, 1.102, 2.296, 4.0343) mm, representative point (-0.7519, 3.3276); region 10: 3.8479 mm², bbox (-11.1995, 5.3531, 2.1139, 2.3464) mm, representative point (-10.2979, 6.7003); region 11: 2.9109 mm², bbox (-5.825, 4.6109, 3.1425, 3.0886) mm, representative point (-3.8662, 6.9701); region 12: 2.8741 mm², bbox (-16.492, -3.9469, 1.3784, 3.04) mm, representative point (-15.9737, -2.451); region 13: 2.1592 mm², bbox (13.3808, -5.0742, 3.1149, 1.5783) mm, representative point (14.7122, -4.3563); region 14: 1.8419 mm², bbox (-11.1995, 2.4897, 1.272, 2.0917) mm, representative point (-10.63, 3.5014); region 15: 1.6903 mm², bbox (-9.7108, 2.7269, 1.9562, 1.6726) mm, representative point (-8.7435, 3.5191); region 16: 1.1862 mm², bbox (-12.4696, -0.7745, 1.5562, 1.5629) mm, representative point (-11.5559, 0.1252); region 17: 0.9229 mm², bbox (0.5229, 1.0958, 0.8016, 1.6552) mm, representative point (0.9881, 2.0052); region 18: 0.6817 mm², bbox (7.6804, -5.5278, 1.4184, 0.4896) mm, representative point (8.3892, -5.2832)",
+                "items": [
+                  {
+                    "description": "region 2: 38.0314 mm², bbox (-4.9331, -7.6995, 13.7209, 10.679) mm, representative point (1.9274, -2.36)",
+                    "pos": {
+                      "x": 1.9274,
+                      "y": -2.36
+                    }
+                  },
+                  {
+                    "description": "region 3: 15.3722 mm², bbox (-14.2357, -7.6995, 5.1228, 6.7265) mm, representative point (-11.6744, -4.3362)",
+                    "pos": {
+                      "x": -11.6744,
+                      "y": -4.3362
+                    }
+                  },
+                  {
+                    "description": "region 4: 14.7536 mm², bbox (-10.1781, -2.2245, 7.5884, 5.9827) mm, representative point (-7.097, 0.5176)",
+                    "pos": {
+                      "x": -7.097,
+                      "y": 0.5176
+                    }
+                  },
+                  {
+                    "description": "region 5: 14.0656 mm², bbox (6.5505, -5.4217, 5.2388, 13.1212) mm, representative point (9.0436, 1.0687)",
+                    "pos": {
+                      "x": 9.0436,
+                      "y": 1.0687
+                    }
+                  }
+                ],
+                "omittedItemCount": 13,
+                "pourFragmentation": {
+                  "zoneName": "makit_gnd_pour_bottom",
+                  "netName": "GND",
+                  "layer": "B.Cu",
+                  "zoneUuid": "a1af843f-c7a1-463a-b865-654a66d149bd",
+                  "regionCount": 18,
+                  "regions": [
+                    {
+                      "areaMm2": 68.4669,
+                      "bboxMm": {
+                        "x": 4.0184,
+                        "y": -7.6995,
+                        "width": 13.6811,
+                        "height": 15.399
+                      },
+                      "centroidMm": {
+                        "x": 13.7559,
+                        "y": 0.8818
+                      },
+                      "representativePointMm": {
+                        "x": 13.7559,
+                        "y": 0.8818
+                      },
+                      "regionIndex": 1,
+                      "isLargestRegion": true
+                    },
+                    {
+                      "areaMm2": 38.0314,
+                      "bboxMm": {
+                        "x": -4.9331,
+                        "y": -7.6995,
+                        "width": 13.7209,
+                        "height": 10.679
+                      },
+                      "centroidMm": {
+                        "x": 3.2665,
+                        "y": -3.1824
+                      },
+                      "representativePointMm": {
+                        "x": 1.9274,
+                        "y": -2.36
+                      },
+                      "regionIndex": 2,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 15.3722,
+                      "bboxMm": {
+                        "x": -14.2357,
+                        "y": -7.6995,
+                        "width": 5.1228,
+                        "height": 6.7265
+                      },
+                      "centroidMm": {
+                        "x": -11.879,
+                        "y": -4.3336
+                      },
+                      "representativePointMm": {
+                        "x": -11.6744,
+                        "y": -4.3362
+                      },
+                      "regionIndex": 3,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 14.7536,
+                      "bboxMm": {
+                        "x": -10.1781,
+                        "y": -2.2245,
+                        "width": 7.5884,
+                        "height": 5.9827
+                      },
+                      "centroidMm": {
+                        "x": -6.6174,
+                        "y": 0.5576
+                      },
+                      "representativePointMm": {
+                        "x": -7.097,
+                        "y": 0.5176
+                      },
+                      "regionIndex": 4,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 14.0656,
+                      "bboxMm": {
+                        "x": 6.5505,
+                        "y": -5.4217,
+                        "width": 5.2388,
+                        "height": 13.1212
+                      },
+                      "centroidMm": {
+                        "x": 9.0436,
+                        "y": 1.0687
+                      },
+                      "representativePointMm": {
+                        "x": 9.0436,
+                        "y": 1.0687
+                      },
+                      "regionIndex": 5,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 14.0542,
+                      "bboxMm": {
+                        "x": -8.8928,
+                        "y": -7.6995,
+                        "width": 5.9906,
+                        "height": 5.983
+                      },
+                      "centroidMm": {
+                        "x": -5.8674,
+                        "y": -4.8117
+                      },
+                      "representativePointMm": {
+                        "x": -5.8674,
+                        "y": -4.8117
+                      },
+                      "regionIndex": 6,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 12.705,
+                      "bboxMm": {
+                        "x": 0.8324,
+                        "y": 0.8534,
+                        "width": 6.0632,
+                        "height": 4.7494
+                      },
+                      "centroidMm": {
+                        "x": 4.7284,
+                        "y": 3.7915
+                      },
+                      "representativePointMm": {
+                        "x": 4.7284,
+                        "y": 3.7915
+                      },
+                      "regionIndex": 7,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 6.1191,
+                      "bboxMm": {
+                        "x": -7.9745,
+                        "y": 4.4092,
+                        "width": 2.6141,
+                        "height": 3.2903
+                      },
+                      "centroidMm": {
+                        "x": -6.6199,
+                        "y": 5.9303
+                      },
+                      "representativePointMm": {
+                        "x": -6.6199,
+                        "y": 5.9303
+                      },
+                      "regionIndex": 8,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 4.3774,
+                      "bboxMm": {
+                        "x": -1.8441,
+                        "y": 1.102,
+                        "width": 2.296,
+                        "height": 4.0343
+                      },
+                      "centroidMm": {
+                        "x": -0.7519,
+                        "y": 3.3276
+                      },
+                      "representativePointMm": {
+                        "x": -0.7519,
+                        "y": 3.3276
+                      },
+                      "regionIndex": 9,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 3.8479,
+                      "bboxMm": {
+                        "x": -11.1995,
+                        "y": 5.3531,
+                        "width": 2.1139,
+                        "height": 2.3464
+                      },
+                      "centroidMm": {
+                        "x": -10.2979,
+                        "y": 6.7003
+                      },
+                      "representativePointMm": {
+                        "x": -10.2979,
+                        "y": 6.7003
+                      },
+                      "regionIndex": 10,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.9109,
+                      "bboxMm": {
+                        "x": -5.825,
+                        "y": 4.6109,
+                        "width": 3.1425,
+                        "height": 3.0886
+                      },
+                      "centroidMm": {
+                        "x": -3.8662,
+                        "y": 6.9701
+                      },
+                      "representativePointMm": {
+                        "x": -3.8662,
+                        "y": 6.9701
+                      },
+                      "regionIndex": 11,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.8741,
+                      "bboxMm": {
+                        "x": -16.492,
+                        "y": -3.9469,
+                        "width": 1.3784,
+                        "height": 3.04
+                      },
+                      "centroidMm": {
+                        "x": -15.9737,
+                        "y": -2.451
+                      },
+                      "representativePointMm": {
+                        "x": -15.9737,
+                        "y": -2.451
+                      },
+                      "regionIndex": 12,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.1592,
+                      "bboxMm": {
+                        "x": 13.3808,
+                        "y": -5.0742,
+                        "width": 3.1149,
+                        "height": 1.5783
+                      },
+                      "centroidMm": {
+                        "x": 14.7122,
+                        "y": -4.3563
+                      },
+                      "representativePointMm": {
+                        "x": 14.7122,
+                        "y": -4.3563
+                      },
+                      "regionIndex": 13,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 1.8419,
+                      "bboxMm": {
+                        "x": -11.1995,
+                        "y": 2.4897,
+                        "width": 1.272,
+                        "height": 2.0917
+                      },
+                      "centroidMm": {
+                        "x": -10.63,
+                        "y": 3.5014
+                      },
+                      "representativePointMm": {
+                        "x": -10.63,
+                        "y": 3.5014
+                      },
+                      "regionIndex": 14,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 1.6903,
+                      "bboxMm": {
+                        "x": -9.7108,
+                        "y": 2.7269,
+                        "width": 1.9562,
+                        "height": 1.6726
+                      },
+                      "centroidMm": {
+                        "x": -8.7435,
+                        "y": 3.5191
+                      },
+                      "representativePointMm": {
+                        "x": -8.7435,
+                        "y": 3.5191
+                      },
+                      "regionIndex": 15,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 1.1862,
+                      "bboxMm": {
+                        "x": -12.4696,
+                        "y": -0.7745,
+                        "width": 1.5562,
+                        "height": 1.5629
+                      },
+                      "centroidMm": {
+                        "x": -11.5559,
+                        "y": 0.1252
+                      },
+                      "representativePointMm": {
+                        "x": -11.5559,
+                        "y": 0.1252
+                      },
+                      "regionIndex": 16,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 0.9229,
+                      "bboxMm": {
+                        "x": 0.5229,
+                        "y": 1.0958,
+                        "width": 0.8016,
+                        "height": 1.6552
+                      },
+                      "centroidMm": {
+                        "x": 0.9881,
+                        "y": 2.0052
+                      },
+                      "representativePointMm": {
+                        "x": 0.9881,
+                        "y": 2.0052
+                      },
+                      "regionIndex": 17,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 0.6817,
+                      "bboxMm": {
+                        "x": 7.6804,
+                        "y": -5.5278,
+                        "width": 1.4184,
+                        "height": 0.4896
+                      },
+                      "centroidMm": {
+                        "x": 8.3892,
+                        "y": -5.2832
+                      },
+                      "representativePointMm": {
+                        "x": 8.3892,
+                        "y": -5.2832
+                      },
+                      "regionIndex": 18,
+                      "isLargestRegion": false
+                    }
+                  ]
+                }
+              },
+              {
+                "description": "Copper pour zone 'makit_gnd_pour_top' [GND] on F.Cu is split into 10 disconnected filled regions; non-largest filled regions: region 2: 27.3158 mm², bbox (-11.1995, 1.1208, 8.7276, 6.5787) mm, representative point (-7.3032, 5.1876); region 3: 16.4812 mm², bbox (-17.6995, -7.6995, 3.6735, 8.199) mm, representative point (-16.546, -3.9723); region 4: 14.6364 mm², bbox (-12.0646, -7.6995, 7.6038, 8.8874) mm, representative point (-10.739, -1.4043); region 5: 8.8061 mm², bbox (-13.6919, -7.6995, 4.9151, 2.6932) mm, representative point (-11.3438, -6.6083); region 6: 7.9506 mm², bbox (-7.1153, -5.6307, 3.6839, 5.3164) mm, representative point (-5.2734, -2.9725); region 7: 3.7932 mm², bbox (-14.5617, -4.5937, 1.3964, 5.0932) mm, representative point (-13.8716, -1.9948); region 8: 3.2237 mm², bbox (6.3239, -1.4987, 1.9154, 3.6705) mm, representative point (7.4503, -0.0701); region 9: 2.4196 mm², bbox (9.1241, 3.9901, 1.7835, 2.5457) mm, representative point (9.7868, 5.0003); region 10: 0.4975 mm², bbox (-12.1919, -0.2471, 0.8516, 0.7466) mm, representative point (-11.7307, 0.1641)",
+                "items": [
+                  {
+                    "description": "region 2: 27.3158 mm², bbox (-11.1995, 1.1208, 8.7276, 6.5787) mm, representative point (-7.3032, 5.1876)",
+                    "pos": {
+                      "x": -7.3032,
+                      "y": 5.1876
+                    }
+                  },
+                  {
+                    "description": "region 3: 16.4812 mm², bbox (-17.6995, -7.6995, 3.6735, 8.199) mm, representative point (-16.546, -3.9723)",
+                    "pos": {
+                      "x": -16.546,
+                      "y": -3.9723
+                    }
+                  },
+                  {
+                    "description": "region 4: 14.6364 mm², bbox (-12.0646, -7.6995, 7.6038, 8.8874) mm, representative point (-10.739, -1.4043)",
+                    "pos": {
+                      "x": -10.739,
+                      "y": -1.4043
+                    }
+                  },
+                  {
+                    "description": "region 5: 8.8061 mm², bbox (-13.6919, -7.6995, 4.9151, 2.6932) mm, representative point (-11.3438, -6.6083)",
+                    "pos": {
+                      "x": -11.3438,
+                      "y": -6.6083
+                    }
+                  }
+                ],
+                "omittedItemCount": 5,
+                "pourFragmentation": {
+                  "zoneName": "makit_gnd_pour_top",
+                  "netName": "GND",
+                  "layer": "F.Cu",
+                  "zoneUuid": "599a46bf-448a-4983-a6e2-d699677e9f86",
+                  "regionCount": 10,
+                  "regions": [
+                    {
+                      "areaMm2": 175.7171,
+                      "bboxMm": {
+                        "x": -5.8728,
+                        "y": -7.6995,
+                        "width": 23.5723,
+                        "height": 15.399
+                      },
+                      "centroidMm": {
+                        "x": 7.6122,
+                        "y": -0.6652
+                      },
+                      "representativePointMm": {
+                        "x": 1.525,
+                        "y": 1.9249
+                      },
+                      "regionIndex": 1,
+                      "isLargestRegion": true
+                    },
+                    {
+                      "areaMm2": 27.3158,
+                      "bboxMm": {
+                        "x": -11.1995,
+                        "y": 1.1208,
+                        "width": 8.7276,
+                        "height": 6.5787
+                      },
+                      "centroidMm": {
+                        "x": -7.3032,
+                        "y": 5.1876
+                      },
+                      "representativePointMm": {
+                        "x": -7.3032,
+                        "y": 5.1876
+                      },
+                      "regionIndex": 2,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 16.4812,
+                      "bboxMm": {
+                        "x": -17.6995,
+                        "y": -7.6995,
+                        "width": 3.6735,
+                        "height": 8.199
+                      },
+                      "centroidMm": {
+                        "x": -16.546,
+                        "y": -3.9723
+                      },
+                      "representativePointMm": {
+                        "x": -16.546,
+                        "y": -3.9723
+                      },
+                      "regionIndex": 3,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 14.6364,
+                      "bboxMm": {
+                        "x": -12.0646,
+                        "y": -7.6995,
+                        "width": 7.6038,
+                        "height": 8.8874
+                      },
+                      "centroidMm": {
+                        "x": -8.293,
+                        "y": -3.6466
+                      },
+                      "representativePointMm": {
+                        "x": -10.739,
+                        "y": -1.4043
+                      },
+                      "regionIndex": 4,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 8.8061,
+                      "bboxMm": {
+                        "x": -13.6919,
+                        "y": -7.6995,
+                        "width": 4.9151,
+                        "height": 2.6932
+                      },
+                      "centroidMm": {
+                        "x": -11.3438,
+                        "y": -6.6083
+                      },
+                      "representativePointMm": {
+                        "x": -11.3438,
+                        "y": -6.6083
+                      },
+                      "regionIndex": 5,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 7.9506,
+                      "bboxMm": {
+                        "x": -7.1153,
+                        "y": -5.6307,
+                        "width": 3.6839,
+                        "height": 5.3164
+                      },
+                      "centroidMm": {
+                        "x": -5.2294,
+                        "y": -2.5709
+                      },
+                      "representativePointMm": {
+                        "x": -5.2734,
+                        "y": -2.9725
+                      },
+                      "regionIndex": 6,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 3.7932,
+                      "bboxMm": {
+                        "x": -14.5617,
+                        "y": -4.5937,
+                        "width": 1.3964,
+                        "height": 5.0932
+                      },
+                      "centroidMm": {
+                        "x": -13.8716,
+                        "y": -1.9948
+                      },
+                      "representativePointMm": {
+                        "x": -13.8716,
+                        "y": -1.9948
+                      },
+                      "regionIndex": 7,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 3.2237,
+                      "bboxMm": {
+                        "x": 6.3239,
+                        "y": -1.4987,
+                        "width": 1.9154,
+                        "height": 3.6705
+                      },
+                      "centroidMm": {
+                        "x": 7.4503,
+                        "y": -0.0701
+                      },
+                      "representativePointMm": {
+                        "x": 7.4503,
+                        "y": -0.0701
+                      },
+                      "regionIndex": 8,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.4196,
+                      "bboxMm": {
+                        "x": 9.1241,
+                        "y": 3.9901,
+                        "width": 1.7835,
+                        "height": 2.5457
+                      },
+                      "centroidMm": {
+                        "x": 9.7868,
+                        "y": 5.0003
+                      },
+                      "representativePointMm": {
+                        "x": 9.7868,
+                        "y": 5.0003
+                      },
+                      "regionIndex": 9,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 0.4975,
+                      "bboxMm": {
+                        "x": -12.1919,
+                        "y": -0.2471,
+                        "width": 0.8516,
+                        "height": 0.7466
+                      },
+                      "centroidMm": {
+                        "x": -11.7307,
+                        "y": 0.1641
+                      },
+                      "representativePointMm": {
+                        "x": -11.7307,
+                        "y": 0.1641
+                      },
+                      "regionIndex": 10,
+                      "isLargestRegion": false
+                    }
+                  ]
+                }
+              }
+            ],
+            "omittedSampleCount": 0
+          }
+        ],
+        "omittedBlockingFindingCount": 21,
+        "omittedBlockingGroupCount": 0,
+        "groundPourRescueRegions": [
+          {
+            "regionIndex": 9,
+            "zoneName": "makit_gnd_pour_top",
+            "layer": "F.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 109.1241,
+              "y": -96.0099,
+              "width": 1.7835,
+              "height": 2.5457
+            },
+            "centerMm": {
+              "x": 110.0159,
+              "y": -94.737
+            },
+            "nearestRef": "C4",
+            "nearestRefDistanceMm": 0.5115
+          },
+          {
+            "regionIndex": 4,
+            "zoneName": "makit_gnd_pour_bottom",
+            "layer": "B.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 107.6804,
+              "y": -105.5278,
+              "width": 1.4184,
+              "height": 0.4896
+            },
+            "centerMm": {
+              "x": 108.3896,
+              "y": -105.283
+            },
+            "nearestRef": "U5",
+            "nearestRefDistanceMm": 0.4675
+          }
+        ],
+        "regionMm": {
+          "x": 109.1241,
+          "y": -96.0099,
+          "width": 1.7835,
+          "height": 2.5457
+        },
+        "centerMm": {
+          "x": 110.0159,
+          "y": -94.737
+        },
+        "viewHint": {
+          "source": "routed",
+          "side": "top",
+          "layers": [
+            "F.Cu",
+            "Edge.Cuts"
+          ],
+          "focus": {
+            "region_mm": {
+              "x": 109.1241,
+              "y": -96.0099,
+              "width": 1.7835,
+              "height": 2.5457
+            }
+          }
+        },
+        "afterUpstreamFailure": "freerouting"
+      }
+    },
+    {
+      "run_id": "e00247ae-d972-4b7d-ba29-1a86ca75b959",
+      "status": "blocked",
+      "missing_connections": 18,
+      "fragmented_copper_zones": 1,
+      "raw_unconnected": 20,
+      "other_DRC_errors": 0,
+      "blocking_codes": [
+        "freerouting_unrouted_items",
+        "freerouting_unrouted_nets",
+        "kicad_drc_blocking_violations"
+      ],
+      "details": {
+        "exitCode": 5,
+        "failure_class": "pour_connectivity",
+        "errorCount": 0,
+        "blockingWarningCount": 0,
+        "blockingWarningTypes": [],
+        "rawUnconnectedCount": 20,
+        "unconnectedCount": 19,
+        "pourFragmentationCount": 1,
+        "blockingFindingGroups": [
+          {
+            "type": "unconnected_items",
+            "count": 18,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Zone 'makit_gnd_pour_top' [GND] on F.Cu, priority 0",
+                    "pos": {
+                      "x": 77.891666,
+                      "y": 86.841666
+                    },
+                    "netName": "GND"
+                  },
+                  {
+                    "description": "Zone 'makit_gnd_pour_bottom' [GND] on B.Cu, priority 0",
+                    "pos": {
+                      "x": 77.891666,
+                      "y": 86.841666
+                    },
+                    "netName": "GND"
+                  }
+                ]
+              },
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 6 [BOOST_OUT] of U2 on F.Cu",
+                    "pos": {
+                      "x": 89.100014,
+                      "y": 103.234999
+                    },
+                    "netName": "BOOST_OUT",
+                    "componentRef": "U2"
+                  },
+                  {
+                    "description": "Pad 1 [BOOST_OUT] of W_FAN_1 on B.Cu",
+                    "pos": {
+                      "x": 91,
+                      "y": 94.65
+                    },
+                    "netName": "BOOST_OUT",
+                    "componentRef": "W_FAN_1"
+                  }
+                ]
+              }
+            ],
+            "omittedSampleCount": 16
+          },
+          {
+            "type": "zone_pour_fragmentation",
+            "count": 1,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Copper pour zone 'makit_gnd_pour_top' [GND] on F.Cu is split into 13 disconnected filled regions; non-largest filled regions: region 2: 26.8513 mm², bbox (-11.1995, 1.1208, 8.8189, 6.5787) mm, representative point (-7.3045, 5.1067); region 3: 23.5899 mm², bbox (-4.2495, -0.2506, 9.672, 5.3477) mm, representative point (-0.0527, 1.8999); region 4: 16.4812 mm², bbox (-17.6995, -7.6995, 3.6735, 8.199) mm, representative point (-16.546, -3.9723); region 5: 8.8061 mm², bbox (-13.6919, -7.6995, 4.9151, 2.6932) mm, representative point (-11.3438, -6.6083); region 6: 7.8325 mm², bbox (-6.9729, -5.6307, 3.5414, 5.3164) mm, representative point (-5.2022, -2.9725); region 7: 6.0315 mm², bbox (-12.0646, -4.6373, 5.5109, 4.1529) mm, representative point (-9.9842, -2.4635); region 8: 5.0759 mm², bbox (-8.753, -7.6995, 4.2922, 2.0723) mm, representative point (-6.4654, -6.6884); region 9: 3.7933 mm², bbox (-14.5617, -4.5937, 1.3964, 5.0932) mm, representative point (-13.8716, -1.9948); region 10: 2.9984 mm², bbox (6.3239, -1.7976, 1.9154, 3.9693) mm, representative point (7.4798, 0.0049); region 11: 2.3783 mm², bbox (9.1241, 3.9901, 1.7835, 2.4441) mm, representative point (9.7873, 4.9763); region 12: 2.0961 mm², bbox (-9.246, -0.704, 1.8935, 1.8918) mm, representative point (-8.2591, 0.2191); region 13: 0.4975 mm², bbox (-12.1919, -0.2471, 0.8516, 0.7466) mm, representative point (-11.7307, 0.1641)",
+                "items": [
+                  {
+                    "description": "region 2: 26.8513 mm², bbox (-11.1995, 1.1208, 8.8189, 6.5787) mm, representative point (-7.3045, 5.1067)",
+                    "pos": {
+                      "x": -7.3045,
+                      "y": 5.1067
+                    }
+                  },
+                  {
+                    "description": "region 3: 23.5899 mm², bbox (-4.2495, -0.2506, 9.672, 5.3477) mm, representative point (-0.0527, 1.8999)",
+                    "pos": {
+                      "x": -0.0527,
+                      "y": 1.8999
+                    }
+                  },
+                  {
+                    "description": "region 4: 16.4812 mm², bbox (-17.6995, -7.6995, 3.6735, 8.199) mm, representative point (-16.546, -3.9723)",
+                    "pos": {
+                      "x": -16.546,
+                      "y": -3.9723
+                    }
+                  },
+                  {
+                    "description": "region 5: 8.8061 mm², bbox (-13.6919, -7.6995, 4.9151, 2.6932) mm, representative point (-11.3438, -6.6083)",
+                    "pos": {
+                      "x": -11.3438,
+                      "y": -6.6083
+                    }
+                  }
+                ],
+                "omittedItemCount": 8,
+                "pourFragmentation": {
+                  "zoneName": "makit_gnd_pour_top",
+                  "netName": "GND",
+                  "layer": "F.Cu",
+                  "zoneUuid": "7eefbd7b-4709-4df3-8fe3-30e69e846b6a",
+                  "regionCount": 13,
+                  "regions": [
+                    {
+                      "areaMm2": 140.7802,
+                      "bboxMm": {
+                        "x": -3.5894,
+                        "y": -7.6995,
+                        "width": 21.2889,
+                        "height": 15.399
+                      },
+                      "centroidMm": {
+                        "x": 9.2416,
+                        "y": -1.1767
+                      },
+                      "representativePointMm": {
+                        "x": 13.9151,
+                        "y": 7.0579
+                      },
+                      "regionIndex": 1,
+                      "isLargestRegion": true
+                    },
+                    {
+                      "areaMm2": 26.8513,
+                      "bboxMm": {
+                        "x": -11.1995,
+                        "y": 1.1208,
+                        "width": 8.8189,
+                        "height": 6.5787
+                      },
+                      "centroidMm": {
+                        "x": -7.3045,
+                        "y": 5.1067
+                      },
+                      "representativePointMm": {
+                        "x": -7.3045,
+                        "y": 5.1067
+                      },
+                      "regionIndex": 2,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 23.5899,
+                      "bboxMm": {
+                        "x": -4.2495,
+                        "y": -0.2506,
+                        "width": 9.672,
+                        "height": 5.3477
+                      },
+                      "centroidMm": {
+                        "x": -0.0527,
+                        "y": 1.8999
+                      },
+                      "representativePointMm": {
+                        "x": -0.0527,
+                        "y": 1.8999
+                      },
+                      "regionIndex": 3,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 16.4812,
+                      "bboxMm": {
+                        "x": -17.6995,
+                        "y": -7.6995,
+                        "width": 3.6735,
+                        "height": 8.199
+                      },
+                      "centroidMm": {
+                        "x": -16.546,
+                        "y": -3.9723
+                      },
+                      "representativePointMm": {
+                        "x": -16.546,
+                        "y": -3.9723
+                      },
+                      "regionIndex": 4,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 8.8061,
+                      "bboxMm": {
+                        "x": -13.6919,
+                        "y": -7.6995,
+                        "width": 4.9151,
+                        "height": 2.6932
+                      },
+                      "centroidMm": {
+                        "x": -11.3438,
+                        "y": -6.6083
+                      },
+                      "representativePointMm": {
+                        "x": -11.3438,
+                        "y": -6.6083
+                      },
+                      "regionIndex": 5,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 7.8325,
+                      "bboxMm": {
+                        "x": -6.9729,
+                        "y": -5.6307,
+                        "width": 3.5414,
+                        "height": 5.3164
+                      },
+                      "centroidMm": {
+                        "x": -5.2171,
+                        "y": -2.5817
+                      },
+                      "representativePointMm": {
+                        "x": -5.2022,
+                        "y": -2.9725
+                      },
+                      "regionIndex": 6,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 6.0315,
+                      "bboxMm": {
+                        "x": -12.0646,
+                        "y": -4.6373,
+                        "width": 5.5109,
+                        "height": 4.1529
+                      },
+                      "centroidMm": {
+                        "x": -9.9842,
+                        "y": -2.4635
+                      },
+                      "representativePointMm": {
+                        "x": -9.9842,
+                        "y": -2.4635
+                      },
+                      "regionIndex": 7,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 5.0759,
+                      "bboxMm": {
+                        "x": -8.753,
+                        "y": -7.6995,
+                        "width": 4.2922,
+                        "height": 2.0723
+                      },
+                      "centroidMm": {
+                        "x": -6.4654,
+                        "y": -6.6884
+                      },
+                      "representativePointMm": {
+                        "x": -6.4654,
+                        "y": -6.6884
+                      },
+                      "regionIndex": 8,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 3.7933,
+                      "bboxMm": {
+                        "x": -14.5617,
+                        "y": -4.5937,
+                        "width": 1.3964,
+                        "height": 5.0932
+                      },
+                      "centroidMm": {
+                        "x": -13.8716,
+                        "y": -1.9948
+                      },
+                      "representativePointMm": {
+                        "x": -13.8716,
+                        "y": -1.9948
+                      },
+                      "regionIndex": 9,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.9984,
+                      "bboxMm": {
+                        "x": 6.3239,
+                        "y": -1.7976,
+                        "width": 1.9154,
+                        "height": 3.9693
+                      },
+                      "centroidMm": {
+                        "x": 7.4798,
+                        "y": 0.0049
+                      },
+                      "representativePointMm": {
+                        "x": 7.4798,
+                        "y": 0.0049
+                      },
+                      "regionIndex": 10,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.3783,
+                      "bboxMm": {
+                        "x": 9.1241,
+                        "y": 3.9901,
+                        "width": 1.7835,
+                        "height": 2.4441
+                      },
+                      "centroidMm": {
+                        "x": 9.7873,
+                        "y": 4.9763
+                      },
+                      "representativePointMm": {
+                        "x": 9.7873,
+                        "y": 4.9763
+                      },
+                      "regionIndex": 11,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.0961,
+                      "bboxMm": {
+                        "x": -9.246,
+                        "y": -0.704,
+                        "width": 1.8935,
+                        "height": 1.8918
+                      },
+                      "centroidMm": {
+                        "x": -8.2591,
+                        "y": 0.2191
+                      },
+                      "representativePointMm": {
+                        "x": -8.2591,
+                        "y": 0.2191
+                      },
+                      "regionIndex": 12,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 0.4975,
+                      "bboxMm": {
+                        "x": -12.1919,
+                        "y": -0.2471,
+                        "width": 0.8516,
+                        "height": 0.7466
+                      },
+                      "centroidMm": {
+                        "x": -11.7307,
+                        "y": 0.1641
+                      },
+                      "representativePointMm": {
+                        "x": -11.7307,
+                        "y": 0.1641
+                      },
+                      "regionIndex": 13,
+                      "isLargestRegion": false
+                    }
+                  ]
+                }
+              }
+            ],
+            "omittedSampleCount": 0
+          }
+        ],
+        "omittedBlockingFindingCount": 16,
+        "omittedBlockingGroupCount": 0,
+        "groundPourRescueRegions": [
+          {
+            "regionIndex": 5,
+            "zoneName": "makit_gnd_pour_top",
+            "layer": "F.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 87.9354,
+              "y": -104.6373,
+              "width": 5.5109,
+              "height": 4.1529
+            },
+            "centerMm": {
+              "x": 90.6908,
+              "y": -102.5609
+            },
+            "nearestRef": "U2",
+            "nearestRefDistanceMm": 0.8587
+          },
+          {
+            "regionIndex": 12,
+            "zoneName": "makit_gnd_pour_top",
+            "layer": "F.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 109.1241,
+              "y": -96.0099,
+              "width": 1.7835,
+              "height": 2.4441
+            },
+            "centerMm": {
+              "x": 110.0159,
+              "y": -94.7879
+            },
+            "nearestRef": "C4",
+            "nearestRefDistanceMm": 0.5556
+          },
+          {
+            "regionIndex": 4,
+            "zoneName": "makit_gnd_pour_bottom",
+            "layer": "B.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 104.5155,
+              "y": -105.8588,
+              "width": 2.3075,
+              "height": 2.8843
+            },
+            "centerMm": {
+              "x": 105.6693,
+              "y": -104.4167
+            },
+            "nearestRef": "R8",
+            "nearestRefDistanceMm": 0.6232
+          }
+        ],
+        "regionMm": {
+          "x": 87.9354,
+          "y": -104.6373,
+          "width": 5.5109,
+          "height": 4.1529
+        },
+        "centerMm": {
+          "x": 90.6908,
+          "y": -102.5609
+        },
+        "viewHint": {
+          "source": "routed",
+          "side": "top",
+          "layers": [
+            "F.Cu",
+            "Edge.Cuts"
+          ],
+          "focus": {
+            "region_mm": {
+              "x": 87.9354,
+              "y": -104.6373,
+              "width": 5.5109,
+              "height": 4.1529
+            }
+          }
+        },
+        "afterUpstreamFailure": "freerouting"
+      }
+    },
+    {
+      "run_id": "ef4100ff-514c-4421-a853-ea415cdfe93f",
+      "status": "blocked",
+      "missing_connections": 17,
+      "fragmented_copper_zones": 1,
+      "raw_unconnected": 18,
+      "other_DRC_errors": 0,
+      "blocking_codes": [
+        "freerouting_unrouted_items",
+        "freerouting_unrouted_nets",
+        "kicad_drc_blocking_violations"
+      ],
+      "details": {
+        "exitCode": 5,
+        "failure_class": "pour_connectivity",
+        "errorCount": 0,
+        "blockingWarningCount": 0,
+        "blockingWarningTypes": [],
+        "rawUnconnectedCount": 18,
+        "unconnectedCount": 18,
+        "pourFragmentationCount": 1,
+        "blockingFindingGroups": [
+          {
+            "type": "unconnected_items",
+            "count": 17,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 6 [BOOST_OUT] of U2 on F.Cu",
+                    "pos": {
+                      "x": 89.100014,
+                      "y": 103.234999
+                    },
+                    "netName": "BOOST_OUT",
+                    "componentRef": "U2"
+                  },
+                  {
+                    "description": "Pad 1 [BOOST_OUT] of W_FAN_1 on B.Cu",
+                    "pos": {
+                      "x": 91,
+                      "y": 94.65
+                    },
+                    "netName": "BOOST_OUT",
+                    "componentRef": "W_FAN_1"
+                  }
+                ]
+              },
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 2 [TEMP_SENSE] of U10 on B.Cu",
+                    "pos": {
+                      "x": 97.625134,
+                      "y": 96.86894
+                    },
+                    "netName": "TEMP_SENSE",
+                    "componentRef": "U10"
+                  },
+                  {
+                    "description": "Pad 1 [TEMP_SENSE] of C12 on F.Cu",
+                    "pos": {
+                      "x": 98.3,
+                      "y": 96.379884
+                    },
+                    "netName": "TEMP_SENSE",
+                    "componentRef": "C12"
+                  }
+                ]
+              }
+            ],
+            "omittedSampleCount": 15
+          },
+          {
+            "type": "zone_pour_fragmentation",
+            "count": 1,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Copper pour zone 'makit_gnd_pour_top' [GND] on F.Cu is split into 12 disconnected filled regions; non-largest filled regions: region 2: 26.8513 mm², bbox (-11.1995, 1.1208, 8.8189, 6.5787) mm, representative point (-7.3045, 5.1067); region 3: 23.5631 mm², bbox (-4.2495, -0.2506, 9.5401, 5.3477) mm, representative point (-0.0593, 1.9035); region 4: 16.4812 mm², bbox (-17.6995, -7.6995, 3.6735, 8.199) mm, representative point (-16.546, -3.9723); region 5: 8.8061 mm², bbox (-13.6919, -7.6995, 4.9151, 2.6932) mm, representative point (-11.3438, -6.6083); region 6: 8.5516 mm², bbox (-12.0646, -4.6373, 5.5109, 5.8252) mm, representative point (-9.5183, -1.704); region 7: 7.8325 mm², bbox (-6.9729, -5.6307, 3.5414, 5.3164) mm, representative point (-5.2022, -2.9725); region 8: 5.0759 mm², bbox (-8.753, -7.6995, 4.2922, 2.0723) mm, representative point (-6.4654, -6.6884); region 9: 3.7933 mm², bbox (-14.5617, -4.5937, 1.3964, 5.0932) mm, representative point (-13.8716, -1.9948); region 10: 2.9982 mm², bbox (6.3239, -1.7976, 1.9154, 3.9693) mm, representative point (7.4799, 0.0048); region 11: 2.3783 mm², bbox (9.1241, 3.9901, 1.7835, 2.4441) mm, representative point (9.7873, 4.9763); region 12: 0.4975 mm², bbox (-12.1919, -0.2471, 0.8516, 0.7466) mm, representative point (-11.7307, 0.1641)",
+                "items": [
+                  {
+                    "description": "region 2: 26.8513 mm², bbox (-11.1995, 1.1208, 8.8189, 6.5787) mm, representative point (-7.3045, 5.1067)",
+                    "pos": {
+                      "x": -7.3045,
+                      "y": 5.1067
+                    }
+                  },
+                  {
+                    "description": "region 3: 23.5631 mm², bbox (-4.2495, -0.2506, 9.5401, 5.3477) mm, representative point (-0.0593, 1.9035)",
+                    "pos": {
+                      "x": -0.0593,
+                      "y": 1.9035
+                    }
+                  },
+                  {
+                    "description": "region 4: 16.4812 mm², bbox (-17.6995, -7.6995, 3.6735, 8.199) mm, representative point (-16.546, -3.9723)",
+                    "pos": {
+                      "x": -16.546,
+                      "y": -3.9723
+                    }
+                  },
+                  {
+                    "description": "region 5: 8.8061 mm², bbox (-13.6919, -7.6995, 4.9151, 2.6932) mm, representative point (-11.3438, -6.6083)",
+                    "pos": {
+                      "x": -11.3438,
+                      "y": -6.6083
+                    }
+                  }
+                ],
+                "omittedItemCount": 7,
+                "pourFragmentation": {
+                  "zoneName": "makit_gnd_pour_top",
+                  "netName": "GND",
+                  "layer": "F.Cu",
+                  "zoneUuid": "d8869f7d-a3e9-4948-9a63-6457c6fbc928",
+                  "regionCount": 12,
+                  "regions": [
+                    {
+                      "areaMm2": 142.0046,
+                      "bboxMm": {
+                        "x": -3.5894,
+                        "y": -7.6995,
+                        "width": 21.2889,
+                        "height": 15.399
+                      },
+                      "centroidMm": {
+                        "x": 9.1794,
+                        "y": -1.1418
+                      },
+                      "representativePointMm": {
+                        "x": 13.3386,
+                        "y": -1.9249
+                      },
+                      "regionIndex": 1,
+                      "isLargestRegion": true
+                    },
+                    {
+                      "areaMm2": 26.8513,
+                      "bboxMm": {
+                        "x": -11.1995,
+                        "y": 1.1208,
+                        "width": 8.8189,
+                        "height": 6.5787
+                      },
+                      "centroidMm": {
+                        "x": -7.3045,
+                        "y": 5.1067
+                      },
+                      "representativePointMm": {
+                        "x": -7.3045,
+                        "y": 5.1067
+                      },
+                      "regionIndex": 2,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 23.5631,
+                      "bboxMm": {
+                        "x": -4.2495,
+                        "y": -0.2506,
+                        "width": 9.5401,
+                        "height": 5.3477
+                      },
+                      "centroidMm": {
+                        "x": -0.0593,
+                        "y": 1.9035
+                      },
+                      "representativePointMm": {
+                        "x": -0.0593,
+                        "y": 1.9035
+                      },
+                      "regionIndex": 3,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 16.4812,
+                      "bboxMm": {
+                        "x": -17.6995,
+                        "y": -7.6995,
+                        "width": 3.6735,
+                        "height": 8.199
+                      },
+                      "centroidMm": {
+                        "x": -16.546,
+                        "y": -3.9723
+                      },
+                      "representativePointMm": {
+                        "x": -16.546,
+                        "y": -3.9723
+                      },
+                      "regionIndex": 4,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 8.8061,
+                      "bboxMm": {
+                        "x": -13.6919,
+                        "y": -7.6995,
+                        "width": 4.9151,
+                        "height": 2.6932
+                      },
+                      "centroidMm": {
+                        "x": -11.3438,
+                        "y": -6.6083
+                      },
+                      "representativePointMm": {
+                        "x": -11.3438,
+                        "y": -6.6083
+                      },
+                      "regionIndex": 5,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 8.5516,
+                      "bboxMm": {
+                        "x": -12.0646,
+                        "y": -4.6373,
+                        "width": 5.5109,
+                        "height": 5.8252
+                      },
+                      "centroidMm": {
+                        "x": -9.5183,
+                        "y": -1.704
+                      },
+                      "representativePointMm": {
+                        "x": -9.5183,
+                        "y": -1.704
+                      },
+                      "regionIndex": 6,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 7.8325,
+                      "bboxMm": {
+                        "x": -6.9729,
+                        "y": -5.6307,
+                        "width": 3.5414,
+                        "height": 5.3164
+                      },
+                      "centroidMm": {
+                        "x": -5.2171,
+                        "y": -2.5817
+                      },
+                      "representativePointMm": {
+                        "x": -5.2022,
+                        "y": -2.9725
+                      },
+                      "regionIndex": 7,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 5.0759,
+                      "bboxMm": {
+                        "x": -8.753,
+                        "y": -7.6995,
+                        "width": 4.2922,
+                        "height": 2.0723
+                      },
+                      "centroidMm": {
+                        "x": -6.4654,
+                        "y": -6.6884
+                      },
+                      "representativePointMm": {
+                        "x": -6.4654,
+                        "y": -6.6884
+                      },
+                      "regionIndex": 8,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 3.7933,
+                      "bboxMm": {
+                        "x": -14.5617,
+                        "y": -4.5937,
+                        "width": 1.3964,
+                        "height": 5.0932
+                      },
+                      "centroidMm": {
+                        "x": -13.8716,
+                        "y": -1.9948
+                      },
+                      "representativePointMm": {
+                        "x": -13.8716,
+                        "y": -1.9948
+                      },
+                      "regionIndex": 9,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.9982,
+                      "bboxMm": {
+                        "x": 6.3239,
+                        "y": -1.7976,
+                        "width": 1.9154,
+                        "height": 3.9693
+                      },
+                      "centroidMm": {
+                        "x": 7.4799,
+                        "y": 0.0048
+                      },
+                      "representativePointMm": {
+                        "x": 7.4799,
+                        "y": 0.0048
+                      },
+                      "regionIndex": 10,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.3783,
+                      "bboxMm": {
+                        "x": 9.1241,
+                        "y": 3.9901,
+                        "width": 1.7835,
+                        "height": 2.4441
+                      },
+                      "centroidMm": {
+                        "x": 9.7873,
+                        "y": 4.9763
+                      },
+                      "representativePointMm": {
+                        "x": 9.7873,
+                        "y": 4.9763
+                      },
+                      "regionIndex": 11,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 0.4975,
+                      "bboxMm": {
+                        "x": -12.1919,
+                        "y": -0.2471,
+                        "width": 0.8516,
+                        "height": 0.7466
+                      },
+                      "centroidMm": {
+                        "x": -11.7307,
+                        "y": 0.1641
+                      },
+                      "representativePointMm": {
+                        "x": -11.7307,
+                        "y": 0.1641
+                      },
+                      "regionIndex": 12,
+                      "isLargestRegion": false
+                    }
+                  ]
+                }
+              }
+            ],
+            "omittedSampleCount": 0
+          }
+        ],
+        "omittedBlockingFindingCount": 15,
+        "omittedBlockingGroupCount": 0,
+        "groundPourRescueRegions": [
+          {
+            "regionIndex": 11,
+            "zoneName": "makit_gnd_pour_top",
+            "layer": "F.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 109.1241,
+              "y": -96.0099,
+              "width": 1.7835,
+              "height": 2.4441
+            },
+            "centerMm": {
+              "x": 110.0159,
+              "y": -94.7879
+            },
+            "nearestRef": "C4",
+            "nearestRefDistanceMm": 0.5556
+          }
+        ],
+        "regionMm": {
+          "x": 109.1241,
+          "y": -96.0099,
+          "width": 1.7835,
+          "height": 2.4441
+        },
+        "centerMm": {
+          "x": 110.0159,
+          "y": -94.7879
+        },
+        "viewHint": {
+          "source": "routed",
+          "side": "top",
+          "layers": [
+            "F.Cu",
+            "Edge.Cuts"
+          ],
+          "focus": {
+            "region_mm": {
+              "x": 109.1241,
+              "y": -96.0099,
+              "width": 1.7835,
+              "height": 2.4441
+            }
+          }
+        },
+        "afterUpstreamFailure": "freerouting"
+      }
+    },
+    {
+      "run_id": "e2ad973a-0fe0-4e3e-9360-40c5332cd669",
+      "status": "blocked",
+      "missing_connections": 20,
+      "fragmented_copper_zones": 1,
+      "raw_unconnected": 22,
+      "other_DRC_errors": 0,
+      "blocking_codes": [
+        "freerouting_unrouted_items",
+        "freerouting_unrouted_nets",
+        "kicad_drc_blocking_violations"
+      ],
+      "details": {
+        "exitCode": 5,
+        "failure_class": "pour_connectivity",
+        "errorCount": 0,
+        "blockingWarningCount": 0,
+        "blockingWarningTypes": [],
+        "rawUnconnectedCount": 22,
+        "unconnectedCount": 21,
+        "pourFragmentationCount": 1,
+        "blockingFindingGroups": [
+          {
+            "type": "unconnected_items",
+            "count": 20,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Zone 'makit_gnd_pour_top' [GND] on F.Cu, priority 0",
+                    "pos": {
+                      "x": 77.891666,
+                      "y": 86.841666
+                    },
+                    "netName": "GND"
+                  },
+                  {
+                    "description": "Zone 'makit_gnd_pour_bottom' [GND] on B.Cu, priority 0",
+                    "pos": {
+                      "x": 77.891666,
+                      "y": 86.841666
+                    },
+                    "netName": "GND"
+                  }
+                ]
+              },
+              {
+                "description": "Missing connection between items",
+                "items": [
+                  {
+                    "description": "Pad 6 [BOOST_OUT] of U2 on F.Cu",
+                    "pos": {
+                      "x": 89.100014,
+                      "y": 103.234999
+                    },
+                    "netName": "BOOST_OUT",
+                    "componentRef": "U2"
+                  },
+                  {
+                    "description": "Pad 1 [BOOST_OUT] of W_FAN_1 on B.Cu",
+                    "pos": {
+                      "x": 91,
+                      "y": 94.65
+                    },
+                    "netName": "BOOST_OUT",
+                    "componentRef": "W_FAN_1"
+                  }
+                ]
+              }
+            ],
+            "omittedSampleCount": 18
+          },
+          {
+            "type": "zone_pour_fragmentation",
+            "count": 1,
+            "severities": [
+              "error"
+            ],
+            "samples": [
+              {
+                "description": "Copper pour zone 'makit_gnd_pour_top' [GND] on F.Cu is split into 13 disconnected filled regions; non-largest filled regions: region 2: 26.8636 mm², bbox (-11.1995, 1.1208, 8.8189, 6.5787) mm, representative point (-7.3052, 5.1056); region 3: 25.8 mm², bbox (-4.2495, -0.2506, 10.9421, 5.3477) mm, representative point (0.4418, 1.9056); region 4: 16.4812 mm², bbox (-17.6995, -7.6995, 3.6735, 8.199) mm, representative point (-16.546, -3.9723); region 5: 11.912 mm², bbox (-12.0646, -7.6995, 7.5622, 7.1762) mm, representative point (-8.3171, -4.4097); region 6: 11.5704 mm², bbox (2.5042, 3.3506, 7.4387, 4.3489) mm, representative point (6.6324, 5.6975); region 7: 10.2475 mm², bbox (-9.246, -5.6307, 5.8145, 6.8186) mm, representative point (-5.8984, -1.9496); region 8: 8.8061 mm², bbox (-13.6919, -7.6995, 4.9151, 2.6932) mm, representative point (-11.3438, -6.6083); region 9: 3.7933 mm², bbox (-14.5617, -4.5937, 1.3964, 5.0932) mm, representative point (-13.8716, -1.9948); region 10: 2.9982 mm², bbox (6.3239, -1.7976, 1.9154, 3.9693) mm, representative point (7.4799, 0.0048); region 11: 2.7522 mm², bbox (0.2734, 4.3005, 2.9348, 1.299) mm, representative point (1.5236, 5.0243); region 12: 2.3783 mm², bbox (9.1241, 3.9901, 1.7835, 2.4441) mm, representative point (9.7873, 4.9763); region 13: 0.4975 mm², bbox (-12.1919, -0.2471, 0.8516, 0.7466) mm, representative point (-11.7307, 0.1641)",
+                "items": [
+                  {
+                    "description": "region 2: 26.8636 mm², bbox (-11.1995, 1.1208, 8.8189, 6.5787) mm, representative point (-7.3052, 5.1056)",
+                    "pos": {
+                      "x": -7.3052,
+                      "y": 5.1056
+                    }
+                  },
+                  {
+                    "description": "region 3: 25.8 mm², bbox (-4.2495, -0.2506, 10.9421, 5.3477) mm, representative point (0.4418, 1.9056)",
+                    "pos": {
+                      "x": 0.4418,
+                      "y": 1.9056
+                    }
+                  },
+                  {
+                    "description": "region 4: 16.4812 mm², bbox (-17.6995, -7.6995, 3.6735, 8.199) mm, representative point (-16.546, -3.9723)",
+                    "pos": {
+                      "x": -16.546,
+                      "y": -3.9723
+                    }
+                  },
+                  {
+                    "description": "region 5: 11.912 mm², bbox (-12.0646, -7.6995, 7.5622, 7.1762) mm, representative point (-8.3171, -4.4097)",
+                    "pos": {
+                      "x": -8.3171,
+                      "y": -4.4097
+                    }
+                  }
+                ],
+                "omittedItemCount": 8,
+                "pourFragmentation": {
+                  "zoneName": "makit_gnd_pour_top",
+                  "netName": "GND",
+                  "layer": "F.Cu",
+                  "zoneUuid": "5aae5fa5-df90-4d83-a478-5230ca56ce4e",
+                  "regionCount": 13,
+                  "regions": [
+                    {
+                      "areaMm2": 124.5043,
+                      "bboxMm": {
+                        "x": -3.5894,
+                        "y": -7.6995,
+                        "width": 21.2889,
+                        "height": 15.399
+                      },
+                      "centroidMm": {
+                        "x": 9.6241,
+                        "y": -1.9327
+                      },
+                      "representativePointMm": {
+                        "x": 9.6241,
+                        "y": -1.9327
+                      },
+                      "regionIndex": 1,
+                      "isLargestRegion": true
+                    },
+                    {
+                      "areaMm2": 26.8636,
+                      "bboxMm": {
+                        "x": -11.1995,
+                        "y": 1.1208,
+                        "width": 8.8189,
+                        "height": 6.5787
+                      },
+                      "centroidMm": {
+                        "x": -7.3052,
+                        "y": 5.1056
+                      },
+                      "representativePointMm": {
+                        "x": -7.3052,
+                        "y": 5.1056
+                      },
+                      "regionIndex": 2,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 25.8,
+                      "bboxMm": {
+                        "x": -4.2495,
+                        "y": -0.2506,
+                        "width": 10.9421,
+                        "height": 5.3477
+                      },
+                      "centroidMm": {
+                        "x": 0.4418,
+                        "y": 1.9056
+                      },
+                      "representativePointMm": {
+                        "x": 0.4418,
+                        "y": 1.9056
+                      },
+                      "regionIndex": 3,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 16.4812,
+                      "bboxMm": {
+                        "x": -17.6995,
+                        "y": -7.6995,
+                        "width": 3.6735,
+                        "height": 8.199
+                      },
+                      "centroidMm": {
+                        "x": -16.546,
+                        "y": -3.9723
+                      },
+                      "representativePointMm": {
+                        "x": -16.546,
+                        "y": -3.9723
+                      },
+                      "regionIndex": 4,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 11.912,
+                      "bboxMm": {
+                        "x": -12.0646,
+                        "y": -7.6995,
+                        "width": 7.5622,
+                        "height": 7.1762
+                      },
+                      "centroidMm": {
+                        "x": -8.3171,
+                        "y": -4.4097
+                      },
+                      "representativePointMm": {
+                        "x": -8.3171,
+                        "y": -4.4097
+                      },
+                      "regionIndex": 5,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 11.5704,
+                      "bboxMm": {
+                        "x": 2.5042,
+                        "y": 3.3506,
+                        "width": 7.4387,
+                        "height": 4.3489
+                      },
+                      "centroidMm": {
+                        "x": 6.6324,
+                        "y": 5.6975
+                      },
+                      "representativePointMm": {
+                        "x": 6.6324,
+                        "y": 5.6975
+                      },
+                      "regionIndex": 6,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 10.2475,
+                      "bboxMm": {
+                        "x": -9.246,
+                        "y": -5.6307,
+                        "width": 5.8145,
+                        "height": 6.8186
+                      },
+                      "centroidMm": {
+                        "x": -5.8984,
+                        "y": -1.9496
+                      },
+                      "representativePointMm": {
+                        "x": -5.8984,
+                        "y": -1.9496
+                      },
+                      "regionIndex": 7,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 8.8061,
+                      "bboxMm": {
+                        "x": -13.6919,
+                        "y": -7.6995,
+                        "width": 4.9151,
+                        "height": 2.6932
+                      },
+                      "centroidMm": {
+                        "x": -11.3438,
+                        "y": -6.6083
+                      },
+                      "representativePointMm": {
+                        "x": -11.3438,
+                        "y": -6.6083
+                      },
+                      "regionIndex": 8,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 3.7933,
+                      "bboxMm": {
+                        "x": -14.5617,
+                        "y": -4.5937,
+                        "width": 1.3964,
+                        "height": 5.0932
+                      },
+                      "centroidMm": {
+                        "x": -13.8716,
+                        "y": -1.9948
+                      },
+                      "representativePointMm": {
+                        "x": -13.8716,
+                        "y": -1.9948
+                      },
+                      "regionIndex": 9,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.9982,
+                      "bboxMm": {
+                        "x": 6.3239,
+                        "y": -1.7976,
+                        "width": 1.9154,
+                        "height": 3.9693
+                      },
+                      "centroidMm": {
+                        "x": 7.4799,
+                        "y": 0.0048
+                      },
+                      "representativePointMm": {
+                        "x": 7.4799,
+                        "y": 0.0048
+                      },
+                      "regionIndex": 10,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.7522,
+                      "bboxMm": {
+                        "x": 0.2734,
+                        "y": 4.3005,
+                        "width": 2.9348,
+                        "height": 1.299
+                      },
+                      "centroidMm": {
+                        "x": 1.5236,
+                        "y": 5.0243
+                      },
+                      "representativePointMm": {
+                        "x": 1.5236,
+                        "y": 5.0243
+                      },
+                      "regionIndex": 11,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 2.3783,
+                      "bboxMm": {
+                        "x": 9.1241,
+                        "y": 3.9901,
+                        "width": 1.7835,
+                        "height": 2.4441
+                      },
+                      "centroidMm": {
+                        "x": 9.7873,
+                        "y": 4.9763
+                      },
+                      "representativePointMm": {
+                        "x": 9.7873,
+                        "y": 4.9763
+                      },
+                      "regionIndex": 12,
+                      "isLargestRegion": false
+                    },
+                    {
+                      "areaMm2": 0.4975,
+                      "bboxMm": {
+                        "x": -12.1919,
+                        "y": -0.2471,
+                        "width": 0.8516,
+                        "height": 0.7466
+                      },
+                      "centroidMm": {
+                        "x": -11.7307,
+                        "y": 0.1641
+                      },
+                      "representativePointMm": {
+                        "x": -11.7307,
+                        "y": 0.1641
+                      },
+                      "regionIndex": 13,
+                      "isLargestRegion": false
+                    }
+                  ]
+                }
+              }
+            ],
+            "omittedSampleCount": 0
+          }
+        ],
+        "omittedBlockingFindingCount": 18,
+        "omittedBlockingGroupCount": 0,
+        "groundPourRescueRegions": [
+          {
+            "regionIndex": 11,
+            "zoneName": "makit_gnd_pour_top",
+            "layer": "F.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 109.1241,
+              "y": -96.0099,
+              "width": 1.7835,
+              "height": 2.4441
+            },
+            "centerMm": {
+              "x": 110.0159,
+              "y": -94.7879
+            },
+            "nearestRef": "C4",
+            "nearestRefDistanceMm": 0.5556
+          },
+          {
+            "regionIndex": 12,
+            "zoneName": "makit_gnd_pour_top",
+            "layer": "F.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 100.2734,
+              "y": -95.6995,
+              "width": 2.9348,
+              "height": 1.299
+            },
+            "centerMm": {
+              "x": 101.7408,
+              "y": -95.05
+            },
+            "nearestRef": "R31",
+            "nearestRefDistanceMm": 0.7744
+          },
+          {
+            "regionIndex": 4,
+            "zoneName": "makit_gnd_pour_bottom",
+            "layer": "B.Cu",
+            "netName": "GND",
+            "regionMm": {
+              "x": 104.5155,
+              "y": -105.8588,
+              "width": 2.3075,
+              "height": 2.8336
+            },
+            "centerMm": {
+              "x": 105.6693,
+              "y": -104.442
+            },
+            "nearestRef": "R8",
+            "nearestRefDistanceMm": 0.5996
+          }
+        ],
+        "regionMm": {
+          "x": 109.1241,
+          "y": -96.0099,
+          "width": 1.7835,
+          "height": 2.4441
+        },
+        "centerMm": {
+          "x": 110.0159,
+          "y": -94.7879
+        },
+        "viewHint": {
+          "source": "routed",
+          "side": "top",
+          "layers": [
+            "F.Cu",
+            "Edge.Cuts"
+          ],
+          "focus": {
+            "region_mm": {
+              "x": 109.1241,
+              "y": -96.0099,
+              "width": 1.7835,
+              "height": 2.4441
+            }
+          }
+        },
+        "afterUpstreamFailure": "freerouting"
+      }
+    }
+  ],
+  "placement_changes": {
+    "L1": {
+      "before": {
+        "pcbX": -13.95,
+        "pcbY": -1.55,
+        "pcbRotation": 270,
+        "layer": "top"
+      },
+      "after": {
+        "pcbX": -13.95,
+        "pcbY": -1.55,
+        "pcbRotation": 0,
+        "layer": "top"
+      }
+    },
+    "U10": {
+      "before": {
+        "pcbX": -2.05,
+        "pcbY": 1.3,
+        "pcbRotation": 180,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": -2.05,
+        "pcbY": 1.0,
+        "pcbRotation": 180,
+        "layer": "bottom"
+      }
+    },
+    "C14": {
+      "before": {
+        "pcbX": -13.55,
+        "pcbY": 0.2,
+        "pcbRotation": 0,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": -12.5,
+        "pcbY": 0.2,
+        "pcbRotation": 180,
+        "layer": "bottom"
+      }
+    },
+    "R42": {
+      "before": {
+        "pcbX": -11.6,
+        "pcbY": -0.12,
+        "pcbRotation": 0,
+        "layer": "bottom"
+      },
+      "after": {
+        "pcbX": -10.9,
+        "pcbY": -0.15,
+        "pcbRotation": 90,
+        "layer": "top"
+      }
+    }
+  },
+  "power_fanout_repair": {
+    "BOOST_IN": "Replace longL1/C22 assumed copper bridge with U2VIN-only flare; wide lands now need actual routed links.",
+    "BOOST_OUT": "Replace longC23/C24 assumed bridge with U2VOUT-only flare.",
+    "SYS": "Join U1OUT10/11 locally,remove the fragmentedC21neck.",
+    "TEMP_2V8": "Remove nonessential U12OUT-to-C16area;0.60mmOUT pad already supports ordinary routed power.",
+    "BAT": "Local parallelBAT2/3flare replaces long C19 pre-joined bridge; final local area no longer fragmented, end-to-end BAT still incomplete."
+  },
+  "ground_repairs": {
+    "removed_wrong_actual_net_sites": [
+      {
+        "name": "GND_RETURN_U2_pin4",
+        "net": "GND",
+        "xMm": -10.5,
+        "yMm": -1.4,
+        "diameterMm": 0.6,
+        "drillMm": 0.3,
+        "rationale": "Local return beside U2.pin4 at(-10.9000,-2.2350), measured from fresh compiled board. Candidate is0.926mm from that ground terminal;0.6/0.3mm via has at least0.225mm clearance to conservative pad bounds on every face, outside all paste lands and non-ground supply-area envelopes, and >=0.30mm board-edge clearance. Intended to tie nearby GND fill to In1/In4; final refill/connectivity and DRC must verify the return, not just this candidate geometry."
+      },
+      {
+        "name": "C14_R42_DIAGNOSED_GROUND_BRIDGE",
+        "net": "GND",
+        "xMm": -10.85,
+        "yMm": 0.6,
+        "diameterMm": 0.35,
+        "drillMm": 0.2,
+        "rationale": "After R42 moves0.23mm south, the formerly tiny C14 ground island expands into B.Cu ground28. Check043709ec proves(-10.85,0.6) lies in that actual disconnected filled component, plus F.Cu ground3 and continuous In4 ground45. Conservative fixed-pad edge gaps are0.20003mm to Q2_B,0.289mm to R13 RAW_VBUS and0.335mm to R42 RAW_VBUS; no paste overlap. This is a diagnosed cross-layer bridge, not a guessed zone-anchor site. Verify continuity after refill."
+      }
+    ],
+    "R4_bridge_candidates": [
+      {
+        "ref": "R4",
+        "island_bbox_KiCad_mm": [
+          88.8005,
+          92.3005,
+          90.9144,
+          94.6469
+        ],
+        "candidates": [
+          {
+            "pad_clearance_mm": 0.301917183586429,
+            "board_x": -9.790000000000006,
+            "board_y": 7.510000000000005,
+            "GND_layers": [
+              "In1.Cu",
+              "In4.Cu"
+            ]
+          },
+          {
+            "pad_clearance_mm": 0.3019171835864166,
+            "board_x": -9.810000000000002,
+            "board_y": 7.510000000000005,
+            "GND_layers": [
+              "In1.Cu",
+              "In4.Cu"
+            ]
+          }
+        ]
+      }
+    ],
+    "four_diagnosed_bridge_evidence": [
+      {
+        "ref": "C9",
+        "source_point": [
+          -7.8,
+          0.45
+        ],
+        "diagnosed_layer": "F.Cu",
+        "island_bbox_KiCad_mm": [
+          90.5533,
+          99.4487,
+          92.6475,
+          101.2561
+        ],
+        "same_net_bridge_layers": [
+          "In1.Cu",
+          "In4.Cu"
+        ],
+        "min_any_pad_edge_clearance_mm": 0.2500000000000114,
+        "min_other_net_pad_edge_clearance_mm": 0.2500000000000114,
+        "tracks_to_rearrange": [
+          "BOOST_IN",
+          "CE"
+        ]
+      },
+      {
+        "ref": "C14",
+        "source_point": [
+          -11.6,
+          0.2
+        ],
+        "diagnosed_layer": "B.Cu",
+        "island_bbox_KiCad_mm": [
+          87.5304,
+          99.2116,
+          89.0866,
+          100.3948
+        ],
+        "same_net_bridge_layers": [
+          "In1.Cu",
+          "In4.Cu"
+        ],
+        "min_any_pad_edge_clearance_mm": 0.05488449999999717,
+        "min_other_net_pad_edge_clearance_mm": 0.25499799999998346,
+        "tracks_to_rearrange": [
+          "BOOST_IN",
+          "USB_FLT_N"
+        ]
+      },
+      {
+        "ref": "U16",
+        "source_point": [
+          0.9,
+          2.3
+        ],
+        "diagnosed_layer": "B.Cu",
+        "island_bbox_KiCad_mm": [
+          100.6029,
+          97.6018,
+          101.3083,
+          98.8307
+        ],
+        "same_net_bridge_layers": [
+          "In1.Cu",
+          "In4.Cu"
+        ],
+        "min_any_pad_edge_clearance_mm": 0.07497369999996978,
+        "min_other_net_pad_edge_clearance_mm": 0.2756626799410968,
+        "tracks_to_rearrange": [
+          "RUN_2V8",
+          "SYS",
+          "TEMP_RESET_N"
+        ]
+      },
+      {
+        "ref": "R24",
+        "source_point": [
+          6.98,
+          7.51
+        ],
+        "diagnosed_layer": "B.Cu",
+        "island_bbox_KiCad_mm": [
+          106.5505,
+          92.3005,
+          107.6995,
+          95.3946
+        ],
+        "same_net_bridge_layers": [
+          "In1.Cu",
+          "In4.Cu"
+        ],
+        "min_any_pad_edge_clearance_mm": 0.7350000000000108,
+        "min_other_net_pad_edge_clearance_mm": 0.7449954999999846,
+        "tracks_to_rearrange": []
+      }
+    ],
+    "source_to_actual_via_mapping": [
+      {
+        "name": "GND_RETURN_U1_pin5",
+        "board_mm": [
+          -4.9,
+          -3.3
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 95.1,
+            "y": 103.3,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_U1_pin8",
+        "board_mm": [
+          -4.5,
+          -4.2
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 95.5,
+            "y": 104.2,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_U11_pin2",
+        "board_mm": [
+          -5.1,
+          -0.9
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 94.9,
+            "y": 100.9,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_U14_pin5",
+        "board_mm": [
+          -16.2,
+          -1.2
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 83.8,
+            "y": 101.2,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_U3_pin3",
+        "board_mm": [
+          16.2,
+          -4.4
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 116.2,
+            "y": 104.4,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_U4_pin2",
+        "board_mm": [
+          7.1,
+          -0.6
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 107.1,
+            "y": 100.6,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_U5_pin1",
+        "board_mm": [
+          8.3,
+          -7.3
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 108.3,
+            "y": 107.3,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_U6_pin2",
+        "board_mm": [
+          10.0,
+          -0.1
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 110.0,
+            "y": 100.1,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_U7_pin4",
+        "board_mm": [
+          1.4,
+          -2.3
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 101.4,
+            "y": 102.3,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_U8_pin2",
+        "board_mm": [
+          1.5,
+          -3.1
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 101.5,
+            "y": 103.1,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_U9_pin2",
+        "board_mm": [
+          10.25,
+          -2.03
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 110.25,
+            "y": 102.029999,
+            "diameter": 0.35,
+            "drill": 0.2
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_U10_pin4",
+        "board_mm": [
+          -0.5,
+          4.6
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 99.5,
+            "y": 95.4,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_U12_pin2",
+        "board_mm": [
+          -0.95,
+          -7.5
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 99.05,
+            "y": 107.5,
+            "diameter": 0.35,
+            "drill": 0.2
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_U13_pin1",
+        "board_mm": [
+          2.2,
+          1.0
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 102.2,
+            "y": 99.0,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_Q2_pin2",
+        "board_mm": [
+          -8.5,
+          3.2
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 91.5,
+            "y": 96.8,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_Q3_pin2",
+        "board_mm": [
+          -7.5,
+          2.2
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 92.5,
+            "y": 97.8,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_C23_pin2",
+        "board_mm": [
+          -6.9,
+          -7.2
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 93.1,
+            "y": 107.2,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "GND_RETURN_C24_pin2",
+        "board_mm": [
+          -11.95,
+          -5.8
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 88.05,
+            "y": 105.8,
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "USB_G_THERMAL_ISLAND_7",
+        "board_mm": [
+          -12.475,
+          -4.1
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 87.525,
+            "y": 104.099999,
+            "diameter": 0.5,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "USB_G_THERMAL_ISLAND_8",
+        "board_mm": [
+          -13.65,
+          -4.3
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 86.35,
+            "y": 104.3,
+            "diameter": 0.5,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "Q2_GND_OFF_PASTE_RETURN",
+        "board_mm": [
+          -10.9,
+          4.15
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 89.1,
+            "y": 95.85,
+            "diameter": 0.5,
+            "drill": 0.3
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "MEASURED_GND_FILL_BRIDGE_20",
+        "board_mm": [
+          8.4,
+          -2.65
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 108.4,
+            "y": 102.65,
+            "diameter": 0.35,
+            "drill": 0.2
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "C16_MEASURED_OFF_PASTE_RETURN",
+        "board_mm": [
+          2.9,
+          -7.5
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 102.9,
+            "y": 107.5,
+            "diameter": 0.35,
+            "drill": 0.2
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "HARNESS_GND_OFF_PASTE_RETURN",
+        "board_mm": [
+          -6.0,
+          6.4
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 94.0,
+            "y": 93.6,
+            "diameter": 0.35,
+            "drill": 0.2
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "R29_OFF_PASTE_GROUND_BRIDGE",
+        "board_mm": [
+          -3.25,
+          7.25
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 96.75,
+            "y": 92.75,
+            "diameter": 0.35,
+            "drill": 0.2
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "R4_DIAGNOSED_BOTTOM_GND_RETURN",
+        "board_mm": [
+          -9.79,
+          7.51
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 90.21,
+            "y": 92.49,
+            "diameter": 0.35,
+            "drill": 0.2
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "C9_LOCALIZED_GND_BRIDGE_20261108",
+        "board_mm": [
+          -7.8,
+          0.45
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 92.2,
+            "y": 99.55,
+            "diameter": 0.35,
+            "drill": 0.2
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "C14_LOCALIZED_GND_BRIDGE_20261108",
+        "board_mm": [
+          -11.6,
+          0.2
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 88.4,
+            "y": 99.8,
+            "diameter": 0.35,
+            "drill": 0.2
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "U16_LOCALIZED_GND_BRIDGE_20261108",
+        "board_mm": [
+          0.9,
+          2.3
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 100.9,
+            "y": 97.7,
+            "diameter": 0.35,
+            "drill": 0.2
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "R24_LOCALIZED_GND_BRIDGE_20261108",
+        "board_mm": [
+          6.98,
+          7.51
+        ],
+        "declared_net": "GND",
+        "actual": [
+          {
+            "net": "GND",
+            "x": 106.98,
+            "y": 92.49,
+            "diameter": 0.35,
+            "drill": 0.2
+          }
+        ],
+        "passed": true
+      }
+    ],
+    "all_declared_GND_vias_remain_GND": true,
+    "raw_ground_connectivity_findings": 3
+  },
+  "targeted_clearance_changes": {
+    "COLD_REF": {
+      "old_clearance_mm": 0.25,
+      "new_clearance_mm": 0.15,
+      "evidence": "U10 VSSOP8,0.65mm pitch,0.364mm lands; north pin3 escape faces the fixed W_FAN_4 land. U10 moved0.30mm inward before this fine-pitch rule."
+    },
+    "HOT_REF": {
+      "old_clearance_mm": 0.25,
+      "new_clearance_mm": 0.15,
+      "evidence": "U10 VSSOP8,0.65mm pitch,0.364mm lands; south pin6 escape is constrained by R20 and adjacent power/ground terminals."
+    },
+    "TEMP_SENSE": {
+      "old_clearance_mm": 0.25,
+      "new_clearance_mm": 0.15,
+      "evidence": "U10 VSSOP8 pins2/5,0.65mm pitch,0.364mm lands; north escape against fixed fan pad plus south analog branch. U10 moved inward first."
+    },
+    "TEMP_OK": {
+      "old_clearance_mm": 0.25,
+      "new_clearance_mm": 0.15,
+      "evidence": "U10 output pins1/7,0.65mm pitch,0.364mm lands and U15 TSSOP14 select inputs; compact dual-output low-voltage inhibit network."
+    },
+    "TEMP_RESET_N": {
+      "old_clearance_mm": 0.25,
+      "new_clearance_mm": 0.15,
+      "evidence": "U15 TSSOP14 select terminal plus U13 reset. Use the same existing fine-pitch0.15mm process clearance as adjacent mux/control nets."
+    },
+    "RUN_CLEAR_N": {
+      "old_clearance_mm": 0.25,
+      "new_clearance_mm": 0.15,
+      "evidence": "U7 DCT SM8,0.65mm pitch,0.40mm lands: nominal edge gap~0.25mm leaves no tolerance for a0.25mm routing clearance."
+    },
+    "BASE_PERMIT": {
+      "old_clearance_mm": 0.25,
+      "new_clearance_mm": 0.15,
+      "evidence": "U6/U16 DCK6,0.65mm pitch,0.35mm lands; low-voltage logic exit with0.35mm via requires controlled local spacing."
+    },
+    "Q3_B": {
+      "old_clearance_mm": 0.25,
+      "new_clearance_mm": 0.15,
+      "evidence": "Low-current Q3 base bias,0402 R28/R29 and SOT23 junction; preserve0.25mm width while opening the dense bias/return exit."
+    },
+    "SYS": {
+      "old_clearance_mm": 0.25,
+      "new_clearance_mm": 0.15,
+      "evidence": "U1 OUT parallel pair0.5mm pitch and newly short local fanout, plus LDO IN/EN pads. Preserve0.50mm power width and all current-capacity evidence."
+    },
+    "TS_NORMAL": {
+      "old_clearance_mm": 0.25,
+      "new_clearance_mm": 0.15,
+      "reason": "U15TSSOP14pin3same low-voltage fine-pitch geometry;0.25mm width preserved"
+    }
+  },
+  "current_remaining_raw_endpoints_by_net": {
+    "BAT": [
+      {
+        "raw_index": 19,
+        "endpoints": [
+          {
+            "description": "Pad 1 [BAT] of C31 on B.Cu",
+            "pos": {
+              "x": 103.95,
+              "y": 104.75
+            },
+            "uuid": "4577eca0-6893-c8a1-169f-7de23b54ccdd"
+          },
+          {
+            "description": "Zone 'makit_area_U8_BAT_INPUT_FANOUT' [BAT] on B.Cu, priority 1",
+            "pos": {
+              "x": 103.28362,
+              "y": 103.44741
+            },
+            "uuid": "eb133df1-02d1-469a-be25-20bfd29a205c"
+          }
+        ]
+      },
+      {
+        "raw_index": 20,
+        "endpoints": [
+          {
+            "description": "Zone 'makit_area_U8_BAT_INPUT_FANOUT' [BAT] on B.Cu, priority 1",
+            "pos": {
+              "x": 103.28362,
+              "y": 103.44741
+            },
+            "uuid": "eb133df1-02d1-469a-be25-20bfd29a205c"
+          },
+          {
+            "description": "Pad 1 [BAT] of C6 on B.Cu",
+            "pos": {
+              "x": 105.25,
+              "y": 102.520116
+            },
+            "uuid": "0f08f6c0-255f-8521-59c8-010271cf831d"
+          }
+        ]
+      },
+      {
+        "raw_index": 21,
+        "endpoints": [
+          {
+            "description": "Pad 1 [BAT] of C6 on B.Cu",
+            "pos": {
+              "x": 105.25,
+              "y": 102.520116
+            },
+            "uuid": "0f08f6c0-255f-8521-59c8-010271cf831d"
+          },
+          {
+            "description": "Track [BAT] on B.Cu, length 2.3017 mm",
+            "pos": {
+              "x": 111.0,
+              "y": 99.8651
+            },
+            "uuid": "1b43a4a4-2bcc-4edc-ad4a-2e64a095f13a"
+          }
+        ]
+      }
+    ],
+    "BOOST_OUT": [
+      {
+        "raw_index": 3,
+        "endpoints": [
+          {
+            "description": "Pad 6 [BOOST_OUT] of U2 on F.Cu",
+            "pos": {
+              "x": 89.100014,
+              "y": 103.234999
+            },
+            "uuid": "63805a4e-5606-ce0e-488d-41ce3b13b58e"
+          },
+          {
+            "description": "Pad 1 [BOOST_OUT] of W_FAN_1 on B.Cu",
+            "pos": {
+              "x": 91.0,
+              "y": 94.65
+            },
+            "uuid": "1c9f9f90-4f51-41f0-7dfd-1bb04b4b7950"
+          }
+        ]
+      },
+      {
+        "raw_index": 4,
+        "endpoints": [
+          {
+            "description": "Track [BOOST_OUT] on F.Cu, length 0.8767 mm",
+            "pos": {
+              "x": 92.0,
+              "y": 105.175
+            },
+            "uuid": "ee934308-771b-4ceb-b0f5-36de47dc7159"
+          },
+          {
+            "description": "Pad 1 [BOOST_OUT] of C23 on F.Cu",
+            "pos": {
+              "x": 94.3,
+              "y": 104.55
+            },
+            "uuid": "44f43f36-585f-31f6-6bca-24b67f351776"
+          }
+        ]
+      }
+    ],
+    "GND": [
+      {
+        "raw_index": 0,
+        "endpoints": [
+          {
+            "description": "Zone 'makit_gnd_pour_top' [GND] on F.Cu, priority 0",
+            "pos": {
+              "x": 77.891666,
+              "y": 86.841666
+            },
+            "uuid": "5aae5fa5-df90-4d83-a478-5230ca56ce4e"
+          },
+          {
+            "description": "Zone 'makit_gnd_pour_bottom' [GND] on B.Cu, priority 0",
+            "pos": {
+              "x": 77.891666,
+              "y": 86.841666
+            },
+            "uuid": "89ab26fe-36fb-4d01-9487-981cecac0e32"
+          }
+        ]
+      },
+      {
+        "raw_index": 1,
+        "endpoints": [
+          {
+            "description": "Zone 'makit_gnd_pour_top' [GND] on F.Cu, priority 0",
+            "pos": {
+              "x": 77.891666,
+              "y": 86.841666
+            },
+            "uuid": "5aae5fa5-df90-4d83-a478-5230ca56ce4e"
+          },
+          {
+            "description": "Zone 'makit_gnd_pour_bottom' [GND] on B.Cu, priority 0",
+            "pos": {
+              "x": 77.891666,
+              "y": 86.841666
+            },
+            "uuid": "89ab26fe-36fb-4d01-9487-981cecac0e32"
+          }
+        ]
+      },
+      {
+        "raw_index": 2,
+        "endpoints": [
+          {
+            "description": "Zone 'makit_gnd_pour_top' [GND] on F.Cu, priority 0",
+            "pos": {
+              "x": 77.891666,
+              "y": 86.841666
+            },
+            "uuid": "5aae5fa5-df90-4d83-a478-5230ca56ce4e"
+          },
+          {
+            "description": "Zone 'makit_gnd_pour_top' [GND] on F.Cu, priority 0",
+            "pos": {
+              "x": 77.891666,
+              "y": 86.841666
+            },
+            "uuid": "5aae5fa5-df90-4d83-a478-5230ca56ce4e"
+          }
+        ]
+      }
+    ],
+    "ITERM": [
+      {
+        "raw_index": 13,
+        "endpoints": [
+          {
+            "description": "Pad 1 [ITERM] of R4 on F.Cu",
+            "pos": {
+              "x": 89.375,
+              "y": 93.2
+            },
+            "uuid": "0edd1e8c-048d-d434-17f8-c6f42b63b9b4"
+          },
+          {
+            "description": "Pad 15 [ITERM] of U1 on B.Cu",
+            "pos": {
+              "x": 91.450003,
+              "y": 103.800191
+            },
+            "uuid": "0ac8143c-5ff0-6ba4-3557-147c35616b64"
+          }
+        ]
+      }
+    ],
+    "PGOOD_N": [
+      {
+        "raw_index": 15,
+        "endpoints": [
+          {
+            "description": "Pad 7 [PGOOD_N] of U1 on B.Cu",
+            "pos": {
+              "x": 94.449997,
+              "y": 104.300063
+            },
+            "uuid": "2bcf2dc0-75e8-ce1f-17a0-c9fe46a73a23"
+          },
+          {
+            "description": "Pad 2 [PGOOD_N] of R40 on B.Cu",
+            "pos": {
+              "x": 103.667184,
+              "y": 106.3
+            },
+            "uuid": "42b0a3c0-635b-f71f-0968-91fe508ad323"
+          }
+        ]
+      },
+      {
+        "raw_index": 16,
+        "endpoints": [
+          {
+            "description": "Pad 2 [PGOOD_N] of R40 on B.Cu",
+            "pos": {
+              "x": 103.667184,
+              "y": 106.3
+            },
+            "uuid": "42b0a3c0-635b-f71f-0968-91fe508ad323"
+          },
+          {
+            "description": "Pad 14 [PGOOD_N] of U3 on B.Cu",
+            "pos": {
+              "x": 112.299914,
+              "y": 103.757748
+            },
+            "uuid": "64c76952-3080-16ce-3a38-69125b0f170e"
+          }
+        ]
+      }
+    ],
+    "Q3_B": [
+      {
+        "raw_index": 17,
+        "endpoints": [
+          {
+            "description": "Pad 1 [Q3_B] of R29 on B.Cu",
+            "pos": {
+              "x": 95.467184,
+              "y": 93.25
+            },
+            "uuid": "3a648380-73a7-31c1-21b2-e702304163bd"
+          },
+          {
+            "description": "Pad 1 [Q3_B] of Q3 on B.Cu",
+            "pos": {
+              "x": 93.200002,
+              "y": 98.94996
+            },
+            "uuid": "78a75600-2910-a5df-3537-5e426c809d9d"
+          }
+        ]
+      },
+      {
+        "raw_index": 18,
+        "endpoints": [
+          {
+            "description": "Pad 2 [Q3_B] of R28 on B.Cu",
+            "pos": {
+              "x": 97.567184,
+              "y": 93.25
+            },
+            "uuid": "37a989e0-2249-db41-7c3d-406229cf5a7d"
+          },
+          {
+            "description": "Pad 1 [Q3_B] of R29 on B.Cu",
+            "pos": {
+              "x": 95.467184,
+              "y": 93.25
+            },
+            "uuid": "3a648380-73a7-31c1-21b2-e702304163bd"
+          }
+        ]
+      }
+    ],
+    "SENSE_EN": [
+      {
+        "raw_index": 14,
+        "endpoints": [
+          {
+            "description": "Pad 7 [SENSE_EN] of U3 on B.Cu",
+            "pos": {
+              "x": 114.249872,
+              "y": 105.692466
+            },
+            "uuid": "28fef294-75ff-12f4-3d00-ccac0fff53b4"
+          },
+          {
+            "description": "Track [SENSE_EN] on F.Cu, length 0.8930 mm",
+            "pos": {
+              "x": 112.3412,
+              "y": 102.9416
+            },
+            "uuid": "e980f935-2a47-4857-bd21-58147f5ccf85"
+          }
+        ]
+      }
+    ],
+    "SYS": [
+      {
+        "raw_index": 6,
+        "endpoints": [
+          {
+            "description": "Track [SYS] on F.Cu, length 0.6507 mm",
+            "pos": {
+              "x": 92.95,
+              "y": 101.4802
+            },
+            "uuid": "1bdd5387-cf9b-43c8-bf4e-11c0a80de7f6"
+          },
+          {
+            "description": "Pad 1 [SYS] of C32 on F.Cu",
+            "pos": {
+              "x": 95.05,
+              "y": 96.7
+            },
+            "uuid": "7fbc67fa-6cd8-a546-596d-b2864602bfc6"
+          }
+        ]
+      },
+      {
+        "raw_index": 7,
+        "endpoints": [
+          {
+            "description": "Pad 10 [SYS] of U1 on B.Cu",
+            "pos": {
+              "x": 93.199809,
+              "y": 105.549997
+            },
+            "uuid": "44fd42fe-504a-3d22-1a6e-42be7ad93d62"
+          },
+          {
+            "description": "Track [SYS] on F.Cu, length 0.4689 mm",
+            "pos": {
+              "x": 92.95,
+              "y": 101.9491
+            },
+            "uuid": "b9509904-822c-4291-8d70-57a14607e6bf"
+          }
+        ]
+      },
+      {
+        "raw_index": 8,
+        "endpoints": [
+          {
+            "description": "Zone 'makit_area_U1_SYS_PARALLEL_PINS' [SYS] on B.Cu, priority 1",
+            "pos": {
+              "x": 92.52,
+              "y": 105.175
+            },
+            "uuid": "904ac420-1ef1-4432-9830-0e28ee1a91ce"
+          },
+          {
+            "description": "Pad 1 [SYS] of C21 on B.Cu",
+            "pos": {
+              "x": 96.15,
+              "y": 105.2
+            },
+            "uuid": "3efb5dc0-6f10-5781-1d1c-0cc234d83dfd"
+          }
+        ]
+      },
+      {
+        "raw_index": 9,
+        "endpoints": [
+          {
+            "description": "Track [SYS] on B.Cu, length 0.1901 mm",
+            "pos": {
+              "x": 105.3088,
+              "y": 103.5663
+            },
+            "uuid": "20d4fccb-0b1c-432f-95bc-494095919e8c"
+          },
+          {
+            "description": "Track [SYS] on F.Cu, length 0.1479 mm",
+            "pos": {
+              "x": 105.2233,
+              "y": 103.4617
+            },
+            "uuid": "4eb15313-0104-4d6c-96e7-f4254b8826ab"
+          }
+        ]
+      },
+      {
+        "raw_index": 10,
+        "endpoints": [
+          {
+            "description": "Track [SYS] on F.Cu, length 0.1479 mm",
+            "pos": {
+              "x": 105.2233,
+              "y": 103.4617
+            },
+            "uuid": "4eb15313-0104-4d6c-96e7-f4254b8826ab"
+          },
+          {
+            "description": "Pad 1 [SYS] of C21 on B.Cu",
+            "pos": {
+              "x": 96.15,
+              "y": 105.2
+            },
+            "uuid": "3efb5dc0-6f10-5781-1d1c-0cc234d83dfd"
+          }
+        ]
+      },
+      {
+        "raw_index": 11,
+        "endpoints": [
+          {
+            "description": "Pad 1 [SYS] of C2 on B.Cu",
+            "pos": {
+              "x": 106.5,
+              "y": 99.520116
+            },
+            "uuid": "26b293ec-1347-a12c-0023-5194138e4454"
+          },
+          {
+            "description": "Pad 1 [SYS] of U4 on F.Cu",
+            "pos": {
+              "x": 106.550167,
+              "y": 99.550074
+            },
+            "uuid": "0e656ca0-6169-585f-4b92-bbe207712fdd"
+          }
+        ]
+      },
+      {
+        "raw_index": 12,
+        "endpoints": [
+          {
+            "description": "Pad 1 [SYS] of U4 on F.Cu",
+            "pos": {
+              "x": 106.550167,
+              "y": 99.550074
+            },
+            "uuid": "0e656ca0-6169-585f-4b92-bbe207712fdd"
+          },
+          {
+            "description": "Pad 3 [SYS] of U4 on F.Cu",
+            "pos": {
+              "x": 108.449833,
+              "y": 99.550074
+            },
+            "uuid": "3faf2bbc-3235-9f7c-24bc-133c174286fc"
+          }
+        ]
+      }
+    ],
+    "TEMP_SENSE": [
+      {
+        "raw_index": 5,
+        "endpoints": [
+          {
+            "description": "Pad 2 [TEMP_SENSE] of U10 on B.Cu",
+            "pos": {
+              "x": 97.625134,
+              "y": 96.86894
+            },
+            "uuid": "0ab305d8-182c-9218-25a6-1e58331faa98"
+          },
+          {
+            "description": "Pad 1 [TEMP_SENSE] of C12 on F.Cu",
+            "pos": {
+              "x": 98.3,
+              "y": 96.379884
+            },
+            "uuid": "5a1cd900-4bef-c1df-0e03-a34267f70863"
+          }
+        ]
+      }
+    ]
+  },
+  "warning_counts": {
+    "track_dangling": 2,
+    "silk_edge_clearance": 7,
+    "hole_to_hole": 4,
+    "lib_footprint_mismatch": 92,
+    "silk_overlap": 1
+  },
+  "ERC": {
+    "errors": 2,
+    "warnings": 1032,
+    "error_findings": [
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol #PWRschematic_net_label_91 Pin 1 [1, Power input, Line]",
+            "pos": {
+              "x": 6.52125,
+              "y": 3.03425
+            },
+            "uuid": "0789cf72-9692-4e36-883f-c968ad1fe300"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Input Power pin not driven by any Output Power pins",
+        "items": [
+          {
+            "description": "Symbol #PWRschematic_net_label_89 Pin 1 [1, Power input, Line]",
+            "pos": {
+              "x": 11.543275,
+              "y": 3.2135
+            },
+            "uuid": "9ea0c983-899a-440b-89eb-3e2ae86699fc"
+          }
+        ],
+        "severity": "error",
+        "type": "power_pin_not_driven"
+      }
+    ],
+    "warning_types": {
+      "endpoint_off_grid": 744,
+      "lib_symbol_issues": 201,
+      "same_local_global_label": 5,
+      "pin_to_pin": 8,
+      "unconnected_wire_endpoint": 74
+    },
+    "note": "Independent generated-schematic ERC remains advisory and not passed if errors remain. Electrical pin definitions and source net bindings unchanged; do not lower severities or edit generated schematic."
+  },
+  "invariants": {
+    "fixed_interface_refs": [
+      "SW1",
+      "J2",
+      "W_USB_P",
+      "W_USB_G",
+      "W_FAN_1",
+      "W_FAN_2",
+      "W_FAN_3",
+      "W_FAN_4",
+      "W_NTC_1",
+      "W_NTC_2",
+      "TP_GND",
+      "TP_AON_2V8",
+      "TP_SWDIO",
+      "TP_SWCLK",
+      "TP_NRST"
+    ],
+    "fixed_interface_changes": [],
+    "exact_BOM_identities_quantities_designators_unchanged": true,
+    "requirements_digest_unchanged": true,
+    "components": 108,
+    "nets": 48,
+    "main_tsx_electrical_binding_bytes_unchanged": true,
+    "circuit_data_unchanged": true,
+    "pin_attributes_unchanged": true,
+    "board_outline_unchanged": true,
+    "manufacturing_profile_and_global_floors_unchanged": true,
+    "power_widths_and_current_capacity_unchanged": true,
+    "exception_lists_unchanged": true,
+    "all_other_design_sources_unchanged": true,
+    "CAD_changed": false,
+    "STEP_exported": false,
+    "fabrication_release_generated": false,
+    "moved_courtyard_body_end_guide_XY_screen": {
+      "refs": [
+        "L1",
+        "U10",
+        "C14",
+        "R42"
+      ],
+      "intersections": [],
+      "scope": "Compiled rotated courtyard/body bounding boxes against unchanged end guide XY bands. Not a full-height/harness fit verification."
+    }
+  },
+  "source_sha256": {
+    "main.tsx": "f7f827d6623c136c6dcfcac0252fd89e1426e040e3fddc591b50b112cfca3bd4",
+    "pcb.config.json": "4ca0f281ee47caf8e1851abc5b2bfea80f3af8bdbec6db3dcac19a3467c5a3db",
+    "circuit-data.json": "a2eaad5d6cecfc3d7ec20688c63f5de840704f90d0bdde111603eb3dac402ffa",
+    "layout.ts": "e6c15f8c719c28cd5ba1b1b644b432926951e1094b87ba3dac7c7103410d1a61",
+    "electrical-pins.json": "013f0fb70a647f9e7a33e9885a528ea06363352c186d361c3316a6bcd753fe54",
+    "lib/replicator-pcb.ts": "0b504b94740b4fd197fa3ba6e03920d24b13dfd35c47d69f88f295de8c137d9e",
+    "lib/makit-pcb.ts": "0b504b94740b4fd197fa3ba6e03920d24b13dfd35c47d69f88f295de8c137d9e"
+  },
+  "generated_current_schematic_sha256": "4f1affc3c7827e5de71429dec0a0926611be210a7f74427672c5a75301a34bae",
+  "remaining_limits": [
+    "Full-height populated enclosure and harness fit remain unverified.",
+    "No firmware/powered battery,current,temperature or protection testing delivered.",
+    "Supported source controls cannot lock individual non-ground signal via waypoints or prevent unrelated routing across a power area."
+  ],
+  "validation_notes": "All reported connectivity counts come from the latest fixed-profile check; raw vs normalized counts differ. No generated copper or manufacturing output edited.",
+  "reroute_evidence": [
+    {
+      "stage": "freerouting",
+      "code": "freerouting_reroute_requested",
+      "severity": "info",
+      "tier": "advisory",
+      "file": ".work/pcb/pup_control/routing/2026-11-08T14-58-48-395Z/pup_control.pre-autoroute-routing-state.json",
+      "details": {
+        "resolved": [
+          {
+            "requested": "BOOST_OUT",
+            "nets": [
+              "BOOST_OUT"
+            ]
+          },
+          {
+            "requested": "TEMP_SENSE",
+            "nets": [
+              "TEMP_SENSE"
+            ]
+          },
+          {
+            "requested": "SYS",
+            "nets": [
+              "SYS"
+            ]
+          },
+          {
+            "requested": "ITERM",
+            "nets": [
+              "ITERM"
+            ]
+          },
+          {
+            "requested": "SENSE_EN",
+            "nets": [
+              "SENSE_EN"
+            ]
+          },
+          {
+            "requested": "PGOOD_N",
+            "nets": [
+              "PGOOD_N"
+            ]
+          },
+          {
+            "requested": "Q3_B",
+            "nets": [
+              "Q3_B"
+            ]
+          },
+          {
+            "requested": "BAT",
+            "nets": [
+              "BAT"
+            ]
+          },
+          {
+            "requested": "CHG_N",
+            "nets": [
+              "CHG_N"
+            ]
+          }
+        ],
+        "nets": [
+          "BAT",
+          "BOOST_OUT",
+          "CHG_N",
+          "ITERM",
+          "PGOOD_N",
+          "Q3_B",
+          "SENSE_EN",
+          "SYS",
+          "TEMP_SENSE"
+        ]
+      },
+      "source": {
+        "path": ".work/pcb/pup_control/routing/2026-11-08T14-58-48-395Z/pup_control.pre-autoroute-routing-state.json"
+      },
+      "message": "Forcing 9 net(s) back into routing: BAT, BOOST_OUT, CHG_N, ITERM, PGOOD_N, Q3_B, SENSE_EN, SYS, TEMP_SENSE. A component reference covers each whole net across the board, not only the copper near that part.",
+      "fix": "Repair the cited source location and rerun the same profile."
+    },
+    {
+      "stage": "freerouting",
+      "code": "freerouting_routed_copper_reused",
+      "severity": "info",
+      "tier": "advisory",
+      "file": ".work/pcb/pup_control/routing/2026-11-08T14-58-48-395Z/pup_control.reused-copper.json",
+      "details": {
+        "reusedNets": [
+          "ADC_BAT",
+          "AON_2V8",
+          "BASE_PERMIT",
+          "BAT_MON",
+          "BOOST_FAULT_N",
+          "BOOST_ILIM",
+          "BOOST_IN",
+          "BQ_ILIM",
+          "BUTTON",
+          "CE",
+          "CLK",
+          "COLD_REF",
+          "FB",
+          "FG",
+          "GND",
+          "HOT_REF",
+          "ISET",
+          "MCU_RUN_ALLOW",
+          "NRST",
+          "Q2_B",
+          "RAW_VBUS",
+          "RUN_2V8",
+          "RUN_CLEAR_N",
+          "RUN_Q",
+          "SW",
+          "SWCLK",
+          "SWDIO",
+          "TEMP_2V8",
+          "TEMP_OK",
+          "TEMP_RESET_N",
+          "TMR",
+          "TS",
+          "TS_NORMAL",
+          "USB_ABSENT",
+          "USB_FLT_N",
+          "USB_ILIM",
+          "USB_ILIM_MID",
+          "USB_LIMITED",
+          "UV_OK"
+        ],
+        "dropped": []
+      },
+      "source": {
+        "path": ".work/pcb/pup_control/routing/2026-11-08T14-58-48-395Z/pup_control.reused-copper.json"
+      },
+      "message": "Reused validated routed copper for 39 of 39 cached net(s).",
+      "fix": "Repair the cited source location and rerun the same profile."
+    }
+  ],
+  "L1_rotation_evidence": "Single-part in-place rotation270→0. Oldinputpad spansX[-15.65,-12.25],blocking U14north/east through-via exits on the other face. Newlands atX=-15.1349input/-12.7651SW leave1.3698mm interpad corridor for0.35mm vias and clearance. SWterminal now faces U2 more closely. Compiled courtyard screen no body/guide conflict. Existing GNDvias retain geometric pad clearance. No electrical or BOM change.",
+  "final_assessment": "Eight checks this query. Last fixed-source retry preserved39cached nets but regressed from17 to20missing by clipping other ground regions; no stable all-connected result. Persistent U1/control pin escapes and C4 top-ground lobe require a new measured local layout/return solution, not another unchanged reroute. Final delivery count is20+1,not the intermediate17+1.",
+  "C4_off_paste_ground_screen": [
+    {
+      "ref": "C4",
+      "island_bbox_KiCad_mm": [
+        109.1241,
+        93.5658,
+        110.9076,
+        96.0099
+      ],
+      "candidates": []
+    }
+  ],
+  "C4_return_limit": "No candidate found in current diagnosed C4lobe for0.35/0.20via with conservative0.25mm other-net pad/zone/via screening, even after allowing movable tracks to reroute. The fixed TP_GNDpad centre is electrically suitable ground on all four ground layers, but would drill the interface pad; no via-in-pad exception or test-pad drill was introduced.",
+  "final_validation": {
+    "all_review_JSON_parse": true,
+    "source_hashes_match": true,
+    "fixed_interfaces": 15,
+    "declared_ground_vias": 30,
+    "actual_GND_mapping_correct": true,
+    "board_mm": [
+      36,
+      16,
+      1.6
+    ],
+    "copper_layers": 6,
+    "stage_passed": false
+  }
+}

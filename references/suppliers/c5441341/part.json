@@ -1,0 +1,85 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:18:53.252Z",
+  "lcsc_code": "C5441341",
+  "manufacturer": "Coilcraft(线艺)",
+  "manufacturer_part_number": "XEL4030-102MEC",
+  "description": "1uH ±20% 9A",
+  "category": "功率电感",
+  "package": "SMD,4x4mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Current Rating": "10.7A",
+    "Inductance": "1uH",
+    "Tolerance": "±20%",
+    "DC Resistance(DCR)": "8.89mΩ",
+    "Current - Saturation(Isat)": "9A",
+    "Application Grade": "Automotive Grade"
+  },
+  "lcsc_stock": 2180,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 17.77,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 15.72,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 14.44,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 13.13,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 12.54,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 12.28,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 2.9356,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.597,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.3855,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.1691,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 2.0716,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 2.0287,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/6327762.html",
+  "datasheet_url": "https://www.coilcraft.com/getmedia/8245f050-f190-4295-8c41-7c03d662ee3d/xel4030.pdf",
+  "datasheet_file": null
+}

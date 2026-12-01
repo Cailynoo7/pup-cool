@@ -1,0 +1,305 @@
+{
+  "kind": "source_and_interface_review_not_hardware_or_release_approval",
+  "date": "2026-11-27",
+  "result": "No pin/net/polarity/control-order discrepancy found; current-source formal target-build evidence incomplete.",
+  "board_run_id": "3436df24-5eeb-46ee-aa26-e024e31d8bc8",
+  "pin_checks": [
+    {
+      "physical_pin": 1,
+      "gpio_or_function": "PC15",
+      "net": null,
+      "model_label": "PC15_NC",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 2,
+      "gpio_or_function": "VDD",
+      "net": "AON_2V8",
+      "model_label": "VDD_VDDA",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 3,
+      "gpio_or_function": "VSS",
+      "net": "GND",
+      "model_label": "VSS_VSSA",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 4,
+      "gpio_or_function": "PF2",
+      "net": "NRST",
+      "model_label": "PF2_NRST",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 5,
+      "gpio_or_function": "PA0",
+      "net": "BUTTON",
+      "model_label": "PA0_BUTTON",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 6,
+      "gpio_or_function": "PA1",
+      "net": "ADC_BAT",
+      "model_label": "PA1_ADC",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 7,
+      "gpio_or_function": "PA2",
+      "net": "SENSE_EN",
+      "model_label": "PA2_SENSE_EN",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 8,
+      "gpio_or_function": "PA3",
+      "net": "MCU_RUN_ALLOW",
+      "model_label": "PA3_RUN_ALLOW",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 9,
+      "gpio_or_function": "PA4",
+      "net": "CLK",
+      "model_label": "PA4_CLK",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 10,
+      "gpio_or_function": "PA5",
+      "net": "USB_ABSENT",
+      "model_label": "PA5_USB_ABSENT",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 11,
+      "gpio_or_function": "PA6",
+      "net": null,
+      "model_label": "PA6_NC",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 12,
+      "gpio_or_function": "PA7",
+      "net": "FG",
+      "model_label": "PA7_FG",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 13,
+      "gpio_or_function": "PA8",
+      "net": "BOOST_FAULT_N",
+      "model_label": "PA8_BOOST_FAULT_N",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 14,
+      "gpio_or_function": "PA11",
+      "net": "PGOOD_N",
+      "model_label": "PA11_PGOOD_N",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 15,
+      "gpio_or_function": "PA12",
+      "net": "CHG_N",
+      "model_label": "PA12_CHG_N",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 16,
+      "gpio_or_function": "PA13",
+      "net": "SWDIO",
+      "model_label": "PA13_SWDIO",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 17,
+      "gpio_or_function": "PA14",
+      "net": "SWCLK",
+      "model_label": "PA14_SWCLK_BOOT0",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 18,
+      "gpio_or_function": "PB6",
+      "net": null,
+      "model_label": "PB6_NC",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 19,
+      "gpio_or_function": "PB7",
+      "net": null,
+      "model_label": "PB7_NC",
+      "source_and_compiled_network_agree": true
+    },
+    {
+      "physical_pin": 20,
+      "gpio_or_function": "PC14",
+      "net": null,
+      "model_label": "PC14_NC",
+      "source_and_compiled_network_agree": true
+    }
+  ],
+  "firmware_source_markers_checked": [
+    "low(3);low(4);low(2);mode(0,0);mode(1,3);mode(6,3)",
+    "case RUN_LOW:low(3)",
+    "case CLK_LOW:low(4)",
+    "GPIOA->BSRR=1u<<2",
+    "GPIOA->BSRR=1u<<3",
+    "GPIOA->BSRR=1u<<4",
+    "convert(1,&bat)&&convert(10,&ref)",
+    "2u*bat*vdda/4095u",
+    ".button=!(GPIOA->IDR&1)",
+    ".usb_present=!(GPIOA->IDR&(1u<<5))",
+    ".boost_fault=!(GPIOA->IDR&(1u<<8))",
+    "if(f&(1u<<7))",
+    "PWR->PDCRA=(1u<<2)|(1u<<3)|(1u<<4)",
+    "PWR->CR4|=PWR_CR4_WP1"
+  ],
+  "polarity": {
+    "BUTTON": "active_low",
+    "SENSE_EN": "active_high",
+    "MCU_RUN_ALLOW": "active_high",
+    "CLK": "single_software_rising_edge",
+    "USB_ABSENT": "low_inhibits_when_domain_valid",
+    "BOOST_FAULT_N": "active_low_when_domain_valid",
+    "FG": "falling_EXTI_timestamp_not_timer_capture"
+  },
+  "ADC": {
+    "external_channel": 1,
+    "internal_VREFINT_channel": 10,
+    "divider": "R18=10k, R19=10k",
+    "battery_formula": "2*raw_bat*(3000*VREFINT_CAL/raw_ref)/4095 with source range checks",
+    "physical_accuracy_verified": false
+  },
+  "unused_connected_inputs": [
+    "PA11 PGOOD_N configured as input but not read by control logic",
+    "PA12 CHG_N configured as input but not read by control logic"
+  ],
+  "absent_feedback": [
+    "UV_OK",
+    "RUN_Q",
+    "RUN_CLEAR_N",
+    "BOOST_OUT",
+    "TEMP_SENSE",
+    "TEMP_OK"
+  ],
+  "shutdown": "RUN_LOW, CLK_LOW, hold >=1000us after successful completion, SENSE_LOW, cross-domain inputs analog; control failure retains sense domain. Shutdown uses PA0 falling wake and PWR PA2/3/4 pull-downs.",
+  "R8_unchanged": "10k C25744 at existing pads",
+  "tests": [
+    {
+      "command": "run_host_tests.sh",
+      "exit_code": 0,
+      "stdout": "PASS fullspeed_only\nPASS long_threshold_and_release\nPASS qualification_window\nPASS startup_mask_and_fg_loss\nPASS fresh_fg\nPASS late_fg_cannot_hide_timeout\nPASS long_off_once\nPASS veto_all_phases\nPASS uv_continuous\nPASS clock_ack_and_timeout\nPASS invalid_sample_and_service\nPASS resets_and_bounce\nPASS extended_microsecond_clock\nPASS randomized_invariants\n14 controller test groups passed\n",
+      "stderr": ""
+    },
+    {
+      "command": "run_adapter_tests.sh",
+      "exit_code": 0,
+      "stdout": "PASS exact_gpio_order\nPASS fullspeed_no_short_press_reclock\nPASS stale_future_epoch_and_settle\nPASS qualify_from_actual_samples\nPASS veto_each_clock_phase\nPASS stop_guard_and_no_discharge_dependency\nPASS held_key_no_restart_and_sleep\nPASS events_during_stop_and_wake_flags\nPASS every_callback_failure\nPASS clock_high_and_scheduler_bounds\nPASS fg_epoch_and_original_event_time\nPASS epoch_overflow\nPASS continuing_inhibit_blocks_rearm\nPASS clock_veto_manual_recovery\nPASS uv_then_button_recovery\nPASS gpio_completion_guards\nPASS missing_or_bad_completion_timestamp\n17 adapter test groups passed\n",
+      "stderr": ""
+    },
+    {
+      "command": "run_power_tests.sh",
+      "exit_code": 0,
+      "stdout": "PASS idle_window_once_and_rearm\nPASS held_key_defers_shutdown\nPASS backward_clock_blocks_shutdown\nPASS reset_release_then_hold\n4 power-policy test groups passed\n",
+      "stderr": ""
+    }
+  ],
+  "host_test_groups": 35,
+  "formal_artifact_hashes_match_existing_report": {
+    "pup-fullspeed.elf": true,
+    "pup-fullspeed.bin": true,
+    "pup-fullspeed.hex": true
+  },
+  "old_validation_source_binding_differences": [
+    "target/main.c"
+  ],
+  "old_validation_build_script_changed": true,
+  "fresh_build_attempt": {
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/Users/xonar/Documents/Replicator/pup-cool/design/pup_firmware/build_target.py\", line 26, in <module>\n    subprocess.run(cmd,check=True)\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py\", line 505, in run\n    with Popen(*popenargs, **kwargs) as process:\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py\", line 951, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py\", line 1821, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'zig'\n",
+    "output_dir": "/var/folders/7t/vjc_bfrj6n9_9h15msvqg3r80000gn/T/pup-interface-build-8f4fbqe2"
+  },
+  "prior_build_sizes_not_fresh_results": {
+    "flash_bytes": 5692,
+    "static_ram_bytes": 208
+  },
+  "datasheet_evidence": {
+    "document": "ST DS13866 Rev 3 STM32C011x4/x6",
+    "file": "references/suppliers/c5456188/c5456188-datasheet.pdf",
+    "sha256": "825e7833a6adbd5e4ce8307307751f8d79d3952784a314f4291008e448b4f2c5",
+    "visually_reviewed_pages": [
+      28,
+      29,
+      30,
+      31
+    ],
+    "package": "UFQFPN20, not TSSOP20"
+  },
+  "input_sha256": {
+    "design/pup_firmware/source/controller.c": "2b5ef7893e41794a53310e872a5e46538e0e6fe372cf80ca09f3ec225230acd2",
+    "design/pup_firmware/source/adc_diagnostic.h": "63ea6ecbb8fd6306a80b3c934664e34b7ee43f5391cd67fce332f5adb82024d2",
+    "design/pup_firmware/source/adapter.h": "887cf9ae53bf6411d49edb1db040c1999eb93c9876b0a8fa16b3fecb990525a3",
+    "design/pup_firmware/source/timing.h": "f5066295a7c91e59cdb887115f73161c699e2712451cc06098b2464f00b2e355",
+    "design/pup_firmware/source/power_policy.h": "8d5dcdb79903dbd3c716969e2641f4e722f1861492285dc6b2ef0e743b241884",
+    "design/pup_firmware/source/controller.h": "a8801e5f954aae883eab7d61672db8184abbf4f896dfd2dee031cc22660dbde9",
+    "design/pup_firmware/source/adc_diagnostic.c": "bd94afb679b0433880f0afca990627e3d13dd90a65e69aa7b7ce428cc5e96fb0",
+    "design/pup_firmware/source/adapter.c": "a99ace0e596d91c6a01bd12c759b03c97a2fadcd934dccf7d9b2ce030799169a",
+    "design/pup_firmware/source/power_policy.c": "61bb080d42fe75f0fcbb05cfad5ddbd32538ff344bcd615b26cdf88467138369",
+    "design/pup_firmware/target/runtime.c": "f93ca28bd147c444e26ec849978ce9ae696948dd7e2a5817d4c57a713cfd0155",
+    "design/pup_firmware/target/adc_diagnostic.inc": "4d1a98d91802bbf818fc0b45b9b23ed46345df4943686c4b16656d1354152273",
+    "design/pup_firmware/target/link.ld": "dacb79924b339ee1da3c5738dbf92580b4e06309f00f71651d595149527af31e",
+    "design/pup_firmware/target/main.c": "6d625da26ca6ae488bc92c8e322469b7843f6a69f63d5b5b114ef9f8d7dc29dd",
+    "design/pup_firmware/target/startup.c": "ef5087dc8316c61ae28121b5983e4ee549a608fa0743861fda7322b66c2ec0a3",
+    "design/pup_firmware/target/include/string.h": "42a812c405500e3a45c7d324d00844094a55e79b5fc6b39943974b99ca7d8e6a",
+    "design/pup_control/source/main.tsx": "40c99ad2aa01c4befd683b13d857e38bd17b8175fea5102a6bed5537c7aedead",
+    "design/pup_control/source/pcb.config.json": "06a2edc62727ed356a25fa58adbf2ed7d2ffa6208fbb9a0dcbb5fc257628a673",
+    "design/pup_control/source/circuit-data.json": "81d8e80f49a8235ad52d243b6d6d526003213189f1bcb28447874e142ff28678",
+    "design/pup_control/source/layout.ts": "77edb2a8d47c5d627b8002dd28d3776079db2a88d04e6689aebe626218f9d0b9",
+    "design/pup_control/source/electrical-pins.json": "a841407cff3c39c61dfac5f0ea16bde6edd2974886ce85cb606959230439d342",
+    "design/pup_control/source/lib/replicator-pcb.ts": "0b504b94740b4fd197fa3ba6e03920d24b13dfd35c47d69f88f295de8c137d9e",
+    "design/pup_control/source/lib/makit-pcb.ts": "6dc1adeae8706c136ba878f8060dee85b992f133c3078882a99a58c72b1564b7",
+    "design/pup_control/source/lib/footprints/XiaoEsp32S3.tsx": "c113fd7db0fcc60e62238a1b13be8b708466ab02d288b250c132e6e51df22d10",
+    "design/pup_control/source/lib/footprints/HotSwapKeySwitch.tsx": "23efcaa7d00248643dee070907b808dda1b2c6aa6d40dff7637a14c4c6fc86d2",
+    "design/pup_control/source/lib/footprints/EspressifEsp32Modules.tsx": "253ce6bf661478f1fd5b70f467ca1104ed7790d3d3598c80782f05c40db220b6",
+    "design/pup_control/source/lib/footprints/BuiltinCoreBoardModels.ts": "366f52407487e960027ddd6e367e98c48810620678e861797fd7f627a0a2a1c9",
+    "design/pup_control/source/lib/footprints/DevelopmentBoards.tsx": "508dcbe3ff68c3ea9a684036e0bfe959e98d1350825b8cdc14939ddb47b1b04b",
+    "design/pup_control/source/lib/footprints/board-models.json": "9f06ccd72c1d094c582eb21ab62d365d717436dd467ac46bf898e155ac9ec5d7",
+    "design/pup_control/source/lib/footprints/index.ts": "cb268058ebeb06c3b6bed04654dca9c7b7f75233e89f9a7c49d4b5505addb855",
+    "design/pup_firmware/build_target.py": "04e909d65e1879d0d3ebd308d8809b1a5f8c5ce14829135a6e7c756842a5bad5",
+    "design/pup_firmware/artifacts/build-report.json": "0ab444a1541529ee52487b15848bbc3f085cf30beca5189ed513075d84091809",
+    ".work/pcb/pup_control/kicad/pup_control.kicad_pcb": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+    ".work/pcb/pup_control/generated/current/state.json": "355afb5ec629e8a993083ea52a241a3edcff9a5f5524806738482802d3fd6d02",
+    "references/suppliers/c5456188/c5456188-datasheet.pdf": "825e7833a6adbd5e4ce8307307751f8d79d3952784a314f4291008e448b4f2c5"
+  },
+  "preservation": {
+    "existing_files_checked": 898,
+    "changed_existing_files": [],
+    "firmware_sources_images_board_and_copper_unchanged": true
+  },
+  "remaining": [
+    "Rebuild formal current source using a working cross compiler and bind source/config/output hashes",
+    "Measure CLK/USB/UV/fault asynchronous and partial-power waveforms",
+    "ADC five-point DMM and startup-current/FG results",
+    "Real Shutdown/wake/options/watchdog and standby current"
+  ],
+  "not_performed": [
+    "firmware_edit",
+    "board_edit",
+    "routing",
+    "new_PCB_check",
+    "STEP_export",
+    "manufacturing_release",
+    "hardware_flashing",
+    "option_byte_write",
+    "toolchain_install",
+    "Git_commit"
+  ]
+}

@@ -1,0 +1,8 @@
+CAD eval at revision 2a87d2a, nothing committed: {"value":null,"eval_ms":3068,"parts_run":[],"parts_from_cache":["dog_shell"]}
+```text
+HOOK_MESH_OK 2.9999982833851395
+FLEX_AT_HOME_MAX_OVERLAP {'rigid_shell': 0.0}
+HELD_RELEASE_WITHDRAW_32MM_STEP_0P25 {'rigid_shell': 0.0} FIRST_OVERLAP {}
+STRain_SCREEN 0.0075
+GUARDS 0 0
+```

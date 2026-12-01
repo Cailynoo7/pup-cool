@@ -1,0 +1,33 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T08:31:24.674Z",
+  "lcsc_code": "C5154897",
+  "manufacturer": "FLYOUNG(远阳)",
+  "manufacturer_part_number": "FLY.602540.450",
+  "description": "FLYOUNG(远阳) 聚合物锂电池 3.7V 600mAh 1个",
+  "category": "聚合物锂电池",
+  "package": "-",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {},
+  "lcsc_stock": 19,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 9.67,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 9.07,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 216,
+      "unitPrice": 7.21,
+      "currency": "CNY"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/5783014.html",
+  "datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20220914/9CF9465D1BC4A8477302A0DBBCF0C1C2.pdf",
+  "datasheet_file": null
+}

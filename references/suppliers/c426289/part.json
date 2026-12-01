@@ -1,0 +1,28 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:35:36.724Z",
+  "lcsc_code": "C426289",
+  "manufacturer": "Taisko(台思科)",
+  "manufacturer_part_number": "602030",
+  "description": "Taisko(台思科) 锂聚合物电池 3.7V 300mAh 1个 (内置保护板)",
+  "category": "聚合物锂电池",
+  "package": "-",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {},
+  "lcsc_stock": 17,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 5.37,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 4.93,
+      "currency": "CNY"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/419942.html",
+  "datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20190909/C426289_604216F2E565BF0CDE17D755FC4A480F.pdf",
+  "datasheet_file": "references/suppliers/c426289/c426289-datasheet.pdf"
+}

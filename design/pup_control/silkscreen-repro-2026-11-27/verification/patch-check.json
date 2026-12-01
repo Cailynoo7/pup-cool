@@ -1,0 +1,11 @@
+{
+  "command": [
+    "git",
+    "apply",
+    "--check",
+    "design/pup_control/silkscreen-repro-2026-11-27/case-A-outline/trial-unapplied.patch"
+  ],
+  "exit_code": 0,
+  "applied": false,
+  "meaning": "Patch context matches the unchanged current main.tsx. This is not a style compilation result."
+}

@@ -1,0 +1,96 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T13:16:39.752Z",
+  "lcsc_code": "C295747",
+  "manufacturer": "JST",
+  "manufacturer_part_number": "S2B-PH-SM4-TB(LF)(SN)",
+  "description": "Connector Header 2 position 2mm Pitch 2A Surface Mount, Right Angle -25°C~+85°C",
+  "category": "线对板针座",
+  "package": "SMD,P=2mm,Surface Mount,Right Angle",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Connector Type": "Surface Mount, Right Angle",
+    "Reference Series": "PH",
+    "Voltage Rating (Max)": "100V",
+    "Contact Material": "Copper Alloy",
+    "Number of PINs Per Row": "2",
+    "Number of Rows": "1",
+    "Pitch": "2mm",
+    "Flame Retardant Rating": "UL94V-0",
+    "Current Rating": "2A",
+    "Supplementary Features": "Auxiliary Solder Pin",
+    "Number of PINs": "2P",
+    "Contact Plating": "Tin",
+    "Operating Temperature": "-25°C~+85°C",
+    "Plastic Material": "PA",
+    "Color": "Beige",
+    "X-Length of Bottom Edge on Board (Spacing Line)": "7.9mm",
+    "Pin Structure": "1x2P"
+  },
+  "lcsc_stock": 2039,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.2431,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.9906,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.8674,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.7575,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.7273,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.7091,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.2055,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1637,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.1434,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.1252,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.1202,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.1172,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/280164.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/2474e9261ed7c5f86b55d373e724589d.pdf?productCode=C295747",
+  "datasheet_file": null
+}

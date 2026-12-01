@@ -1,0 +1,87 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:18:04.598Z",
+  "lcsc_code": "C111738",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS2553DBVR-1",
+  "description": "精密可调、带电流限制的电源分配开关",
+  "category": "功率电子开关",
+  "package": "SOT-23-6",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+150°C",
+    "Features": "Overcurrent Protection;Short-Circuit Protection;Over temperature protection;Overvoltage Protection;Under-voltage lockout;Reverse current blocking;Soft-start;Integrated charge pump;Latch protection;Reverse voltage protection",
+    "number of channels": "1",
+    "Control Input Logic": "Active High",
+    "Maximum Continuous Current": "1.5A",
+    "RDS(on)": "85mΩ",
+    "Operating Voltage": "2.5V~6.5V",
+    "Type": "High Side Switch"
+  },
+  "lcsc_stock": 5484,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 2.52,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.02,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.8,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.53,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.4,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.13,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.4154,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.333,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.2967,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.2522,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.2308,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.1863,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/112967.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/c71eaa8a39a94f4da077670bdba3b9c0.pdf?productCode=C111738",
+  "datasheet_file": null
+}

@@ -1,9 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildNumber": 1,
-  "sourceHash": "c52ee08fb1a302065d9958e46cb32de2d518a83f1e6d1fcef8b410614e67899d",
   "units": "mm",
-  "coordinateFrame": "replicator-world-z-up",
+  "coordinateFrame": "makit-world-z-up",
   "targets": [
     {
       "id": "reference_mug",
@@ -26,7 +24,7 @@
       "target": "reference_mug",
       "label": "80 mm reference mug",
       "kind": "generated",
-      "shapeHash": "3bc716656bc387f62a731fe41826dfdf5966e6a30390c03c3b69598034716c96",
+      "shapeHash": "961bac005b2c7b72f81136048fe3b32ad6a4605e7a096b9b40dc09ee3c7207a5",
       "transform": {
         "positionMm": [
           0,
@@ -50,7 +48,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-20T08:45:57.594Z",
+  "updatedAt": "2026-11-07T01:12:32.750Z",
   "parameters": {
     "reference_mug": {
       "reference_mug_inner_diameter": 80,

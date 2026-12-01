@@ -1,0 +1,439 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-27T14:31:49",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "pup_control.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 106.25,
+                        "y": 94.1
+                    },
+                    "uuid": "7bd74f02-1440-4fc3-ac0c-9044b2a83a81"
+                },
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 101.244702,
+                        "y": 94.149991
+                    },
+                    "uuid": "eb483469-4a8a-4c2a-a140-f968b40dd496"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 106.25,
+                        "y": 94.1
+                    },
+                    "uuid": "7bd74f02-1440-4fc3-ac0c-9044b2a83a81"
+                },
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 102.1447,
+                        "y": 93.500005
+                    },
+                    "uuid": "ce91334e-752d-481b-9292-e63ce0c1fb32"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 106.25,
+                        "y": 94.1
+                    },
+                    "uuid": "7bd74f02-1440-4fc3-ac0c-9044b2a83a81"
+                },
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 102.1447,
+                        "y": 94.149991
+                    },
+                    "uuid": "c9a68440-e97b-4953-be3f-f55418393fa8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 106.25,
+                        "y": 94.1
+                    },
+                    "uuid": "7bd74f02-1440-4fc3-ac0c-9044b2a83a81"
+                },
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 103.844697,
+                        "y": 94.149991
+                    },
+                    "uuid": "1389117e-bb54-4d84-9371-8f8998c9c921"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 106.25,
+                        "y": 94.1
+                    },
+                    "uuid": "7bd74f02-1440-4fc3-ac0c-9044b2a83a81"
+                },
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.744695,
+                        "y": 94.149991
+                    },
+                    "uuid": "df57d061-f4cd-40de-91a9-431446d61d50"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 106.25,
+                        "y": 94.1
+                    },
+                    "uuid": "7bd74f02-1440-4fc3-ac0c-9044b2a83a81"
+                },
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.744695,
+                        "y": 94.169879
+                    },
+                    "uuid": "a92f182f-0863-4540-9b17-bcb107fe82ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 92.0
+                    },
+                    "uuid": "edfb5661-f9b5-4353-969d-8bdfc4349823"
+                },
+                {
+                    "description": "Segment of J2 on B.Silkscreen",
+                    "pos": {
+                        "x": 114.399995,
+                        "y": 92.115003
+                    },
+                    "uuid": "27cd6619-b2df-414e-8220-f8b619f20e01"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+            "items": [
+                {
+                    "description": "Footprint W_NTC_1",
+                    "pos": {
+                        "x": 90.3,
+                        "y": 94.7
+                    },
+                    "uuid": "2a2ddca0-348b-b241-3ee9-87e249475d83"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+            "items": [
+                {
+                    "description": "Footprint TP_SWCLK",
+                    "pos": {
+                        "x": 114.8,
+                        "y": 95.4
+                    },
+                    "uuid": "395f31c0-07fd-aca0-495a-8b00754896a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TPS7A0228PDBVR' does not match copy in library 'tscircuit'",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 107.5,
+                        "y": 98.45
+                    },
+                    "uuid": "4f49dd60-44ec-07bf-3a8e-321e30305c7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+            "items": [
+                {
+                    "description": "Footprint TP_AON_2V8",
+                    "pos": {
+                        "x": 111.6,
+                        "y": 95.4
+                    },
+                    "uuid": "595be74e-17ff-08ee-295d-d5726abab3d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+            "items": [
+                {
+                    "description": "Footprint TP_NRST",
+                    "pos": {
+                        "x": 116.4,
+                        "y": 95.4
+                    },
+                    "uuid": "62e6ea42-218a-0be2-1fd2-d27e612fb0de"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+            "items": [
+                {
+                    "description": "Footprint TP_GND",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 95.4
+                    },
+                    "uuid": "6fd0895e-247f-0462-4731-6dde4d1e1fe2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+            "items": [
+                {
+                    "description": "Footprint W_NTC_2",
+                    "pos": {
+                        "x": 92.5,
+                        "y": 94.7
+                    },
+                    "uuid": "7771e580-6d14-0fdf-62b6-3a3e5858649d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+            "items": [
+                {
+                    "description": "Footprint TP_SWDIO",
+                    "pos": {
+                        "x": 113.2,
+                        "y": 95.4
+                    },
+                    "uuid": "7d1c6030-4186-c170-0029-e3104132fb50"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+            "items": [
+                {
+                    "description": "Footprint W_FAN_4",
+                    "pos": {
+                        "x": 97.9,
+                        "y": 94.65
+                    },
+                    "uuid": "2119ae8a-2043-2fd6-61a0-0e365d03136a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+            "items": [
+                {
+                    "description": "Footprint W_FAN_3",
+                    "pos": {
+                        "x": 95.6,
+                        "y": 94.65
+                    },
+                    "uuid": "40ff1260-36a1-3cbf-2c43-671e21e5917d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+            "items": [
+                {
+                    "description": "Footprint W_FAN_2",
+                    "pos": {
+                        "x": 93.3,
+                        "y": 94.65
+                    },
+                    "uuid": "492c1420-5389-e9c1-5de7-bf6268459503"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'chip' does not match copy in library 'tscircuit'",
+            "items": [
+                {
+                    "description": "Footprint W_FAN_1",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 94.65
+                    },
+                    "uuid": "596d6b20-273a-4f1f-581d-f6a22889c39d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TPS7A0228PDBVR' does not match copy in library 'tscircuit'",
+            "items": [
+                {
+                    "description": "Footprint U12",
+                    "pos": {
+                        "x": 99.25,
+                        "y": 105.7
+                    },
+                    "uuid": "790f1aa0-6eb1-44ff-6453-6f5e59f599bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C11 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.097535,
+                        "y": 105.628615
+                    },
+                    "uuid": "820eff01-4185-46df-96ea-06e9bb6899ad"
+                },
+                {
+                    "description": "Segment of C28 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.00249,
+                        "y": 106.121385
+                    },
+                    "uuid": "c509b2bc-3035-4181-9362-436d6cbf8548"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C3 on F.Silkscreen",
+                    "pos": {
+                        "x": 113.878615,
+                        "y": 99.50249
+                    },
+                    "uuid": "35a6eb5b-2f1b-4a06-9981-ea3f60abe5bc"
+                },
+                {
+                    "description": "Segment of U5 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.056154,
+                        "y": 99.625822
+                    },
+                    "uuid": "e01088f4-4e6c-4c84-a132-097aa7c74ea7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

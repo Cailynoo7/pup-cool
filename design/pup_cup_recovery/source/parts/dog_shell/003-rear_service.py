@@ -25,10 +25,12 @@ fan_axial_stop_x=param('fan_axial_stop_x',6)
 fan_axial_stop_z=param('fan_axial_stop_z',-5)
 # Adjustable cavity layout; purchased component envelopes remain fixed constants.
 electronics_cavity_clearance=param('electronics_cavity_clearance',0.5)
-electronics_cavity_battery_x=param('electronics_cavity_battery_x',-5)
-electronics_cavity_battery_y=param('electronics_cavity_battery_y',16.5)
-electronics_cavity_battery_z=param('electronics_cavity_battery_z',-8)
-electronics_cavity_battery_pitch=param('electronics_cavity_battery_pitch',-5)
+# Use the restored battery's single layout authority so cavity and pack cannot drift apart.
+original_battery_layout=part('battery_pack')
+electronics_cavity_battery_x=original_battery_layout.battery_pack_center_x
+electronics_cavity_battery_y=original_battery_layout.battery_pack_center_y
+electronics_cavity_battery_z=original_battery_layout.battery_pack_center_z
+electronics_cavity_battery_pitch=original_battery_layout.battery_pack_pitch_deg
 electronics_cavity_pcb_x=param('electronics_cavity_pcb_x',2.65)
 electronics_cavity_pcb_y=param('electronics_cavity_pcb_y',18)
 electronics_cavity_pcb_z=param('electronics_cavity_pcb_z',-7.5)
@@ -70,6 +72,13 @@ service_shell=service_shell-latch_pocket
 BATTERY_T=7.8; BATTERY_W=17.0; BATTERY_L=36.0
 PCB_T=5.5; PCB_W=16.0; PCB_L=36.0
 MIN_OUTER_WALL_MM=2.0 # FDM electronics enclosure requirement.
+# Native draft STEP J2 body bounds, rigidly mapped into dog-local frame.
+# Source: pup-control-fit-2026-11-30.step, SHA ae24b275...3dff3f.
+lower_cover_j2_clearance=param('lower_cover_j2_clearance',0.3)
+J2_REVIEW_CENTER=(6.2855,21.1599996,4.4999873)
+J2_REVIEW_SIZE=(5.5010002,8.6000002,7.9)
+j2_cover_relief=Pos(*J2_REVIEW_CENTER)*rounded(*(d+2*lower_cover_j2_clearance for d in J2_REVIEW_SIZE),0.2)
+j2_outer_guard=Pos(*J2_REVIEW_CENTER)*rounded(*(d+2*(lower_cover_j2_clearance+MIN_OUTER_WALL_MM) for d in J2_REVIEW_SIZE),0.2)
 battery_void=Pos(electronics_cavity_battery_x,electronics_cavity_battery_y,electronics_cavity_battery_z)*Rot(X=electronics_cavity_battery_pitch)*rounded(BATTERY_T+2*electronics_cavity_clearance,BATTERY_W+2*electronics_cavity_clearance,BATTERY_L+2*electronics_cavity_clearance,2.0)
 pcb_void=Pos(electronics_cavity_pcb_x,electronics_cavity_pcb_y,electronics_cavity_pcb_z)*rounded(PCB_T+2*electronics_cavity_clearance,PCB_W+2*electronics_cavity_clearance,PCB_L+2*electronics_cavity_clearance,1.5)
 battery_wall_guard=Pos(electronics_cavity_battery_x,electronics_cavity_battery_y,electronics_cavity_battery_z)*Rot(X=electronics_cavity_battery_pitch)*rounded(BATTERY_T+2*electronics_cavity_clearance+2*MIN_OUTER_WALL_MM,BATTERY_W+2*electronics_cavity_clearance+2*MIN_OUTER_WALL_MM,BATTERY_L+2*electronics_cavity_clearance+2*MIN_OUTER_WALL_MM,2.0)
@@ -91,6 +100,9 @@ assert battery_outside<0.001,('battery cavity breaches exterior',battery_outside
 assert pcb_outside<0.001,('pcb cavity breaches exterior',pcb_outside)
 assert battery_guard_outside<0.001,('battery outer wall below 2mm',battery_guard_outside)
 assert pcb_guard_outside<0.001,('pcb outer wall below 2mm',pcb_guard_outside)
+j2_guard_outside=volume_of(j2_outer_guard-shell)
+assert j2_guard_outside<0.001,('J2 relief outer wall below 2mm',j2_guard_outside)
+print('J2_COVER_RELIEF','CLEARANCE',lower_cover_j2_clearance,'OUTER_WALL_GUARD',MIN_OUTER_WALL_MM,'GUARD_OUTSIDE_MM3',j2_guard_outside)
 assert cavity_overlap<0.001,('battery and pcb cavities overlap',cavity_overlap)
 assert battery_service_link>1 and pcb_service_link>1
 assert usb_cavity_link>1
@@ -116,5 +128,7 @@ assert service_shell.is_valid and len(service_shell.solids())==1
 print('REAR_COVER','OPENING',rear_cover_width+2*rear_cover_perimeter_gap,rear_cover_height+2*rear_cover_perimeter_gap,'COVER',rear_cover_width,rear_cover_height,'GAP',rear_cover_perimeter_gap,'LATCH_RATIO',rear_cover_latch_arm_length/rear_cover_latch_arm_thickness,'UNDERCUT',rear_cover_latch_undercut,'AXIAL_STOP_AREA',2*fan_axial_stop_width*fan_axial_stop_height)
 print('ELECTRONICS_CAVITY','REMOVED_MM3',round(removed_electronics_volume,2),'CLEARANCE',electronics_cavity_clearance,'BATTERY_OUTSIDE_MM3',battery_outside,'PCB_OUTSIDE_MM3',pcb_outside,'BATTERY_2MM_GUARD_OUTSIDE',battery_guard_outside,'PCB_2MM_GUARD_OUTSIDE',pcb_guard_outside,'CAVITY_OVERLAP',cavity_overlap,'BATTERY_SERVICE_LINK',battery_service_link,'PCB_SERVICE_LINK',pcb_service_link,'USB_LINK',usb_cavity_link)
 shell.wrapped=service_shell.wrapped
-publish('rear_cover',contact_mount*rear_cover,'Rear cover')
+rear_cover_product=contact_mount*rear_cover
+rear_cover_product.color=dog_finish_color
+publish('rear_cover',rear_cover_product,'Rear cover')
 publish('fan_axial_stops',contact_mount*axial_stops,'Fan axial stops')

@@ -1,0 +1,2655 @@
+{
+  "date": "2026-11-08",
+  "scope": "Fullspeed circuit and BOM redesign, not placement reroute or fabrication release",
+  "requirements_digest": "f7e57a1b8a1bf7f58d46e89f90549b69dc159fb42b0d01276ca215e14e94056e",
+  "architecture": {
+    "choice": "retain_MCU_remove_external_PWM",
+    "source": "default",
+    "reason": "Existing single-key gesture, FG watchdog, ADC battery sampling, low-power sequencing, status and fresh-button restart still need control. Removing MCU would require reimplementing those roles in external logic; no verified substitute selected or introduced.",
+    "alternatives": [
+      {
+        "choice": "dedicated_pushbutton_and_monitor_logic",
+        "selected": false,
+        "reason": "Would need separate timing/FG/ADC-or-supervisor and fault-restart implementation; not an evidenced smaller exact replacement."
+      },
+      {
+        "choice": "delete_FG_and_hardware_latch",
+        "selected": false,
+        "reason": "Changes existing stall-stop and no-auto-restart behaviour; not authorized by removing speed selection."
+      }
+    ]
+  },
+  "removed": {
+    "components": [
+      "Q1",
+      "R11",
+      "R12"
+    ],
+    "nets": [
+      "FAN_PWM",
+      "MCU_PWM",
+      "Q1_B"
+    ],
+    "MCU_unused_pin": 11,
+    "fixed_pad_retained_no_connection": "W_FAN_4",
+    "Q1_specific_ground_via_removed": "GND_RETURN_Q1_pin2"
+  },
+  "retained": {
+    "MCU": "STM32C011F4U6TR",
+    "fixed_interface_positions": 15,
+    "outline_mm": [
+      36,
+      16
+    ],
+    "finished_thickness_mm": 1.6,
+    "all_surviving_poses_unchanged": true,
+    "layer_policy": "Existing6-layer draft retained to isolate circuit changes; not validated as minimum required stackup.",
+    "other_design_source_hashes": {
+      "design/reference_mug/source/design.json": "e691ce8b513bfe45901fe35355f030343fb12ce2a8076f00864721cb2d99af53",
+      "design/reference_mug/source/parts/reference_mug/000-reference_mug.py": "c64e89a050557cf88132d0a6ff256249b2924ea805061f9e40959b7d4e0482f3",
+      "design/pup_usb/source/main.tsx": "da1fef88bc8e5d57bd8655d9c1c56c06eacd7dc7ac429c8fc9aed32f20ae8355",
+      "design/pup_usb/source/pcb.config.json": "022dea2de756cd81274e3b7f0236ed654d570bc76cd9de306557161a643b666b",
+      "design/pup_usb/source/layout.ts": "d22fa69427a7aecb3b10c65f13789c62a7e82035c00eb6bb69983ff32243fabf",
+      "design/pup_usb/source/lib/replicator-pcb.ts": "446c7d489653a9e6125a446821c4cda92ebc274c6c96a13ef1e8e8067856993c",
+      "design/pup_usb/source/lib/footprints/XiaoEsp32S3.tsx": "c113fd7db0fcc60e62238a1b13be8b708466ab02d288b250c132e6e51df22d10",
+      "design/pup_usb/source/lib/footprints/HotSwapKeySwitch.tsx": "23efcaa7d00248643dee070907b808dda1b2c6aa6d40dff7637a14c4c6fc86d2",
+      "design/pup_usb/source/lib/footprints/EspressifEsp32Modules.tsx": "253ce6bf661478f1fd5b70f467ca1104ed7790d3d3598c80782f05c40db220b6",
+      "design/pup_usb/source/lib/footprints/BuiltinCoreBoardModels.ts": "366f52407487e960027ddd6e367e98c48810620678e861797fd7f627a0a2a1c9",
+      "design/pup_usb/source/lib/footprints/DevelopmentBoards.tsx": "508dcbe3ff68c3ea9a684036e0bfe959e98d1350825b8cdc14939ddb47b1b04b",
+      "design/pup_usb/source/lib/footprints/board-models.json": "9f06ccd72c1d094c582eb21ab62d365d717436dd467ac46bf898e155ac9ec5d7",
+      "design/pup_usb/source/lib/footprints/index.ts": "cb268058ebeb06c3b6bed04654dca9c7b7f75233e89f9a7c49d4b5505addb855",
+      "design/pup_cup_cooler/source/design.json": "f5593fd6408505cf07042503005d33d9f6771d33df3552acad6521f75ddf76bc",
+      "design/pup_cup_cooler/source/parts/battery_pack/000-battery_pack.py": "af50cf8db914b2a84d9e120b8b0c87a37641e480a634c1786728ad2733aec6ef",
+      "design/pup_cup_cooler/source/parts/dog_shell/005-lower_back_service.py": "8e22ab56d7883925c59472582a0817840f17ec641d312112568832571332b2b2",
+      "design/pup_cup_cooler/source/parts/dog_shell/001-muzzle_seam_finish.py": "11fdbc86e748a04d0fa217d7fd41c00d6230867e4497577c4bdbbb702adf20b7",
+      "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py": "42143176b5ef4fb5aaa215084a8873df4e7b1685c9d0f97ec7dfba72640a200c",
+      "design/pup_cup_cooler/source/parts/dog_shell/002-outlet_duct.py": "30f4f3b4e6cd402d9e46bfaa60bc50b3d2a5a5f740f93da18429181cfb6fd137",
+      "design/pup_cup_cooler/source/parts/dog_shell/003-rear_service.py": "7ad253595dde35ff2c728d320431f038097c16b45fc087775137d6f1f9fa9844",
+      "design/pup_cup_cooler/source/parts/dog_shell/004-electronics_retention.py": "6fc2e9db962ad5b815fa0cf58142c3e3ba5fe661599ad83992a7a0438bd5ba2e",
+      "design/pup_cup_cooler/source/parts/fan_mount/000-fan_mount.py": "09da2b71635372825d38b75f2e74848f2101778b968f92db85afabe80dd58425",
+      "design/pup_cup_cooler/source/parts/imports/000-delta_blower.py": "a3dc9902bfa5e1fded557911bce52a761a1c9efac183b71beb029d37604e3524",
+      "design/pup_cup_cooler/source/parts/button_cartridge/000-button_cartridge.py": "9eff5c3d0a62de4db58137ec078a99b28e5c58e0d9281f1a56a4bbcc4b6eb9c8",
+      "design/pup_cup_cooler/source/parts/control_board_assembly/000-control_board_assembly.py": "50215eb0ff416bcf98fc4d65a973c999900a48c5315a751d3edbc480006adea5",
+      "design/pup_cup_cooler/source/assets/de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a.step": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a",
+      "design/pup_firmware/source/controller.c": "6dcd09d7492ecd0160f6e9be086b90f6e76ff42a429ba0b4b824aac4f142868f",
+      "design/pup_firmware/source/adapter.h": "c5f3ce5d0b77d81a6007de417c80e2528f8b308240cdd17da05fb05de2c7a0fe",
+      "design/pup_firmware/source/controller.h": "eaaa3c1f586c5405b83ff79dd260904cc1826df86c799803bc550924aeafd25d",
+      "design/pup_firmware/source/adapter.c": "f2ff2577a222785b66622dde539cb40f5b215c653bc0d679d3eab21ac83c7afd",
+      "design/pup_cup_recovery/source/design.json": "a196aa2a8e3ad3b2f1f7caa5bcfa2f0df8ee8e1312cb50ec6351818c62368587",
+      "design/pup_cup_recovery/source/parts/battery_pack/000-battery_pack.py": "13a9fdf91e6f4a31e55850c80ec42b7b7289088bc4448c65423f47860ef394b2",
+      "design/pup_cup_recovery/source/parts/dog_shell/005-lower_back_service.py": "1afef8e2573c84cd0e324e9c32df6810846c1ce38681fc9e267c19422f3aeb85",
+      "design/pup_cup_recovery/source/parts/dog_shell/001-muzzle_seam_finish.py": "be2a7ac4bf81344805c0b00f716cfeafbec38ac272aa7fb55cf52d9b751cbd63",
+      "design/pup_cup_recovery/source/parts/dog_shell/000-dog_shell.py": "d61a7e605f5034b088df16cd2bbbbd8fedfea436a94cc13cf09f89f5a4559ea1",
+      "design/pup_cup_recovery/source/parts/dog_shell/002-outlet_duct.py": "3462b05840aeeb90ebf1b1d8d6beae0acbfcf293f5721a7d75e55bd01a02458b",
+      "design/pup_cup_recovery/source/parts/dog_shell/003-rear_service.py": "a155a2fa9c052502a754b5c458ec2aa71411be2351d14ed468452973e8b7c1e5",
+      "design/pup_cup_recovery/source/parts/dog_shell/004-electronics_retention.py": "e5a1e77b8ec5ee7041f1fcd7cc303861da45287d47a0162913a07ac1c0e61b4a",
+      "design/pup_cup_recovery/source/parts/fan_mount/000-fan_mount.py": "719d24015701dc9deb2a35434d35f75a36d1dfed7f324e4585eddb455f6052a8",
+      "design/pup_cup_recovery/source/parts/imports/000-delta_blower.py": "1bc9de4219c752e70709dd3f3b498c8647b6cee3d69dc15668ef36c07810457d",
+      "design/pup_cup_recovery/source/parts/button_cartridge/000-button_cartridge.py": "92fa22bd4bf610cf131d56302be06dce4df1f9d1ae7346589902007a3e1424c4",
+      "design/pup_cup_recovery/source/parts/control_board_assembly/000-control_board_assembly.py": "cc0f1d0059e7069620e6066c49d4b2de31411806b57b9f79107e7017b6c19472",
+      "design/pup_cup_recovery/source/assets/de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a.step": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a",
+      "design/recovery_reference_mug/source/design.json": "276f1acddaafc63aab4a4847ba2078517f2a74811331fe9d8c8a786ed465aa3e",
+      "design/recovery_reference_mug/source/parts/reference_mug/000-reference_mug.py": "22d0e465fdb1945e7263ac4b444a148c327784756479436b0fd80634a15263ea"
+    }
+  },
+  "power_tree": [
+    "USB daughterboard RAW_VBUS→U14→USB_LIMITED→U1 charge/power path",
+    "Protected battery BAT→U1→SYS",
+    "SYS→U11 fault/current limiter→U2 boost→BOOST_OUT→fan red; fan black→GND; fan yellow→FG; blue independently insulated/disconnected",
+    "SYS→U4→AON_2V8; U8 battery sensing andU9 RUN_2V8 controlled by SENSE_EN",
+    "USB_LIMITED→U12→TEMP_2V8→U10 window/U13 startup/U15 TS network; battery-mounted NTC retained"
+  ],
+  "protection_review": [
+    {
+      "function": "USB/undervoltage/fault hardware run inhibit",
+      "implementation": "U5/U6/U16 asynchronously clearU7; no clock on fault release",
+      "decision": "retain independent path",
+      "limit": "Propagation/ramp and bench behaviour not newly verified."
+    },
+    {
+      "function": "no automatic restart",
+      "implementation": "U7 hardware state plus MCU require released then fresh long press",
+      "decision": "retain",
+      "limit": "Firmware not implemented or tested in this task."
+    },
+    {
+      "function": "charger temperature",
+      "implementation": "TH1/U10/U12/U13/U15/Q3 and TS network retained",
+      "decision": "retain charge-temperature control",
+      "limit": "Existing10–40C intent, startup transients and sensor open/short acceptance remain unverified. No new all-fault safety claim."
+    },
+    {
+      "function": "battery overcharge/overdischarge/short",
+      "implementation": "Protected pack plus U1 intended charge behaviour",
+      "decision": "retain",
+      "limit": "Pack/current/thermal evidence and prototype tests still apply."
+    },
+    {
+      "function": "boost/current and actual stop",
+      "implementation": "U11 current/fault andU2 true load disconnect, controlled by RUN_Q",
+      "decision": "retain",
+      "limit": "Output discharge delay, startup peaks, inductor/current/overvoltage risks not newly closed."
+    },
+    {
+      "function": "stall and battery software stop",
+      "implementation": "FG and ADC in retainedMCU; initial3s FG startup mask then1s loss timeout",
+      "decision": "retain with fullspeed-only behaviour",
+      "limit": "Initial mask informed by typical vendor timing only; final threshold needs test."
+    }
+  ],
+  "evidence_reused": [
+    "Delta BSB0205HP-00EFG originalPDF physicalp9,p10 visually reread this query",
+    "product/electrical-peripheral-networks.json exact pin mappings",
+    "product/ordinary-operating-evidence.json",
+    "product/electrical-protection-followup.json",
+    "product/charge-temperature-research.json",
+    "existing exact supplier datasheet/bindings; no part identity or package changed"
+  ],
+  "expected_main_component_count": 108,
+  "expected_network_count": 48,
+  "new_firmware_delivered": false,
+  "routed_check_performed": false,
+  "STEP_export_performed": false,
+  "fabrication_release_generated": false,
+  "preview_validation": {
+    "run_id": "144a4416-f3bf-42ef-9e4a-046cf767a187",
+    "profile": "preview",
+    "status": "ready",
+    "error_count": 0,
+    "warning_groups": [
+      {
+        "code": "retired_footprint_library_present",
+        "count": null,
+        "message": "source/lib/footprints/ is a copy of the built-in footprint library Makit no longer publishes or maintains. Nothing updates these files, and their geometry is not traceable to a vendor."
+      },
+      {
+        "code": "source_refdes_convention_warning",
+        "count": 9,
+        "message": "tscircuit reported 9 source_refdes_convention_warning: The \"Q\" prefix is being used with a <chip />, try using it with a <transistor /> | The \"S\" prefix is being used with a <chip />, try using it with a <switch /> or <p"
+      },
+      {
+        "code": "source_no_power_pin_defined_warning",
+        "count": 20,
+        "message": "tscircuit reported 20 source_no_power_pin_defined_warning: U1 has no pin with requires_power=true | U2 has no pin with requires_power=true | U3 has no pin with requires_power=true | U4 has no pin with requires_power=true"
+      },
+      {
+        "code": "source_no_ground_pin_defined_warning",
+        "count": 20,
+        "message": "tscircuit reported 20 source_no_ground_pin_defined_warning: U1 has no pin with requires_ground=true | U2 has no pin with requires_ground=true | U3 has no pin with requires_ground=true | U4 has no pin with requires_ground"
+      },
+      {
+        "code": "source_component_pins_underspecified_warning",
+        "count": 33,
+        "message": "tscircuit reported 33 source_component_pins_underspecified_warning: All pins on U1 are underspecified (no pinAttributes set) | All pins on U2 are underspecified (no pinAttributes set) | All pins on U3 are underspecified "
+      },
+      {
+        "code": "schematic_missing_sheet_warning",
+        "count": 1,
+        "message": "tscircuit reported 1 schematic_missing_sheet_warning: No <schematicsheet> was found. Add a <schematicsheet> to define the schematic drawing area."
+      },
+      {
+        "code": "pcb_connector_not_in_accessible_orientation_warning",
+        "count": 1,
+        "message": "tscircuit reported 1 pcb_connector_not_in_accessible_orientation_warning: J2 is inferred to face y- from its cable insertion center because no explicit footprint insertionDirection is defined, but should face y+ so the c"
+      },
+      {
+        "code": "pcb_component_missing_courtyard_warning",
+        "count": 13,
+        "message": "tscircuit reported 13 pcb_component_missing_courtyard_warning: W_USB_P has no courtyard | W_USB_G has no courtyard | W_FAN_1 has no courtyard | W_FAN_2 has no courtyard | W_FAN_3 has no courtyard | W_FAN_4 has no courtya"
+      },
+      {
+        "code": "schematic_component_styling_warning",
+        "count": 1,
+        "message": "tscircuit reported 1 schematic_component_styling_warning: R26, connected to the supply, is below R33, connected to ground. Place R26 above R33 so their shared divider tap is easy to follow. Preserve pin connections and r"
+      },
+      {
+        "code": "source_missing_manufacturer_part_number_warning",
+        "count": 33,
+        "message": "tscircuit reported 33 source_missing_manufacturer_part_number_warning: <chip#52 name=\".U1\" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mf"
+      },
+      {
+        "code": "supplier_footprint_mismatch_warning",
+        "count": 46,
+        "message": "tscircuit reported 46 supplier_footprint_mismatch_warning: <resistor#341 name=\".R8\" /> footprint \"kicad:Resistor_SMD/R_0402_1005Metric\" does not match supplier footprint jlcpcb:C25741 (copper IoU 0.7741). | <resistor#336"
+      }
+    ],
+    "meaning": "Compilation/placement preview passed. Electrical pin-direction completeness, supplier-land agreement, ERC, routed continuity and prototype behaviour are not signed off.",
+    "earlier_passed_run_id": "b0e1526f-c8e5-4c3c-9255-7030c43612b1"
+  },
+  "structural_checks": [
+    {
+      "check": "all surviving literal pin/net bindings unchanged",
+      "passed": true
+    },
+    {
+      "check": "no external PWM net remains",
+      "passed": true
+    },
+    {
+      "check": "removed refs absent from intended component data",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U1",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U2",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U3",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U4",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U12",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U5",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U6",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U7",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U8",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U9",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U10",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U11",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U13",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U14",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U15",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping U16",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping Q2",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping Q3",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R3",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R4",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R5",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R6",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R7",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R8",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R9",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R10",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R13",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R14",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R15",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R16",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R17",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R18",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R19",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R20",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R21",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R22",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R23",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R24",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R25",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R26",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R27",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R28",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R29",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R30",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R31",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R32",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R33",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R34",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R35",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R36",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R37",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R38",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R39",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R40",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R41",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R42",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping R43",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C1",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C2",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C3",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C4",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C5",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C6",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C7",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C8",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C9",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C10",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C11",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C12",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C13",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C14",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C15",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C16",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C17",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C18",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C19",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C20",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C21",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C22",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C23",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C24",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C25",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C26",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C27",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C28",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C29",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C30",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C31",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C32",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C33",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C34",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping C35",
+      "passed": true
+    },
+    {
+      "check": "intended pin mapping L1",
+      "passed": true
+    },
+    {
+      "check": "15 fixed interface poses unchanged",
+      "passed": true
+    },
+    {
+      "check": "all surviving internal poses unchanged",
+      "passed": true
+    },
+    {
+      "check": "outline byte-identical",
+      "passed": true
+    },
+    {
+      "check": "manufacturing limits and stack unchanged",
+      "passed": true
+    },
+    {
+      "check": "no new exceptions",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged fan",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal fan",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged battery",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal battery",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged control_board",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal control_board",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged usb_c_receptacle",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity usb_c_receptacle",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal usb_c_receptacle",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged user_switch",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity user_switch",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal user_switch",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged battery_connector",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity battery_connector",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal battery_connector",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged grip_pads",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal grip_pads",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged button_cap",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal button_cap",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged charger",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity charger",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal charger",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged fan_boost",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity fan_boost",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal fan_boost",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged mcu",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity mcu",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal mcu",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged logic_ldo",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity logic_ldo",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal logic_ldo",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged battery_supervisor",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity battery_supervisor",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal battery_supervisor",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged safety_and",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity safety_and",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal safety_and",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged run_latch",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity run_latch",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal run_latch",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged cc_esd",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity cc_esd",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal cc_esd",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged vbus_esd",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity vbus_esd",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal vbus_esd",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged signal_npn",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity signal_npn",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal signal_npn",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged battery_ntc",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity battery_ntc",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal battery_ntc",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged switched_logic_power",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity switched_logic_power",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal switched_logic_power",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged temperature_window",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity temperature_window",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal temperature_window",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged boost_input_limiter",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity boost_input_limiter",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal boost_input_limiter",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged r_8k87",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity r_8k87",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal r_8k87",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged r_68k1",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity r_68k1",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal r_68k1",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged r_10k",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity r_10k",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal r_10k",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged r_15k",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity r_15k",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal r_15k",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged r_5k1",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity r_5k1",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal r_5k1",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged r_100k",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity r_100k",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal r_100k",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged r_1m",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal r_1m",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged r_732k",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity r_732k",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal r_732k",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged r_56k",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity r_56k",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal r_56k",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged c_100nf",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity c_100nf",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal c_100nf",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged c_1uf",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity c_1uf",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal c_1uf",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged c_10uf",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity c_10uf",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal c_10uf",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged c_22uf",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity c_22uf",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal c_22uf",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged temperature_supervisor",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity temperature_supervisor",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal temperature_supervisor",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged usb_current_limiter",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity usb_current_limiter",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal usb_current_limiter",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged ts_switch",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity ts_switch",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal ts_switch",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged boost_inductor",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity boost_inductor",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal boost_inductor",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged r_8k66",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity r_8k66",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal r_8k66",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged r_33k",
+      "passed": true
+    },
+    {
+      "check": "BOM quantity r_33k",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal r_33k",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged usb_daughterboard",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal usb_daughterboard",
+      "passed": true
+    },
+    {
+      "check": "identity unchanged usb_internal_wire_pair",
+      "passed": true
+    },
+    {
+      "check": "BOM exact ref removal usb_internal_wire_pair",
+      "passed": true
+    },
+    {
+      "check": "BOM binding battery_supervisor",
+      "passed": true
+    },
+    {
+      "check": "BOM binding boost_inductor",
+      "passed": true
+    },
+    {
+      "check": "BOM binding boost_input_limiter",
+      "passed": true
+    },
+    {
+      "check": "BOM binding c_100nf",
+      "passed": true
+    },
+    {
+      "check": "BOM binding c_10uf",
+      "passed": true
+    },
+    {
+      "check": "BOM binding c_1uf",
+      "passed": true
+    },
+    {
+      "check": "BOM binding c_22uf",
+      "passed": true
+    },
+    {
+      "check": "BOM binding charger",
+      "passed": true
+    },
+    {
+      "check": "BOM binding fan_boost",
+      "passed": true
+    },
+    {
+      "check": "BOM binding logic_ldo",
+      "passed": true
+    },
+    {
+      "check": "BOM binding mcu",
+      "passed": true
+    },
+    {
+      "check": "BOM binding r_100k",
+      "passed": true
+    },
+    {
+      "check": "BOM binding r_10k",
+      "passed": true
+    },
+    {
+      "check": "BOM binding r_15k",
+      "passed": true
+    },
+    {
+      "check": "BOM binding r_33k",
+      "passed": true
+    },
+    {
+      "check": "BOM binding r_56k",
+      "passed": true
+    },
+    {
+      "check": "BOM binding r_5k1",
+      "passed": true
+    },
+    {
+      "check": "BOM binding r_68k1",
+      "passed": true
+    },
+    {
+      "check": "BOM binding r_732k",
+      "passed": true
+    },
+    {
+      "check": "BOM binding r_8k66",
+      "passed": true
+    },
+    {
+      "check": "BOM binding r_8k87",
+      "passed": true
+    },
+    {
+      "check": "BOM binding run_latch",
+      "passed": true
+    },
+    {
+      "check": "BOM binding safety_and",
+      "passed": true
+    },
+    {
+      "check": "BOM binding signal_npn",
+      "passed": true
+    },
+    {
+      "check": "BOM binding switched_logic_power",
+      "passed": true
+    },
+    {
+      "check": "BOM binding temperature_supervisor",
+      "passed": true
+    },
+    {
+      "check": "BOM binding temperature_window",
+      "passed": true
+    },
+    {
+      "check": "BOM binding ts_switch",
+      "passed": true
+    },
+    {
+      "check": "BOM binding usb_current_limiter",
+      "passed": true
+    },
+    {
+      "check": "BOM binding user_switch",
+      "passed": true
+    },
+    {
+      "check": "BOM binding battery_connector",
+      "passed": true
+    },
+    {
+      "check": "new quantities",
+      "passed": true
+    },
+    {
+      "check": "108 compiled physical components",
+      "passed": true
+    },
+    {
+      "check": "48 named source nets",
+      "passed": true
+    },
+    {
+      "check": "removed parts absent in compiled build",
+      "passed": true
+    },
+    {
+      "check": "U3pin11 and W_FAN4 truly unconnected",
+      "passed": true
+    },
+    {
+      "check": "fan active terminals unchanged",
+      "passed": true
+    },
+    {
+      "check": "preview current and ready",
+      "passed": true
+    },
+    {
+      "check": "all CAD and other board sources unchanged",
+      "passed": true
+    },
+    {
+      "check": "hardware permit first gate",
+      "passed": true
+    },
+    {
+      "check": "hardware fault second gate",
+      "passed": true
+    },
+    {
+      "check": "latch clock clear and noninverted Q",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 000000",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 000001",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 000010",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 000011",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 000100",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 000101",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 000110",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 000111",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 001000",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 001001",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 001010",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 001011",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 001100",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 001101",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 001110",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 001111",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 010000",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 010001",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 010010",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 010011",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 010100",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 010101",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 010110",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 010111",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 011000",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 011001",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 011010",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 011011",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 011100",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 011101",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 011110",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 011111",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 100000",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 100001",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 100010",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 100011",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 100100",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 100101",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 100110",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 100111",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 101000",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 101001",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 101010",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 101011",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 101100",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 101101",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 101110",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 101111",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 110000",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 110001",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 110010",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 110011",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 110100",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 110101",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 110110",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 110111",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 111000",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 111001",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 111010",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 111011",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 111100",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 111101",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 111110",
+      "passed": true
+    },
+    {
+      "check": "logical clear/restart case 111111",
+      "passed": true
+    }
+  ],
+  "logical_interlock_cases": [
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 0,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 0,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 0,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 0,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 0,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 0,
+      "clear_n": 1,
+      "q_after": 0,
+      "after_fault_release_without_clock": 0
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 0,
+      "new_clock": 1,
+      "clear_n": 1,
+      "q_after": 1,
+      "after_fault_release_without_clock": 1
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 0,
+      "clear_n": 1,
+      "q_after": 1,
+      "after_fault_release_without_clock": 1
+    },
+    {
+      "uv_ok": 1,
+      "usb_absent": 1,
+      "run_allow": 1,
+      "boost_fault_n": 1,
+      "q_before": 1,
+      "new_clock": 1,
+      "clear_n": 1,
+      "q_after": 1,
+      "after_fault_release_without_clock": 1
+    }
+  ],
+  "logical_check_limit": "Ideal logic under valid supply, no propagation, transient, metastability or software proof.",
+  "source_sha256": {
+    "main.tsx": "9da8738183134b602b126966ec9facd108c099ead77a919bcc2bb89a9618ce00",
+    "layout.ts": "4b3c16da580d1d1090250ca32193e0ae955722698b464c9c2f1881eb1da94673",
+    "circuit-data.json": "a2eaad5d6cecfc3d7ec20688c63f5de840704f90d0bdde111603eb3dac402ffa",
+    "pcb.config.json": "7417e113669bd1739acf92bcb20b7232078349d8f8b60e97a5b05203da1f87a5"
+  },
+  "visual_review": {
+    "images": [
+      ".work/pcb/pup_control/previews/schematic.png",
+      ".work/cache/visual-observations/pcb/86afb1bc-6ecb-4c1c-a86d-403617060d7a/top.png",
+      ".work/cache/visual-observations/pcb/1e879386-a585-4232-8baa-ae1e46fb534c/bottom.png"
+    ],
+    "finding": "Schematic separated into charger,boost,MCU,temperature,interlock,USB and external interfaces. PWM stage absent and W_FAN4 isolated. Both board faces keep prior dense physical placement; placement previews have heavy footprint-value labels and are not routed-copper observations. No populated-height or new guide fit conclusion."
+  },
+  "identity_record_normalization": {
+    "method": "Use exact runtime expected identity attestations, authoritative over a local hand calculation.",
+    "expected_receipts": [
+      {
+        "file": "product/bom.json",
+        "index": 0,
+        "expected": "6f507b10cb6fe7a7"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 1,
+        "expected": "788ca712a798a849"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 2,
+        "expected": "5f29a0ef4e6cbacf"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 3,
+        "expected": "1f04179202459214"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 4,
+        "expected": "b1ea5994de5d67c6"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 5,
+        "expected": "65f092283354a0f3"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 6,
+        "expected": "d2ae4150d0ea44ad"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 7,
+        "expected": "01f736a7b16134aa"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 8,
+        "expected": "e1924376cb7a7777"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 9,
+        "expected": "955a597f727e6ba7"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 10,
+        "expected": "c475fef690738f86"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 11,
+        "expected": "2d8f239138e5cf5f"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 12,
+        "expected": "b71dbd506b033b22"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 13,
+        "expected": "2299c4f61453967a"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 14,
+        "expected": "44e9efe41ecfe9cc"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 15,
+        "expected": "070357bd4ce79985"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 16,
+        "expected": "bdd03c9b91f06365"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 17,
+        "expected": "d6af9619cfadd7c8"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 18,
+        "expected": "ed2ed8ba8c150dd2"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 19,
+        "expected": "28cc575b4ece58dc"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 20,
+        "expected": "6c1cdf3da73a600d"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 21,
+        "expected": "f4b324dc7893e78d"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 22,
+        "expected": "163d00e8cb6c6e15"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 23,
+        "expected": "1dadba99166cc8de"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 24,
+        "expected": "cc80a1adcc9aaa15"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 25,
+        "expected": "0f88d7ab73ad4133"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 26,
+        "expected": "36171aabebddb9cb"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 27,
+        "expected": "3666297f76994e72"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 28,
+        "expected": "0dd03ff28f504f17"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 29,
+        "expected": "9190f6e75604e711"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 30,
+        "expected": "958d2c18f9287e89"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 31,
+        "expected": "2b44b112a37efd9c"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 32,
+        "expected": "dc1f15f8c48c54df"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 33,
+        "expected": "98e364e507c848ea"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 34,
+        "expected": "b11ceba616c46635"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 35,
+        "expected": "b3561a628695facf"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 36,
+        "expected": "9993f0f8b2dbc14b"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 37,
+        "expected": "b2207447d305fd96"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 38,
+        "expected": "0ec99bfc9f4a341f"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 39,
+        "expected": "055027e783c9279e"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 40,
+        "expected": "bf7c0279dcffc737"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 41,
+        "expected": "c5836175dcf0c52d"
+      },
+      {
+        "file": "product/bom.json",
+        "index": 42,
+        "expected": "f97109ad11a16cb8"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 0,
+        "expected": "e1924376cb7a7777"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 1,
+        "expected": "955a597f727e6ba7"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 2,
+        "expected": "c475fef690738f86"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 3,
+        "expected": "2d8f239138e5cf5f"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 4,
+        "expected": "b71dbd506b033b22"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 5,
+        "expected": "2299c4f61453967a"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 6,
+        "expected": "44e9efe41ecfe9cc"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 7,
+        "expected": "070357bd4ce79985"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 8,
+        "expected": "bdd03c9b91f06365"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 9,
+        "expected": "d6af9619cfadd7c8"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 10,
+        "expected": "ed2ed8ba8c150dd2"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 11,
+        "expected": "28cc575b4ece58dc"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 12,
+        "expected": "6c1cdf3da73a600d"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 13,
+        "expected": "f4b324dc7893e78d"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 14,
+        "expected": "163d00e8cb6c6e15"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 15,
+        "expected": "1dadba99166cc8de"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 16,
+        "expected": "cc80a1adcc9aaa15"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 17,
+        "expected": "0f88d7ab73ad4133"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 18,
+        "expected": "36171aabebddb9cb"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 19,
+        "expected": "3666297f76994e72"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 20,
+        "expected": "0dd03ff28f504f17"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 21,
+        "expected": "9190f6e75604e711"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 22,
+        "expected": "958d2c18f9287e89"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 23,
+        "expected": "2b44b112a37efd9c"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 24,
+        "expected": "dc1f15f8c48c54df"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 25,
+        "expected": "98e364e507c848ea"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 26,
+        "expected": "b11ceba616c46635"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 27,
+        "expected": "b3561a628695facf"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 28,
+        "expected": "9993f0f8b2dbc14b"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 29,
+        "expected": "b2207447d305fd96"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 30,
+        "expected": "0ec99bfc9f4a341f"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 31,
+        "expected": "055027e783c9279e"
+      },
+      {
+        "file": "product/component-selection.json",
+        "index": 32,
+        "expected": "bf7c0279dcffc737"
+      }
+    ],
+    "local_formula_mismatch_repaired": true,
+    "no_actual_supplier_part_changed": true,
+    "note": "Local NUL-separated hash guidance disagreed with runtime. All exact supplier fields checked unchanged and76 current expected receipts applied to BOM/selection. No component substitution."
+  },
+  "final_consistency_review": {
+    "exact_runtime_identity_receipts_match": 76,
+    "BOM_selection_and_CSV_agree": true,
+    "requirements_digest_matches": true,
+    "source_and_other_design_invariants_passed": true,
+    "compiled_components": 108,
+    "compiled_main_nets": 48,
+    "CSV_product_nets_including_CC1_CC2": 50,
+    "U3pin11_and_W_FAN4_unconnected": true,
+    "preview_ready": true,
+    "no_routed_DRC_ERC_or_performance_pass_claim": true
+  },
+  "superseded_validation_note": "Architecture and full-speed component removal remain applicable. Pin semantics, exact footprint mapping, current placement, source hashes and routing/ERC status are superseded by pin-footprint-review-2026-11-08.json."
+}

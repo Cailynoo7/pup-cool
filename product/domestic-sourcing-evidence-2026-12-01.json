@@ -1,0 +1,4766 @@
+{
+  "checked_at": "2026-12-01",
+  "scope": "Exact existing part identities; no electrical substitutions",
+  "electronics": [
+    {
+      "id": "user_switch",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C79167",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:a956efac3136a394571fd5f637b6ba779872e45405752e7d34dd76c9dbf07690",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:16:57.623Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:16:57.623Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C79167",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C79167",
+        "manufacturer": "PANASONIC(松下)",
+        "manufacturerPartNumber": "EVQP7A01P",
+        "description": "Tactile Switch SPST 2.2N 1.35mm PC Pin 3.5mm x 3.55mm Surface Mount, Right Angle",
+        "category": "轻触开关",
+        "productUrl": "https://item.szlcsc.com/80304.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20221231_PANASONIC-EVQP7A01P_C79167_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/cd320ad03a58425f96262c3c41d4790e.pdf?productCode=C79167",
+        "keySpecs": {
+          "Length": "3.5mm",
+          "Operating Force": "2.2N",
+          "Height": "1.35mm",
+          "Voltage Rating": "12V",
+          "Switching Life": "100,000 cycles",
+          "Operating Temperature": "-20°C~+70°C",
+          "Width": "3.55mm",
+          "Termination Style": "PC Pin",
+          "Actuator Style": "Rectangular Button",
+          "Mounting Type": "Surface Mount, Right Angle",
+          "Circuit": "SPST",
+          "Contact Current": "50mA"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:16:57.623Z"
+        },
+        "availability": {
+          "status": "out-of-stock"
+        },
+        "priceBreaks": [
+          {
+            "quantity": 5,
+            "unitPrice": 1.1031,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.8826,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.7881,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.6702,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2500,
+            "unitPrice": 0.4952,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.4637,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5,
+            "unitPrice": 0.1823,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.1458,
+            "currency": "USD"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.1302,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.1108,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2500,
+            "unitPrice": 0.0818,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0766,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 5,
+        "packaging": "SMD,3.6x3.5mm",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:16:57.623Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c79167/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "mcu",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C5456188",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:34669759c555b4e05bd8fb494a1524f396a441e5b13b6c127b291d80a355bdd5",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:16:55.011Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:16:55.011Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C5456188",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C5456188",
+        "manufacturer": "ST(意法半导体)",
+        "manufacturerPartNumber": "STM32C011F4U6TR",
+        "description": "2个通用同步/异步收发器(USART)、定时器、模数转换器(ADC)、通信接口(I/F)、工作电压2-3.6 V",
+        "category": "单片机(MCU/MPU/SOC)",
+        "productUrl": "https://item.szlcsc.com/6367603.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230928_STMicroelectronics-STM32C011F4U6TR_C5456188_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/6bc92ad68b4bfc45acfcd0f881fd7124.pdf?productCode=C5456188",
+        "keySpecs": {
+          "ADC (Bit)": "12bit",
+          "Number of I/O": "18",
+          "Operating Temperature": "-40°C~+85°C",
+          "Program Memory Type": "FLASH",
+          "Voltage - Supply": "2V~3.6V",
+          "Program Storage Size": "16KB",
+          "CPU Core": "ARM Cortex-M0+",
+          "Core Size": "32 Bit",
+          "CPU Maximum Speed": "48MHz",
+          "Oscillator Type": "Built-in+External"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:16:55.011Z"
+        },
+        "availability": {
+          "status": "out-of-stock"
+        },
+        "priceBreaks": [
+          {
+            "quantity": 10,
+            "unitPrice": 11.7391,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 10.5395,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 9.2297,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 8.3277,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 7.888,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 1.9497,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 1.6331,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 1.4335,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 1.2305,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 1.1396,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 1.099,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 1,
+        "packaging": "UFQFPN-20(3x3)",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:16:55.011Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c5456188/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "usb_c_receptacle",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C165948",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:0cf88685d71eb7dd36b8b0500a85c58c9ac86867df9eb163810c0064d5e34abb",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:17:23.989Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:17:23.989Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C165948",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C165948",
+        "manufacturer": "韩国韩荣",
+        "manufacturerPartNumber": "TYPE-C-31-M-12",
+        "description": "USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount",
+        "category": "USB连接器",
+        "productUrl": "https://item.szlcsc.com/177331.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20260525_Korean-Hroparts-Elec-TYPE-C-31-M-12_C165948_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/9e56b777c022540fcce7c7f67825f55e.pdf?productCode=C165948",
+        "keySpecs": {
+          "Number of Ports": "1",
+          "Number of Contacts": "16P",
+          "Connector Type": "Type-C",
+          "Voltage Rating": "20V",
+          "Operating Temperature": "-30°C~+80°C",
+          "Length": "7.35mm",
+          "Mounting Type": "Surface Mount, Right Angle",
+          "Gender": "Female"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:17:23.989Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 70934
+        },
+        "priceBreaks": [
+          {
+            "quantity": 5,
+            "unitPrice": 1.1424,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.9017,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.7842,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.6361,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.6073,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.5901,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5,
+            "unitPrice": 0.1888,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.149,
+            "currency": "USD"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.1296,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.1051,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.1004,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0975,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 5,
+        "packaging": "SMD",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:17:23.989Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c165948/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "charger",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C54313",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:b945e1868b77db17e5a5190e08a8fc944f8853b3d611d22633f10fa9ecf14253",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:17:25.907Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:17:25.907Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C54313",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C54313",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "BQ24074RGTR",
+        "description": "1.5A USB友好型锂离子电池充电器和电源路径管理IC",
+        "category": "电池管理",
+        "productUrl": "https://item.szlcsc.com/55331.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Texas-Instruments-BQ24074RGTR_C54313_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/e5a19d47a6734993951051890f7e65b7.pdf?productCode=C54313",
+        "keySpecs": {
+          "Voltage - Supply": "4.35V~10.2V",
+          "Quiescent Current": "6.5uA",
+          "Battery Temperature Detection": "Support",
+          "0V Battery Charge": "Not supported",
+          "Operating Temperature": "-40°C~+125°C",
+          "Type of Battery": "Lithium Battery",
+          "The Chip Type": "Charging IC",
+          "Number of Cells": "1",
+          "Charge Current - Max": "1.5A",
+          "Charging Saturation Voltage": "4.2V"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:17:25.907Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 538
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 13.86,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 12.08,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 10.96,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 9.82,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 8.45,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 2.2942,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 1.9995,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 1.8142,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 1.6255,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 1.3987,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 1.3623,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 1,
+        "packaging": "QFN-16-EP(3x3)",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:17:25.907Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c54313/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "battery_connector",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C295747",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:f8e0086aac7af79cef2cb398871c053c67b6be6493576f842482e3a23f46be51",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:17:28.804Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:17:28.804Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C295747",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C295747",
+        "manufacturer": "JST",
+        "manufacturerPartNumber": "S2B-PH-SM4-TB(LF)(SN)",
+        "description": "Connector Header 2 position 2mm Pitch 2A Surface Mount, Right Angle -25°C~+85°C",
+        "category": "线对板针座",
+        "productUrl": "https://item.szlcsc.com/280164.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230108_JST-S2B-PH-SM4-TB-LF-SN_C295747_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/2474e9261ed7c5f86b55d373e724589d.pdf?productCode=C295747",
+        "keySpecs": {
+          "Connector Type": "Surface Mount, Right Angle",
+          "Reference Series": "PH",
+          "Voltage Rating (Max)": "100V",
+          "Contact Material": "Copper Alloy",
+          "Number of PINs Per Row": "2",
+          "Number of Rows": "1",
+          "Pitch": "2mm",
+          "Flame Retardant Rating": "UL94V-0",
+          "Current Rating": "2A",
+          "Supplementary Features": "Auxiliary Solder Pin",
+          "Number of PINs": "2P",
+          "Contact Plating": "Tin",
+          "Operating Temperature": "-25°C~+85°C",
+          "Plastic Material": "PA",
+          "Color": "Beige",
+          "X-Length of Bottom Edge on Board (Spacing Line)": "7.9mm",
+          "Pin Structure": "1x2P"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:17:28.804Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 2010
+        },
+        "priceBreaks": [
+          {
+            "quantity": 5,
+            "unitPrice": 1.2431,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.9906,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.8674,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.7575,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.7273,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.7091,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5,
+            "unitPrice": 0.2055,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.1637,
+            "currency": "USD"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.1434,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.1252,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.1202,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.1172,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 5,
+        "packaging": "SMD,P=2mm,Surface Mount,Right Angle",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:17:28.804Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c295747/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "fan_boost",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C919459",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:8e998d68480cb221e7a47ce6e8032402b9b3bf2cc284613201072648d875ce6a",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:17:31.792Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:17:31.792Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C919459",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C919459",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "TPS61023DRLR",
+        "description": "Boost Switching Regulator IC Adjustable 2.2V~5.5V 1 Output 3A SOT-563",
+        "category": "DC-DC电源芯片",
+        "productUrl": "https://item.szlcsc.com/997354.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230130_Texas-Instruments-TPS61023DRLR_C919459_front.jpg",
+        "datasheetUrl": "https://www.ti.com.cn/cn/lit/ds/symlink/tps61023.pdf?ts=1728812468331&ref_url=https%253A%252F%252Fwww.ti.com.cn%252Fproduct%252Fcn%252FTPS61023",
+        "keySpecs": {
+          "Operating Temperature": "-40°C~+125°C@(TJ)",
+          "Frequency - Switching": "1MHz",
+          "Function": "Boost",
+          "Number of Outputs": "1",
+          "Features": "Overcurrent Protection;Light load efficient mode;Load disconnect",
+          "Output Type": "Adjustable",
+          "Topology": "Boost",
+          "Operating Voltage": "500mV~5.5V",
+          "Switch tube (built-in/external)": "Built-in",
+          "Output Voltage": "2.2V~5.5V",
+          "Output Current": "3A",
+          "Quiescent Current": "3uA"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:17:31.792Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 1419
+        },
+        "priceBreaks": [
+          {
+            "quantity": 5,
+            "unitPrice": 1.4243,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 1.1128,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.9608,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.8251,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2500,
+            "unitPrice": 0.7126,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 4000,
+            "unitPrice": 0.6902,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5,
+            "unitPrice": 0.2356,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.1841,
+            "currency": "USD"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.159,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.1365,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2500,
+            "unitPrice": 0.1179,
+            "currency": "USD"
+          },
+          {
+            "quantity": 4000,
+            "unitPrice": 0.1142,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 5,
+        "packaging": "SOT-563",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:17:31.792Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c919459/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "logic_ldo",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C5220176",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:4843a2aad305c88ece7b1fc27e9dae5cbbbf809c38dd8f8ca9606b2a39803395",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:17:34.749Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:17:34.749Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C5220176",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C5220176",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "TPS7A0228PDBVR",
+        "description": "Linear Voltage Regulator IC Positive Fixed 1 Output 200mA SOT-23-5",
+        "category": "线性稳压器(LDO)",
+        "productUrl": "https://item.szlcsc.com/5916023.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230228_Texas-Instruments-TPS7A0228PDBVR_C5220176_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/6cf66299339917aa914fb7b772607d1e.pdf?productCode=C5220176",
+        "keySpecs": {
+          "Output Voltage": "2.8V",
+          "Number of Outputs": "1",
+          "Operating Temperature": "-40°C~+125°C@(Tj)",
+          "Supply Current (Iq)": "25nA",
+          "Output Configuration": "Positive",
+          "Output Current": "200mA",
+          "Operating Voltage": "6V",
+          "Output Type": "Fixed",
+          "Features": "Enable control;Output discharge;Over Current Protection;Input under-voltage protection;Thermal shutdown"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:17:34.749Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 513
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 4.56,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 3.64,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 3.19,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 2.73,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 2.46,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.7536,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.6016,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.5272,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.4512,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.4066,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.3834,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 1,
+        "packaging": "SOT-23-5",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:17:34.749Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c5220176/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "battery_supervisor",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C485802",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:4b7a89ffee7941cb808ba7d44bf2b8f6003af174839a99dfbed507410e684a89",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:17:37.714Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:17:37.714Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C485802",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C485802",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "TPS3839G33DBZR",
+        "description": "150-nA超低功耗电源电压监控器",
+        "category": "监控和复位芯片",
+        "productUrl": "https://item.szlcsc.com/494296.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230119_Texas-Instruments-TPS3839G33DBZR_C485802_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/3321f789585078cc8dd76a2053163339.pdf?productCode=C485802",
+        "keySpecs": {
+          "output type": "Push-pull",
+          "Reset Timeout": "200ms",
+          "Operating Temperature": "-40°C~+85°C@(TA)",
+          "Reset Active Level": "Active Low",
+          "standby current": "150nA",
+          "Voltage - Supply": "900mV~6.5V",
+          "ChipType": "Voltage monitor",
+          "Threshold Voltage": "3.08V",
+          "Number of Voltages Monitored": "1"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:17:37.714Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 1024
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 3.64,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 2.92,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 2.61,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 2.22,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 2.05,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 1.95,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.6025,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.4834,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.4321,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.3675,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.3394,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.3228,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 1,
+        "packaging": "SOT-23-3",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:17:37.714Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c485802/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "safety_and",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C529281",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:829885e5387626009e8ffd0cf3ea7a8b982e65f2121883fd2ac59fcddbc071cd",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:17:40.670Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:17:40.670Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C529281",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C529281",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "SN74LVC1G11DCKR",
+        "description": "单路三输入正与门",
+        "category": "逻辑门",
+        "productUrl": "https://item.szlcsc.com/549714.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230104_Texas-Instruments-SN74LVC1G11DCKR_C529281_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/ba9fdb9ad441d2a9e9eb65c7a387b7d8.pdf?productCode=C529281",
+        "keySpecs": {
+          "Logic Family": "74LVC Series",
+          "Voltage - Supply": "1.65V~5.5V",
+          "Output Logic Level - Low": "550mV",
+          "Propagation Delay": "3.5ns@5V,50pF",
+          "Features": "Local shutdown mode;Overvoltage-tolerant input",
+          "Input Logic Level - Low": "700mV~800mV",
+          "Input Logic Level - High": "1.7V~2V",
+          "Operating Temperature": "-40°C~+125°C",
+          "Output Logic Level - High": "3.8V",
+          "Quiescent Current(Iq)": "10uA",
+          "Number of Channels": "1;3",
+          "Current - Output High(IOH)": "32mA",
+          "Current - Output Low(IOL)": "32mA"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:17:40.670Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 1896
+        },
+        "priceBreaks": [
+          {
+            "quantity": 5,
+            "unitPrice": 1.1666,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.9332,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.8165,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.7289,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.5846,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 6000,
+            "unitPrice": 0.5496,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5,
+            "unitPrice": 0.193,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.1544,
+            "currency": "USD"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.1351,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.1206,
+            "currency": "USD"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0968,
+            "currency": "USD"
+          },
+          {
+            "quantity": 6000,
+            "unitPrice": 0.091,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 5,
+        "packaging": "SC-70-6",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:17:40.670Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c529281/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "run_latch",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C840104",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:c95c4db3fecfd98df1ec8398980c5e5a5ecd6cade356d4c48924b7fc3b10daf0",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:17:43.677Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:17:43.677Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C840104",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C840104",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "SN74LVC1G74DCTR",
+        "description": "具有清零和预设功能的单路上升沿触发式D类触发器",
+        "category": "触发器",
+        "productUrl": "https://item.szlcsc.com/896080.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230222_Texas-Instruments-SN74LVC1G74DCTR_C840104_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/37ec784655aa49a2ba9e5e969cce6bc8.pdf?productCode=C840104",
+        "keySpecs": {
+          "Voltage - Supply": "1.65V~5.5V",
+          "Number of Bits per Element": "1",
+          "Output Type": "Complementary",
+          "Operating Temperature": "-40°C~+125°C",
+          "Series": "74LVC Series",
+          "Synchronous/Asynchronous": "Asynchronous",
+          "Number of Elements": "1",
+          "Current - Output High(IOH)": "32mA",
+          "Current - Output Low(IOL)": "32mA",
+          "Setup Time": "1.1ns",
+          "Quiescent Current": "10uA",
+          "Hold Time": "500ps",
+          "Propagation Delay": "6.4ns@5V,50pF",
+          "Trigger Type": "Rising Edge"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:17:43.677Z"
+        },
+        "availability": {
+          "status": "out-of-stock"
+        },
+        "priceBreaks": [
+          {
+            "quantity": 3000,
+            "unitPrice": 2.1024,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.8392,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.6717,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.5896,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.5058,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.4566,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.4319,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 1,
+        "packaging": "MSOP-8",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:17:43.677Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c840104/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "cc_esd",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C1855726",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:0c58eae1c6cc3dca1d276dc5888a7445f0185f26da067c21abcdae8357704e87",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:17:46.595Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:17:46.595Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C1855726",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C1855726",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "TPD2E2U06DCKR",
+        "description": "12.4VC Clamp 5.5A@8/20us Ipp TVS DIODE SC-70-3",
+        "category": "静电和浪涌保护(TVS/ESD)",
+        "productUrl": "https://item.szlcsc.com/1946539.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230228_Texas-Instruments-TPD2E2U06DCKR_C1855726_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/91df222c66cac1493b2ab5a5aa737745.pdf?productCode=C1855726",
+        "keySpecs": {
+          "Clamping Voltage": "12.4V",
+          "Operating Temperature": "-40°C~+125°C",
+          "Peak Pulse Current (Ipp)": "5.5A@8/20us",
+          "Peak Pulse Power Dissipation (Ppp)": "75W@8/20us",
+          "Number of Channels": "2",
+          "Voltage - Breakdown": "6.5V",
+          "type": "TVS",
+          "Reverse Leakage Current (Ir)": "10nA",
+          "Polarity": "Bidirectional",
+          "Reverse Stand-Off Voltage (Vrwm)": "5.5V"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:17:46.595Z"
+        },
+        "availability": {
+          "status": "out-of-stock"
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 0.7642,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.7507,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.7416,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.7326,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.1262,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.124,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.1225,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.121,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 1,
+        "packaging": "SC-70-3",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:17:46.595Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c1855726/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "vbus_esd",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C48260",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:e4c68e47f3969c7dff13a4591f44bd1548a5ed9e0290d77a1a1a5b29e754ac51",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:17:49.638Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:17:49.638Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C48260",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C48260",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "TPD1E10B06DPYR",
+        "description": "14VC Clamp 6A@8/20us Ipp ESD DIODE X1-SON-2(0.6x1)",
+        "category": "静电和浪涌保护(TVS/ESD)",
+        "productUrl": "https://item.szlcsc.com/49267.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Texas-Instruments-TPD1E10B06DPYR_C48260_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/338eb197fbc247888eaf2230887550ac.pdf?productCode=C48260",
+        "keySpecs": {
+          "Clamping Voltage": "14V",
+          "Operating Temperature": "-40°C~+125°C",
+          "Peak Pulse Current (Ipp)": "6A@8/20us",
+          "Peak Pulse Power Dissipation (Ppp)": "90W@8/20us",
+          "Number of Channels": "Single-channel",
+          "Voltage - Breakdown": "6V",
+          "type": "ESD",
+          "Reverse Leakage Current (Ir)": "100nA",
+          "Polarity": "Bidirectional",
+          "Reverse Stand-Off Voltage (Vrwm)": "5.5V"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:17:49.638Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 14735
+        },
+        "priceBreaks": [
+          {
+            "quantity": 20,
+            "unitPrice": 0.32,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 200,
+            "unitPrice": 0.2463,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 600,
+            "unitPrice": 0.2054,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.1808,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.1596,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 20000,
+            "unitPrice": 0.1481,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 20,
+            "unitPrice": 0.053,
+            "currency": "USD"
+          },
+          {
+            "quantity": 200,
+            "unitPrice": 0.0408,
+            "currency": "USD"
+          },
+          {
+            "quantity": 600,
+            "unitPrice": 0.034,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.03,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0265,
+            "currency": "USD"
+          },
+          {
+            "quantity": 20000,
+            "unitPrice": 0.0246,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 20,
+        "packaging": "X1-SON-2(0.6x1)",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:17:49.638Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c48260/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "signal_npn",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C20526",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:ea17d14e1de2032684d97a9f77786b42db4e58be293954b7b15450f1e7e062e0",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:17:52.654Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:17:52.654Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C20526",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C20526",
+        "manufacturer": "CJ(江苏长电/长晶)",
+        "manufacturerPartNumber": "MMBT3904(RANGE:100-300)",
+        "description": "Bipolar (BJT) Transistor NPN 40V 200mA 300MHz 200mW Surface Mount SOT-23",
+        "category": "三极管(BJT)",
+        "productUrl": "https://item.szlcsc.com/21237.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20221229_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--MMBT3904-RANGE-100-300_C20526_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/9335632bcfa83df8351353eab379720e.pdf?productCode=C20526",
+        "keySpecs": {
+          "Operating Temperature": "-55°C~+150°C",
+          "Current - Collector Cutoff": "100nA",
+          "Transition frequency(fT)": "300MHz",
+          "Collector - Emitter Voltage VCEO": "40V",
+          "Emitter-Base Voltage VEBO": "6V",
+          "DC Current Gain": "100",
+          "Current - Collector(Ic)": "200mA",
+          "Pd - Power Dissipation": "200mW",
+          "Configuration": "Standalone",
+          "Number": "1 NPN",
+          "type": "NPN",
+          "Vce Saturation(VCE(sat))": "300mV"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:17:52.654Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 67807
+        },
+        "priceBreaks": [
+          {
+            "quantity": 50,
+            "unitPrice": 0.0629,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.0482,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0417,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 6000,
+            "unitPrice": 0.0368,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 24000,
+            "unitPrice": 0.0349,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 51000,
+            "unitPrice": 0.0336,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.0104,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.008,
+            "currency": "USD"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0069,
+            "currency": "USD"
+          },
+          {
+            "quantity": 6000,
+            "unitPrice": 0.0061,
+            "currency": "USD"
+          },
+          {
+            "quantity": 24000,
+            "unitPrice": 0.0058,
+            "currency": "USD"
+          },
+          {
+            "quantity": 51000,
+            "unitPrice": 0.0056,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 50,
+        "packaging": "SOT-23",
+        "jlcSmtLibrary": "basic",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:17:52.654Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c20526/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "battery_ntc",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C141588",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:c0267d23e9338da60d63bebe23110f783ca41c6328156ffd7a34d5223a7aca02",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:17:55.716Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:17:55.716Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C141588",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C141588",
+        "manufacturer": "VISHAY(威世)",
+        "manufacturerPartNumber": "NTCLE100E3103JB0",
+        "description": "NTC Thermistor 10kΩ Through Hole,P=2.54mm",
+        "category": "NTC热敏电阻",
+        "productUrl": "https://item.szlcsc.com/152919.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20251205_VISHAY-NTCLE100E3103JB0_C141588_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/4aab30126dc34ae5bb1999ec53d8e5d8.pdf?productCode=C141588",
+        "keySpecs": {
+          "Resistance @ 25°C": "10kΩ",
+          "Width": "3mm",
+          "Pitch": "2.54mm",
+          "Operating Temperature": "-40°C~+125°C",
+          "Power(Watts)": "500mW",
+          "Diameter (φD)": "3.3mm",
+          "Thermal Time Constant": "15s",
+          "B Constant (25°C/85°C)": "3977K",
+          "B Constant Tolerance": "±0.75%"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:17:55.716Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 2965
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 3.66,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 2.91,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 2.58,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 2.18,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 1.84,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 1.73,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.6046,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.4807,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.4262,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.3601,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.304,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.2858,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 1,
+        "packaging": "Through Hole,P=2.54mm",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:17:55.716Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c141588/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "switched_logic_power",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C2149796",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:f067485bc8bdb1e122a275843dcab6fcb0c46945187fa5f19253043c375f95fd",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:17:58.717Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:17:58.717Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C2149796",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C2149796",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "TPS22919DCKR",
+        "description": "Load Switch 1 Channel 1.5A SC-70-6",
+        "category": "功率电子开关",
+        "productUrl": "https://item.szlcsc.com/2241843.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230228_Texas-Instruments-TPS22919DCKR_C2149796_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/6ef5003a3482aec89dac72e633744dd5.pdf?productCode=C2149796",
+        "keySpecs": {
+          "Operating Temperature": "-40°C~+125°C",
+          "Features": "Overcurrent Protection;Short-Circuit Protection;Over temperature protection;Soft-start;Output discharge function",
+          "number of channels": "1",
+          "Control Input Logic": "Active High",
+          "Maximum Continuous Current": "1.5A",
+          "Operating Voltage": "1.6V~5.5V",
+          "RDS(on)": "89mΩ",
+          "Type": "Load Switch"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:17:58.717Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 10290
+        },
+        "priceBreaks": [
+          {
+            "quantity": 5,
+            "unitPrice": 0.7747,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.6124,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.5312,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.4548,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.4061,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 6000,
+            "unitPrice": 0.3818,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5,
+            "unitPrice": 0.1282,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.1014,
+            "currency": "USD"
+          },
+          {
+            "quantity": 150,
+            "unitPrice": 0.0879,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.0753,
+            "currency": "USD"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0672,
+            "currency": "USD"
+          },
+          {
+            "quantity": 6000,
+            "unitPrice": 0.0632,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 5,
+        "packaging": "SC-70-6",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:17:58.717Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c2149796/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "temperature_window",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C2760466",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:b3dd84c7c0a95ec3bb3ecba05b79d928de2668469aea00cdf5e2941cd24d6048",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:01.592Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:01.592Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C2760466",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C2760466",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "TLV7042DGKR",
+        "description": "小尺寸、毫微功耗、低电压比较器",
+        "category": "比较器",
+        "productUrl": "https://item.szlcsc.com/2881340.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230228_Texas-Instruments-TLV7042DGKR_C2760466_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/fd7b92be3fa88cc991f575a7824e1dfb.pdf?productCode=C2760466",
+        "keySpecs": {
+          "Number of Channels": "2",
+          "Input Offset Current(Ios)": "1pA",
+          "Operating Temperature": "-40°C~+125°C",
+          "Ib - Input Bias Current": "2pA",
+          "Output Type": "Open-drain",
+          "Propagation Delay(tpd)": "3us",
+          "Common Mode Rejection Ratio(CMRR)": "73dB",
+          "Input Hysteresis Voltage (Vhys)": "10mV",
+          "Quiescent Current(Iq)": "315nA",
+          "Vos - Input Offset Voltage": "100uV",
+          "Maximum Power Supply Range (Vdd-Vss)": "7V",
+          "Rail to Rail": "Rail-to-rail input",
+          "Single Supply": "1.6V~6.5V",
+          "Response Time (tr)": "4.5ns"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:01.592Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 392
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 10.88,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 9.3,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 8.31,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 7.29,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 1.7976,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 1.5366,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 1.373,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 1.2045,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 1.1285,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 1.0955,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 1,
+        "packaging": "VSSOP-8",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:01.592Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c2760466/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "boost_input_limiter",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C111738",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:55c597d67f76a0b5e02fd6b943ff2a8b378977f9929a9948063da3d933e2e921",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:04.598Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:04.598Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C111738",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C111738",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "TPS2553DBVR-1",
+        "description": "精密可调、带电流限制的电源分配开关",
+        "category": "功率电子开关",
+        "productUrl": "https://item.szlcsc.com/112967.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230102_Texas-Instruments-TPS2553DBVR-1_C111738_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/c71eaa8a39a94f4da077670bdba3b9c0.pdf?productCode=C111738",
+        "keySpecs": {
+          "Operating Temperature": "-40°C~+150°C",
+          "Features": "Overcurrent Protection;Short-Circuit Protection;Over temperature protection;Overvoltage Protection;Under-voltage lockout;Reverse current blocking;Soft-start;Integrated charge pump;Latch protection;Reverse voltage protection",
+          "number of channels": "1",
+          "Control Input Logic": "Active High",
+          "Maximum Continuous Current": "1.5A",
+          "RDS(on)": "85mΩ",
+          "Operating Voltage": "2.5V~6.5V",
+          "Type": "High Side Switch"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:04.598Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 5484
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 2.52,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 2.02,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 1.8,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 1.53,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 1.4,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 1.13,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.4154,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.333,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.2967,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.2522,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.2308,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.1863,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 1,
+        "packaging": "SOT-23-6",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:04.598Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c111738/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "r_8k87",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C137675",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:e3852106bd5036b27a0d0b595f1c8ad48b7a6d9810ce722dc239a4527e1b38c1",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:07.528Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:07.528Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C137675",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C137675",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPartNumber": "RC0603FR-078K87L",
+        "description": "厚膜电阻 8.87kΩ ±1% 100mW",
+        "category": "贴片电阻",
+        "productUrl": "https://item.szlcsc.com/148991.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20250904_YAGEO-RC0603FR-078K87L_C137675_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C137675",
+        "keySpecs": {
+          "Power(Watts)": "100mW",
+          "Resistance": "8.87kΩ",
+          "Voltage Rating": "75V",
+          "Type": "Thick Film Resistor",
+          "Temperature Coefficient": "±100ppm/°C",
+          "Tolerance": "±1%",
+          "Operating Temperature": "-55°C~+155°C"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:07.528Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 844
+        },
+        "priceBreaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0174,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0133,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0111,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0099,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0086,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0029,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0022,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0019,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0017,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0015,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 100,
+        "packaging": "0603",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:07.528Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c137675/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "r_68k1",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C185315",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:7c59f72b92931ce0eac3d38366b80db8498f7ad033cdc93b3df5c5d12c701148",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:10.502Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:10.502Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C185315",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C185315",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPartNumber": "RC0603FR-0768K1L",
+        "description": "厚膜电阻 68.1kΩ ±1% 100mW",
+        "category": "贴片电阻",
+        "productUrl": "https://item.szlcsc.com/196720.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20250809_YAGEO-RC0603FR-0768K1L_C185315_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C185315",
+        "keySpecs": {
+          "Power(Watts)": "100mW",
+          "Resistance": "68.1kΩ",
+          "Voltage Rating": "75V",
+          "Type": "Thick Film Resistor",
+          "Temperature Coefficient": "±100ppm/°C",
+          "Tolerance": "±1%",
+          "Operating Temperature": "-55°C~+155°C"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:10.502Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 368
+        },
+        "priceBreaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0113,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0089,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0077,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0071,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0019,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0015,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0013,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0012,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0011,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 100,
+        "packaging": "0603",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:10.502Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c185315/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "r_10k",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C25744",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:154ebe8601dc1bc38daade3921e50cc0ac9e7ac59bac65648d7a16eecbaf285f",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:13.767Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:13.767Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C25744",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C25744",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerPartNumber": "0402WGF1002TCE",
+        "description": "10kΩ ±1% 62.5mW 0402 Thick Film Resistor",
+        "category": "贴片电阻",
+        "productUrl": "https://item.szlcsc.com/26487.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20221229_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744",
+        "keySpecs": {
+          "Resistance": "10kΩ",
+          "Power(Watts)": "62.5mW",
+          "Voltage Rating": "50V",
+          "Type": "Thick Film Resistor",
+          "Temperature Coefficient": "±100ppm/°C",
+          "Tolerance": "±1%",
+          "Operating Temperature": "-55°C~+155°C"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:13.767Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 57672
+        },
+        "priceBreaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0055,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.004,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0033,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0029,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0026,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.001,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0007,
+            "currency": "USD"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0006,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0005,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 100,
+        "packaging": "0402",
+        "jlcSmtLibrary": "basic",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:13.767Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c25744/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "r_15k",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C114661",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:f5b82e937e6fc6f62d0ac919a610a2bb46c7c21439a1586ebab12dbb4e936049",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:16.658Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:16.658Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C114661",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C114661",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPartNumber": "RC0603FR-0715KL",
+        "description": "厚膜电阻 15kΩ ±1% 100mW",
+        "category": "贴片电阻",
+        "productUrl": "https://item.szlcsc.com/115905.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20250828_YAGEO-RC0603FR-0715KL_C114661_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C114661",
+        "keySpecs": {
+          "Resistance": "15kΩ",
+          "Power(Watts)": "100mW",
+          "Voltage Rating": "75V",
+          "Type": "Thick Film Resistor",
+          "Temperature Coefficient": "±100ppm/°C",
+          "Tolerance": "±1%",
+          "Operating Temperature": "-55°C~+155°C"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:16.658Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 3010
+        },
+        "priceBreaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0136,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0107,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0091,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0083,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0073,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0023,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0018,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0016,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0014,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0013,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 100,
+        "packaging": "0603",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:16.658Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c114661/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "r_5k1",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C23186",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:515d63e140ff7e3cceb03569450357b850d5cab16dbeb0518d88a3f7fa0cd7de",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:19.635Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:19.635Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C23186",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C23186",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerPartNumber": "0603WAF5101T5E",
+        "description": "5.1kΩ ±1% 100mW 0603 Thick Film Resistor",
+        "category": "贴片电阻",
+        "productUrl": "https://item.szlcsc.com/23913.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20221229_UNI-ROYAL-Uniroyal-Elec-0603WAF5101T5E_C23186_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23186",
+        "keySpecs": {
+          "Power(Watts)": "100mW",
+          "Resistance": "5.1kΩ",
+          "Voltage Rating": "75V",
+          "Type": "Thick Film Resistor",
+          "Temperature Coefficient": "±100ppm/°C",
+          "Tolerance": "±1%",
+          "Operating Temperature": "-55°C~+155°C"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:19.635Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 112622
+        },
+        "priceBreaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0088,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0065,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0053,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0045,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0039,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0015,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0011,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0009,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0008,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0007,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 100,
+        "packaging": "0603",
+        "jlcSmtLibrary": "basic",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:19.635Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c23186/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "r_100k",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C25741",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:47cc99ed5af3c1fed1835d10c4e17c10834a8b18a94a67b47c3a68af10073a59",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:22.588Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:22.588Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C25741",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C25741",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerPartNumber": "0402WGF1003TCE",
+        "description": "100kΩ ±1% 62.5mW 0402 Thick Film Resistor",
+        "category": "贴片电阻",
+        "productUrl": "https://item.szlcsc.com/26484.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20221229_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741",
+        "keySpecs": {
+          "Resistance": "100kΩ",
+          "Power(Watts)": "62.5mW",
+          "Voltage Rating": "50V",
+          "Type": "Thick Film Resistor",
+          "Temperature Coefficient": "±100ppm/°C",
+          "Tolerance": "±1%",
+          "Operating Temperature": "-55°C~+155°C"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:22.588Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 19644
+        },
+        "priceBreaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0077,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0059,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.005,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0045,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.004,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0013,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.001,
+            "currency": "USD"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0009,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0008,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0007,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 100,
+        "packaging": "0402",
+        "jlcSmtLibrary": "basic",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:22.588Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c25741/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "r_732k",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C246003",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:1e073bda2312b6dcdce00d59cc01442a349551a6e1875badeca1148860ccc60a",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:25.971Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:25.971Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C246003",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C246003",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPartNumber": "RC0603FR-07732KL",
+        "description": "厚膜电阻 732kΩ ±1% 100mW",
+        "category": "贴片电阻",
+        "productUrl": "https://item.szlcsc.com/243504.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20251016_YAGEO-RC0603FR-07732KL_C246003_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C246003",
+        "keySpecs": {
+          "Power(Watts)": "100mW",
+          "Resistance": "732kΩ",
+          "Voltage Rating": "75V",
+          "Type": "Thick Film Resistor",
+          "Temperature Coefficient": "±100ppm/°C",
+          "Tolerance": "±1%",
+          "Operating Temperature": "-55°C~+155°C"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:25.971Z"
+        },
+        "availability": {
+          "status": "out-of-stock"
+        },
+        "priceBreaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0296,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0261,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0242,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0231,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.022,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0049,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0043,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.004,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0038,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0037,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 100,
+        "packaging": "0603",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:25.971Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c246003/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "r_56k",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C23206",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:60e24d9784bc233557b1a62b9ed56608ba9b7ac4562ee59ea530fa6addc87a1c",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:28.965Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:28.965Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C23206",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C23206",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerPartNumber": "0603WAF5602T5E",
+        "description": "56kΩ ±1% 100mW 0603 Thick Film Resistor",
+        "category": "贴片电阻",
+        "productUrl": "https://item.szlcsc.com/23933.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20250807_UNI-ROYAL-0603WAF5602T5E_C23206_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23206",
+        "keySpecs": {
+          "Power(Watts)": "100mW",
+          "Resistance": "56kΩ",
+          "Voltage Rating": "75V",
+          "Type": "Thick Film Resistor",
+          "Temperature Coefficient": "±100ppm/°C",
+          "Tolerance": "±1%",
+          "Operating Temperature": "-55°C~+155°C"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:28.965Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 1624
+        },
+        "priceBreaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0093,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0072,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0061,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0048,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0041,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0016,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0012,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0011,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0008,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0007,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 100,
+        "packaging": "0603",
+        "jlcSmtLibrary": "basic",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:28.965Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c23206/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "c_100nf",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C1525",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:20d6f94c1e795b68d9bd5ea1f9f9b55fc5c49cbc0d875225751bb771dec6b8ff",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:31.909Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:31.909Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C1525",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C1525",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerPartNumber": "CL05B104KO5NNNC",
+        "description": "100nF ±10% 16V Ceramic Capacitor X7R 0402",
+        "category": "贴片电容(MLCC)",
+        "productUrl": "https://item.szlcsc.com/1877.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20221227_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1525",
+        "keySpecs": {
+          "Capacitance": "100nF",
+          "Temperature Coefficient": "X7R",
+          "Tolerance": "±10%",
+          "Voltage Rating": "16V"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:31.909Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 118404
+        },
+        "priceBreaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0125,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0095,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.008,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0072,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0065,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0021,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0016,
+            "currency": "USD"
+          },
+          {
+            "quantity": 3000,
+            "unitPrice": 0.0014,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0012,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0011,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 100,
+        "packaging": "0402",
+        "jlcSmtLibrary": "basic",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:31.909Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c1525/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "c_1uf",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C15849",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:be8b8dce511c84bd26ff7670d861f1462db6da88fc4c3326b3695b81f0cf1b55",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:35.062Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:35.062Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C15849",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C15849",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerPartNumber": "CL10A105KB8NNNC",
+        "description": "1uF ±10% 50V Ceramic Capacitor X5R 0603",
+        "category": "贴片电容(MLCC)",
+        "productUrl": "https://item.szlcsc.com/16531.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20190222_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C15849",
+        "keySpecs": {
+          "Capacitance": "1uF",
+          "Temperature Coefficient": "X5R",
+          "Tolerance": "±10%",
+          "Voltage Rating": "50V"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:35.062Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 49273
+        },
+        "priceBreaks": [
+          {
+            "quantity": 50,
+            "unitPrice": 0.0827,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.0645,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1500,
+            "unitPrice": 0.0564,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 4000,
+            "unitPrice": 0.0503,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 24000,
+            "unitPrice": 0.0479,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 48000,
+            "unitPrice": 0.0462,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50,
+            "unitPrice": 0.0137,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.0107,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1500,
+            "unitPrice": 0.0094,
+            "currency": "USD"
+          },
+          {
+            "quantity": 4000,
+            "unitPrice": 0.0084,
+            "currency": "USD"
+          },
+          {
+            "quantity": 24000,
+            "unitPrice": 0.008,
+            "currency": "USD"
+          },
+          {
+            "quantity": 48000,
+            "unitPrice": 0.0077,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 50,
+        "packaging": "0603",
+        "jlcSmtLibrary": "basic",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:35.062Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c15849/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "c_10uf",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C15850",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:9f7a4120ba990307137eb216958651b46a756625de3be8360628325fc3e3d9f4",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:38.004Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:38.004Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C15850",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C15850",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerPartNumber": "CL21A106KAYNNNE",
+        "description": "10uF ±10% 25V Ceramic Capacitor X5R 0805",
+        "category": "贴片电容(MLCC)",
+        "productUrl": "https://item.szlcsc.com/16532.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20180914_Samsung-Electro-Mechanics-CL21A106KAYNNNE_C15850_front_10.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C15850",
+        "keySpecs": {
+          "Capacitance": "10uF",
+          "Temperature Coefficient": "X5R",
+          "Tolerance": "±10%",
+          "Voltage Rating": "25V"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:38.004Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 90051
+        },
+        "priceBreaks": [
+          {
+            "quantity": 20,
+            "unitPrice": 0.1842,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 200,
+            "unitPrice": 0.1373,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 600,
+            "unitPrice": 0.1165,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.1009,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0946,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 20000,
+            "unitPrice": 0.0905,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 20,
+            "unitPrice": 0.0306,
+            "currency": "USD"
+          },
+          {
+            "quantity": 200,
+            "unitPrice": 0.0228,
+            "currency": "USD"
+          },
+          {
+            "quantity": 600,
+            "unitPrice": 0.0193,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.0168,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0157,
+            "currency": "USD"
+          },
+          {
+            "quantity": 20000,
+            "unitPrice": 0.015,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 20,
+        "packaging": "0805",
+        "jlcSmtLibrary": "basic",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:38.004Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c15850/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "c_22uf",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C45783",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:b52c2b4fc7392c025bdc158dac39b5b2160e15091f347a479e2925bd97f07be5",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:40.987Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:40.987Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C45783",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C45783",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerPartNumber": "CL21A226MAQNNNE",
+        "description": "22uF ±20% 25V Ceramic Capacitor X5R 0805",
+        "category": "贴片电容(MLCC)",
+        "productUrl": "https://item.szlcsc.com/46786.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C45783",
+        "keySpecs": {
+          "Capacitance": "22uF",
+          "Temperature Coefficient": "X5R",
+          "Tolerance": "±20%",
+          "Voltage Rating": "25V"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:40.987Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 102
+        },
+        "priceBreaks": [
+          {
+            "quantity": 20,
+            "unitPrice": 0.543,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 200,
+            "unitPrice": 0.4335,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 600,
+            "unitPrice": 0.3772,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.3309,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.3147,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 20000,
+            "unitPrice": 0.3037,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 20,
+            "unitPrice": 0.0899,
+            "currency": "USD"
+          },
+          {
+            "quantity": 200,
+            "unitPrice": 0.0718,
+            "currency": "USD"
+          },
+          {
+            "quantity": 600,
+            "unitPrice": 0.0625,
+            "currency": "USD"
+          },
+          {
+            "quantity": 2000,
+            "unitPrice": 0.0548,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0521,
+            "currency": "USD"
+          },
+          {
+            "quantity": 20000,
+            "unitPrice": 0.0503,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 20,
+        "packaging": "0805",
+        "jlcSmtLibrary": "basic",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:40.987Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c45783/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "temperature_supervisor",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C702201",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:2f7b6557a3aeffc5a1c8c44f1fdfa26a64830d09a147b8355d5f8025253ec0e5",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:43.949Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:43.949Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C702201",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C702201",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "TPS3839G25DBZR",
+        "description": "150-nA超低功耗电源电压监控器",
+        "category": "监控和复位芯片",
+        "productUrl": "https://item.szlcsc.com/737277.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20241218_Texas-Instruments-TPS3839G25DBZR_C702201_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/ddd74c3b3317f6c1076a8ff6e2d862d6.pdf?productCode=C702201",
+        "keySpecs": {
+          "output type": "Push-pull",
+          "Reset Timeout": "200ms",
+          "Operating Temperature": "-40°C~+85°C",
+          "Reset Active Level": "Active Low",
+          "standby current": "150nA",
+          "Voltage - Supply": "900mV~6.5V",
+          "ChipType": "Voltage monitor",
+          "Threshold Voltage": "2.325V",
+          "Number of Voltages Monitored": "1"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:43.949Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 848
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 3,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 2.43,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 2.15,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 1.9,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 1.83,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.4957,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.4016,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.3553,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.314,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.3024,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.2942,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 1,
+        "packaging": "SOT-23-3",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:43.949Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c702201/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "usb_current_limiter",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C3230039",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:727a15b85203f71ea6355b65012668baba99790aa74c05ada6dc34885641da6a",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:46.868Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:46.868Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C3230039",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C3230039",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "TPS22950YBHR",
+        "description": "Load Switch 1 Channel 2.7A DSBGA-6(0.7x1.1)",
+        "category": "功率电子开关",
+        "productUrl": "https://item.szlcsc.com/3793059.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230319_Texas-Instruments-TPS22950YBHR_C3230039_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/eb871c8af28c95869f3839e6a7db8572.pdf?productCode=C3230039",
+        "keySpecs": {
+          "Operating Temperature": "-40°C~+125°C",
+          "Features": "Overcurrent Protection;Short-Circuit Protection;Over temperature protection;Reverse current blocking;Output discharge function;Soft-start;Latch protection",
+          "number of channels": "1",
+          "Maximum Continuous Current": "2.7A",
+          "Control Input Logic": "Active High",
+          "RDS(on)": "34mΩ",
+          "Operating Voltage": "1.8V~5.5V",
+          "Type": "Load Switch"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:46.868Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 2312
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 5.13,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 4.21,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 3.75,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 3.29,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 3.02,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 2.88,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.8455,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.6939,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.6181,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.5423,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.4978,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.4747,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 1,
+        "packaging": "DSBGA-6(0.7x1.1)",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:46.868Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c3230039/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "ts_switch",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C2866750",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:320317c302983a7ebbf721af2237feb30529823ae39296ec3d0af573b95a2e15",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:50.290Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:50.290Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C2866750",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C2866750",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerPartNumber": "TMUX1511PWR",
+        "description": "4 Circuit IC SWITCH SPST 4.5Ω TSSOP-14",
+        "category": "模拟开关/多路复用器",
+        "productUrl": "https://item.szlcsc.com/3071427.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230125_Texas-Instruments-TMUX1511PWR_C2866750_front.jpg",
+        "datasheetUrl": "https://www.ti.com/cn/lit/ds/symlink/tmux1511.pdf",
+        "keySpecs": {
+          "Features": "Bidirectional analog channel;Power-off isolation;Fail-safe disconnect",
+          "Turn-on time": "60us",
+          "Turn-off time": "4us",
+          "Voltage - Supply": "1.5V~5.5V",
+          "Number of Channels": "4",
+          "Ron": "4.5Ω",
+          "Switch Circuit": "1:1",
+          "Operating Temperature": "-40°C~+125°C",
+          "Con": "3.3pF",
+          "Bandwidth": "3GHz"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:50.290Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 25205
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 3.23,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 2.82,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 2.52,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 2.28,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 2.2,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 2.15,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 0.5347,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 0.4668,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 0.4172,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.3774,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 0.3642,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.3559,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 1,
+        "packaging": "TSSOP-14",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:50.290Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c2866750/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "boost_inductor",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C5441341",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:e459e741964f4cb4cffad99aa9864987e1890c157e96fc720cf7c57bb3edc6ba",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:53.252Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:53.252Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C5441341",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C5441341",
+        "manufacturer": "Coilcraft(线艺)",
+        "manufacturerPartNumber": "XEL4030-102MEC",
+        "description": "1uH ±20% 9A",
+        "category": "功率电感",
+        "productUrl": "https://item.szlcsc.com/6327762.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20231220_Coilcraft-XEL4030-102MEC_C5441341_front.jpg",
+        "datasheetUrl": "https://www.coilcraft.com/getmedia/8245f050-f190-4295-8c41-7c03d662ee3d/xel4030.pdf",
+        "keySpecs": {
+          "Current Rating": "10.7A",
+          "Inductance": "1uH",
+          "Tolerance": "±20%",
+          "DC Resistance(DCR)": "8.89mΩ",
+          "Current - Saturation(Isat)": "9A",
+          "Application Grade": "Automotive Grade"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:53.252Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 2180
+        },
+        "priceBreaks": [
+          {
+            "quantity": 1,
+            "unitPrice": 17.77,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 15.72,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 14.44,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 13.13,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 12.54,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 12.28,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1,
+            "unitPrice": 2.9356,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10,
+            "unitPrice": 2.597,
+            "currency": "USD"
+          },
+          {
+            "quantity": 30,
+            "unitPrice": 2.3855,
+            "currency": "USD"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 2.1691,
+            "currency": "USD"
+          },
+          {
+            "quantity": 500,
+            "unitPrice": 2.0716,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 2.0287,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 1,
+        "packaging": "SMD,4x4mm",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:53.252Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c5441341/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "r_8k66",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C141682",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:602fc06ad3da0a45ee959019d9cbd39ba771df83914d0292fc7af0d6f5371c92",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:56.181Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:56.181Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C141682",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C141682",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPartNumber": "RC0603FR-078K66L",
+        "description": "厚膜电阻 8.66kΩ ±1% 100mW",
+        "category": "贴片电阻",
+        "productUrl": "https://item.szlcsc.com/153013.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20251009_YAGEO-RC0603FR-078K66L_C141682_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C141682",
+        "keySpecs": {
+          "Power(Watts)": "100mW",
+          "Resistance": "8.66kΩ",
+          "Voltage Rating": "75V",
+          "Type": "Thick Film Resistor",
+          "Temperature Coefficient": "±100ppm/°C",
+          "Tolerance": "±1%",
+          "Operating Temperature": "-55°C~+155°C"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:56.181Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 101
+        },
+        "priceBreaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0127,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0097,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0081,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0073,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0022,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0017,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0014,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0013,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0011,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 100,
+        "packaging": "0603",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:56.181Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c141682/part.json",
+      "exact_match_count": 1
+    },
+    {
+      "id": "r_33k",
+      "ok": true,
+      "status": "exact_match",
+      "part_number": "C126359",
+      "supplier_search": {
+        "provider": {
+          "configured": true,
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api"
+        },
+        "cache": {
+          "cacheKey": "lcsc:19f1ebf28cea1fa0db32ebc0fd62bab5a943b82b62c8ac9c5e64c8d30dc6b943",
+          "freshness": "miss",
+          "ttlMs": 600000,
+          "servedAt": "2026-12-01T07:18:59.167Z"
+        },
+        "warnings": [],
+        "sources": [
+          {
+            "id": "lcsc:catalog",
+            "providerId": "lcsc",
+            "providerName": "LCSC catalog",
+            "mode": "api",
+            "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+            "sourceUrl": "https://www.lcsc.com/",
+            "observedAt": "2026-12-01T07:18:59.167Z"
+          }
+        ]
+      },
+      "matched_candidate": {
+        "id": "lcsc:C126359",
+        "supplierName": "LCSC",
+        "supplierPartNumber": "C126359",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerPartNumber": "RC0603FR-0733KL",
+        "description": "厚膜电阻 33kΩ ±1% 100mW",
+        "category": "贴片电阻",
+        "productUrl": "https://item.szlcsc.com/137639.html",
+        "imageUrl": "https://assets.lcsc.com/images/lcsc/900x900/20230102_YAGEO-RC0603FR-0733KL_C126359_front.jpg",
+        "datasheetUrl": "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C126359",
+        "keySpecs": {
+          "Power(Watts)": "100mW",
+          "Resistance": "33kΩ",
+          "Voltage Rating": "75V",
+          "Type": "Thick Film Resistor",
+          "Temperature Coefficient": "±100ppm/°C",
+          "Tolerance": "±1%",
+          "Operating Temperature": "-55°C~+155°C"
+        },
+        "source": {
+          "id": "lcsc:catalog",
+          "providerId": "lcsc",
+          "providerName": "LCSC catalog",
+          "mode": "api",
+          "sourceName": "LCSC catalog (EasyEDA part search and LCSC product detail)",
+          "sourceUrl": "https://www.lcsc.com/",
+          "observedAt": "2026-12-01T07:18:59.167Z"
+        },
+        "availability": {
+          "status": "in-stock",
+          "quantityAvailable": 13072
+        },
+        "priceBreaks": [
+          {
+            "quantity": 100,
+            "unitPrice": 0.0161,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0124,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0104,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0095,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0084,
+            "currency": "CNY"
+          },
+          {
+            "quantity": 100,
+            "unitPrice": 0.0027,
+            "currency": "USD"
+          },
+          {
+            "quantity": 1000,
+            "unitPrice": 0.0021,
+            "currency": "USD"
+          },
+          {
+            "quantity": 5000,
+            "unitPrice": 0.0018,
+            "currency": "USD"
+          },
+          {
+            "quantity": 10000,
+            "unitPrice": 0.0016,
+            "currency": "USD"
+          },
+          {
+            "quantity": 50000,
+            "unitPrice": 0.0014,
+            "currency": "USD"
+          }
+        ],
+        "minimumOrderQuantity": 100,
+        "packaging": "0603",
+        "jlcSmtLibrary": "extended",
+        "isAlternate": false,
+        "confidence": 1,
+        "observedAt": "2026-12-01T07:18:59.167Z"
+      },
+      "datasheet": {
+        "status": "skipped",
+        "reason": "download_datasheet_false"
+      },
+      "part_record": "references/suppliers/c126359/part.json",
+      "exact_match_count": 1
+    }
+  ],
+  "battery_search": {
+    "exact": "LIPO 801735",
+    "exact_match": false,
+    "compatible_protected_7_8x17x36mm_match": false,
+    "note": "Function search returned cylindrical batteries; rejected as incompatible. No external battery candidate substituted."
+  }
+}

@@ -1,0 +1,138 @@
+[
+  {
+    "type": "pcb_silkscreen_path",
+    "pcb_silkscreen_path_id": "pcb_silkscreen_path_343",
+    "pcb_component_id": "pcb_component_93",
+    "layer": "top",
+    "route": [
+      {
+        "x": 3.845007199999941,
+        "y": 5.750009799999975
+      },
+      {
+        "x": 2.145010599999978,
+        "y": 5.750009799999975
+      }
+    ],
+    "stroke_width": 0.151999696,
+    "subcircuit_id": "subcircuit_source_group_0"
+  },
+  {
+    "type": "pcb_silkscreen_path",
+    "pcb_silkscreen_path_id": "pcb_silkscreen_path_344",
+    "pcb_component_id": "pcb_component_93",
+    "layer": "top",
+    "route": [
+      {
+        "x": 1.206992165068829,
+        "y": 2.777388066798294
+      },
+      {
+        "x": 1.206992165068829,
+        "y": 2.757525266798239
+      },
+      {
+        "x": 4.6919737650687985,
+        "y": 2.757525266798239
+      }
+    ],
+    "stroke_width": 0.151999696,
+    "subcircuit_id": "subcircuit_source_group_0"
+  },
+  {
+    "type": "pcb_silkscreen_path",
+    "pcb_silkscreen_path_id": "pcb_silkscreen_path_345",
+    "pcb_component_id": "pcb_component_93",
+    "layer": "top",
+    "route": [
+      {
+        "x": 2.0450123999999503,
+        "y": 4.319862800000055
+      },
+      {
+        "x": 2.0450123999999503,
+        "y": 4.2801371999999445
+      }
+    ],
+    "stroke_width": 0.151999696,
+    "subcircuit_id": "subcircuit_source_group_0"
+  },
+  {
+    "type": "pcb_silkscreen_path",
+    "pcb_silkscreen_path_id": "pcb_silkscreen_path_346",
+    "pcb_component_id": "pcb_component_93",
+    "layer": "top",
+    "route": [
+      {
+        "x": 4.744694919775775,
+        "y": 5.830121118009111
+      },
+      {
+        "x": 4.744694919775775,
+        "y": 5.850009318008966
+      },
+      {
+        "x": 3.8446967197757473,
+        "y": 5.850009318008966
+      },
+      {
+        "x": 3.8446967197757473,
+        "y": 6.4999953180089785
+      },
+      {
+        "x": 2.1447001197757842,
+        "y": 6.4999953180089785
+      },
+      {
+        "x": 2.1447001197757842,
+        "y": 5.850009318008966
+      },
+      {
+        "x": 1.2447019197757572,
+        "y": 5.850009318008966
+      },
+      {
+        "x": 1.2447019197757572,
+        "y": 5.830121118009111
+      }
+    ],
+    "stroke_width": 0.151999696,
+    "subcircuit_id": "subcircuit_source_group_0"
+  },
+  {
+    "type": "pcb_silkscreen_path",
+    "pcb_silkscreen_path_id": "pcb_silkscreen_path_347",
+    "pcb_component_id": "pcb_component_93",
+    "layer": "top",
+    "route": [
+      {
+        "x": 3.9450053999999684,
+        "y": 4.2801371999999445
+      },
+      {
+        "x": 3.9450053999999684,
+        "y": 4.319862800000055
+      }
+    ],
+    "stroke_width": 0.151999696,
+    "subcircuit_id": "subcircuit_source_group_0"
+  },
+  {
+    "type": "pcb_silkscreen_path",
+    "pcb_silkscreen_path_id": "pcb_silkscreen_path_348",
+    "pcb_component_id": "pcb_component_93",
+    "layer": "top",
+    "route": [
+      {
+        "x": 4.82213353740426,
+        "y": 2.7863661662198154
+      },
+      {
+        "x": 4.82213353740426,
+        "y": 2.8062289662198707
+      }
+    ],
+    "stroke_width": 0.151999696,
+    "subcircuit_id": "subcircuit_source_group_0"
+  }
+]

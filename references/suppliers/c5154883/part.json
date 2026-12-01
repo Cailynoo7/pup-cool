@@ -1,0 +1,33 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:38:18.028Z",
+  "lcsc_code": "C5154883",
+  "manufacturer": "FLYOUNG(远阳)",
+  "manufacturer_part_number": "FLY.702030.500",
+  "description": "FLYOUNG(远阳) 聚合物锂电池 3.7V 350mAh 1个",
+  "category": "聚合物锂电池",
+  "package": "-",
+  "jlcpcb_part_class": "extended",
+  "parameters": {},
+  "lcsc_stock": 49,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 9.67,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 9.07,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 7.21,
+      "currency": "CNY"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/5783000.html",
+  "datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20220914/E0D89C01AC148C84650C1B83287E5AB7.pdf",
+  "datasheet_file": "references/suppliers/c5154883/c5154883-datasheet.pdf"
+}

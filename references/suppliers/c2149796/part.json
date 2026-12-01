@@ -1,0 +1,87 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:17:58.717Z",
+  "lcsc_code": "C2149796",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS22919DCKR",
+  "description": "Load Switch 1 Channel 1.5A SC-70-6",
+  "category": "功率电子开关",
+  "package": "SC-70-6",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+125°C",
+    "Features": "Overcurrent Protection;Short-Circuit Protection;Over temperature protection;Soft-start;Output discharge function",
+    "number of channels": "1",
+    "Control Input Logic": "Active High",
+    "Maximum Continuous Current": "1.5A",
+    "Operating Voltage": "1.6V~5.5V",
+    "RDS(on)": "89mΩ",
+    "Type": "Load Switch"
+  },
+  "lcsc_stock": 10290,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.7747,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.6124,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.5312,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.4548,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.4061,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.3818,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1282,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1014,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0879,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0753,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0672,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0632,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/2241843.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6ef5003a3482aec89dac72e633744dd5.pdf?productCode=C2149796",
+  "datasheet_file": null
+}

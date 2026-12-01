@@ -1,0 +1,1 @@
+publish("pcb_fullspeed_draft_review", asset("design/pup_cup_recovery/source/assets/ae24b2750160af94b20f981a1ce52baeacdfa583df5732f76c4a0349af3dff3f.step"), "全速单档主板：装配草稿，非正式发布")

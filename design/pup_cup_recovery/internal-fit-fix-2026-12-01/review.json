@@ -1,0 +1,118 @@
+{
+  "kind": "local_internal_CAD_fit_repair_against_draft_PCB_not_manufacturing_release",
+  "date": "2026-12-01",
+  "baseline_revision": "3ac102e877ad693b7208029ec02f3da2fac87ec2629d64ff0e99d695381f5f8b",
+  "final_revision": "78d7d2501012cbd9178a8dbefb33bc83b6654e35a7f299a86d8c2077eeca3ffc",
+  "changes": {
+    "cover_blind_J2_relief_design_clearance_mm": 0.3,
+    "battery_center_dog_local_mm": [
+      -5.5,
+      16.5,
+      -8.3
+    ],
+    "battery_shift_dog_local_mm": [
+      -0.5,
+      0,
+      -0.3
+    ],
+    "battery_pitch_deg": -5,
+    "battery_max_envelope_mm": [
+      7.8,
+      17,
+      36
+    ],
+    "cavity_and_guides_follow_battery": true
+  },
+  "rejected_trials": [
+    {
+      "shift_x_mm": -0.6,
+      "guard_outside_mm3": 0.0987151821204608
+    },
+    {
+      "shift_x_mm": -0.5,
+      "guard_outside_mm3": 0.029577159976620186
+    }
+  ],
+  "final_wall_guards": {
+    "minimum_outer_wall_mm": 2.0,
+    "battery_guard_outside_mm3": 2.0320580201337183e-06,
+    "connector_guard_outside_mm3": 0,
+    "accepted_numeric_residual_limit_mm3": 0.001,
+    "method": "Expanded cavity/relief guards must be contained in the original outer solid; original outer-form cell unchanged. Does not certify real printed wall thickness."
+  },
+  "static_clearances_mm": {
+    "PCB_to_lower_cover": 0.2322,
+    "PCB_to_battery": 0.2549,
+    "battery_to_shell": 0.3,
+    "battery_to_cover": 0.5,
+    "PCB_to_shell": 0.2,
+    "PCB_to_button_guide": 0.075,
+    "PCB_to_back_button": 0.15,
+    "PCB_rails": [
+      0.15,
+      0.15,
+      0.24,
+      0.24
+    ],
+    "PCB_shelves": [
+      0.2,
+      0.2
+    ],
+    "PCB_frontstops": [
+      0.6,
+      0.6
+    ]
+  },
+  "rail_dimensions_mm": {
+    "PCB_slot": 1.9,
+    "PCB_stock_nominal": 1.6,
+    "PCB_wall": 1.2,
+    "battery_guide_wall": 1.2
+  },
+  "static_check": {
+    "physical_objects_checked": 10,
+    "pairs": 45,
+    "interferences": 0,
+    "undetermined": 0,
+    "excluded_historical_duplicate_references": [
+      "control_board",
+      "tactile_switch_body",
+      "tactile_switch_actuator"
+    ],
+    "duplicate_reference_intersections_remain_in_raw_build_report": true
+  },
+  "paths": {
+    "mesh_tolerance_mm": 0.02,
+    "step_mm": 0.5,
+    "PCB_extraction_mm": 24,
+    "battery_extraction_mm": 32,
+    "PCB_and_battery_no_contact_or_overlap": true,
+    "cover_engaged_rigid_extraction_mm": 32,
+    "cover_engaged_rigid_extraction": "overlap with fixed shell; not accepted. Latch release and actual flexible/tilted removal not simulated. Do not claim a fully verified lid removal sequence."
+  },
+  "preservation": {
+    "preexisting_files_checked": 864,
+    "preexisting_files_changed": [
+      "design/pup_cup_recovery/README.md",
+      "design/pup_cup_recovery/source/design.json",
+      "design/pup_cup_recovery/source/parts/dog_shell/005-lower_back_service.py",
+      "design/pup_cup_recovery/source/parts/dog_shell/003-rear_service.py"
+    ],
+    "all_other_existing_files_unchanged": true,
+    "PCB_native_sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+    "draft_STEP_sha256": "ae24b2750160af94b20f981a1ce52baeacdfa583df5732f76c4a0349af3dff3f",
+    "outer_form_source_unchanged": true,
+    "board_position_outline_ports_copper_firmware_unchanged": true
+  },
+  "limits": [
+    "Draft PCB model, not a formal PCB Release",
+    "13 bare interface/test lands and external wires/plugs have no bodies",
+    "True USB daughterboard and cable strain relief not validated",
+    "0.075mm button-guide static margin remains to be qualified",
+    "No real printer tolerance, battery swelling, actuation-force or latch-cycle test",
+    "Full latch-release extraction not verified"
+  ],
+  "formal_manufacturing_release": false,
+  "new_STEP_export": false,
+  "Git_commit": false
+}

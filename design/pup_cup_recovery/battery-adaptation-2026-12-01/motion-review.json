@@ -1,0 +1,484 @@
+{
+  "schema_version": 1,
+  "design_id": "pup_cup_recovery",
+  "revision": "39a28d7aeb01cf7e4029bc8c653a9a3b766da318af87b2dfac556ed3ea6956cd",
+  "date": "2026-12-01",
+  "status": "mechanical_candidate_passed_sampled_geometry_not_formal_manufacturing",
+  "validation_execution": "Full common-revision motion/static check plus focused retest of only the final loop placement; all other shapes, poses and paths unchanged. Final PCB-only path extended from total Y32 to Y40 and checked separately at same revision; still-wired TH1 was already axially separated at Y32.",
+  "revision_parameters": {
+    "blend_top": 19,
+    "wire_wall": 1.999999648809497
+  },
+  "precision": {
+    "mesh_mm": 0.02,
+    "translation_step_mm": 0.25,
+    "vertex_weld_mm": 0.00001
+  },
+  "release_samples": [
+    [
+      0,
+      0
+    ],
+    [
+      0.05,
+      0
+    ],
+    [
+      0.1,
+      0
+    ],
+    [
+      0.15,
+      0
+    ],
+    [
+      0.2,
+      0
+    ],
+    [
+      0.25,
+      0
+    ],
+    [
+      0.3,
+      0
+    ],
+    [
+      0.35,
+      0
+    ],
+    [
+      0.4,
+      0
+    ],
+    [
+      0.45,
+      0
+    ],
+    [
+      0.5,
+      0
+    ]
+  ],
+  "cover_path_maxima": {
+    "rigid_shell": [
+      0,
+      0
+    ],
+    "rear_cover": [
+      0,
+      0
+    ],
+    "fan_axial_stops": [
+      0,
+      0
+    ],
+    "delta_blower": [
+      0,
+      0
+    ],
+    "pcb_fullspeed_draft_review": [
+      0,
+      0
+    ],
+    "fan_carrier": [
+      0,
+      0
+    ],
+    "fan_isolators": [
+      0,
+      0
+    ],
+    "battery_pack": [
+      0,
+      0
+    ],
+    "usb_c_receptacle": [
+      0,
+      0
+    ],
+    "PH_housing_envelope": [
+      0,
+      0
+    ],
+    "TH1_body": [
+      0,
+      0
+    ],
+    "TH1_lead_insulation_envelope": [
+      0,
+      0
+    ],
+    "TH1_splice_envelopes": [
+      0,
+      0
+    ],
+    "battery_splices": [
+      0,
+      0
+    ],
+    "NTC_4wire_corridor": [
+      0,
+      0
+    ],
+    "BAT_2wire_corridor": [
+      0,
+      0
+    ],
+    "lead_loop_stow_envelope": [
+      0,
+      0
+    ]
+  },
+  "arm_return_after_7mm": 0,
+  "locked_pull_samples": [
+    [
+      0.25,
+      0
+    ],
+    [
+      0.35,
+      0.0014999871254296072
+    ],
+    [
+      0.5,
+      0.023999931335514674
+    ],
+    [
+      1,
+      0.1979998340605813
+    ]
+  ],
+  "PH_withdraw_maxima": {
+    "rigid_shell": 0,
+    "rear_cover": 0,
+    "fan_axial_stops": 0,
+    "delta_blower": 0,
+    "fan_carrier": 0,
+    "fan_isolators": 0,
+    "battery_pack": 0,
+    "usb_c_receptacle": 0,
+    "PCB_except_J2": 0
+  },
+  "PH_park_maxima": {
+    "rigid_shell": 0,
+    "rear_cover": 0,
+    "fan_axial_stops": 0,
+    "delta_blower": 0,
+    "pcb_fullspeed_draft_review": 0,
+    "fan_carrier": 0,
+    "fan_isolators": 0,
+    "battery_pack": 0,
+    "usb_c_receptacle": 0
+  },
+  "battery_bundle_exit_maxima": {
+    "rigid_shell": 0,
+    "rear_cover": 0,
+    "fan_axial_stops": 0,
+    "delta_blower": 0,
+    "pcb_fullspeed_draft_review": 0,
+    "fan_carrier": 0,
+    "fan_isolators": 0,
+    "usb_c_receptacle": 0,
+    "parked_TH1": 0,
+    "parked_TH1_leads": 0,
+    "parked_TH1_splices": 0,
+    "NTC_corridor": 0
+  },
+  "PCB_TH1_exit_maxima": {
+    "rigid_shell": 0,
+    "rear_cover": 0,
+    "fan_axial_stops": 0,
+    "delta_blower": 0,
+    "fan_carrier": 0,
+    "fan_isolators": 0,
+    "usb_c_receptacle": 0
+  },
+  "tail_missing_mm3": 0,
+  "exposed_tail_covered_by_expansion_mm3": 0,
+  "wire_route_lengths_mm": {
+    "NTC": 19.37414465385797,
+    "BAT": 38.33646890872256
+  },
+  "inventory": {
+    "rigid_shell": {
+      "solids": 1,
+      "size_mm": [
+        56.87315479092325,
+        74.67203872398467,
+        92.48017944653176
+      ],
+      "volume_mm3": 66802.12275632794
+    },
+    "rear_cover": {
+      "solids": 1,
+      "size_mm": [
+        29.000000200000006,
+        29.04027480815139,
+        31.451986071451387
+      ],
+      "volume_mm3": 7247.366581022653
+    },
+    "lower_back_cover": {
+      "solids": 1,
+      "size_mm": [
+        33.25000020000001,
+        41.016471001639864,
+        50.72643776246342
+      ],
+      "volume_mm3": 11627.839618672057
+    },
+    "fan_carrier": {
+      "solids": 1,
+      "size_mm": [
+        15.800000000000004,
+        8.40719386132547,
+        22.05346021006179
+      ],
+      "volume_mm3": 270.1999999999998
+    },
+    "fan_isolators": {
+      "solids": 1,
+      "size_mm": [
+        14.500000000000002,
+        7.626486784078944,
+        20.58614853665243
+      ],
+      "volume_mm3": 182.7661704754002
+    },
+    "fan_axial_stops": {
+      "solids": 2,
+      "size_mm": [
+        15.5,
+        4.842933897404782,
+        4.542544386583543
+      ],
+      "volume_mm3": 121.80000000000004
+    },
+    "back_button": {
+      "solids": 1,
+      "size_mm": [
+        7.999999999999998,
+        10.62808610253358,
+        8.914248879380711
+      ],
+      "volume_mm3": 141.23146224934666
+    },
+    "button_guide": {
+      "solids": 1,
+      "size_mm": [
+        11.399999999999999,
+        9.575892413500753,
+        11.418267428390088
+      ],
+      "volume_mm3": 232.89035940389755
+    },
+    "button_retainer": {
+      "solids": 1,
+      "size_mm": [
+        5.25,
+        2.824844867358845,
+        4.45299022935407
+      ],
+      "volume_mm3": 12.589999999999971
+    }
+  },
+  "reference_cup_shared_mm3": {
+    "rigid_shell": 0.00001840035415943126,
+    "rear_cover": 0,
+    "fan_axial_stops": 0,
+    "delta_blower": 0,
+    "pcb_fullspeed_draft_review": 0,
+    "fan_carrier": 0,
+    "fan_isolators": 0,
+    "battery_pack": 0,
+    "usb_c_receptacle": 0,
+    "back_button": 0,
+    "button_guide": 0,
+    "button_retainer": 0,
+    "lower_back_cover": 0
+  },
+  "probe_static_shared_mm3": {
+    "PH_housing_envelope": {},
+    "TH1_body": {},
+    "TH1_lead_insulation_envelope": {},
+    "TH1_splice_envelopes": {},
+    "battery_splices": {},
+    "NTC_4wire_corridor": {},
+    "BAT_2wire_corridor": {},
+    "lead_loop_stow_envelope": {}
+  },
+  "final_loop_targeted_retest": {
+    "static_shared_mm3": {
+      "rigid_shell": 0,
+      "rear_cover": 0,
+      "fan_axial_stops": 0,
+      "delta_blower": 0,
+      "pcb_fullspeed_draft_review": 0,
+      "fan_carrier": 0,
+      "fan_isolators": 0,
+      "battery_pack": 0,
+      "usb_c_receptacle": 0,
+      "lower_back_cover": 0,
+      "back_button": 0,
+      "button_guide": 0,
+      "button_retainer": 0
+    },
+    "cover_path_shared_max_mm3": 0,
+    "battery_exit_shared_max_mm3": {
+      "rigid_shell": 0,
+      "rear_cover": 0,
+      "fan_axial_stops": 0,
+      "delta_blower": 0,
+      "pcb_fullspeed_draft_review": 0,
+      "fan_carrier": 0,
+      "fan_isolators": 0,
+      "usb_c_receptacle": 0
+    },
+    "path_length_mm": 9.42477796076938,
+    "radius_mm": 3,
+    "tube_radius_mm": 0.9,
+    "center_y_mm": 35,
+    "center_z_mm": 6.19
+  },
+  "superseded_loop_screen": {
+    "loop_center_y_mm": 35.5,
+    "cover_shared_mm3": 0.02188236029160806,
+    "disposition": "not_accepted; loop moved 0.5mm forward and only affected static/cover/battery tests rerun"
+  },
+  "limits": [
+    "0.02mm mesh / 0.25mm translation sampling, not continuous exact sweep or FEA",
+    "PH/TH1 drawing-based envelopes; forces, elasticity, polarity, crimp and thermal coupling need sample",
+    "Cup contact residual 0.0000184mm3 is within mesh approximation, not exact zero",
+    "USB daughterboard/wiring not completely modeled; PCB draft assembly, not manufacturing release",
+    "0.075mm retained button-guide margin needs actual fit",
+    "Battery startup, undervoltage transients, ADC error, closed-case temperature not measured"
+  ],
+  "unchanged": {
+    "tail_missing_mm3": 0,
+    "exposed_tail_hidden_mm3": 0,
+    "native_pcb_sha256": "ca16fecf22b8add5ae8c9ee2402be3995f66b66091b2efbd768f5a845fcaba17",
+    "imported_draft_step_sha256": "ae24b2750160af94b20f981a1ce52baeacdfa583df5732f76c4a0349af3dff3f",
+    "PCB_source_and_firmware_and_manufacturing_files": "unchanged from turn-start hash snapshot",
+    "STEP_exported": false
+  },
+  "PCB_complete_exit": {
+    "steps_dog_local_mm": [
+      [
+        0,
+        14,
+        0
+      ],
+      [
+        6.5,
+        0,
+        0
+      ],
+      [
+        0,
+        26,
+        0
+      ]
+    ],
+    "total_positive_y_mm": 40,
+    "path_result": {
+      "moving": [
+        "pcb_fullspeed_draft_review"
+      ],
+      "path_length_mm": 46.5,
+      "first_contact": null,
+      "first_overlap": null,
+      "objects": [
+        {
+          "object_id": "rigid_shell",
+          "min_clearance_mm": 0.15,
+          "min_clearance_at": {
+            "step": 1,
+            "fraction": 0.9107,
+            "travel_mm": 12.75,
+            "offset_mm": [
+              0,
+              11.323,
+              5.86
+            ]
+          }
+        },
+        {
+          "object_id": "usb_c_receptacle",
+          "min_clearance_mm": 1.55,
+          "min_clearance_at": {
+            "step": 1,
+            "fraction": 0.6429,
+            "travel_mm": 9,
+            "offset_mm": [
+              0,
+              7.993,
+              4.137
+            ]
+          }
+        },
+        {
+          "object_id": "rear_cover",
+          "min_clearance_mm": 3,
+          "min_clearance_at": {
+            "step": 2,
+            "fraction": 0.5385,
+            "travel_mm": 17.5,
+            "offset_mm": [
+              3.5,
+              12.433,
+              6.435
+            ]
+          }
+        },
+        {
+          "object_id": "delta_blower",
+          "min_clearance_mm": 8.631,
+          "min_clearance_at": {
+            "step": 1,
+            "fraction": 0.1429,
+            "travel_mm": 2,
+            "offset_mm": [
+              0,
+              1.776,
+              0.919
+            ]
+          }
+        },
+        {
+          "object_id": "fan_axial_stops",
+          "min_clearance_mm": 9.4086,
+          "min_clearance_at": {
+            "step": 1,
+            "fraction": 0.5714,
+            "travel_mm": 8,
+            "offset_mm": [
+              0,
+              7.105,
+              3.677
+            ]
+          }
+        }
+      ],
+      "objects_never_within": {
+        "mm": 10,
+        "count": 2
+      },
+      "precision": {
+        "method": "triangle meshes (Manifold)",
+        "mesh_tolerance_mm": 0.02,
+        "note": "Flat faces are exact; curved faces are within 0.02 mm of the true surface, so a distance up to 0.02 mm counts as contact. Depth is sampled at about 0.2 mm spacing.",
+        "step_mm": 0.25,
+        "poses": 187,
+        "contact_located_within_mm": 0.001,
+        "sampling": "No point of the moving objects travels more than 0.25 mm between two poses. A contact shorter than that along the path can fall between poses, and a smallest clearance is within that much of the smallest over the poses. Inside a run of overlapping poses one pose in up to 6 is measured and the run counts as overlapping throughout; the swept overlap is the union of up to 32 of the overlapping poses, spread evenly along them."
+      },
+      "query_ms": 3519
+    },
+    "final_pcb_min_y_mm": 49.999999999999716,
+    "fixed_objects_max_y_mm": 45.10334131054736,
+    "full_separation_lower_bound_mm": 4.896658689452356,
+    "TH1_group_min_y_at_prior_32mm_end": 56.808933824351215,
+    "qualification": "Prior combined PCB+TH1 test covers through Y32. Final extra Y8 for PCB verified with domain path. TH1 group was already entirely beyond all fixed objects at Y32."
+  }
+}

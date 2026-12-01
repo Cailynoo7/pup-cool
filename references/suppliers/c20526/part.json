@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:17:52.654Z",
+  "lcsc_code": "C20526",
+  "manufacturer": "CJ(江苏长电/长晶)",
+  "manufacturer_part_number": "MMBT3904(RANGE:100-300)",
+  "description": "Bipolar (BJT) Transistor NPN 40V 200mA 300MHz 200mW Surface Mount SOT-23",
+  "category": "三极管(BJT)",
+  "package": "SOT-23",
+  "jlcpcb_part_class": "basic",
+  "parameters": {
+    "Operating Temperature": "-55°C~+150°C",
+    "Current - Collector Cutoff": "100nA",
+    "Transition frequency(fT)": "300MHz",
+    "Collector - Emitter Voltage VCEO": "40V",
+    "Emitter-Base Voltage VEBO": "6V",
+    "DC Current Gain": "100",
+    "Current - Collector(Ic)": "200mA",
+    "Pd - Power Dissipation": "200mW",
+    "Configuration": "Standalone",
+    "Number": "1 NPN",
+    "type": "NPN",
+    "Vce Saturation(VCE(sat))": "300mV"
+  },
+  "lcsc_stock": 67807,
+  "price_breaks": [
+    {
+      "quantity": 50,
+      "unitPrice": 0.0629,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0482,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0417,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0368,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 24000,
+      "unitPrice": 0.0349,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 51000,
+      "unitPrice": 0.0336,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0104,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.008,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0069,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0061,
+      "currency": "USD"
+    },
+    {
+      "quantity": 24000,
+      "unitPrice": 0.0058,
+      "currency": "USD"
+    },
+    {
+      "quantity": 51000,
+      "unitPrice": 0.0056,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/21237.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/9335632bcfa83df8351353eab379720e.pdf?productCode=C20526",
+  "datasheet_file": null
+}

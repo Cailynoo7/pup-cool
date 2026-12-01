@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-27",
+  "case_count": 20,
+  "not_run": 19,
+  "blocked_instrumentation": 1,
+  "actual_flash_or_measurements_performed": false,
+  "firmware_build": {
+    "target": "STM32C011F4U6",
+    "flash_bytes": 5692,
+    "flash_limit": 16384,
+    "static_ram_bytes": 208,
+    "ram_limit": 6144,
+    "stack_reserved_min": 1024,
+    "initial_sp": "0x20001800",
+    "reset_vector": "0x80014a5",
+    "undefined_link_symbols": 0,
+    "compiler": "arm-none-eabi-gcc (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+    "outputs": {
+      "pup-fullspeed.elf": "8142a4f4920faa249404965d8910bff10f198582e82f47fcadc7b0aeb65514bf",
+      "pup-fullspeed.bin": "15642a486bd437eb7ce2757813192eb6c4197157c34b32cbd8ac991468b2bc00",
+      "pup-fullspeed.hex": "cbb13052b0aef5b4e3b41f877f0277daf55315940b4b87b9dae927fcc238ab17"
+    },
+    "hardware_tested": false,
+    "shutdown_enabled": true
+  },
+  "outputs_sha256": {
+    "bench-acceptance-2026-11-27.md": "defcab995138c7bbf29edf06821ab96b3488eb444b48106f12b8e2916d62a232",
+    "bench-acceptance-2026-11-27.json": "efc46b09c00d0abe447b50fa9b83c2f80fdf66770b840be87389e967546232a0",
+    "bench-results-2026-11-27.csv": "5ae6ee4696b7010c1add76c3ee832ba764c7b800101fda60062e69cfaa01740f"
+  }
+}

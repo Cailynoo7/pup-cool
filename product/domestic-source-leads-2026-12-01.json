@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "id": "mcu",
+      "mpn": "STM32C011F4U6TR",
+      "channel": "深圳市达森电子",
+      "status": "seller_page_reports_stock",
+      "reported_stock": 9906,
+      "minimum_order_quantity": 10,
+      "unit_price_cny_at_10": 10.9399,
+      "dispatch_claim": "48小时，深圳或香港仓库",
+      "url": "https://www.dasenic.cn/product/stmicroelectronics-stm32c011f4u6tr-8102181",
+      "evidence_type": "direct_read_200",
+      "note": "同一MPN，未替换C5456188主料绑定；渠道溯源/下单可交货未确认，不写成立创现货或已采购。"
+    },
+    {
+      "id": "run_latch",
+      "mpn": "SN74LVC1G74DCTR",
+      "channel": "贸泽中国",
+      "status": "china_catalog_stock_unconfirmed",
+      "supplier_part_number": "595-SN74LVC1G74DCTR",
+      "url": "https://www.mouser.cn/zh/ProductDetail/Texas-Instruments/SN74LVC1G74DCTR?qs=DS7Z8uEdLNwRYlUtd5z9Zw%3D%3D",
+      "evidence_type": "direct_read_200",
+      "note": "中国站型号/料号核对一致，直读无实时库存。全球/其他地区搜索快照相互矛盾，不采纳为中国可立即发货证据。"
+    },
+    {
+      "id": "cc_esd",
+      "mpn": "TPD2E2U06DCKR",
+      "channel": "贸泽中国",
+      "status": "china_search_snapshot_stock_unconfirmed",
+      "supplier_part_number": "595-TPD2E2U06DCKR",
+      "url": "https://www.mouser.cn/zh/ProductDetail/Texas-Instruments/TPD2E2U06DCKR?qs=xZ%2FP%252Ba9zWqa9UMTS1HgCWA%3D%3D",
+      "search_snapshot_stock": 3216,
+      "evidence_type": "supplier_search_snippet_direct_fetch_timeout",
+      "note": "只作为同型号中国进口渠道线索；不是中国境内库存，也不是实时确认。不能换为带-TP后缀的其他厂家近似料。"
+    },
+    {
+      "id": "user_switch",
+      "mpn": "EVQP7A01P",
+      "channel": "ICGOO",
+      "status": "inquiry_required",
+      "url": "https://www.icgoo.net/product/EVQ-P7A01P.html",
+      "evidence_type": "supplier_search_snippet",
+      "note": "页面列同物料的带连字符写法及EVQP7A01P别名，数量/价格隐藏，未确认现货。"
+    },
+    {
+      "id": "r_732k",
+      "mpn": "RC0603FR-07732KL",
+      "channel": "Arrow中文",
+      "status": "catalog_only_stock_unconfirmed",
+      "url": "https://www.arrow.com/zh/products/rc0603fr-07732kl/yageo.html",
+      "evidence_type": "supplier_search_snippet",
+      "note": "同型号目录可查，但没有已核实中国可交货库存。保留C246003，未换阻值或封装。"
+    }
+  ],
+  "rejected_links": [
+    {
+      "requested": "EVQP7A01P",
+      "url": "https://www.rsonline.cn/web/p/tactile-switches/1651037",
+      "actual_part": "TE Connectivity FSMRACD",
+      "reason": "搜索摘要串号；直读与目标型号不符，不能作为采购链接。"
+    },
+    {
+      "requested": "TPD2E2U06DCKR",
+      "actual_part": "TECH PUBLIC TPD2E2U06DCKR-TP C5350871",
+      "reason": "不同制造商/后缀，不能因网页有货而直接代替TI原料。"
+    }
+  ],
+  "battery": {
+    "domestic_stock_confirmed": false,
+    "original_identity_preserved": true,
+    "user_delegation": {
+      "value": "本轮用户要求恢复原电池版本，取消扩容候选",
+      "source": "user"
+    },
+    "replacement_review": "product/battery-domestic-adaptation-review-2026-12-01.json",
+    "candidate_stock_confirmed": false,
+    "preferred_candidate": null,
+    "candidate_stock": 19,
+    "candidate_unit_price_cny": 9.67,
+    "fit_qualified": false,
+    "candidate_status": "C5154897_withdrawn_by_user",
+    "current_original_pack": "Adafruit3898 / PKCELL801735 protected 400mAh",
+    "official_stock_review": "product/original-battery-restoration-sourcing-2026-12-01.json",
+    "delivery_review": "product/adafruit3898-delivery-review-2026-12-01.json",
+    "channel": "https://www.batterypkcell.com/contact-us/",
+    "channel_status": "manufacturer_sample_inquiry_only",
+    "manufacturer_original_max_mm": [
+      8.2,
+      17.5,
+      37
+    ],
+    "frozen_reference_mm": [
+      7.8,
+      17,
+      36
+    ],
+    "purchase_on_hold": true,
+    "mainland_delivery_confirmed": false,
+    "note": "原配置批次尺寸和交付需原厂书面确认；未联系厂商，不恢复C515，不接受AC303128自动代换。"
+  },
+  "external_power": {
+    "procurement": "复用已有合规5V USB电源；没有时买带5V输出的USB-A电源（>=1A）；未指定新型号，不能声称该附件已核实库存。",
+    "whole_product_release": false
+  }
+}

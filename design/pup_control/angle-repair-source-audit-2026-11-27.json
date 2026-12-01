@@ -1,0 +1,1564 @@
+{
+  "date": "2026-11-27",
+  "scope": "copper_angle_geometry_and_retained_routes_only",
+  "baseline_config_sha256": "8061482e79c8da05039b49e210fbee94e006a92737d2e70f596b2a0f55597370",
+  "current_config_sha256": "ad0a8abef46b4057b3a2564397b3d4f23f057daa18b674d6ddc6be400653d484",
+  "original_angle_repairs": {
+    "nodes": [
+      {
+        "net": "SYS",
+        "layer": "top",
+        "point": [
+          -7.97898,
+          -1.020116
+        ],
+        "branches": 3,
+        "radius_mm": 0.06847842709226319,
+        "traces": [
+          "SYS_C9_U11_LOCAL_BRIDGE",
+          "SYS_C9_RETAINED_TOP"
+        ]
+      },
+      {
+        "net": "SYS",
+        "layer": "top",
+        "point": [
+          6.5502,
+          1.3516
+        ],
+        "branches": 3,
+        "radius_mm": 0.12603800000000015,
+        "traces": [
+          "SYS_U4_RETAINED_SUPPLY",
+          "SYS_U4_RETAINED_PARALLEL_PIN"
+        ]
+      },
+      {
+        "net": "SYS",
+        "layer": "top",
+        "point": [
+          8.4498,
+          1.3516
+        ],
+        "branches": 2,
+        "radius_mm": 0.198374,
+        "traces": [
+          "SYS_U4_RETAINED_SUPPLY"
+        ]
+      },
+      {
+        "net": "SYS",
+        "layer": "inner2",
+        "point": [
+          -5.4248,
+          0.913801
+        ],
+        "branches": 3,
+        "radius_mm": 0.14784754266473288,
+        "traces": [
+          "SYS_C2_RETAINED_MAIN_INNER2",
+          "C32_SYS_INNER_MAIN"
+        ]
+      },
+      {
+        "net": "Q3_B",
+        "layer": "inner1",
+        "point": [
+          -4.15,
+          6.6
+        ],
+        "branches": 2,
+        "radius_mm": 0.1980000000000001,
+        "traces": [
+          "Q3_B_RESISTOR_INNER_BYPASS"
+        ]
+      },
+      {
+        "net": "FG",
+        "layer": "bottom",
+        "point": [
+          11.5232,
+          -4.7577
+        ],
+        "branches": 2,
+        "radius_mm": 0.170874,
+        "traces": [
+          "FG_VERIFIED_REUSE_SEGMENT_4",
+          "FG_VERIFIED_REUSE_SEGMENT_5"
+        ]
+      },
+      {
+        "net": "TEMP_OK",
+        "layer": "top",
+        "point": [
+          -2.282801,
+          6.05
+        ],
+        "branches": 2,
+        "radius_mm": 0.1336940000000001,
+        "traces": [
+          "TEMP_OK_VERIFIED_SEGMENT_5",
+          "TEMP_OK_VERIFIED_SEGMENT_7"
+        ]
+      },
+      {
+        "net": "TEMP_OK",
+        "layer": "bottom",
+        "point": [
+          -3.025101,
+          2.1541
+        ],
+        "branches": 3,
+        "radius_mm": 0.2,
+        "traces": [
+          "TEMP_OK_VERIFIED_SEGMENT_9",
+          "TEMP_OK_VERIFIED_SEGMENT_10",
+          "TEMP_OK_VERIFIED_SEGMENT_12"
+        ]
+      },
+      {
+        "net": "TEMP_OK",
+        "layer": "inner1",
+        "point": [
+          -4.0279,
+          2.1541
+        ],
+        "branches": 2,
+        "radius_mm": 0.16424393470688647,
+        "traces": [
+          "TEMP_OK_VERIFIED_SEGMENT_17",
+          "TEMP_OK_INNER_COLD_VIA_BYPASS"
+        ]
+      },
+      {
+        "net": "TEMP_RESET_N",
+        "layer": "top",
+        "point": [
+          1.2032,
+          -0.1
+        ],
+        "branches": 2,
+        "radius_mm": 0.03168,
+        "traces": [
+          "TEMP_RESET_N_VERIFIED_SEGMENT_2",
+          "TEMP_RESET_N_VERIFIED_SEGMENT_5"
+        ]
+      },
+      {
+        "net": "TEMP_RESET_N",
+        "layer": "top",
+        "point": [
+          -1.4172,
+          5.5033
+        ],
+        "branches": 2,
+        "radius_mm": 0.11235400000000001,
+        "traces": [
+          "TEMP_RESET_N_VERIFIED_SEGMENT_3",
+          "TEMP_RESET_N_VERIFIED_SEGMENT_4"
+        ]
+      },
+      {
+        "net": "COLD_REF",
+        "layer": "top",
+        "point": [
+          -3.4,
+          3.732816
+        ],
+        "branches": 2,
+        "radius_mm": 0.16671952000000012,
+        "traces": [
+          "COLD_REF_R22_R21_SHORT_TOP"
+        ]
+      },
+      {
+        "net": "CE",
+        "layer": "top",
+        "point": [
+          7.3828,
+          -2.4467
+        ],
+        "branches": 2,
+        "radius_mm": 0.12027399999999999,
+        "traces": [
+          "CE_TURN_START_REUSE_SEGMENT_1",
+          "CE_TURN_START_REUSE_SEGMENT_7"
+        ]
+      },
+      {
+        "net": "BOOST_IN",
+        "layer": "inner3",
+        "point": [
+          -13.3,
+          -1.55
+        ],
+        "branches": 3,
+        "radius_mm": 0.1088944443027285,
+        "traces": [
+          "BOOST_IN_TURN_START_REUSE_SEGMENT_7",
+          "BOOST_IN_U2_TO_EXISTING_INPUT_DROP"
+        ]
+      },
+      {
+        "net": "BAT",
+        "layer": "bottom",
+        "point": [
+          4.9483,
+          -4.75
+        ],
+        "branches": 2,
+        "radius_mm": 0.189178,
+        "traces": [
+          "BAT_TURN_START_REUSE_SEGMENT_2",
+          "BAT_TURN_START_REUSE_SEGMENT_6"
+        ]
+      },
+      {
+        "net": "BAT",
+        "layer": "bottom",
+        "point": [
+          4.8299,
+          -3.1
+        ],
+        "branches": 2,
+        "radius_mm": 0.143374,
+        "traces": [
+          "BAT_TURN_START_REUSE_SEGMENT_3",
+          "BAT_TURN_START_REUSE_SEGMENT_9"
+        ]
+      },
+      {
+        "net": "BAT",
+        "layer": "inner4",
+        "point": [
+          7.5,
+          -1.2
+        ],
+        "branches": 2,
+        "radius_mm": 0.17600000000000002,
+        "traces": [
+          "BAT_J2_REVIEWED_INNER_LINK"
+        ]
+      },
+      {
+        "net": "USB_LIMITED",
+        "layer": "top",
+        "point": [
+          -8.4717,
+          -6.379899
+        ],
+        "branches": 2,
+        "radius_mm": 0.024991779999999953,
+        "traces": [
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_2",
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_3"
+        ]
+      },
+      {
+        "net": "USB_LIMITED",
+        "layer": "top",
+        "point": [
+          0.575,
+          -7.276699
+        ],
+        "branches": 2,
+        "radius_mm": 0.089694,
+        "traces": [
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_4",
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_5"
+        ]
+      },
+      {
+        "net": "USB_LIMITED",
+        "layer": "bottom",
+        "point": [
+          -11.55,
+          -0.5733
+        ],
+        "branches": 2,
+        "radius_mm": 0.187374,
+        "traces": [
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_9",
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_10"
+        ]
+      },
+      {
+        "net": "USB_LIMITED",
+        "layer": "bottom",
+        "point": [
+          -0.9484,
+          -4.750199
+        ],
+        "branches": 3,
+        "radius_mm": 0.01929378000000014,
+        "traces": [
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_11",
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_14",
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_21"
+        ]
+      },
+      {
+        "net": "USB_LIMITED",
+        "layer": "bottom",
+        "point": [
+          -1.850101,
+          -6.6498
+        ],
+        "branches": 2,
+        "radius_mm": 0.07422799999999993,
+        "traces": [
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_13",
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_25"
+        ]
+      },
+      {
+        "net": "USB_LIMITED",
+        "layer": "bottom",
+        "point": [
+          -0.9484,
+          -6.6498
+        ],
+        "branches": 2,
+        "radius_mm": 0.18204406,
+        "traces": [
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_13",
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_21"
+        ]
+      },
+      {
+        "net": "USB_LIMITED",
+        "layer": "bottom",
+        "point": [
+          -12.9201,
+          0.2
+        ],
+        "branches": 2,
+        "radius_mm": 0.05444722215136427,
+        "traces": [
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_16",
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_24"
+        ]
+      },
+      {
+        "net": "USB_LIMITED",
+        "layer": "bottom",
+        "point": [
+          0.5,
+          -3.9767
+        ],
+        "branches": 2,
+        "radius_mm": 0.16777199999999998,
+        "traces": [
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_22",
+          "USB_LIMITED_VERIFIED_REUSE_SEGMENT_23"
+        ]
+      },
+      {
+        "net": "USB_LIMITED",
+        "layer": "inner3",
+        "point": [
+          -13,
+          -6.8
+        ],
+        "branches": 2,
+        "radius_mm": 0.13199999999999992,
+        "traces": [
+          "USB_LIMITED_R26_INPUT_MAIN_JOIN"
+        ]
+      },
+      {
+        "net": "USB_LIMITED",
+        "layer": "inner3",
+        "point": [
+          -11.0835,
+          -6.8
+        ],
+        "branches": 2,
+        "radius_mm": 0.2,
+        "traces": [
+          "USB_LIMITED_R26_INPUT_MAIN_JOIN"
+        ]
+      },
+      {
+        "net": "NRST",
+        "layer": "top",
+        "point": [
+          16.1923,
+          5.7
+        ],
+        "branches": 2,
+        "radius_mm": 0.02543200000000013,
+        "traces": [
+          "NRST_VERIFIED_REUSE_1",
+          "NRST_VERIFIED_REUSE_8"
+        ]
+      },
+      {
+        "net": "NRST",
+        "layer": "top",
+        "point": [
+          14.5,
+          -4.9799
+        ],
+        "branches": 2,
+        "radius_mm": 0.03736883984378418,
+        "traces": [
+          "NRST_VERIFIED_REUSE_2",
+          "NRST_C28_TOP_JOIN"
+        ]
+      },
+      {
+        "net": "NRST",
+        "layer": "top",
+        "point": [
+          16.4,
+          3.8233
+        ],
+        "branches": 2,
+        "radius_mm": 0.01887600000000056,
+        "traces": [
+          "NRST_VERIFIED_REUSE_3",
+          "NRST_VERIFIED_REUSE_4"
+        ]
+      },
+      {
+        "net": "BOOST_OUT",
+        "layer": "top",
+        "point": [
+          -8.0,
+          -5.175
+        ],
+        "branches": 2,
+        "radius_mm": 0.17637399999999986,
+        "traces": [
+          "BOOST_OUT_ORIGINAL_VERIFIED_REUSE_1",
+          "BOOST_OUT_ORIGINAL_VERIFIED_REUSE_3"
+        ]
+      },
+      {
+        "net": "BOOST_OUT",
+        "layer": "top",
+        "point": [
+          -8.0,
+          -4.3733
+        ],
+        "branches": 2,
+        "radius_mm": 0.13757171999999987,
+        "traces": [
+          "BOOST_OUT_ORIGINAL_VERIFIED_REUSE_3",
+          "BOOST_OUT_ORIGINAL_VERIFIED_REUSE_4"
+        ]
+      },
+      {
+        "net": "BOOST_OUT",
+        "layer": "inner4",
+        "point": [
+          -10.7,
+          -5
+        ],
+        "branches": 2,
+        "radius_mm": 0.17600000000000016,
+        "traces": [
+          "BOOST_OUT_FAN_INNER4_MAIN"
+        ]
+      },
+      {
+        "net": "CE",
+        "layer": "inner4",
+        "point": [
+          -11.8,
+          -6.5
+        ],
+        "branches": 2,
+        "radius_mm": 0.2,
+        "traces": [
+          "CE_R26_REPACK_MAIN_REJOIN"
+        ]
+      },
+      {
+        "net": "CE",
+        "layer": "inner4",
+        "point": [
+          -9.95,
+          -6.5
+        ],
+        "branches": 2,
+        "radius_mm": 0.2,
+        "traces": [
+          "CE_R26_REPACK_MAIN_REJOIN"
+        ]
+      }
+    ],
+    "changed_traces": [
+      "SYS_C9_U11_LOCAL_BRIDGE",
+      "SYS_C9_RETAINED_TOP",
+      "SYS_C2_RETAINED_MAIN_INNER2",
+      "SYS_U4_RETAINED_SUPPLY",
+      "SYS_U4_RETAINED_PARALLEL_PIN",
+      "C32_SYS_INNER_MAIN",
+      "Q3_B_RESISTOR_INNER_BYPASS",
+      "FG_VERIFIED_REUSE_SEGMENT_4",
+      "FG_VERIFIED_REUSE_SEGMENT_5",
+      "TEMP_OK_VERIFIED_SEGMENT_5",
+      "TEMP_OK_VERIFIED_SEGMENT_7",
+      "TEMP_OK_VERIFIED_SEGMENT_9",
+      "TEMP_OK_VERIFIED_SEGMENT_10",
+      "TEMP_OK_VERIFIED_SEGMENT_12",
+      "TEMP_OK_VERIFIED_SEGMENT_17",
+      "TEMP_RESET_N_VERIFIED_SEGMENT_2",
+      "TEMP_RESET_N_VERIFIED_SEGMENT_3",
+      "TEMP_RESET_N_VERIFIED_SEGMENT_4",
+      "TEMP_RESET_N_VERIFIED_SEGMENT_5",
+      "COLD_REF_R22_R21_SHORT_TOP",
+      "TEMP_OK_INNER_COLD_VIA_BYPASS",
+      "CE_TURN_START_REUSE_SEGMENT_1",
+      "CE_TURN_START_REUSE_SEGMENT_7",
+      "BOOST_IN_TURN_START_REUSE_SEGMENT_7",
+      "BAT_TURN_START_REUSE_SEGMENT_2",
+      "BAT_TURN_START_REUSE_SEGMENT_3",
+      "BAT_TURN_START_REUSE_SEGMENT_6",
+      "BAT_TURN_START_REUSE_SEGMENT_9",
+      "BAT_J2_REVIEWED_INNER_LINK",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_2",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_3",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_4",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_5",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_9",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_10",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_11",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_13",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_14",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_16",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_21",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_22",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_23",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_24",
+      "USB_LIMITED_VERIFIED_REUSE_SEGMENT_25",
+      "NRST_VERIFIED_REUSE_1",
+      "NRST_VERIFIED_REUSE_2",
+      "NRST_VERIFIED_REUSE_3",
+      "NRST_VERIFIED_REUSE_4",
+      "NRST_VERIFIED_REUSE_8",
+      "NRST_C28_TOP_JOIN",
+      "BOOST_IN_U2_TO_EXISTING_INPUT_DROP",
+      "BOOST_OUT_ORIGINAL_VERIFIED_REUSE_1",
+      "BOOST_OUT_ORIGINAL_VERIFIED_REUSE_3",
+      "BOOST_OUT_ORIGINAL_VERIFIED_REUSE_4",
+      "BOOST_OUT_FAN_INNER4_MAIN",
+      "USB_LIMITED_R26_INPUT_MAIN_JOIN",
+      "CE_R26_REPACK_MAIN_REJOIN"
+    ]
+  },
+  "retained_route_angle_repairs": {
+    "nodes": [
+      {
+        "net": "SYS",
+        "layer": "bottom",
+        "point": [
+          -7.1,
+          -6.35
+        ],
+        "branches": 2,
+        "radius_mm": 0.028841471391036835,
+        "traces": [
+          "SYS_U1_TO_C21_BOTTOM_LINK",
+          "RETAINED_ROUTED_20261127_546"
+        ]
+      },
+      {
+        "net": "FB",
+        "layer": "top",
+        "point": [
+          -8.7517,
+          -3.525
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_1",
+          "RETAINED_ROUTED_20261127_5"
+        ]
+      },
+      {
+        "net": "RUN_2V8",
+        "layer": "top",
+        "point": [
+          10.6,
+          -5.1267
+        ],
+        "branches": 2,
+        "radius_mm": 0.006753999999999891,
+        "traces": [
+          "RETAINED_ROUTED_20261127_65",
+          "RETAINED_ROUTED_20261127_69"
+        ]
+      },
+      {
+        "net": "RUN_2V8",
+        "layer": "top",
+        "point": [
+          3.7001,
+          -5.7302
+        ],
+        "branches": 3,
+        "radius_mm": 0.006643999999999952,
+        "traces": [
+          "RETAINED_ROUTED_20261127_68",
+          "RETAINED_ROUTED_20261127_87",
+          "RETAINED_ROUTED_20261127_91"
+        ]
+      },
+      {
+        "net": "RUN_2V8",
+        "layer": "top",
+        "point": [
+          10.6,
+          -3.6233
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_70",
+          "RETAINED_ROUTED_20261127_83"
+        ]
+      },
+      {
+        "net": "RUN_2V8",
+        "layer": "top",
+        "point": [
+          10.374,
+          3.3922
+        ],
+        "branches": 2,
+        "radius_mm": 0.018589999999999957,
+        "traces": [
+          "RETAINED_ROUTED_20261127_78",
+          "RETAINED_ROUTED_20261127_81"
+        ]
+      },
+      {
+        "net": "RUN_2V8",
+        "layer": "top",
+        "point": [
+          3.7001,
+          -5.7
+        ],
+        "branches": 3,
+        "radius_mm": 0.005182320000000029,
+        "traces": [
+          "RETAINED_ROUTED_20261127_87",
+          "RETAINED_ROUTED_20261127_89",
+          "RETAINED_ROUTED_20261127_90"
+        ]
+      },
+      {
+        "net": "RUN_2V8",
+        "layer": "bottom",
+        "point": [
+          6.7828,
+          -6.9717
+        ],
+        "branches": 2,
+        "radius_mm": 0.022638,
+        "traces": [
+          "RETAINED_ROUTED_20261127_94",
+          "RETAINED_ROUTED_20261127_98"
+        ]
+      },
+      {
+        "net": "RUN_2V8",
+        "layer": "bottom",
+        "point": [
+          6.7828,
+          -5.8283
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_95",
+          "RETAINED_ROUTED_20261127_103"
+        ]
+      },
+      {
+        "net": "RUN_2V8",
+        "layer": "bottom",
+        "point": [
+          5.1173,
+          -6.3
+        ],
+        "branches": 3,
+        "radius_mm": 0.01010355838306495,
+        "traces": [
+          "RETAINED_ROUTED_20261127_97",
+          "RETAINED_ROUTED_20261127_104",
+          "RETAINED_ROUTED_20261127_105"
+        ]
+      },
+      {
+        "net": "RUN_2V8",
+        "layer": "bottom",
+        "point": [
+          0.6172,
+          5.1717
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_99",
+          "RETAINED_ROUTED_20261127_101"
+        ]
+      },
+      {
+        "net": "RUN_2V8",
+        "layer": "bottom",
+        "point": [
+          1.65,
+          3.34
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_100",
+          "RETAINED_ROUTED_20261127_109"
+        ]
+      },
+      {
+        "net": "RUN_2V8",
+        "layer": "bottom",
+        "point": [
+          1.65,
+          2.6483
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_100",
+          "RETAINED_ROUTED_20261127_106"
+        ]
+      },
+      {
+        "net": "RUN_2V8",
+        "layer": "inner1",
+        "point": [
+          3.7975,
+          1.877
+        ],
+        "branches": 3,
+        "radius_mm": 0.008646000000000074,
+        "traces": [
+          "RETAINED_ROUTED_20261127_115",
+          "RETAINED_ROUTED_20261127_116",
+          "RETAINED_ROUTED_20261127_118"
+        ]
+      },
+      {
+        "net": "CLK",
+        "layer": "inner3",
+        "point": [
+          12.3017,
+          -5.209899
+        ],
+        "branches": 3,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_149",
+          "RETAINED_ROUTED_20261127_150",
+          "RETAINED_ROUTED_20261127_155"
+        ]
+      },
+      {
+        "net": "AON_2V8",
+        "layer": "top",
+        "point": [
+          6.9983,
+          5.29
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_240",
+          "RETAINED_ROUTED_20261127_248"
+        ]
+      },
+      {
+        "net": "AON_2V8",
+        "layer": "top",
+        "point": [
+          6.5499,
+          3.4268
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_242",
+          "RETAINED_ROUTED_20261127_247"
+        ]
+      },
+      {
+        "net": "AON_2V8",
+        "layer": "bottom",
+        "point": [
+          9.1133,
+          -2.95
+        ],
+        "branches": 3,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_254",
+          "RETAINED_ROUTED_20261127_257",
+          "RETAINED_ROUTED_20261127_258"
+        ]
+      },
+      {
+        "net": "AON_2V8",
+        "layer": "inner1",
+        "point": [
+          8.9284,
+          3.2294
+        ],
+        "branches": 3,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_261",
+          "RETAINED_ROUTED_20261127_262",
+          "RETAINED_ROUTED_20261127_270"
+        ]
+      },
+      {
+        "net": "AON_2V8",
+        "layer": "inner1",
+        "point": [
+          12.1671,
+          3.732301
+        ],
+        "branches": 3,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_264",
+          "RETAINED_ROUTED_20261127_267",
+          "RETAINED_ROUTED_20261127_272"
+        ]
+      },
+      {
+        "net": "ADC_BAT",
+        "layer": "top",
+        "point": [
+          15.0533,
+          -5.929899
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_308",
+          "RETAINED_ROUTED_20261127_309"
+        ]
+      },
+      {
+        "net": "BUTTON",
+        "layer": "top",
+        "point": [
+          4.8,
+          2.7733
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_326",
+          "RETAINED_ROUTED_20261127_328"
+        ]
+      },
+      {
+        "net": "BUTTON",
+        "layer": "top",
+        "point": [
+          11.8533,
+          1.9328
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_327",
+          "RETAINED_ROUTED_20261127_329"
+        ]
+      },
+      {
+        "net": "BUTTON",
+        "layer": "top",
+        "point": [
+          4.8,
+          3.575
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_328",
+          "RETAINED_ROUTED_20261127_330"
+        ]
+      },
+      {
+        "net": "TS",
+        "layer": "top",
+        "point": [
+          -4.025,
+          -6.0983
+        ],
+        "branches": 3,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_344",
+          "RETAINED_ROUTED_20261127_347",
+          "RETAINED_ROUTED_20261127_348"
+        ]
+      },
+      {
+        "net": "TS",
+        "layer": "top",
+        "point": [
+          -2.9,
+          -5.6268
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_345",
+          "RETAINED_ROUTED_20261127_349"
+        ]
+      },
+      {
+        "net": "TS_NORMAL",
+        "layer": "top",
+        "point": [
+          -2.25,
+          -3.373399
+        ],
+        "branches": 2,
+        "radius_mm": 0.03095399999999996,
+        "traces": [
+          "RETAINED_ROUTED_20261127_353",
+          "RETAINED_ROUTED_20261127_355"
+        ]
+      },
+      {
+        "net": "TS_NORMAL",
+        "layer": "bottom",
+        "point": [
+          -2.9172,
+          -2.6033
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_356",
+          "RETAINED_ROUTED_20261127_357"
+        ]
+      },
+      {
+        "net": "TEMP_2V8",
+        "layer": "top",
+        "point": [
+          -1.1283,
+          2.8672
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_362",
+          "RETAINED_ROUTED_20261127_374"
+        ]
+      },
+      {
+        "net": "TEMP_2V8",
+        "layer": "top",
+        "point": [
+          9.6233,
+          -1.1
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_365",
+          "RETAINED_ROUTED_20261127_370"
+        ]
+      },
+      {
+        "net": "TEMP_2V8",
+        "layer": "top",
+        "point": [
+          -3.55,
+          2.2518
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_368",
+          "RETAINED_ROUTED_20261127_373"
+        ]
+      },
+      {
+        "net": "TEMP_2V8",
+        "layer": "bottom",
+        "point": [
+          -3.693,
+          -0.2799
+        ],
+        "branches": 3,
+        "radius_mm": 0.029765999999999994,
+        "traces": [
+          "RETAINED_ROUTED_20261127_378",
+          "RETAINED_ROUTED_20261127_386",
+          "RETAINED_ROUTED_20261127_389"
+        ]
+      },
+      {
+        "net": "TEMP_2V8",
+        "layer": "bottom",
+        "point": [
+          2.1,
+          -5.651699
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_379",
+          "RETAINED_ROUTED_20261127_383"
+        ]
+      },
+      {
+        "net": "TEMP_2V8",
+        "layer": "bottom",
+        "point": [
+          3.0,
+          2.371801
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_380",
+          "RETAINED_ROUTED_20261127_382"
+        ]
+      },
+      {
+        "net": "TEMP_SENSE",
+        "layer": "top",
+        "point": [
+          -9.7,
+          4.4233
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_405",
+          "RETAINED_ROUTED_20261127_406"
+        ]
+      },
+      {
+        "net": "TEMP_SENSE",
+        "layer": "bottom",
+        "point": [
+          -0.9299,
+          -2.8
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_408",
+          "RETAINED_ROUTED_20261127_409"
+        ]
+      },
+      {
+        "net": "TEMP_SENSE",
+        "layer": "bottom",
+        "point": [
+          -0.4032,
+          -2.8
+        ],
+        "branches": 2,
+        "radius_mm": 0.004884000000000048,
+        "traces": [
+          "RETAINED_ROUTED_20261127_408",
+          "RETAINED_ROUTED_20261127_414"
+        ]
+      },
+      {
+        "net": "TEMP_SENSE",
+        "layer": "bottom",
+        "point": [
+          2.6672,
+          5.2467
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_411",
+          "RETAINED_ROUTED_20261127_415"
+        ]
+      },
+      {
+        "net": "TEMP_SENSE",
+        "layer": "inner3",
+        "point": [
+          -1.0265,
+          3.954101
+        ],
+        "branches": 3,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_418",
+          "RETAINED_ROUTED_20261127_420",
+          "RETAINED_ROUTED_20261127_422"
+        ]
+      },
+      {
+        "net": "UV_OK",
+        "layer": "top",
+        "point": [
+          9.9,
+          1.5267
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_425",
+          "RETAINED_ROUTED_20261127_429"
+        ]
+      },
+      {
+        "net": "USB_ABSENT",
+        "layer": "bottom",
+        "point": [
+          5.9172,
+          -6.9467
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_436",
+          "RETAINED_ROUTED_20261127_441"
+        ]
+      },
+      {
+        "net": "USB_ABSENT",
+        "layer": "inner1",
+        "point": [
+          6.2631,
+          -7.0217
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_446",
+          "RETAINED_ROUTED_20261127_447"
+        ]
+      },
+      {
+        "net": "BASE_PERMIT",
+        "layer": "top",
+        "point": [
+          11.2,
+          3.1067
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_451",
+          "RETAINED_ROUTED_20261127_452"
+        ]
+      },
+      {
+        "net": "BAT_MON",
+        "layer": "bottom",
+        "point": [
+          5.8658,
+          -2.1063
+        ],
+        "branches": 3,
+        "radius_mm": 0.03632199999999996,
+        "traces": [
+          "RETAINED_ROUTED_20261127_584",
+          "RETAINED_ROUTED_20261127_588",
+          "RETAINED_ROUTED_20261127_591"
+        ]
+      },
+      {
+        "net": "BAT_MON",
+        "layer": "bottom",
+        "point": [
+          8.4172,
+          -5.8283
+        ],
+        "branches": 2,
+        "radius_mm": 0.015729999999999685,
+        "traces": [
+          "RETAINED_ROUTED_20261127_586",
+          "RETAINED_ROUTED_20261127_597"
+        ]
+      },
+      {
+        "net": "BAT_MON",
+        "layer": "bottom",
+        "point": [
+          4.4,
+          -0.8056
+        ],
+        "branches": 3,
+        "radius_mm": 0.009658000000000158,
+        "traces": [
+          "RETAINED_ROUTED_20261127_590",
+          "RETAINED_ROUTED_20261127_592",
+          "RETAINED_ROUTED_20261127_595"
+        ]
+      },
+      {
+        "net": "SWCLK",
+        "layer": "top",
+        "point": [
+          14.0233,
+          4.6
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_601",
+          "RETAINED_ROUTED_20261127_602"
+        ]
+      },
+      {
+        "net": "SWCLK",
+        "layer": "top",
+        "point": [
+          13.5,
+          3.3626
+        ],
+        "branches": 3,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_604",
+          "RETAINED_ROUTED_20261127_605",
+          "RETAINED_ROUTED_20261127_606"
+        ]
+      },
+      {
+        "net": "BOOST_ILIM",
+        "layer": "top",
+        "point": [
+          -6.1,
+          1.2868
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_612",
+          "RETAINED_ROUTED_20261127_614"
+        ]
+      },
+      {
+        "net": "HOT_REF",
+        "layer": "top",
+        "point": [
+          8.675,
+          -1.8517
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_616",
+          "RETAINED_ROUTED_20261127_617"
+        ]
+      },
+      {
+        "net": "HOT_REF",
+        "layer": "bottom",
+        "point": [
+          7.4467,
+          6.2328
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_618",
+          "RETAINED_ROUTED_20261127_620"
+        ]
+      },
+      {
+        "net": "Q2_B",
+        "layer": "top",
+        "point": [
+          -9.7,
+          0.592301
+        ],
+        "branches": 2,
+        "radius_mm": 0.03394599999999983,
+        "traces": [
+          "RETAINED_ROUTED_20261127_646",
+          "RETAINED_ROUTED_20261127_647"
+        ]
+      },
+      {
+        "net": "Q2_B",
+        "layer": "bottom",
+        "point": [
+          -9.6233,
+          1.3
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_649",
+          "RETAINED_ROUTED_20261127_656"
+        ]
+      },
+      {
+        "net": "Q2_B",
+        "layer": "bottom",
+        "point": [
+          -10.5,
+          1.3
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_653",
+          "RETAINED_ROUTED_20261127_656"
+        ]
+      },
+      {
+        "net": "Q2_B",
+        "layer": "bottom",
+        "point": [
+          -10.5,
+          2.0017
+        ],
+        "branches": 2,
+        "radius_mm": 0.03858799999999995,
+        "traces": [
+          "RETAINED_ROUTED_20261127_653",
+          "RETAINED_ROUTED_20261127_657"
+        ]
+      },
+      {
+        "net": "BOOST_FAULT_N",
+        "layer": "bottom",
+        "point": [
+          1.4828,
+          4.0533
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_667",
+          "RETAINED_ROUTED_20261127_670"
+        ]
+      },
+      {
+        "net": "SENSE_EN",
+        "layer": "inner1",
+        "point": [
+          12.6127,
+          -6.7092
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_696",
+          "RETAINED_ROUTED_20261127_698"
+        ]
+      },
+      {
+        "net": "BQ_ILIM",
+        "layer": "bottom",
+        "point": [
+          -8.7983,
+          -7.1
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_776",
+          "RETAINED_ROUTED_20261127_777"
+        ]
+      },
+      {
+        "net": "CHG_N",
+        "layer": "bottom",
+        "point": [
+          2.8672,
+          2.9033
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_781",
+          "RETAINED_ROUTED_20261127_785"
+        ]
+      },
+      {
+        "net": "ISET",
+        "layer": "bottom",
+        "point": [
+          -10.05,
+          -1.5017
+        ],
+        "branches": 2,
+        "radius_mm": 0.04,
+        "traces": [
+          "RETAINED_ROUTED_20261127_814",
+          "RETAINED_ROUTED_20261127_815"
+        ]
+      }
+    ],
+    "changed_traces": [
+      "SYS_U1_TO_C21_BOTTOM_LINK",
+      "RETAINED_ROUTED_20261127_1",
+      "RETAINED_ROUTED_20261127_5",
+      "RETAINED_ROUTED_20261127_65",
+      "RETAINED_ROUTED_20261127_68",
+      "RETAINED_ROUTED_20261127_69",
+      "RETAINED_ROUTED_20261127_70",
+      "RETAINED_ROUTED_20261127_78",
+      "RETAINED_ROUTED_20261127_81",
+      "RETAINED_ROUTED_20261127_83",
+      "RETAINED_ROUTED_20261127_87",
+      "RETAINED_ROUTED_20261127_89",
+      "RETAINED_ROUTED_20261127_90",
+      "RETAINED_ROUTED_20261127_91",
+      "RETAINED_ROUTED_20261127_94",
+      "RETAINED_ROUTED_20261127_95",
+      "RETAINED_ROUTED_20261127_97",
+      "RETAINED_ROUTED_20261127_98",
+      "RETAINED_ROUTED_20261127_99",
+      "RETAINED_ROUTED_20261127_100",
+      "RETAINED_ROUTED_20261127_101",
+      "RETAINED_ROUTED_20261127_103",
+      "RETAINED_ROUTED_20261127_104",
+      "RETAINED_ROUTED_20261127_105",
+      "RETAINED_ROUTED_20261127_106",
+      "RETAINED_ROUTED_20261127_109",
+      "RETAINED_ROUTED_20261127_115",
+      "RETAINED_ROUTED_20261127_116",
+      "RETAINED_ROUTED_20261127_118",
+      "RETAINED_ROUTED_20261127_149",
+      "RETAINED_ROUTED_20261127_150",
+      "RETAINED_ROUTED_20261127_155",
+      "RETAINED_ROUTED_20261127_240",
+      "RETAINED_ROUTED_20261127_242",
+      "RETAINED_ROUTED_20261127_247",
+      "RETAINED_ROUTED_20261127_248",
+      "RETAINED_ROUTED_20261127_254",
+      "RETAINED_ROUTED_20261127_257",
+      "RETAINED_ROUTED_20261127_258",
+      "RETAINED_ROUTED_20261127_261",
+      "RETAINED_ROUTED_20261127_262",
+      "RETAINED_ROUTED_20261127_264",
+      "RETAINED_ROUTED_20261127_267",
+      "RETAINED_ROUTED_20261127_270",
+      "RETAINED_ROUTED_20261127_272",
+      "RETAINED_ROUTED_20261127_308",
+      "RETAINED_ROUTED_20261127_309",
+      "RETAINED_ROUTED_20261127_326",
+      "RETAINED_ROUTED_20261127_327",
+      "RETAINED_ROUTED_20261127_328",
+      "RETAINED_ROUTED_20261127_329",
+      "RETAINED_ROUTED_20261127_330",
+      "RETAINED_ROUTED_20261127_344",
+      "RETAINED_ROUTED_20261127_345",
+      "RETAINED_ROUTED_20261127_347",
+      "RETAINED_ROUTED_20261127_348",
+      "RETAINED_ROUTED_20261127_349",
+      "RETAINED_ROUTED_20261127_353",
+      "RETAINED_ROUTED_20261127_355",
+      "RETAINED_ROUTED_20261127_356",
+      "RETAINED_ROUTED_20261127_357",
+      "RETAINED_ROUTED_20261127_362",
+      "RETAINED_ROUTED_20261127_365",
+      "RETAINED_ROUTED_20261127_368",
+      "RETAINED_ROUTED_20261127_370",
+      "RETAINED_ROUTED_20261127_373",
+      "RETAINED_ROUTED_20261127_374",
+      "RETAINED_ROUTED_20261127_378",
+      "RETAINED_ROUTED_20261127_379",
+      "RETAINED_ROUTED_20261127_380",
+      "RETAINED_ROUTED_20261127_382",
+      "RETAINED_ROUTED_20261127_383",
+      "RETAINED_ROUTED_20261127_386",
+      "RETAINED_ROUTED_20261127_389",
+      "RETAINED_ROUTED_20261127_405",
+      "RETAINED_ROUTED_20261127_406",
+      "RETAINED_ROUTED_20261127_408",
+      "RETAINED_ROUTED_20261127_409",
+      "RETAINED_ROUTED_20261127_411",
+      "RETAINED_ROUTED_20261127_414",
+      "RETAINED_ROUTED_20261127_415",
+      "RETAINED_ROUTED_20261127_418",
+      "RETAINED_ROUTED_20261127_420",
+      "RETAINED_ROUTED_20261127_422",
+      "RETAINED_ROUTED_20261127_425",
+      "RETAINED_ROUTED_20261127_429",
+      "RETAINED_ROUTED_20261127_436",
+      "RETAINED_ROUTED_20261127_441",
+      "RETAINED_ROUTED_20261127_446",
+      "RETAINED_ROUTED_20261127_447",
+      "RETAINED_ROUTED_20261127_451",
+      "RETAINED_ROUTED_20261127_452",
+      "RETAINED_ROUTED_20261127_546",
+      "RETAINED_ROUTED_20261127_584",
+      "RETAINED_ROUTED_20261127_586",
+      "RETAINED_ROUTED_20261127_588",
+      "RETAINED_ROUTED_20261127_590",
+      "RETAINED_ROUTED_20261127_591",
+      "RETAINED_ROUTED_20261127_592",
+      "RETAINED_ROUTED_20261127_595",
+      "RETAINED_ROUTED_20261127_597",
+      "RETAINED_ROUTED_20261127_601",
+      "RETAINED_ROUTED_20261127_602",
+      "RETAINED_ROUTED_20261127_604",
+      "RETAINED_ROUTED_20261127_605",
+      "RETAINED_ROUTED_20261127_606",
+      "RETAINED_ROUTED_20261127_612",
+      "RETAINED_ROUTED_20261127_614",
+      "RETAINED_ROUTED_20261127_616",
+      "RETAINED_ROUTED_20261127_617",
+      "RETAINED_ROUTED_20261127_618",
+      "RETAINED_ROUTED_20261127_620",
+      "RETAINED_ROUTED_20261127_646",
+      "RETAINED_ROUTED_20261127_647",
+      "RETAINED_ROUTED_20261127_649",
+      "RETAINED_ROUTED_20261127_653",
+      "RETAINED_ROUTED_20261127_656",
+      "RETAINED_ROUTED_20261127_657",
+      "RETAINED_ROUTED_20261127_667",
+      "RETAINED_ROUTED_20261127_670",
+      "RETAINED_ROUTED_20261127_696",
+      "RETAINED_ROUTED_20261127_698",
+      "RETAINED_ROUTED_20261127_776",
+      "RETAINED_ROUTED_20261127_777",
+      "RETAINED_ROUTED_20261127_781",
+      "RETAINED_ROUTED_20261127_785",
+      "RETAINED_ROUTED_20261127_814",
+      "RETAINED_ROUTED_20261127_815"
+    ]
+  },
+  "reference_old_routed_board_sha256": "770418a159ec2668e7eee89345adcef23c10fb1fe5d60f836ee4aaab47c10876",
+  "trace_counts": {
+    "original": 214,
+    "current": 714
+  },
+  "via_counts": {
+    "original_declared": 84,
+    "current_declared": 154,
+    "preserved_old_routed_vias_added": 70
+  },
+  "all_original_declared_vias_unchanged": true,
+  "rules_nets_width_policies_planes_footprints_unchanged": true,
+  "protected_existing_file_count": 519,
+  "all_protected_hashes_match": true,
+  "not_performed": [
+    "pin_attribute_change",
+    "BOM_change",
+    "placement_change",
+    "outline_change",
+    "firmware_change",
+    "STEP_export",
+    "release",
+    "Git_commit"
+  ]
+}

@@ -1,0 +1,1331 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-26",
+  "design": "pup_control",
+  "scope": "Evidence review of full-speed battery power and ground return; preserve real pin attributes, existing connected traces/vias, exterior, outline and fixed interfaces. No STEP/release.",
+  "review_result": "steady_load_conditionally_supported_high_frequency_return_not_qualified",
+  "accepted_for_fabrication": false,
+  "baseline_run_id": "e4df8f19-1fdc-420d-a419-59266d57b7a7",
+  "current_run_id": "8a9278e7-b2dc-49f9-a175-022265840daa",
+  "power_tree": [
+    "J2.BAT -> U1.BAT_1/BAT_2 -> U1.OUT SYS -> U11.IN -> U11.OUT BOOST_IN -> L1/U2 -> BOOST_OUT -> W_FAN_1",
+    "W_FAN_2 -> GND -> filled planes/stitching -> J2.GND",
+    "USB inserted inhibits fan by retained interlock; USB charging is not an alternate full-speed supply assumption."
+  ],
+  "evidence": [
+    {
+      "id": "fan",
+      "path": "product/references/BSB0205HP-00EFG.pdf",
+      "sha256": "b51b577f2a560273e6960766298b36b22d74ea3786793b08ac57b0d0ac11f4a0",
+      "url": "https://www.delta-fan.com/Download/Spec/BSB0205HP-00EFG.pdf",
+      "physical_pages": [
+        3
+      ],
+      "finding": "5V; typical average80mA and maximum average150mA; manufacturer explicitly excludes peak from average current specification."
+    },
+    {
+      "id": "battery",
+      "path": "product/references/electrical-selection/pkcell-3898-20161129.pdf",
+      "sha256": "659a6f7c440d80a67268723b5abdf3a0d9f27c96ca1a057e73ad89f6b8095818",
+      "url": "https://cdn-shop.adafruit.com/product-files/3898/3898_specsheet_LP801735_400mAh_3.7V_20161129.pdf",
+      "physical_pages": [
+        2
+      ],
+      "finding": "400mAh pack; maximum continuous discharge600mA, maximum charge400mA; capacity tested at0.2C, not this full-speed load."
+    },
+    {
+      "id": "charger",
+      "path": "references/suppliers/c54313/c54313-datasheet.pdf",
+      "sha256": "43e87bbb1254f71b16b0f972923f3b101aed7049b89207bf5b7e1213b1c99856",
+      "url": "https://www.ti.com/cn/lit/ds/symlink/bq24074.pdf",
+      "physical_pages": [
+        12,
+        13,
+        40
+      ],
+      "finding": "BAT-OUT dropout up to100mV at1A/VBAT>3V specified test. USB100 mode90..95mA input. ISET factor797..975 Aohm. Local IN/OUT-to-EP bypass and separated small-signal/high-current ground routing required."
+    },
+    {
+      "id": "boost",
+      "path": "references/suppliers/c919459/c919459-datasheet.pdf",
+      "sha256": "3584f283b8c8ce7f495b9c969083fcc9fd37f3f0f7c041d022994d2d86f59f6b",
+      "url": "https://www.ti.com/cn/lit/ds/symlink/tps61023.pdf",
+      "physical_pages": [
+        5,
+        6,
+        14,
+        15,
+        16,
+        19,
+        20
+      ],
+      "finding": "5V typical efficiency curves are not guaranteed minima. GND, VIN and output caps must form a short local high-frequency loop over a ground plane. 4..1000uF effective output cap;10uF input generally sufficient. Normal design junction limit125C; 3.7A typical valley current is not a guaranteed maximum peak."
+    },
+    {
+      "id": "input_limiter",
+      "path": "references/suppliers/c111738/c111738-datasheet.pdf",
+      "sha256": "88e453700cea2b263cdb5b44fce1e883e0f6d3b975457f879ac1423eeea42071",
+      "url": "https://www.ti.com/lit/ds/symlink/tps2553-1.pdf",
+      "physical_pages": [
+        7,
+        15
+      ],
+      "finding": "56kohm±1% gives approximately418..527mA DC threshold via equation1, nominal469mA. DBV maxRDS135mohm over temperature. Short-circuit response2us typical; FAULT deglitch5..10ms. Threshold is not a zero-overshoot instantaneous bound."
+    },
+    {
+      "id": "inductor",
+      "path": "references/suppliers/c5441341/c5441341-datasheet.pdf",
+      "sha256": "9764cf540f92fc19453469e99eb9d1a3d2ff1757c25c97e17be82e9a4854626e",
+      "url": "https://www.coilcraft.com/getmedia/8245f050-f190-4295-8c41-7c03d662ee3d/xel4030.pdf",
+      "physical_pages": [
+        1
+      ],
+      "finding": "XEL4030-102MEC:1uH±20%,DCRmax9.78mohm at25C. Isat9A at30%L drop is typical; Irms temperature rise is reference data, not absolute current limit."
+    },
+    {
+      "id": "usb_limiter",
+      "path": "references/suppliers/c3230039/c3230039-datasheet.pdf",
+      "sha256": "fe3db06ebdac012834f9b2b862e6b7140f4444c9d046f5ef67a90c1966345e8f",
+      "url": "https://www.ti.com/cn/lit/ds/symlink/tps22950.pdf",
+      "physical_pages": [
+        14,
+        15
+      ],
+      "finding": "Current limit response permits an initial overshoot; exactTPS22950 retained. No all-state USB instantaneous-current guarantee inferred."
+    },
+    {
+      "id": "uv_monitor",
+      "path": "references/suppliers/c485802/c485802-datasheet.pdf",
+      "sha256": "a18940237afc63cf6d1a0bb5e1c8c0b2c3274e01c47fa5f27e470a005072621b",
+      "url": "https://www.ti.com/lit/ds/symlink/tps3839.pdf",
+      "physical_pages": [
+        4
+      ],
+      "finding": "U5 TPS3839G33 nominal threshold3.08V; not used as an all-tolerance lower voltage proof in this review."
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "boost_voltage_sensitivity",
+      "value": [
+        4.0,
+        3.5,
+        2.8
+      ],
+      "unit": "V at BOOST_IN",
+      "source": "default",
+      "qualification": "2.8V is a design-budget checkpoint; not proven by nominal3.08V UV threshold or complete measured voltage-drop budget."
+    },
+    {
+      "id": "conversion_efficiency_sensitivity",
+      "value": [
+        0.8,
+        0.85,
+        0.9
+      ],
+      "source": "default",
+      "qualification": "Reference typical curves motivate analysis; these are not guaranteed minima."
+    },
+    {
+      "id": "control_current_allocation",
+      "value": 0.02,
+      "unit": "A battery-equivalent",
+      "source": "default",
+      "qualification": "Engineering reserve, not a component-by-component worst-case maximum or measurement."
+    },
+    {
+      "id": "copper_temperature",
+      "value": 60,
+      "unit": "C",
+      "source": "default"
+    },
+    {
+      "id": "copper_thickness_proxy",
+      "value": 17.5,
+      "unit": "um",
+      "source": "default",
+      "qualification": "Nominal0.5oz inner copper, all traces treated at this value; manufacturing minimum not verified."
+    }
+  ],
+  "steady_power": {
+    "fan_nominal_voltage_v": 5,
+    "typical_average_fan_current_a": 0.08,
+    "maximum_average_fan_current_a": 0.15,
+    "typical_average_fan_power_w": 0.4,
+    "maximum_average_fan_power_w": 0.75,
+    "battery_continuous_limit_a": 0.6,
+    "sensitivity": [
+      {
+        "boost_input_v": 4.0,
+        "efficiency": 0.8,
+        "fan_power_w": 0.4,
+        "boost_input_a": 0.125,
+        "battery_a_including_control_allocation": 0.145
+      },
+      {
+        "boost_input_v": 4.0,
+        "efficiency": 0.8,
+        "fan_power_w": 0.75,
+        "boost_input_a": 0.234375,
+        "battery_a_including_control_allocation": 0.254375
+      },
+      {
+        "boost_input_v": 4.0,
+        "efficiency": 0.85,
+        "fan_power_w": 0.4,
+        "boost_input_a": 0.11764705882352942,
+        "battery_a_including_control_allocation": 0.13764705882352943
+      },
+      {
+        "boost_input_v": 4.0,
+        "efficiency": 0.85,
+        "fan_power_w": 0.75,
+        "boost_input_a": 0.22058823529411764,
+        "battery_a_including_control_allocation": 0.24058823529411763
+      },
+      {
+        "boost_input_v": 4.0,
+        "efficiency": 0.9,
+        "fan_power_w": 0.4,
+        "boost_input_a": 0.11111111111111112,
+        "battery_a_including_control_allocation": 0.13111111111111112
+      },
+      {
+        "boost_input_v": 4.0,
+        "efficiency": 0.9,
+        "fan_power_w": 0.75,
+        "boost_input_a": 0.20833333333333331,
+        "battery_a_including_control_allocation": 0.2283333333333333
+      },
+      {
+        "boost_input_v": 3.5,
+        "efficiency": 0.8,
+        "fan_power_w": 0.4,
+        "boost_input_a": 0.14285714285714285,
+        "battery_a_including_control_allocation": 0.16285714285714284
+      },
+      {
+        "boost_input_v": 3.5,
+        "efficiency": 0.8,
+        "fan_power_w": 0.75,
+        "boost_input_a": 0.26785714285714285,
+        "battery_a_including_control_allocation": 0.28785714285714287
+      },
+      {
+        "boost_input_v": 3.5,
+        "efficiency": 0.85,
+        "fan_power_w": 0.4,
+        "boost_input_a": 0.13445378151260504,
+        "battery_a_including_control_allocation": 0.15445378151260503
+      },
+      {
+        "boost_input_v": 3.5,
+        "efficiency": 0.85,
+        "fan_power_w": 0.75,
+        "boost_input_a": 0.25210084033613445,
+        "battery_a_including_control_allocation": 0.27210084033613446
+      },
+      {
+        "boost_input_v": 3.5,
+        "efficiency": 0.9,
+        "fan_power_w": 0.4,
+        "boost_input_a": 0.126984126984127,
+        "battery_a_including_control_allocation": 0.146984126984127
+      },
+      {
+        "boost_input_v": 3.5,
+        "efficiency": 0.9,
+        "fan_power_w": 0.75,
+        "boost_input_a": 0.2380952380952381,
+        "battery_a_including_control_allocation": 0.2580952380952381
+      },
+      {
+        "boost_input_v": 2.8,
+        "efficiency": 0.8,
+        "fan_power_w": 0.4,
+        "boost_input_a": 0.1785714285714286,
+        "battery_a_including_control_allocation": 0.1985714285714286
+      },
+      {
+        "boost_input_v": 2.8,
+        "efficiency": 0.8,
+        "fan_power_w": 0.75,
+        "boost_input_a": 0.3348214285714286,
+        "battery_a_including_control_allocation": 0.3548214285714286
+      },
+      {
+        "boost_input_v": 2.8,
+        "efficiency": 0.85,
+        "fan_power_w": 0.4,
+        "boost_input_a": 0.16806722689075632,
+        "battery_a_including_control_allocation": 0.1880672268907563
+      },
+      {
+        "boost_input_v": 2.8,
+        "efficiency": 0.85,
+        "fan_power_w": 0.75,
+        "boost_input_a": 0.31512605042016806,
+        "battery_a_including_control_allocation": 0.3351260504201681
+      },
+      {
+        "boost_input_v": 2.8,
+        "efficiency": 0.9,
+        "fan_power_w": 0.4,
+        "boost_input_a": 0.15873015873015875,
+        "battery_a_including_control_allocation": 0.17873015873015874
+      },
+      {
+        "boost_input_v": 2.8,
+        "efficiency": 0.9,
+        "fan_power_w": 0.75,
+        "boost_input_a": 0.2976190476190476,
+        "battery_a_including_control_allocation": 0.31761904761904763
+      }
+    ],
+    "most_demanding_reviewed_case": {
+      "boost_input_v": 2.8,
+      "efficiency": 0.8,
+      "fan_power_w": 0.75,
+      "boost_input_a": 0.3348214285714286,
+      "battery_a_including_control_allocation": 0.3548214285714286
+    },
+    "battery_continuous_headroom_a": 0.24517857142857136,
+    "interpretation": "Steady-state arithmetic supports retaining these parts conditionally. Does not establish startup, minimum terminal voltage, lifetime, all-temperature operation or actual battery runtime."
+  },
+  "limiter": {
+    "ref": "U11",
+    "resistor_ref": "R32",
+    "resistor_kohm": 56,
+    "initial_resistor_tolerance_fraction": 0.01,
+    "equation": "IOSmin=25.230/Rk^1.016; IOSnom=23.950/Rk^0.977; IOSmax=22.980/Rk^0.94, amperes. Use Rmax for minimum and Rmin for maximum.",
+    "dc_threshold": {
+      "minimum_a": 0.4181842762712028,
+      "nominal_a": 0.46916522616069706,
+      "maximum_a": 0.5274195162152094
+    },
+    "static_boost_input_margin_a": 0.0833628476997742,
+    "estimated_equivalent_5v_output_current_at_2v8_eta80_a": 0.18734655576949882,
+    "fault_deglitch_ms": [
+      5,
+      10
+    ],
+    "startup_status": "not_verified",
+    "example_not_a_fan_spec": {
+      "fan_output_current_a": 0.25,
+      "required_boost_input_a_at_2v8_eta80": 0.5580357142857143,
+      "interpretation": "A hypothetical250mA pulse needs558mA, above418mA minimum limiting threshold. This is a sensitivity example, not measured startup current. Short pulses, current-limit response, soft-start and FAULT duration must be captured."
+    }
+  },
+  "voltage_setting": {
+    "R6_ohm": 732000,
+    "R7_ohm": 100000,
+    "nominal_pwm_output_v": 4.9504,
+    "nominal_pfm_output_v": 5.00032,
+    "pwm_initial_tolerance_only_v": [
+      4.741528712871287,
+      5.165406060606061
+    ],
+    "qualification": "PWM/PFM here describe the boost regulator, not the removed fan control chain. PFM max reference, resistor temperature drift, ripple, startup overshoot and harness drop not bounded. U2 OVP5.5..6.0V does not independently guarantee the fan5.5V operating maximum."
+  },
+  "copper_dc_screen": {
+    "manufacturing_profile": {
+      "name": "compact-6layer-fr4-finepitch-via-trial",
+      "layers": 6,
+      "copperThicknessOz": {
+        "outer": 1,
+        "inner": 0.5
+      },
+      "finishedThicknessMm": 1.6,
+      "defaultTraceWidthMm": 0.3,
+      "absoluteMinimumTraceWidthMm": 0.2,
+      "absoluteMinimumCopperClearanceMm": 0.15,
+      "preferredRoutingClearanceMm": 0.25,
+      "copperToBoardEdgeMm": 0.3,
+      "via": {
+        "diameterMm": 0.35,
+        "drillMm": 0.2
+      },
+      "waveSolderVia": {
+        "diameterMm": 0.8,
+        "drillMm": 0.4
+      }
+    },
+    "actual_routing": {
+      "BAT": {
+        "layers": [
+          "B.Cu",
+          "In4.Cu"
+        ],
+        "lengthMm": 33.664,
+        "net": "BAT",
+        "vias": 3,
+        "widthsMm": [
+          0.5
+        ]
+      },
+      "SYS": {
+        "layers": [
+          "B.Cu",
+          "F.Cu",
+          "In2.Cu",
+          "In4.Cu"
+        ],
+        "lengthMm": 69.658,
+        "net": "SYS",
+        "vias": 5,
+        "widthsMm": [
+          0.5
+        ]
+      },
+      "BOOST_IN": {
+        "layers": [
+          "F.Cu",
+          "In3.Cu"
+        ],
+        "lengthMm": 18.152,
+        "net": "BOOST_IN",
+        "vias": 3,
+        "widthsMm": [
+          0.5
+        ]
+      },
+      "BOOST_OUT": {
+        "layers": [
+          "B.Cu",
+          "F.Cu",
+          "In4.Cu"
+        ],
+        "lengthMm": 21.953,
+        "net": "BOOST_OUT",
+        "vias": 2,
+        "widthsMm": [
+          0.5
+        ]
+      },
+      "SW": {
+        "layers": [
+          "F.Cu"
+        ],
+        "lengthMm": 1.386,
+        "net": "SW",
+        "vias": 0,
+        "widthsMm": [
+          0.5
+        ]
+      },
+      "GND": {
+        "layers": [],
+        "lengthMm": 0,
+        "net": "GND",
+        "vias": 34,
+        "widthsMm": []
+      },
+      "RAW_VBUS": {
+        "layers": [
+          "B.Cu",
+          "F.Cu",
+          "In2.Cu"
+        ],
+        "lengthMm": 11.42,
+        "net": "RAW_VBUS",
+        "vias": 2,
+        "widthsMm": [
+          0.5
+        ]
+      },
+      "USB_LIMITED": {
+        "layers": [
+          "B.Cu",
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu"
+        ],
+        "lengthMm": 42.308,
+        "net": "USB_LIMITED",
+        "vias": 7,
+        "widthsMm": [
+          0.2808,
+          0.5
+        ]
+      }
+    },
+    "resistance_proxies": [
+      {
+        "net": "BAT",
+        "domain_measured_total_net_length_mm": 33.664,
+        "minimum_measured_track_width_mm": 0.5,
+        "all_net_length_series_proxy_ohm_at_60c": 0.07675441245622859,
+        "limitations": "All net tracks treated as serial at nominal minimum 17.5um thickness. Not an endpoint resistance or an upper bound on the complete circuit: zones, vias, pads, plane necks, connector/harness resistance and manufactured copper tolerances omitted."
+      },
+      {
+        "net": "SYS",
+        "domain_measured_total_net_length_mm": 69.658,
+        "minimum_measured_track_width_mm": 0.5,
+        "all_net_length_series_proxy_ohm_at_60c": 0.1588212589970286,
+        "limitations": "All net tracks treated as serial at nominal minimum 17.5um thickness. Not an endpoint resistance or an upper bound on the complete circuit: zones, vias, pads, plane necks, connector/harness resistance and manufactured copper tolerances omitted."
+      },
+      {
+        "net": "BOOST_IN",
+        "domain_measured_total_net_length_mm": 18.152,
+        "minimum_measured_track_width_mm": 0.5,
+        "all_net_length_series_proxy_ohm_at_60c": 0.04138682553782858,
+        "limitations": "All net tracks treated as serial at nominal minimum 17.5um thickness. Not an endpoint resistance or an upper bound on the complete circuit: zones, vias, pads, plane necks, connector/harness resistance and manufactured copper tolerances omitted."
+      },
+      {
+        "net": "BOOST_OUT",
+        "domain_measured_total_net_length_mm": 21.953,
+        "minimum_measured_track_width_mm": 0.5,
+        "all_net_length_series_proxy_ohm_at_60c": 0.05005316114102858,
+        "limitations": "All net tracks treated as serial at nominal minimum 17.5um thickness. Not an endpoint resistance or an upper bound on the complete circuit: zones, vias, pads, plane necks, connector/harness resistance and manufactured copper tolerances omitted."
+      },
+      {
+        "net": "RAW_VBUS",
+        "domain_measured_total_net_length_mm": 11.42,
+        "minimum_measured_track_width_mm": 0.5,
+        "all_net_length_series_proxy_ohm_at_60c": 0.026037767058285716,
+        "limitations": "All net tracks treated as serial at nominal minimum 17.5um thickness. Not an endpoint resistance or an upper bound on the complete circuit: zones, vias, pads, plane necks, connector/harness resistance and manufactured copper tolerances omitted."
+      },
+      {
+        "net": "USB_LIMITED",
+        "domain_measured_total_net_length_mm": 42.308,
+        "minimum_measured_track_width_mm": 0.2808,
+        "all_net_length_series_proxy_ohm_at_60c": 0.1717643499031339,
+        "limitations": "All net tracks treated as serial at nominal minimum 17.5um thickness. Not an endpoint resistance or an upper bound on the complete circuit: zones, vias, pads, plane necks, connector/harness resistance and manufactured copper tolerances omitted."
+      }
+    ],
+    "qualification": "0.5mm routed power width is verified, but width/connectivity alone is not ampacity or return impedance verification. GND length0 in the net report means plane return, not zero ohms. Complete drop requires pad-to-pad path including zones, via plating, actual stackup, pack/harness/contact resistance and temperature. No IPC current rating or fabricated copper minimum is asserted."
+  },
+  "capacitance": {
+    "prior_source": "product/ordinary-capacitance-evidence.json",
+    "prior_source_sha256": "fd8362048f738023dddb807334f6369f581166a3820cd554c9b52822bb3fa140",
+    "nodes": [
+      {
+        "node": "BAT charger bypass",
+        "bom_id": "c_10uf",
+        "refs": [
+          "C19",
+          "C31"
+        ],
+        "voltage_v": 4.3,
+        "typical_total_uf": 11.399274421173526,
+        "allocated_total_uf": 8.28442268558786,
+        "minimum_uf": 4.7,
+        "maximum_uf": 47,
+        "nominal_plus_tolerance_uf": 22.0,
+        "allocated_minimum_met": true,
+        "guaranteed_minimum_uf": null
+      },
+      {
+        "node": "SYS charger bypass",
+        "bom_id": "c_10uf",
+        "refs": [
+          "C21",
+          "C32"
+        ],
+        "voltage_v": 4.5,
+        "typical_total_uf": 10.951103496956218,
+        "allocated_total_uf": 7.95871446641293,
+        "minimum_uf": 4.7,
+        "maximum_uf": 47,
+        "nominal_plus_tolerance_uf": 22.0,
+        "allocated_minimum_met": true,
+        "guaranteed_minimum_uf": null
+      },
+      {
+        "node": "BOOST_IN",
+        "bom_id": "c_10uf",
+        "refs": [
+          "C22"
+        ],
+        "voltage_v": 4.5,
+        "typical_total_uf": 5.475551748478109,
+        "allocated_total_uf": 3.979357233206465,
+        "minimum_uf": null,
+        "maximum_uf": null,
+        "nominal_plus_tolerance_uf": 11.0,
+        "allocated_minimum_met": null,
+        "guaranteed_minimum_uf": null
+      },
+      {
+        "node": "BOOST_OUT",
+        "bom_id": "c_22uf",
+        "refs": [
+          "C23",
+          "C24"
+        ],
+        "voltage_v": 5.5,
+        "typical_total_uf": 19.582210272862447,
+        "allocated_total_uf": 12.650107836269141,
+        "minimum_uf": 4,
+        "maximum_uf": 1000,
+        "nominal_plus_tolerance_uf": 52.8,
+        "allocated_minimum_met": true,
+        "guaranteed_minimum_uf": null
+      }
+    ],
+    "qualification": "Reuses exact Samsung part typicalDC-bias curves and recorded tolerance/temperature/aging allocations; no guaranteed lot/lifetime minimum. Total BAT/SYS bypass is supported by parallel allocation, but remoteC31/C32 must not be assumed equivalent to local high-frequency bypass. C22 nominal10uF yields only3.98uF allocated at4.5V in the existing conservative record; check actual fan-mode bias and input ringing rather than treating10uF as guaranteed effective. BOOST_OUT allocated12.65uF at5.5V exceeds4uF design minimum conditionally."
+  },
+  "thermal_screen": {
+    "converter_total_loss_w_at_0v75w_eta80": 0.1875,
+    "U11_conduction_loss_w_at_review_max": 0.015134227519132657,
+    "U11_conduction_drop_v_at_review_max": 0.04520089285714286,
+    "L1_dc_loss_w_at_review_max_25c": 0.001096390704719388,
+    "qualification": "Converter loss includes more than U2; L1 AC/ripple/core heating excluded from DC term. BQ thermal-pad connection needs spreading copper and local vias. Generic data-sheet thermal resistance is not this enclosure temperature. Verify U1/U2/U11/L1 and pack with case closed beside a hot cup; U2 normal junction target<=125C."
+  },
+  "ground_return": {
+    "method": "Fresh pcb.query pad centers plus filled copper-dump polygon membership and nearest same-net via centers; final DRC connectivity authority. Euclidean distances are geometric screening only, not electrical path length, impedance or field simulation. Dump frame checked against U2: KiCadX=100+boardX,KiCadY=100-boardY.",
+    "distances": [
+      {
+        "description": "U2 input positive",
+        "from": "U2-3",
+        "to": "C22-1",
+        "from_board_mm": {
+          "x": -9.400014,
+          "y": -2.235001
+        },
+        "to_board_mm": {
+          "x": -9.7,
+          "y": 1.65
+        },
+        "pad_center_straight_distance_mm": 3.8966,
+        "meaning": "geometric lower bound, not routed current-path length or impedance"
+      },
+      {
+        "description": "U2 input ground",
+        "from": "U2-4",
+        "to": "C22-2",
+        "from_board_mm": {
+          "x": -10.899986,
+          "y": -2.235001
+        },
+        "to_board_mm": {
+          "x": -9.7,
+          "y": 3.55
+        },
+        "pad_center_straight_distance_mm": 5.9081,
+        "meaning": "geometric lower bound, not routed current-path length or impedance"
+      },
+      {
+        "description": "U2 output positive nearest cap",
+        "from": "U2-6",
+        "to": "C24-1",
+        "from_board_mm": {
+          "x": -10.899986,
+          "y": -3.234999
+        },
+        "to_board_mm": {
+          "x": -10.35,
+          "y": -4.6
+        },
+        "pad_center_straight_distance_mm": 1.4716,
+        "meaning": "geometric lower bound, not routed current-path length or impedance"
+      },
+      {
+        "description": "U2 output ground nearest cap",
+        "from": "U2-4",
+        "to": "C24-2",
+        "from_board_mm": {
+          "x": -10.899986,
+          "y": -2.235001
+        },
+        "to_board_mm": {
+          "x": -10.35,
+          "y": -6.5
+        },
+        "pad_center_straight_distance_mm": 4.3003,
+        "meaning": "geometric lower bound, not routed current-path length or impedance"
+      },
+      {
+        "description": "U2 output ground second cap",
+        "from": "U2-4",
+        "to": "C23-2",
+        "from_board_mm": {
+          "x": -10.899986,
+          "y": -2.235001
+        },
+        "to_board_mm": {
+          "x": -5.7,
+          "y": -7.15
+        },
+        "pad_center_straight_distance_mm": 7.1552,
+        "meaning": "geometric lower bound, not routed current-path length or impedance"
+      },
+      {
+        "description": "BQ input positive",
+        "from": "U1-13",
+        "to": "C20-1",
+        "from_board_mm": {
+          "x": -8.609997,
+          "y": -4.900189
+        },
+        "to_board_mm": {
+          "x": -11.025,
+          "y": -7
+        },
+        "pad_center_straight_distance_mm": 3.2002,
+        "meaning": "geometric lower bound, not routed current-path length or impedance"
+      },
+      {
+        "description": "BQ input ground to EP",
+        "from": "U1-17",
+        "to": "C20-2",
+        "from_board_mm": {
+          "x": -7.110127,
+          "y": -4.150114
+        },
+        "to_board_mm": {
+          "x": -12.575,
+          "y": -7
+        },
+        "pad_center_straight_distance_mm": 6.1633,
+        "meaning": "geometric lower bound, not routed current-path length or impedance"
+      },
+      {
+        "description": "BQ BAT ground to EP",
+        "from": "U1-17",
+        "to": "C19-2",
+        "from_board_mm": {
+          "x": -7.110127,
+          "y": -4.150114
+        },
+        "to_board_mm": {
+          "x": -6.1,
+          "y": -0.7
+        },
+        "pad_center_straight_distance_mm": 3.5949,
+        "meaning": "geometric lower bound, not routed current-path length or impedance"
+      },
+      {
+        "description": "BQ SYS ground to EP",
+        "from": "U1-17",
+        "to": "C21-2",
+        "from_board_mm": {
+          "x": -7.110127,
+          "y": -4.150114
+        },
+        "to_board_mm": {
+          "x": -3.69,
+          "y": -5.2
+        },
+        "pad_center_straight_distance_mm": 3.5776,
+        "meaning": "geometric lower bound, not routed current-path length or impedance"
+      }
+    ],
+    "critical_ground_centers": [
+      {
+        "pin": "U2-4",
+        "kicad_mm": [
+          89.100014,
+          102.235001
+        ],
+        "layer": "F.Cu",
+        "ground_polygon_indices_center_inside": [
+          8
+        ],
+        "nearest_ground_vias": [
+          {
+            "net": "GND",
+            "x": 87.525,
+            "y": 104.099999,
+            "diameter": 0.5,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 2.4411
+          },
+          {
+            "net": "GND",
+            "x": 88.4,
+            "y": 99.8,
+            "diameter": 0.35,
+            "drill": 0.2,
+            "distance_to_pad_center_mm": 2.5336
+          },
+          {
+            "net": "GND",
+            "x": 86.35,
+            "y": 104.3,
+            "diameter": 0.5,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 3.439
+          }
+        ]
+      },
+      {
+        "pin": "C22-2",
+        "kicad_mm": [
+          90.3,
+          96.45
+        ],
+        "layer": "F.Cu",
+        "ground_polygon_indices_center_inside": [
+          12
+        ],
+        "nearest_ground_vias": [
+          {
+            "net": "GND",
+            "x": 91.5,
+            "y": 96.8,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 1.25
+          },
+          {
+            "net": "GND",
+            "x": 89.1,
+            "y": 95.85,
+            "diameter": 0.5,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 1.3416
+          },
+          {
+            "net": "GND",
+            "x": 92.5,
+            "y": 97.8,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 2.5812
+          }
+        ]
+      },
+      {
+        "pin": "C23-2",
+        "kicad_mm": [
+          94.3,
+          107.15
+        ],
+        "layer": "F.Cu",
+        "ground_polygon_indices_center_inside": [
+          2
+        ],
+        "nearest_ground_vias": [
+          {
+            "net": "GND",
+            "x": 93.1,
+            "y": 107.2,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 1.201
+          },
+          {
+            "net": "GND",
+            "x": 95.6,
+            "y": 103.65,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 3.7336
+          },
+          {
+            "net": "GND",
+            "x": 95.1,
+            "y": 103.3,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 3.9322
+          }
+        ]
+      },
+      {
+        "pin": "C24-2",
+        "kicad_mm": [
+          89.65,
+          106.5
+        ],
+        "layer": "F.Cu",
+        "ground_polygon_indices_center_inside": [
+          2
+        ],
+        "nearest_ground_vias": [
+          {
+            "net": "GND",
+            "x": 89.8,
+            "y": 107.4,
+            "diameter": 0.35,
+            "drill": 0.2,
+            "distance_to_pad_center_mm": 0.9124
+          },
+          {
+            "net": "GND",
+            "x": 88.05,
+            "y": 105.8,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 1.7464
+          },
+          {
+            "net": "GND",
+            "x": 87.525,
+            "y": 104.099999,
+            "diameter": 0.5,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 3.2056
+          }
+        ]
+      },
+      {
+        "pin": "U1-17",
+        "kicad_mm": [
+          92.889873,
+          104.150114
+        ],
+        "layer": "B.Cu",
+        "ground_polygon_indices_center_inside": [
+          27
+        ],
+        "nearest_ground_vias": [
+          {
+            "net": "GND",
+            "x": 95.1,
+            "y": 103.3,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 2.368
+          },
+          {
+            "net": "GND",
+            "x": 95.6,
+            "y": 103.65,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 2.7559
+          },
+          {
+            "net": "GND",
+            "x": 93.1,
+            "y": 107.2,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 3.0571
+          }
+        ]
+      },
+      {
+        "pin": "C19-2",
+        "kicad_mm": [
+          93.9,
+          100.7
+        ],
+        "layer": "B.Cu",
+        "ground_polygon_indices_center_inside": [
+          33
+        ],
+        "nearest_ground_vias": [
+          {
+            "net": "GND",
+            "x": 94.9,
+            "y": 100.9,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 1.0198
+          },
+          {
+            "net": "GND",
+            "x": 92.2,
+            "y": 99.55,
+            "diameter": 0.35,
+            "drill": 0.2,
+            "distance_to_pad_center_mm": 2.0524
+          },
+          {
+            "net": "GND",
+            "x": 95.1,
+            "y": 103.3,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 2.8636
+          }
+        ]
+      },
+      {
+        "pin": "C20-2",
+        "kicad_mm": [
+          87.425,
+          107
+        ],
+        "layer": "B.Cu",
+        "ground_polygon_indices_center_inside": [
+          20
+        ],
+        "nearest_ground_vias": [
+          {
+            "net": "GND",
+            "x": 88.05,
+            "y": 105.8,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 1.353
+          },
+          {
+            "net": "GND",
+            "x": 89.8,
+            "y": 107.4,
+            "diameter": 0.35,
+            "drill": 0.2,
+            "distance_to_pad_center_mm": 2.4084
+          },
+          {
+            "net": "GND",
+            "x": 87.525,
+            "y": 104.099999,
+            "diameter": 0.5,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 2.9017
+          }
+        ]
+      },
+      {
+        "pin": "C21-2",
+        "kicad_mm": [
+          96.31,
+          105.2
+        ],
+        "layer": "B.Cu",
+        "ground_polygon_indices_center_inside": [
+          27
+        ],
+        "nearest_ground_vias": [
+          {
+            "net": "GND",
+            "x": 95.6,
+            "y": 103.65,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 1.7049
+          },
+          {
+            "net": "GND",
+            "x": 95.1,
+            "y": 103.3,
+            "diameter": 0.6,
+            "drill": 0.3,
+            "distance_to_pad_center_mm": 2.2526
+          },
+          {
+            "net": "GND",
+            "x": 99.05,
+            "y": 107.5,
+            "diameter": 0.35,
+            "drill": 0.2,
+            "distance_to_pad_center_mm": 3.5774
+          }
+        ]
+      }
+    ],
+    "GND_polygon_counts_by_layer": {
+      "F.Cu": 13,
+      "In1.Cu": 10,
+      "In4.Cu": 9,
+      "B.Cu": 21
+    },
+    "observations": [
+      "U2-4 lies in top GND copper polygon8, C22-2 in polygon12, C23-2/C24-2 in polygon2. These are distinct same-layer filled pieces; final connectivity is closed through the multilayer network. Do not confuse53 total GND pieces joined through layers with53 electrically isolated nets.",
+      "U2-4 nearest GND via center2.4411mm; nearestC24 ground pin4.3003mm away, C22 ground5.9081mm away. No direct short common top copper return demonstrated.",
+      "In1/In4 contain broad ground interrupted by signal/power channels. In2/In3 have sparse routing and no source-defined GND pour. Visual continuity at board scale does not prove an uninterrupted local reference under each switching/analog path.",
+      "U1-17 and C21-2 share bottom copper polygon27; C19-2 is in33, C20-2 in20. U1-17 nearest GND via2.3680mm. Review localIN/OUT/EP decoupling and small-signal return independently of overallGND continuity.",
+      "No blanket additional stitching, split analog-ground net, or moved component is applied during this review."
+    ]
+  },
+  "repair_order": [
+    {
+      "priority": 1,
+      "refs": [
+        "U2",
+        "C22",
+        "C24",
+        "L1"
+      ],
+      "finding": "Input/commutation loop and shared local ground are not qualified.",
+      "work": "Screen a local arrangement/ground bridge with C22 close to bothVIN andGND and C24 close to bothVOUT andGND. Examine additive off-paste GND stitching sites into an uninterrupted nearby reference; keep existing connected tracks initially, and inspect exact copper obstacles before changing anything. No arbitrary via coordinates approved.",
+      "acceptance": "Fresh6-layer views show short local return;0opens/0geometricDRC; unchangedfixedinterfaces; compare retained copper. Verify VIN/VOUT/SW ringing and startup."
+    },
+    {
+      "priority": 2,
+      "refs": [
+        "U1",
+        "C20",
+        "C21",
+        "C19",
+        "R3",
+        "R4",
+        "R43"
+      ],
+      "finding": "BQ local bypass/EP path and small-signal ground need verification.",
+      "work": "Prioritize C20 IN/EP loop then C21 OUT/EP and C19 BAT/EP; separate charge/discharge ground current from programming/sense return by layout onGND without inventing a split net. Check thermal spreading/off-paste via access.",
+      "acceptance": "Direct local bypass return established; maintaintruepinattributes/DRC/copper; measure BQ/packtemperature and charge behavior."
+    },
+    {
+      "priority": 3,
+      "refs": [
+        "U11",
+        "R32",
+        "U2",
+        "J2",
+        "W_FAN_1",
+        "W_FAN_2"
+      ],
+      "finding": "Unknown low-battery full-speed starting peak and limiter interaction.",
+      "work": "Define capture/setup and test at loaded battery voltages4.2/3.7/nearUV; monitor BOOST_IN/OUT, limiterinputcurrent,FAULT_N,RUN_Q andFG. Apply actual fan+duct and repeat hot starts. Do not increase current threshold from average current alone.",
+      "acceptance": "Fanstartswithoutlatchdrop; steadybatterycurrent<=600mA; no undesiredrestarts; transient limits and equipment uncertainty explicitly recorded."
+    }
+  ],
+  "validation": {
+    "profile": "check",
+    "status": "blocked",
+    "why_rebuilt": "Initial spatial query rejected stale geometry; refreshed check once without editable circuit/layout changes, then spatial queries/views report current.",
+    "final_open_connections": 0,
+    "explicit_pour_fragmentation_diagnostics": 0,
+    "geometric_drc": {
+      "errors": 0,
+      "warnings": 16
+    },
+    "part_pin_conflicts": 8,
+    "native_non_part_pin_erc": {
+      "exitCode": 5,
+      "errorCount": 0,
+      "warningCount": 5,
+      "exclusionCount": 0
+    },
+    "intermediate_router": {
+      "startedUnroutedCount": 17,
+      "durationSeconds": 1.32,
+      "finalScore": 982.56,
+      "passCount": 2,
+      "finalUnroutedCount": 17,
+      "peakHeapMb": 251.17
+    },
+    "qualification": "Same8 device-model conflicts and17-item intermediate router contradiction remain. See prior pin-electrical-review-2026-11-26. No gate waived. No powered test, field simulation or thermal qualification done."
+  },
+  "preservation": {
+    "all_design_source_and_assembly_sha256": {
+      "design/assembly.json": "a8a5ea316665c2d467469e6fdf76260bc1d621756455553d3a654774fbcfe4d6",
+      "design/reference_mug/source/design.json": "e691ce8b513bfe45901fe35355f030343fb12ce2a8076f00864721cb2d99af53",
+      "design/reference_mug/source/parts/reference_mug/000-reference_mug.py": "c64e89a050557cf88132d0a6ff256249b2924ea805061f9e40959b7d4e0482f3",
+      "design/pup_usb/source/main.tsx": "da1fef88bc8e5d57bd8655d9c1c56c06eacd7dc7ac429c8fc9aed32f20ae8355",
+      "design/pup_usb/source/pcb.config.json": "022dea2de756cd81274e3b7f0236ed654d570bc76cd9de306557161a643b666b",
+      "design/pup_usb/source/layout.ts": "d22fa69427a7aecb3b10c65f13789c62a7e82035c00eb6bb69983ff32243fabf",
+      "design/pup_usb/source/lib/replicator-pcb.ts": "446c7d489653a9e6125a446821c4cda92ebc274c6c96a13ef1e8e8067856993c",
+      "design/pup_usb/source/lib/footprints/XiaoEsp32S3.tsx": "c113fd7db0fcc60e62238a1b13be8b708466ab02d288b250c132e6e51df22d10",
+      "design/pup_usb/source/lib/footprints/HotSwapKeySwitch.tsx": "23efcaa7d00248643dee070907b808dda1b2c6aa6d40dff7637a14c4c6fc86d2",
+      "design/pup_usb/source/lib/footprints/EspressifEsp32Modules.tsx": "253ce6bf661478f1fd5b70f467ca1104ed7790d3d3598c80782f05c40db220b6",
+      "design/pup_usb/source/lib/footprints/BuiltinCoreBoardModels.ts": "366f52407487e960027ddd6e367e98c48810620678e861797fd7f627a0a2a1c9",
+      "design/pup_usb/source/lib/footprints/DevelopmentBoards.tsx": "508dcbe3ff68c3ea9a684036e0bfe959e98d1350825b8cdc14939ddb47b1b04b",
+      "design/pup_usb/source/lib/footprints/board-models.json": "9f06ccd72c1d094c582eb21ab62d365d717436dd467ac46bf898e155ac9ec5d7",
+      "design/pup_usb/source/lib/footprints/index.ts": "cb268058ebeb06c3b6bed04654dca9c7b7f75233e89f9a7c49d4b5505addb855",
+      "design/pup_cup_cooler/source/design.json": "f5593fd6408505cf07042503005d33d9f6771d33df3552acad6521f75ddf76bc",
+      "design/pup_cup_cooler/source/parts/battery_pack/000-battery_pack.py": "af50cf8db914b2a84d9e120b8b0c87a37641e480a634c1786728ad2733aec6ef",
+      "design/pup_cup_cooler/source/parts/dog_shell/005-lower_back_service.py": "8e22ab56d7883925c59472582a0817840f17ec641d312112568832571332b2b2",
+      "design/pup_cup_cooler/source/parts/dog_shell/001-muzzle_seam_finish.py": "11fdbc86e748a04d0fa217d7fd41c00d6230867e4497577c4bdbbb702adf20b7",
+      "design/pup_cup_cooler/source/parts/dog_shell/000-dog_shell.py": "42143176b5ef4fb5aaa215084a8873df4e7b1685c9d0f97ec7dfba72640a200c",
+      "design/pup_cup_cooler/source/parts/dog_shell/002-outlet_duct.py": "30f4f3b4e6cd402d9e46bfaa60bc50b3d2a5a5f740f93da18429181cfb6fd137",
+      "design/pup_cup_cooler/source/parts/dog_shell/003-rear_service.py": "7ad253595dde35ff2c728d320431f038097c16b45fc087775137d6f1f9fa9844",
+      "design/pup_cup_cooler/source/parts/dog_shell/004-electronics_retention.py": "6fc2e9db962ad5b815fa0cf58142c3e3ba5fe661599ad83992a7a0438bd5ba2e",
+      "design/pup_cup_cooler/source/parts/fan_mount/000-fan_mount.py": "09da2b71635372825d38b75f2e74848f2101778b968f92db85afabe80dd58425",
+      "design/pup_cup_cooler/source/parts/imports/000-delta_blower.py": "a3dc9902bfa5e1fded557911bce52a761a1c9efac183b71beb029d37604e3524",
+      "design/pup_cup_cooler/source/parts/button_cartridge/000-button_cartridge.py": "9eff5c3d0a62de4db58137ec078a99b28e5c58e0d9281f1a56a4bbcc4b6eb9c8",
+      "design/pup_cup_cooler/source/parts/control_board_assembly/000-control_board_assembly.py": "50215eb0ff416bcf98fc4d65a973c999900a48c5315a751d3edbc480006adea5",
+      "design/pup_cup_cooler/source/assets/de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a.step": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a",
+      "design/pup_firmware/source/controller.c": "6dcd09d7492ecd0160f6e9be086b90f6e76ff42a429ba0b4b824aac4f142868f",
+      "design/pup_firmware/source/adapter.h": "c5f3ce5d0b77d81a6007de417c80e2528f8b308240cdd17da05fb05de2c7a0fe",
+      "design/pup_firmware/source/controller.h": "eaaa3c1f586c5405b83ff79dd260904cc1826df86c799803bc550924aeafd25d",
+      "design/pup_firmware/source/adapter.c": "f2ff2577a222785b66622dde539cb40f5b215c653bc0d679d3eab21ac83c7afd",
+      "design/pup_cup_recovery/source/design.json": "a196aa2a8e3ad3b2f1f7caa5bcfa2f0df8ee8e1312cb50ec6351818c62368587",
+      "design/pup_cup_recovery/source/parts/battery_pack/000-battery_pack.py": "13a9fdf91e6f4a31e55850c80ec42b7b7289088bc4448c65423f47860ef394b2",
+      "design/pup_cup_recovery/source/parts/dog_shell/005-lower_back_service.py": "1afef8e2573c84cd0e324e9c32df6810846c1ce38681fc9e267c19422f3aeb85",
+      "design/pup_cup_recovery/source/parts/dog_shell/001-muzzle_seam_finish.py": "be2a7ac4bf81344805c0b00f716cfeafbec38ac272aa7fb55cf52d9b751cbd63",
+      "design/pup_cup_recovery/source/parts/dog_shell/000-dog_shell.py": "d61a7e605f5034b088df16cd2bbbbd8fedfea436a94cc13cf09f89f5a4559ea1",
+      "design/pup_cup_recovery/source/parts/dog_shell/002-outlet_duct.py": "3462b05840aeeb90ebf1b1d8d6beae0acbfcf293f5721a7d75e55bd01a02458b",
+      "design/pup_cup_recovery/source/parts/dog_shell/003-rear_service.py": "a155a2fa9c052502a754b5c458ec2aa71411be2351d14ed468452973e8b7c1e5",
+      "design/pup_cup_recovery/source/parts/dog_shell/004-electronics_retention.py": "e5a1e77b8ec5ee7041f1fcd7cc303861da45287d47a0162913a07ac1c0e61b4a",
+      "design/pup_cup_recovery/source/parts/fan_mount/000-fan_mount.py": "719d24015701dc9deb2a35434d35f75a36d1dfed7f324e4585eddb455f6052a8",
+      "design/pup_cup_recovery/source/parts/imports/000-delta_blower.py": "1bc9de4219c752e70709dd3f3b498c8647b6cee3d69dc15668ef36c07810457d",
+      "design/pup_cup_recovery/source/parts/button_cartridge/000-button_cartridge.py": "92fa22bd4bf610cf131d56302be06dce4df1f9d1ae7346589902007a3e1424c4",
+      "design/pup_cup_recovery/source/parts/control_board_assembly/000-control_board_assembly.py": "cc0f1d0059e7069620e6066c49d4b2de31411806b57b9f79107e7017b6c19472",
+      "design/pup_cup_recovery/source/assets/de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a.step": "de83d0ca6f68d0274550f5a000151aa02ead03fc7336e5b15fef70207d8dc03a",
+      "design/pup_control/source/main.tsx": "487094a27ad0d653a97b6a397ee97c921404062a485093c94a32a7bbdc2e919a",
+      "design/pup_control/source/pcb.config.json": "8d9303b2018f3b8d8f8378473292b75aab009b9384985b312344ef0d078fa7d4",
+      "design/pup_control/source/circuit-data.json": "a2eaad5d6cecfc3d7ec20688c63f5de840704f90d0bdde111603eb3dac402ffa",
+      "design/pup_control/source/layout.ts": "77edb2a8d47c5d627b8002dd28d3776079db2a88d04e6689aebe626218f9d0b9",
+      "design/pup_control/source/electrical-pins.json": "a841407cff3c39c61dfac5f0ea16bde6edd2974886ce85cb606959230439d342",
+      "design/pup_control/source/lib/replicator-pcb.ts": "0b504b94740b4fd197fa3ba6e03920d24b13dfd35c47d69f88f295de8c137d9e",
+      "design/pup_control/source/lib/makit-pcb.ts": "6dc1adeae8706c136ba878f8060dee85b992f133c3078882a99a58c72b1564b7",
+      "design/pup_control/source/lib/footprints/XiaoEsp32S3.tsx": "c113fd7db0fcc60e62238a1b13be8b708466ab02d288b250c132e6e51df22d10",
+      "design/pup_control/source/lib/footprints/HotSwapKeySwitch.tsx": "23efcaa7d00248643dee070907b808dda1b2c6aa6d40dff7637a14c4c6fc86d2",
+      "design/pup_control/source/lib/footprints/EspressifEsp32Modules.tsx": "253ce6bf661478f1fd5b70f467ca1104ed7790d3d3598c80782f05c40db220b6",
+      "design/pup_control/source/lib/footprints/BuiltinCoreBoardModels.ts": "366f52407487e960027ddd6e367e98c48810620678e861797fd7f627a0a2a1c9",
+      "design/pup_control/source/lib/footprints/DevelopmentBoards.tsx": "508dcbe3ff68c3ea9a684036e0bfe959e98d1350825b8cdc14939ddb47b1b04b",
+      "design/pup_control/source/lib/footprints/board-models.json": "9f06ccd72c1d094c582eb21ab62d365d717436dd467ac46bf898e155ac9ec5d7",
+      "design/pup_control/source/lib/footprints/index.ts": "cb268058ebeb06c3b6bed04654dca9c7b7f75233e89f9a7c49d4b5505addb855",
+      "design/recovery_reference_mug/source/design.json": "276f1acddaafc63aab4a4847ba2078517f2a74811331fe9d8c8a786ed465aa3e",
+      "design/recovery_reference_mug/source/parts/reference_mug/000-reference_mug.py": "22d0e465fdb1945e7263ac4b444a148c327784756479436b0fd80634a15263ea",
+      "manufacturing/reference_mug/releases/export-d71e61197b600eb4e22b11bc16ef9adc/receipt.json": "b765fe34e7dfc0b9d4afae25c1c2409a009759273dd9bda0bd7b928c1171050c",
+      "manufacturing/reference_mug/releases/export-d71e61197b600eb4e22b11bc16ef9adc/model.step": "f521d3b0078e6cbbb38b3c972857e1e184dbeb8a9d656970aa13f801d8e89dda",
+      "manufacturing/pup_usb/release-index.json": "49f16a156403cf457f358efd89a5efe3ae4972cfb60170ac12ab6f34191d5b8c",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/release-manifest.json": "959f9a93397f1a9657e51c6dd4e77963e4a5f09065f192d2dfb8f2bc8643f9e9",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/cover.png": "c724eb91a0f0ddeef7cc02ba9be6f871461cfc07fb0225e6143631d9f7db4612",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/release-review.md": "7d0f33784e182e59fe4b8915437663de59e1ec203a6e0dde60987a78ab9142fd",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/jlc-smt-bom.csv": "f38adf7352f71719e788188199fd35776401c0e31298b676fecc57e6ff4d8e63",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/assembly.glb": "a432ff0d437407cf6a103b92b91d6e1035368e2b16b144016eb7f0868a8e8d7a",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/manifest.json": "fca160aab55671e68ecec4e02a33302402139e7a534c20b68152033762709d53",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/circuit.json": "d7ce24fa7ecafe62f46743f5a2749668bf23e246c45b4a3e876d14c981cb01db",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/jlc-smt-placement.csv": "a0109d7171f6f75c8240333cccb5ee64edff2fa190ffc6ca2dfa0575cf7e8459",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/assembly.step": "d17d1c4d9ebca08fff1419615aca3716f3a117c5b8e6eadf7d0ac14049dc65c6",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/drill/board-NPTH.drl": "2d196740aad224bae1a76668b7dee92044779a442a5f478828e809cb38a5b474",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/drill/pup_usb-drill-report.txt": "8a134584f619f2674e043946de07234bc7b9aca21ee1f532852073ba889358ee",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/drill/board-PTH.drl": "c5a2bd5aa1381c7eeb1920c8caf9f77cc93f9147a70503724386723015d04790",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/previews/gerber-bottom.png": "ea16c0fce946e34e1039b61a0f217c752bcb748f374a2d10386838712eb88ca8",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/previews/assembly-iso.png": "49bf47520ad7fbb5ff5962c12bbf09ab9ecc41607206959edef0ed77e8cc9e76",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/previews/gerber-top.svg": "5f62c8677a7b7932d2b85f7a282d47326a9f2e9b39187beb1608fdace9257a5e",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/previews/gerber-top.png": "1190f1adc959d6e5659053fab61d302b6310568f72244b5f4687b0175178ae1e",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/previews/gerber-bottom.svg": "d87f2fa7bb400ea4d1f2ce37e3c525933335f009bce8b1795989ba785cd01e7b",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/gerbers/board-F_Silkscreen.gto": "fe01012bba24f088522796d293ef3c143bc45b36e2cb01b2345f752f10ada5b9",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/gerbers/board-F_Cu.gtl": "45e2269bc13b10060a9311d50425d9b7f0c53737d05eb9c38788a89a34c434ad",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/gerbers/board-B_Silkscreen.gbo": "ee07d9c99c357354c46e1be9f94237b9daf9b45a281557ae3422d688458b3392",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/gerbers/board-B_Mask.gbs": "25f8ec63a4ba12ef9814301789ff4e5a606290202bf3fffd737d59a7a48ef588",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/gerbers/board-B_Cu.gbl": "aafe7043110154009debddeff6eef637a3300cbbea156223d481a0dbcc1325d7",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/gerbers/board-B_Paste.gbp": "0be2e95438877d20c90a578a49e123d94521dce4c6c0f698765e2af9d17c9e7b",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/gerbers/board-Edge_Cuts.gm1": "96ee262e8be267822ec93ca1a67b3f157a364443b172ffd20f012fb5a1bbd6b5",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/gerbers/board-job.gbrjob": "1bd2ecdb9a04231c17234bf867316953d17f4be2d0e3f10fe71189c9c374f87e",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/gerbers/board-F_Paste.gtp": "91629ae55189a935cb2a0cfdf7861e5c6cb078296e46af961c20f8e89647455c",
+      "manufacturing/pup_usb/releases/abba0f789d0b13cf8c6eea5aa27c2cf780834a90fbf07919a213115d420bd029/package/gerbers/board-F_Mask.gts": "8726baf78c34c9f0d43e350285b4f0f28a1424af10c9f25d28dd09b4a028c730",
+      "manufacturing/pup_cup_cooler/releases/export-97d232daf0f5e166b1597916fc812fb2/receipt.json": "99f01c98c025d302a73bbbee718bb93ceecf1fa3115e5133d07c6475cb16ca58",
+      "manufacturing/pup_cup_cooler/releases/export-97d232daf0f5e166b1597916fc812fb2/model.step": "153188be251a70def2cf6cb2ee63a9b53c33c553e91d942b3aa0ea221c1563eb",
+      "manufacturing/pup_cup_recovery/releases/export-ac7f3d7cd68ce3918f04710ff4d6f877/receipt.json": "422689190a42bde8b9822a74d9d0366ec0b4833c27a82ca5530b85f87118a443",
+      "manufacturing/pup_cup_recovery/releases/export-ac7f3d7cd68ce3918f04710ff4d6f877/model.step": "ffa6c98a9fa1ef4dd2cbc49b9ffe5ded67387c7878c61d25d7b006bfdce2ac67",
+      "manufacturing/recovery_reference_mug/releases/export-62a2db942ebaca85a21d1e816d16828a/receipt.json": "fc0ec8e7d409ff6b425875614ab66cecc5d00f983816af97259242852a9024cc",
+      "manufacturing/recovery_reference_mug/releases/export-62a2db942ebaca85a21d1e816d16828a/model.step": "c3b07199502cd7daeb0e9112ead8dd1ebe187f292bd12f298c5ffe6b2d7cfab7"
+    },
+    "all_existing_manufacturing_files_unchanged": true,
+    "all_editable_design_sources_and_pin_attributes_unchanged": true,
+    "all_terminal_net_memberships_unchanged": true,
+    "fixed_interface_count": 15,
+    "fixed_interface_pad_geometry_unchanged": true,
+    "existing_tracks_and_vias_retained_exactly": true,
+    "track_count": 815,
+    "via_count": 152,
+    "fill_refreshed": {
+      "before_polygons": 66,
+      "after_polygons": 66,
+      "point_records_not_identical": true,
+      "max_matched_bbox_coordinate_change_mm": 0.0005000000000023874,
+      "max_matched_polygon_area_change_mm2": 0.006168642,
+      "note": "Generated fill was recomputed by check; source pours, tracks and vias unchanged. Do not claim all filled polygon vertices are byte-identical."
+    }
+  },
+  "board_measurement": {
+    "copperLayerCount": 6,
+    "finishedThicknessMm": 1.6,
+    "footprintCount": 108,
+    "heightMm": 16,
+    "outlineMeasurement": "edge-cuts-centerline",
+    "renderBounds": {
+      "heightMm": 16.1,
+      "widthMm": 36.1
+    },
+    "widthMm": 36
+  },
+  "visual_evidence": [
+    {
+      "view": "top",
+      "path": ".work/cache/visual-observations/pcb/01d585ac-e900-4a95-8ea9-1cb34a183a56/top.png",
+      "layers": [
+        "F.Cu",
+        "F.SilkS",
+        "Edge.Cuts"
+      ],
+      "freshness": "current",
+      "source_sha256": "aad3d4956f9cb41b92083ee0b24e484047ca82d7605f74e39f32d5c1639bf8d3",
+      "viewpoint": "from_top"
+    },
+    {
+      "view": "bottom",
+      "path": ".work/cache/visual-observations/pcb/22cae8ed-4266-41f9-81ad-08c6c66a2291/bottom.png",
+      "layers": [
+        "B.Cu",
+        "B.SilkS",
+        "Edge.Cuts"
+      ],
+      "freshness": "current",
+      "source_sha256": "aad3d4956f9cb41b92083ee0b24e484047ca82d7605f74e39f32d5c1639bf8d3",
+      "viewpoint": "from_bottom"
+    },
+    {
+      "view": "in1",
+      "path": ".work/cache/visual-observations/pcb/5c59a9ea-099a-4b3e-bce2-7390ed8bb2fd/top.png",
+      "layers": [
+        "In1.Cu"
+      ],
+      "freshness": "current",
+      "source_sha256": "aad3d4956f9cb41b92083ee0b24e484047ca82d7605f74e39f32d5c1639bf8d3",
+      "viewpoint": "from_top"
+    },
+    {
+      "view": "in4",
+      "path": ".work/cache/visual-observations/pcb/cdf53c45-6ae9-4d3d-a3f2-e624ac0c4d4a/top.png",
+      "layers": [
+        "In4.Cu"
+      ],
+      "freshness": "current",
+      "source_sha256": "aad3d4956f9cb41b92083ee0b24e484047ca82d7605f74e39f32d5c1639bf8d3",
+      "viewpoint": "from_top"
+    },
+    {
+      "view": "in1boost",
+      "path": ".work/cache/visual-observations/pcb/f645b63d-9523-4987-a34f-898699d8ee45/top.png",
+      "layers": [
+        "In1.Cu"
+      ],
+      "freshness": "current",
+      "source_sha256": "aad3d4956f9cb41b92083ee0b24e484047ca82d7605f74e39f32d5c1639bf8d3",
+      "viewpoint": "from_top"
+    },
+    {
+      "view": "topboost",
+      "path": ".work/cache/visual-observations/pcb/80ff6384-2b34-4d83-bd5a-291d87dc39b2/top.png",
+      "layers": [
+        "F.Cu",
+        "F.SilkS",
+        "Edge.Cuts"
+      ],
+      "freshness": "current",
+      "source_sha256": "aad3d4956f9cb41b92083ee0b24e484047ca82d7605f74e39f32d5c1639bf8d3",
+      "viewpoint": "from_top"
+    },
+    {
+      "view": "bottomcharge",
+      "path": ".work/cache/visual-observations/pcb/8905e6c5-be94-46b4-a516-8f2273c2eef1/bottom.png",
+      "layers": [
+        "B.Cu",
+        "B.SilkS",
+        "Edge.Cuts"
+      ],
+      "freshness": "current",
+      "source_sha256": "aad3d4956f9cb41b92083ee0b24e484047ca82d7605f74e39f32d5c1639bf8d3",
+      "viewpoint": "from_bottom"
+    },
+    {
+      "view": "in2",
+      "path": ".work/cache/visual-observations/pcb/cacd0aee-3348-480c-b3fc-5fc8b09fd9c0/top.png",
+      "layers": [
+        "In2.Cu"
+      ],
+      "freshness": "current",
+      "source_sha256": "aad3d4956f9cb41b92083ee0b24e484047ca82d7605f74e39f32d5c1639bf8d3",
+      "viewpoint": "from_top"
+    },
+    {
+      "view": "in3",
+      "path": ".work/cache/visual-observations/pcb/2c4f0c9b-12e2-4e23-a9b6-d9b9a02319da/top.png",
+      "layers": [
+        "In3.Cu"
+      ],
+      "freshness": "current",
+      "source_sha256": "aad3d4956f9cb41b92083ee0b24e484047ca82d7605f74e39f32d5c1639bf8d3",
+      "viewpoint": "from_top"
+    }
+  ],
+  "not_performed": [
+    "Circuit,placement,pin-type,netlist or routing-rule modification",
+    "STEP or fabrication export",
+    "Git commit",
+    "Powered prototype test or all-state safety qualification"
+  ]
+}

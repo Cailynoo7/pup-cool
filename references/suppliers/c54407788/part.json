@@ -1,0 +1,23 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T08:34:15.493Z",
+  "lcsc_code": "C54407788",
+  "manufacturer": "FLYOUNG(远阳)",
+  "manufacturer_part_number": "602040",
+  "description": "锂电池602040-450mAh 3.7V 带包保护板1.25-2pin 正向端子UL3302-28# L=40MM",
+  "category": "聚合物锂电池",
+  "package": "450mAh",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {},
+  "lcsc_stock": 9,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 8.49,
+      "currency": "CNY"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/57718701.html",
+  "datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20260407/00918795526CEE941420A530A143EE2A.pdf",
+  "datasheet_file": null
+}

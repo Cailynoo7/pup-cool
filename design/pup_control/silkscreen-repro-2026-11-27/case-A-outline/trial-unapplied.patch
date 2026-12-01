@@ -1,0 +1,11 @@
+--- a/design/pup_control/source/main.tsx
++++ b/design/pup_control/source/main.tsx
+@@ -381,7 +381,7 @@
+     Panasonic EVQP7A01P drawing and interface-review-2026-09-24 define this fixed installed pose.
+     allowOffBoard is component-body permission only; copper/edge checks remain enabled.
+     API: https://github.com/tscircuit/props/blob/main/lib/common/layout.ts */}
+-<chip name="SW1" {...electricalPins.SW1} footprint="jlcpcb:C79167" {...placement.SW1} allowOffBoard schSectionName="Control"/>
++<chip pcbSx={{"& silkscreenpath": {visibility: "hidden"}, "& silkscreenline": {visibility: "hidden"}, "& silkscreenrect": {visibility: "hidden"}}} name="SW1" {...electricalPins.SW1} footprint="jlcpcb:C79167" {...placement.SW1} allowOffBoard schSectionName="Control"/>
+ <chip name="J2" {...electricalPins.J2} footprint="jlcpcb:C295747" {...placement.J2} schSectionName="Power"/>
+ {/* EVQP7A datasheetp2: 1/1prime same pole,2/2prime opposite pole. */}
+ <trace from=".SW1 > .pin1" to="net.BUTTON"/><trace from=".SW1 > .pin3" to="net.BUTTON"/>

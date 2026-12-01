@@ -2,7 +2,7 @@
   "version": 2,
   "artifact_level": "assembly",
   "deliverable_intent": "manufacturing_package",
-  "summary": "参考用户上传图片的小狗杯缘吹风机：圆嘴孔、背部竖向格栅、腹前夹片和短胖前爪，重设计风道与夹持结构。",
+  "summary": "参考用户上传图片的小狗杯缘吹风机：全速单档、背部单键开关、圆嘴孔、背部竖向格栅和腹前夹片；保持现有外观与板框，电路重新收敛。",
   "required_interfaces": [
     {
       "id": "cup_rim_fit",
@@ -49,7 +49,7 @@
     "installation": "小狗前爪搭在杯沿，腹前夹片夹持杯壁，身体在杯外，圆形嘴孔朝杯内；夹片行程、防滑面和拆装方式在硬件阶段定义。",
     "maintenance": "保持完整前壳，拆开背面维护盖，从背部无损装入和取出风机、电池与控制板；正脸及胸腹不设中分缝。",
     "user_access": [
-      "背部多功能按钮",
+      "背部单键全速开关按钮",
       "屁股底部USB-C接口",
       "可拆洗爪垫"
     ]
@@ -62,9 +62,6 @@
         "design_id": "pup_cup_recovery",
         "description": "独立可编辑恢复版：保留Build25后脚R2；按用户要求双侧下臂各缩短10%，保持前爪折角，求解负X轴整体转动及接触定位，使双脚抵当前80 mm参考杯壁、双爪勾沿，内部相对布局不变；仅几何贴合检查，不代表防滑脱或广杯径适配已验证。",
         "delivery_target": "fit_check",
-        "required_formats": [
-          "step"
-        ],
         "interface_ids": [
           "electronics_pack"
         ],
@@ -77,9 +74,6 @@
         "design_id": "recovery_reference_mug",
         "description": "恢复版旁的80 mm参考杯副本，仅用于贴杯检查，不进入产品STEP；与恢复版共同平移130 mm，原设计及原参考杯不动。",
         "delivery_target": "visual_review",
-        "required_formats": [
-          "step"
-        ],
         "interface_ids": [],
         "reference_ids": [
           "reference_mug_geometry"

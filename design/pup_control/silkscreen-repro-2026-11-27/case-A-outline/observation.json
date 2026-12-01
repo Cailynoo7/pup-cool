@@ -1,0 +1,21 @@
+{
+  "evidence_class": "Historical agent observation, not independently rerun in this packaging turn.",
+  "preview_run_id": "55d03016-424f-4cc0-8153-5da8f294b355",
+  "trial_configuration_accepted": true,
+  "before_path_count": 6,
+  "after_path_count": 6,
+  "geometry_result": "Prior inspection reported same route coordinates and stroke widths.",
+  "limitations": [
+    "The post-trial compiled Circuit JSON was not retained. The 6-to-6 geometry observation cannot be independently reconstructed from a retained after artifact.",
+    "The attached baseline extraction is from the restored current build, not the trial.",
+    "Generic selectors were tried; documented enumerated PcbSx selectors cover text and do not establish outline-selector support.",
+    "No current live source was edited to repeat this experiment."
+  ],
+  "public_API_evidence": {
+    "pcbStyle": "https://raw.githubusercontent.com/tscircuit/props/main/lib/common/pcbStyle.ts",
+    "PcbSx": "https://github.com/tscircuit/props/blob/main/lib/common/pcbSx.ts",
+    "result": "silkscreenTextVisibility controls text; documented PcbSx selectors enumerate text. A bounded generic-selector experiment did not change imported SW1 paths."
+  },
+  "trial_base_equals_current_main": true,
+  "question_to_support": "Is imported footprint outline trimming/hiding supported? If yes, provide a documented source-level declaration that preserves all copper and pad mappings."
+}

@@ -1,0 +1,98 @@
+{
+  "design_id": "pup_cup_recovery",
+  "revision": "ac6f335bd7ae6082c25cdb941d14bc9c7c616e70e79e66da0807a6e93080a9ec",
+  "geometry_baseline": "d4861654904193bb6d8a303812e6243183fa1eb7de06df5aa74ddb1941ffd194",
+  "method": "read-only committed geometry; placed bounding boxes, not slicer orientations",
+  "objects": [
+    {
+      "object_id": "rigid_shell",
+      "solids": 1,
+      "placed_bbox_mm": [
+        51.66512605302483,
+        70.8049401868814,
+        92.48017944653176
+      ],
+      "volume_mm3": 60617.67840421237
+    },
+    {
+      "object_id": "rear_cover",
+      "solids": 1,
+      "placed_bbox_mm": [
+        29.000000200000006,
+        23.23477950176021,
+        31.451986071451387
+      ],
+      "volume_mm3": 7053.347707051586
+    },
+    {
+      "object_id": "fan_axial_stops",
+      "solids": 2,
+      "placed_bbox_mm": [
+        15.5,
+        4.842933897404782,
+        4.542544386583543
+      ],
+      "volume_mm3": 121.80000000000004
+    },
+    {
+      "object_id": "lower_back_cover",
+      "solids": 1,
+      "placed_bbox_mm": [
+        25.500000200000002,
+        32.204413310511924,
+        39.80890734825844
+      ],
+      "volume_mm3": 7698.717818460194
+    },
+    {
+      "object_id": "fan_carrier",
+      "solids": 1,
+      "placed_bbox_mm": [
+        15.800000000000004,
+        8.40719386132547,
+        22.05346021006179
+      ],
+      "volume_mm3": 270.1999999999998
+    },
+    {
+      "object_id": "fan_isolators",
+      "solids": 1,
+      "placed_bbox_mm": [
+        14.500000000000002,
+        7.626486784078944,
+        20.58614853665243
+      ],
+      "volume_mm3": 182.7661704754002
+    },
+    {
+      "object_id": "back_button",
+      "solids": 1,
+      "placed_bbox_mm": [
+        7.999999999999998,
+        10.62808610253358,
+        8.914248879380711
+      ],
+      "volume_mm3": 141.23146224934666
+    },
+    {
+      "object_id": "button_guide",
+      "solids": 1,
+      "placed_bbox_mm": [
+        11.399999999999999,
+        9.575892413500753,
+        11.418267428390088
+      ],
+      "volume_mm3": 232.89035940389755
+    },
+    {
+      "object_id": "button_retainer",
+      "solids": 1,
+      "placed_bbox_mm": [
+        5.25,
+        2.824844867358845,
+        4.45299022935407
+      ],
+      "volume_mm3": 12.589999999999971
+    }
+  ]
+}

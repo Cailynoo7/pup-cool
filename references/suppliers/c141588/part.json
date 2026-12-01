@@ -1,0 +1,88 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:17:55.716Z",
+  "lcsc_code": "C141588",
+  "manufacturer": "VISHAY(威世)",
+  "manufacturer_part_number": "NTCLE100E3103JB0",
+  "description": "NTC Thermistor 10kΩ Through Hole,P=2.54mm",
+  "category": "NTC热敏电阻",
+  "package": "Through Hole,P=2.54mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Resistance @ 25°C": "10kΩ",
+    "Width": "3mm",
+    "Pitch": "2.54mm",
+    "Operating Temperature": "-40°C~+125°C",
+    "Power(Watts)": "500mW",
+    "Diameter (φD)": "3.3mm",
+    "Thermal Time Constant": "15s",
+    "B Constant (25°C/85°C)": "3977K",
+    "B Constant Tolerance": "±0.75%"
+  },
+  "lcsc_stock": 2965,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 3.66,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.91,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.58,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.18,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.84,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.73,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.6046,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.4807,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.4262,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.3601,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.304,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.2858,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/152919.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/4aab30126dc34ae5bb1999ec53d8e5d8.pdf?productCode=C141588",
+  "datasheet_file": null
+}
